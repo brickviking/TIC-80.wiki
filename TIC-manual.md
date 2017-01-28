@@ -19,8 +19,8 @@ Welcome to the tic.computer wiki!
 * poke    addr val
 * peek4   addr -> val
 * poke4   addr val
-memcpy  dst src size
-memset  dst val size
-pmem    index:0..16 [val] -> val
-trace   msg
-time    -> ticks from a game start
+* memcpy  dst src size
+* memset  dst val size
+* pmem    index:0..16 [val] -> val
+* trace   msg
+* time    -> ticks from a game start
