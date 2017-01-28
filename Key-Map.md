@@ -1,7 +1,7 @@
 Default keymap allow 2 players:
 
-[btn]()(id) function returns true if button is pressed in current frame,  
-[btnp]()(id) if pressed in current and wasn't pressed in previous frame.
+[btn](btn)(id) function returns true if button is pressed in current frame,  
+[btnp](btnp)(id) if pressed in current and wasn't pressed in previous frame.
 
 Here a table that summarize the id to interrogate
 
