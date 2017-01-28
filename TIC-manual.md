@@ -9,7 +9,7 @@ Welcome to the tic.computer wiki!
 * rect    x y w h color
 * rectb   x y w h color
 * spr     id x y [colorkey [scale [flip:0..3 [rotate:0..3] ] ] ]
-* btn     [id: 0..5 8..13] -> pressed
+* [btn](btn)     [id: 0..5 8..13] -> pressed
 * [btnp](btnp)    [id: 0..5 8..13 [hold period] ] -> pressed (but wasn't pressed in previous frame)
 * sfx     [id [note [channel [volume:0..15 [speed:-4..3] ] ] ] ]
 * map     [cellx celly cellw cellh [sx sy [colorkey] ] ]
