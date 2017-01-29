@@ -41,7 +41,7 @@
 ## Code API
 
 * print   text [x y [color [fixed] ] ] -> text width
-* cls     [color]
+* [cls](cls) [color]
 * pix     x y [color] -> color
 * line    x0 y0 x1 y1 color
 * rect    x y w h color
