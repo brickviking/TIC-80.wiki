@@ -1,1 +1,100 @@
-Welcome to the tic.computer wiki!
+# TIC - tiny computer
+
+**TIC** is a tiny computer where you can make, play and share tiny games. There are built-in tools for development: code, sprites, maps, sound editors and the command ine, which is enough to create a mini retro game. At the exit you will get a cartridge file, which can be stored and played on the website. Also, the game can packed into a player that works on all popular platforms and distribute as you wish. To make a retro styled game the whole process of creation takes place under some technical limitations: 240x136 pixels display, 16 color palette, 256 8x8 color sprites, 4 channel sound and etc.
+
+## Manual
+
+1. [Specification](#specification)
+2. [Console Commands](#console-commands)
+3. [Code API](#code-api)
+4. [Hotkeys](#hotkeys)
+5. [Supported Platforms](#supported-platforms)
+7. [Credits](#credits)
+
+## Specification
+
+    Display     240x136 pixels, 16 colors palette
+    Input       2 gamepads with 6 buttons
+    Sprites     256 8x8 foreground sprites and 256 8x8 background tiles
+    Map         240x136 cells, 1920x1088 pixels
+    Sound       4 channels (select square, triangle or noise)
+    Code        64KB of Lua or Moonscript
+
+## Console Commands
+
+    help
+    ram
+    exit
+    new
+    load <cart>
+    save <cart>
+    run
+    dir
+    add
+    del <file>
+    get <file>
+    export [html native]
+
+## Code API
+
+* print   text [x y [color [fixed] ] ] -> text width
+* cls     [color]
+* pix     x y [color] -> color
+* line    x0 y0 x1 y1 color
+* rect    x y w h color
+* rectb   x y w h color
+* spr     id x y [colorkey [scale [flip:0..3 [rotate:0..3] ] ] ]
+* [btn](btn)     [id: 0..5 8..13] -> pressed
+* [btnp](btnp)    [id: 0..5 8..13 [hold period] ] -> pressed (but wasn't pressed in previous frame)
+* sfx     [id [note [channel [volume:0..15 [speed:-4..3] ] ] ] ]
+* map     [cellx celly cellw cellh [sx sy [colorkey] ] ]
+* mget    cellx celly -> val
+* mset    cellx celly val
+* peek    addr -> val
+* poke    addr val
+* peek4   addr -> val
+* poke4   addr val
+* memcpy  dst src size
+* memset  dst val size
+* pmem    index:0..16 [val] -> val
+* trace   msg
+* time    -> ticks from a game start
+
+## Hotkeys
+
+    ESC                     switch console/editor
+    ALT+~                   show console
+    ALT+1/F1                show code editor
+    ALT+2/F2                show sprite editor
+    ALT+3/F3                show map editor
+    ALT+4/F4                show sfx editor
+    ALT+5/F5                show music editor
+    F11/ALT+ENTER           fullscreen/window mode
+    CTRL+R/ENTER            run current project
+    CTRL+X/C/V              cut/copy/paste in code and sprite editors
+    CTRL+S                  save cart
+    ARROWS                  navigate in sprite editor, move map in map editor
+    CTRL                    show spritesheet in map editor
+    CTRL+Z/y                undo/redo changes
+    CTRL+F                  find in code editor
+    CTRL+G                  go to line in code editor
+    CTRL+O                  show code outline
+
+## Supported Platforms
+
+    TIC is developed with pure C language and with SDL, LUA libraries.
+    That's why all have to work on all popular platforms without problems:
+
+    HMTL5               done
+    Windows             done
+    Windows 10 UWP      done
+    Linux 32/64bit      done
+    Android             done
+    MacOSX              done
+    iOS
+    Raspberry Pi
+
+## Credits
+
+Filippo Rivato - [Twitter @HomineLudens](https://twitter.com/HomineLudens)  
+Fred Bednarski - [Twitter @level27geek](https://twitter.com/level27geek)
