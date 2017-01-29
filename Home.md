@@ -9,6 +9,7 @@
 3. [Code API](#code-api)
 4. [Hotkeys](#hotkeys)
 5. [Supported Platforms](#supported-platforms)
+6. [Changelog](#changelog)
 7. [Credits](#credits)
 
 ## Specification
@@ -93,6 +94,8 @@
     MacOSX              done
     iOS
     Raspberry Pi
+
+## Changelog
 
 ## Credits
 
