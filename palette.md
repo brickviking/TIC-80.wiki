@@ -26,9 +26,6 @@
 
 You can customize the palette using [poke](poke) command or using [config.lua](config.lua).  
 
-TIC come with preset for this palettes:  
-PICO8  
-ARNE16  
-EDG16  
-A64  
-C64  
+Here an example for the standard palette you can find packed with TIC:
+
+![TIC palettes](https://raw.githubusercontent.com/wiki/nesbox/tic.computer/images/palette.png)
