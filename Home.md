@@ -1,4 +1,4 @@
-![TIC logo](https://github.com/nesbox/tic.computer/raw/master/logo.png)
+![TIC logo](https://raw.githubusercontent.com/wiki/nesbox/tic.computer/images/logo.png)
 
 #TIC - tiny computer
 
