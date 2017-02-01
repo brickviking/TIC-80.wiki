@@ -42,6 +42,7 @@
 ### Functions
 * [tic](tic) 
 * [scanline](scanline)   line
+* [init](init)
 
 ### Methods
 * [print](print)   text [x y [color [fixed] ] ] -> text width
