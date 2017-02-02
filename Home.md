@@ -23,6 +23,19 @@
     Sound       4 channels (select square, triangle or noise)
     Code        64KB of Lua or Moonscript
 
+    64K RAM layout
+    --------------
+    0000-SCREEN
+    3FC0-PALETTE
+    3FF0-PALETTE MAP
+    3FF8-BORDER COLOR (experimantal)
+    3FF9-(reserved for future use)
+    4000-SPRITES
+    8000-MAP
+    FF80-SOUND REGISTERS
+    FF90-PERSISTENT MEMORY
+    FFD0-(reserved for future use)
+
 ## Console Commands
 
     help
