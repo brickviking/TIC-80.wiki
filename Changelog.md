@@ -1,5 +1,3 @@
-# CHANGELOG
-
 ### version 0.16.0
 
 - [github] mouse scroll #9
