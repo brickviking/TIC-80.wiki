@@ -114,8 +114,6 @@
     iOS
     Raspberry Pi
 
-## Changelog
-
 ## Credits
 
 Filippo Rivato - [Twitter @HomineLudens](https://twitter.com/HomineLudens)  
