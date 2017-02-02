@@ -7,11 +7,11 @@
 ## Manual
 
 1. [Specification](#specification)
-2. [Console Commands](#console-commands)
-3. [Code API](#code-api)
-4. [Hotkeys](#hotkeys)
-5. [Supported Platforms](#supported-platforms)
-6. [Credits](#credits)
+1. [Console Commands](#console-commands)
+1. [Code API](#code-api)
+1. [Hotkeys](#hotkeys)
+1. [Supported Platforms](#supported-platforms)
+1. [Credits](#credits)
 
 ## Specification
 
