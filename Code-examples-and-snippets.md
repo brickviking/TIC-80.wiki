@@ -1,6 +1,7 @@
 1. [Draw circle function](#draw-circle-function)
 
 ###Draw circle function
+made by [Raidez](https://itch.io/profile/raidez)
 ```lua
 function _360(x,y,r,color,fill)
  if not fill then
