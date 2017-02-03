@@ -60,6 +60,9 @@
 * `config [save]` - Show **config.lua** file editor, use **save** param to save current configuration
 
 ## Code Editor
+
+![Code Editor Demo](https://raw.githubusercontent.com/wiki/nesbox/tic.computer/images/code.gif)
+
 ### Special Functions
 * [TIC](tic) 
 * [scanline](scanline)   line
