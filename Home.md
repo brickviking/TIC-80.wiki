@@ -1,6 +1,6 @@
 ![TIC logo](https://raw.githubusercontent.com/wiki/nesbox/tic.computer/images/logo.png)
 
-#TIC - tiny computer [0.16.0 dev](Changelog)
+#TIC - tiny computer [0.17.0 dev](Changelog)
 ###http://tic.computer
 
 **TIC** is a tiny computer where you can make, play and share tiny games. There are built-in tools for development: code, sprites, maps, sound editors and the command ine, which is enough to create a mini retro game. At the exit you will get a cartridge file, which can be stored and played on the website. Also, the game can packed into a player that works on all popular platforms and distribute as you wish. To make a retro styled game the whole process of creation takes place under some technical limitations: 240x136 pixels display, 16 color palette, 256 8x8 color sprites, 4 channel sound and etc.
@@ -59,6 +59,7 @@
 
 ### Methods
 * [print](print)   text [x y [color [fixed] ] ] -> text width
+* [font](font)    text [x y [colorkey [width] ] ] -> text width
 * [cls](cls) [color]
 * [pix](pix)     x y [color] -> color
 * [line](line)    x0 y0 x1 y1 color
