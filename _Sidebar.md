@@ -1,28 +1,28 @@
 * [Home](Home)
 * [API](Home#code-api)
-  * tic
-  * print
-  * font
-  * cls
-  * pix
-  * line
-  * rect
-  * rectb
-  * spr
-  * btn
-  * btnp
-  * sfx
-  * map
-  * mget
-  * mset
-  * peek
-  * poke
-  * peek4
-  * poke4
-  * memcpy
-  * memset
-  * pmem
-  * trace
-  * time
+  * [tic]
+  * [print]
+  * [font]
+  * [cls]
+  * [pix]
+  * [line]
+  * [rect]
+  * [rectb]
+  * [spr]
+  * [btn]
+  * [btnp]
+  * [sfx]
+  * [map]
+  * [mget]
+  * [mset]
+  * [peek]
+  * [poke]
+  * [peek4]
+  * [poke4]
+  * [memcpy]
+  * [memset]
+  * [pmem]
+  * [trace]
+  * [time]
 
 * [Changelog](changelog)
