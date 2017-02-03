@@ -38,18 +38,19 @@
 
 ## Console Commands
 
-    help
-    ram
-    exit
-    new
-    load <cart>
-    save <cart>
-    run
-    dir
-    add
-    del <file>
-    get <file>
-    export [html native]
+* `help` - Show available commands
+* `ram` - Show 64K RAM layout
+* `exit` - Exit the application
+* `new` - Create new cartridge
+* `load <cart>` - Load cartridge <cart> from the local filesystem (you can type cart name without .tic extension)
+* `save <cart>` - Save cartridge <cart> to the local filesystem
+* `run` - Run current project
+* `dir` - Show list of local files
+* `add` - Show file open dialog to add file to TIC
+* `del <file>` - Delete <file> from the filesystem
+* `get <file>` - Show file save dialog to download file
+* `export [html | native]` - Export HTML or NATIVE build of game
+* `config [save]` - Show **config.lua** file editor, use **save** param to save current configuration
 
 ## Code API
 ### Special Functions
