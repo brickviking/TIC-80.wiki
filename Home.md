@@ -105,8 +105,8 @@
 
 ## Supported Platforms
 
-    TIC is developed with pure C language and with SDL, LUA libraries.
-    That's why all have to work on all popular platforms without problems:
+TIC is developed with pure C language and with SDL, LUA libraries.
+That's why all have to work on all popular platforms without problems:
 
     HMTL5               done
     Windows             done
