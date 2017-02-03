@@ -1,4 +1,4 @@
-* [Manual](Home#manual)
+* [Home](home)
 
 * [API](Home#code-api)
   * [TIC](tic)
