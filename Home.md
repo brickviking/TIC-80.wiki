@@ -8,9 +8,12 @@
 ## Manual
 
 1. [Specification](#specification)
-1. [User Interface](#user-interface)
-1. [Console Commands](#console-commands)
-1. [Code API](#code-api)
+1. [Console](#console)
+1. [Code Editor](#code-editor)
+1. [Sprite Editor](#Sprite-editor)
+1. [Map Editor](#map-editor)
+1. [SFX Editor](#sfx-editor)
+1. [Music Editor](#music-editor)
 1. [Hotkeys](#hotkeys)
 1. [Supported Platforms](#supported-platforms)
 1. [Credits](#credits)
@@ -37,16 +40,7 @@
     FF90-PERSISTENT MEMORY
     FFD0-(reserved for future use)
 
-## User Interface
-
-1. [Console](Console)
-1. [Code Editor](Code Editor)
-1. [Sprite Editor](Sprite Editor)
-1. [Map Editor](Map Editor)
-1. [SFX Editor](SFX Editor)
-1. [Music Editor](Music Editor)
-
-## Console Commands
+## Console
 
 * `help` - Show available commands
 * `ram` - Show 64K RAM layout
@@ -62,7 +56,7 @@
 * `export [html | native]` - Export HTML or NATIVE build of game
 * `config [save]` - Show **config.lua** file editor, use **save** param to save current configuration
 
-## Code API
+## Code Editor
 ### Special Functions
 * [TIC](tic) 
 * [scanline](scanline)   line
@@ -92,6 +86,11 @@
 * [pmem](pmem) - Save integer value to persistent memory
 * [trace](trace) - Trace string to the Console
 * [time](time) - Returns how many ticks passed from game started
+
+## Sprite Editor
+## Map Editor
+## SFX Editor
+## Music Editor
 
 ## Hotkeys
 
