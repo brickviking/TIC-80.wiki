@@ -8,6 +8,7 @@
 ## Manual
 
 1. [Specification](#specification)
+1. [User Interface](#user-interface)
 1. [Console Commands](#console-commands)
 1. [Code API](#code-api)
 1. [Hotkeys](#hotkeys)
@@ -35,6 +36,15 @@
     FF80-SOUND REGISTERS
     FF90-PERSISTENT MEMORY
     FFD0-(reserved for future use)
+
+## User Interface
+
+1. [Console](Console)
+1. [Code Editor](Code Editor)
+1. [Sprite Editor](Sprite Editor)
+1. [Map Editor](Map Editor)
+1. [SFX Editor](SFX Editor)
+1. [Music Editor](Music Editor)
 
 ## Console Commands
 
