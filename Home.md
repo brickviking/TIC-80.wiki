@@ -94,6 +94,9 @@
 * [time](time) - Returns how many ticks passed from game started
 
 ## Sprite Editor
+
+![Sprite Editor Demo](https://raw.githubusercontent.com/wiki/nesbox/tic.computer/images/sprite.gif)
+
 ## Map Editor
 ## SFX Editor
 ## Music Editor
