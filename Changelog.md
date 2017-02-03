@@ -1,3 +1,16 @@
+### version 0.17.0
+
+- [github] DIR console command #24
+- [github] The moonscript does not run if you run it with the command dofile('game.lua') #25
+- [github] Add standard LUA library 'coroutine' #26
+- [github] set back 'demo' command on 0.16.0 #22
+- [github] font customization for all characters #15
+- [github] Can't save clean cart #34
+- [github] shake screen API function #33
+- added FONT api func to render variety width font
+- you can set screen border color by 0x3FF8 in the RAM
+- added Windows XP support
+
 ### version 0.16.0
 
 - [github] mouse scroll #9
