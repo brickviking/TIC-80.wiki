@@ -38,4 +38,5 @@
   * [trace](trace)
   * [time](time)
 
+* [Code examples and snippets](code-examples-and-snippets)
 * [Changelog](changelog)
