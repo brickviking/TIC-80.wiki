@@ -12,8 +12,8 @@
   * [add](console-commands#add)
   * [del](console-commands#del)
   * [get](console-commands#get)
+  * [export](console-commands#export)
 
-export [html native]
 * [API](Home#code-api)
   * [tic](tic)
   * [print](print)
