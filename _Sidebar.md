@@ -1,5 +1,12 @@
 * [Home]()
 
+* [Console](Home#console)
+* [Code Editor](Home#code-editor)
+* [Sprite Editor](Home#Sprite-editor)
+* [Map Editor](Home#map-editor)
+* [SFX Editor](Home#sfx-editor)
+* [Music Editor](Home#music-editor)
+
 * [API](Home#code-api)
   * [TIC](tic)
   * [scanline](scanline)
