@@ -1,7 +1,8 @@
 * [Home](Home)
 
 * [API](Home#code-api)
-  * [tic](tic)
+  * [TIC](tic)
+  * [scanline](scanline)
   * [print](print)
   * [font](font)
   * [cls](cls)
