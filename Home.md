@@ -42,6 +42,9 @@
 
 ## Console
 
+![Console Demo](https://raw.githubusercontent.com/wiki/nesbox/tic.computer/images/console.gif)
+
+### Available Commands
 * `help` - Show available commands
 * `ram` - Show 64K RAM layout
 * `exit` - Exit the application
