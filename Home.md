@@ -63,6 +63,20 @@
 
 ![Code Editor Demo](https://raw.githubusercontent.com/wiki/nesbox/tic.computer/images/code.gif)
 
+### Cartridge Metadata
+
+```lua
+-- title:  game title
+-- author: game developer
+-- desc:   short description
+-- script: lua (or moonscript)
+-- input:  gamepad (or mouse)
+```
+
+It's a good practice to declare all these tags on top of a source code.  
+If you want to enable **Moonscript** support add tag `-- script: moonscript`  
+To enable mouse input (and turn off gamepad) add tag `-- input: mouse`
+
 ### Special Functions
 * [TIC](tic) 
 * [scanline](scanline)   line
