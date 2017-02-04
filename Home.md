@@ -74,8 +74,8 @@
 ```
 
 It's a good practice to declare all these tags on top of a source code.  
-If you want to enable **Moonscript** support add tag `-- script: moonscript`  
-To enable mouse input (and turn off gamepad) add tag `-- input: mouse`
+If you want to enable [Moonscript](moonscript) support add `-- script: moonscript` tag  
+To enable [mouse input](mouse input) (and turn off gamepad) add `-- input: mouse` tag
 
 ### Special Functions
 * [TIC](tic) 
