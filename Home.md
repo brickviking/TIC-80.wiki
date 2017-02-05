@@ -57,6 +57,8 @@
 * `del <file>` - Delete <file> from the filesystem
 * `get <file>` - Show file save dialog to download file
 * `export [html | native]` - Export HTML or NATIVE build of game
+* `cls` - Clear screen
+* `demo` - Install demo carts
 * `config [save]` - Show **config.lua** file editor, use **save** param to save current configuration
 
 ## Code Editor
