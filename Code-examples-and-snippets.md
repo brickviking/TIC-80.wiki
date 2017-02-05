@@ -1,5 +1,6 @@
 1. [Draw circle function](#draw-circle-function)
-2. [BrainF**k on Moonscript](#brainfk-on-moonscript)
+2. [Draw ellipse function on Moonscript](#draw-ellipse-function)
+3. [BrainF**k on Moonscript](#brainfk-on-moonscript)
 
 ***
 
@@ -155,6 +156,41 @@ function TIC()
 	
 	circb(100,60,40,14,"bresenham")
 end
+```
+
+***
+
+###Draw ellipse function on Moonscript
+made by [harraps](https://itch.io/profile/harraps)
+```lua
+--[moonscript]
+--function to draw an ellipse
+--x,y : position of the ellipse
+--A,B : major and minor radius
+--ang : angle of the ellipse in radian
+--col : color of the filled ellipse
+ell=(x,y,A,B,ang,col)->
+	--angles used
+	cos=math.cos ang
+	sin=math.sin ang
+	cos2=math.cos ang+math.pi*0.5
+	sin2=math.sin ang+math.pi*0.5
+	--vectors in euclidian space
+	ux=A*cos
+	uy=A*sin
+	vx=B*cos2
+	vy=B*sin2
+	--bounds of ellipse
+	w=math.sqrt ux*ux + vx*vx
+	h=math.sqrt uy*uy + vy*vy
+	--rect x-w+1,y-h+1,w*2,h*2,8
+	--for each pixel within the bounds
+	for  x0=-w,w
+		for y0=-h,h
+			x1=( cos*x0 + sin*y0)/A
+			y1=(-sin*x0 + cos*y0)/B
+			if x1*x1 + y1*y1 < 1
+				pix x+x0,y+y0,col
 ```
 
 ***
