@@ -1,5 +1,5 @@
 1. [Draw circle function](#draw-circle-function)
-2. [Draw ellipse function on Moonscript](#draw-ellipse-function)
+2. [Draw ellipse function on Moonscript](#draw-ellipse-function-on-moonscript)
 3. [BrainF**k on Moonscript](#brainfk-on-moonscript)
 
 ***
