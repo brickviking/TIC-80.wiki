@@ -19,7 +19,12 @@ The sprite can be **scaled** up by a desired factor or **flipped** and **rotated
 ```lua
 -- spr demo
 
-t=0
+--Build sprite from text
+data="010000000160010015240160170170170170170175170166250255170170170175106170170170170170051051051051"
+for i=0,31 do
+ poke(0x4000+32+i,
+ tonumber(string.sub(data,i*3+1,i*3+3)))
+end
 
 p={
  x={val=100,min=0,max=240},
@@ -72,13 +77,13 @@ function TIC()
  end 
  
  --Draw Sprite
- spr(1+(t%60)/30,
+ spr(1,
     p.x.val,
     p.y.val,
     p.colorkey.val,
     p.scale.val,
     p.flip.val,
     p.rotate.val)
- t=t+1
+
 end
 ```
