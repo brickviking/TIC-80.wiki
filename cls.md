@@ -2,7 +2,7 @@
 cls[**color**]
 
 ##Parameters:
-**color** : a zero based *int* as index of the color in the [palette](palette) loaded  
+* **color** : a zero based *int* as index of the color in the [palette](palette) loaded  
 
 ##Description:
 When called this function clear all the screen using the **color** passed as argument.  
