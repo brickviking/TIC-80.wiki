@@ -2,9 +2,9 @@
 btnp [**id**: 0..5 8..13 [**hold period**] ] -> pressed (but wasn't pressed in previous frame)
 
 ##Parameters:
-**id** : the id of the key we need to interrogate, see the [key map](key-map) for reference  
-**hold** : the time (in ticks) the key must be pressed to consider it as "being pressed"  
-**period** : the time (in ticks) after that the function will return **true** again  
+* **id** : the id of the key we need to interrogate, see the [key map](key-map) for reference  
+* **hold** : the time (in ticks) the key must be pressed to consider it as "being pressed"  
+* **period** : the time (in ticks) after that the function will return **true** again  
 
 ##Description:
 This function allow to read the status of one of the buttons attached to TIC.
