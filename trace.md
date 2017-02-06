@@ -2,7 +2,7 @@
 trace msg 
 
 ##Parameters:
-**msg** : the message to print in the [console](console). Can be a 'string' or variable.
+* **msg** : the message to print in the [console](console). Can be a 'string' or variable.
 
 ##Description:
 This is a service function useful to debug your [LUA](lua) code. It will print back in the console the parameter passed. 
