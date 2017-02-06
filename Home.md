@@ -32,8 +32,8 @@
     0000-SCREEN
     3FC0-PALETTE
     3FF0-PALETTE MAP
-    3FF8-BORDER COLOR (experimantal)
-    3FF9-SCREEN OFFSET (experimantal)
+    3FF8-BORDER COLOR (experimental)
+    3FF9-SCREEN OFFSET (experimental)
     3FFB-(reserved for future use)
     4000-SPRITES
     8000-MAP
