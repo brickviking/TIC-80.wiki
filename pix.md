@@ -2,12 +2,12 @@
 pix  x y [color] -> color 
 
 ##Parameters:
-**x** : x [coordinate](coordinate) where color the pixel  
-**y** : y [coordinate](coordinate) where color the pixel  
-**color** : the index of the color in the [palette](palette) to apply at the desired [coordinate](coordinate)  
+* **x** : x [coordinate](coordinate) where color the pixel  
+* **y** : y [coordinate](coordinate) where color the pixel  
+* **color** : the index of the color in the [palette](palette) to apply at the desired [coordinate](coordinate)  
 
 ##Output:
-**color** : the index in the color [palette](palette) to apply at the specify x and y [coordinates](coordinate).
+* **color** : the index in the color [palette](palette) to apply at the specify x and y [coordinates](coordinate).
 
 ##Description:
 This function color a pixel at the [coordinates](coordinates) specified.  
