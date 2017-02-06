@@ -2,11 +2,11 @@
 line x0 y0 x1 y1 color
 
 ##Parameters:
-**x0** : the x [coordinate](coordinate) where the line start  
-**y0** : the y [coordinate](coordinate) where the line start  
-**x1** : the x [coordinate](coordinate) where the line end  
-**y1** : the y [coordinate](coordinate) where the line end  
-**color**: the index of the desired color in the current [palette](palette)  
+* **x0** : the x [coordinate](coordinate) where the line start  
+* **y0** : the y [coordinate](coordinate) where the line start  
+* **x1** : the x [coordinate](coordinate) where the line end  
+* **y1** : the y [coordinate](coordinate) where the line end  
+* **color**: the index of the desired color in the current [palette](palette)  
 
 ##Description:
 It draw a straight colored line from (x0,y0) point to (x1,y1) point.
