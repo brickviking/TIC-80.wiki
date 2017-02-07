@@ -12,8 +12,22 @@
 
 ##Description:
 It will put the [sprite](sprite) number **index** in the **x** and **y** [coordinate](coordinate).  
+
 You can specify a **colorkey** in the [palette](palette) that will be used as transparent color. Use -1 to have an opaque sprite.  
-The sprite can be **scaled** up by a desired factor or **flipped** and **rotated**
+
+The sprite can be **scaled** up by a desired factor. As example: a scale of 2 means the sprite is draw in the screen as 16x16 pixel  
+  
+You can **flip** the sprite where: 
+* 0 = No Flip
+* 1 = Flip vertically
+* 2 = Flip horizontally
+* 3 = Flip both vertically and horizontally
+
+When you **rotate** the sprite, it's rotated in 90° step clockwise:
+* 0 = No rotation
+* 1 = 90° rotation 
+* 2 = 180° rotation
+* 3 = 270° rotation
 
 ##Example
 ```lua
