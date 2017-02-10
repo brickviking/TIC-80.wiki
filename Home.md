@@ -54,7 +54,7 @@
 * `save <cart>` - Save cartridge <cart> to the local filesystem
 * `run` - Run current project
 * `dir` - Show list of local files
-* `folder` - Open working directory in OS
+* `folder` - Open working directory in OS (Windows, Linux, MacOSX)
 * `add` - Show file open dialog to add file to TIC
 * `del <file>` - Delete <file> from the filesystem
 * `get <file>` - Show file save dialog to download file
