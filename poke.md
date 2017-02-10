@@ -6,7 +6,7 @@
 * **val** : value you want write
 
 ##Description:
-This function allow to write the [RAM](RAM) memory of TIC
+This function allow to write the [RAM](RAM) memory of TIC.  
 Address are in hexadecimal format, values are decimal.
 
 ##Example poke
@@ -14,17 +14,21 @@ Address are in hexadecimal format, values are decimal.
 -- demo poke
 function TIC()
 
---psico screen
-for i=0,(240*136)/2-1,1 do
- poke(0x0000+i,(i*i*time())/5000000000%2+1)
+--Make some video noise
+for i=0,(240*136)/2-1 do
+ poke(0x0000+i,(i*i*time())/3000000000%2+1)
 end
 
---sound screen
-poke(0xFF80+0,peek(0x0000+2800)*30)
-poke(0xFF80+2,peek(0x0000+3800)*40)
-
-poke(0xFF80+4,peek(0x0000+8220)*30)
-poke(0xFF80+6,peek(0x0000+8210)*60)
+--Sound it
+m=0
+for i=30,80 do
+ m=m+peek(0x0000+6000+i)
+end
+f=math.floor((10+((1+m)/20))*400)
+poke(0xFF80+0,f&0XFF)
+poke(0xFF80+2,(f&0XFF00)>>8)
+poke(0xFF80+8,f&0XFF)
+poke(0xFF80+10,(f&0XFF00)>>8)
 
 end
 ```
