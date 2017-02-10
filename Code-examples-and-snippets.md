@@ -1,10 +1,28 @@
+1. [Set/Get spritesheet pixel](#setget-spritesheet-pixel)
 1. [Draw circle function](#draw-circle-function)
-2. [Draw ellipse function on Moonscript](#draw-ellipse-function-on-moonscript)
-3. [BrainF**k on Moonscript](#brainfk-on-moonscript)
+1. [Draw ellipse function on Moonscript](#draw-ellipse-function-on-moonscript)
+1. [BrainF**k on Moonscript](#brainfk-on-moonscript)
 
-***
+## Set/Get spritesheet pixel
 
-###Draw circle function
+The spritesheet isn't a 128x128 image in the memory, it's 256 consecutive 8x8 4 bit sprites
+
+```lua
+-- set spriteheet pixel
+function sset(x,y,c)
+    local addr=0x4000+(x//8+y//8*16)*16 -- get sprite address
+    poke4(addr*2+x%8+y%8*8,c) -- set sprite pixel
+end
+```
+```lua
+-- get spriteheet pixel
+function sget(x,y)
+    local addr=0x4000+(x//8+y//8*16)*16 -- get sprite address
+    return peek4(addr*2+x%8+y%8*8) -- get sprite pixel
+end
+```
+
+## Draw circle function
 made by [Raidez](https://itch.io/profile/raidez)
 ```lua
 function _360(x,y,r,color,fill)
@@ -158,9 +176,7 @@ function TIC()
 end
 ```
 
-***
-
-###Draw ellipse function on Moonscript
+## Draw ellipse function on Moonscript
 made by [harraps](https://itch.io/profile/harraps)
 ```lua
 -- script: moon
@@ -193,9 +209,7 @@ ell=(x,y,A,B,ang,col)->
 				pix x+x0,y+y0,col
 ```
 
-***
-
-###BrainF**k on Moonscript
+## BrainF**k on Moonscript
 made by [harraps](https://itch.io/profile/harraps)
 ```lua
 -- script: moon
