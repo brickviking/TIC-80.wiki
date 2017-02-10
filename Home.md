@@ -76,6 +76,7 @@
 -- desc:   short description
 -- script: lua (or moonscript or moon)
 -- input:  gamepad (or mouse)
+-- pal:    DB16
 ```
 
 It's a good practice to declare all these tags on top of source code.  
