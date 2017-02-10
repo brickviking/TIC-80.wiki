@@ -163,7 +163,7 @@ end
 ###Draw ellipse function on Moonscript
 made by [harraps](https://itch.io/profile/harraps)
 ```lua
---[moonscript]
+-- script: moon
 --function to draw an ellipse
 --x,y : position of the ellipse
 --A,B : major and minor radius
@@ -198,9 +198,10 @@ ell=(x,y,A,B,ang,col)->
 ###BrainF**k on Moonscript
 made by [harraps](https://itch.io/profile/harraps)
 ```lua
---[moonscript]
---brainfuck interpreter by oSchyns
---version 0.3.0
+-- script: moon
+-- title:  brainfuck interpreter
+-- author: by oSchyns
+-- version 0.3.0
 
 
 BF="++++ ++++"..
@@ -215,7 +216,7 @@ IN=""
 
 --tape to perform computation
 class Tape
-    
+
     new:(l,m)=>
         @l=l  --cell limit
         @m=m  --loop the finite tape
@@ -224,44 +225,44 @@ class Tape
         --correct values
         @l-=1 if @l~=nil
         @m-=1 if @m~=nil
-    
+
     --rhead out of the bounds of the tape
     unbound:=>
         if @m~=nil then return @h>@m
         @h<0
-    
+
     --init nil cell to zero
     init:=> @t[@h]=0 if @t[@h]==nil
-    
+
     --move read head to the left
     mvL:=>
         @h-=1
         if @m~=nil then if @h<0
             @h=@m
-    
+
     --move read head to the right
     mvR:=>
         @h+=1
         if @m~=nil then if @h>@m
             @h=0
-    
+
     --decreament cell
     decr:=>
         @init!
         @t[@h]-=1
         if @l~=nil then if @t[@h]<0
             @t[@h]=@l
-    
+
     --increament cell
     incr:=>
         @init!
         @t[@h]+=1
         if @l~=nil then if @t[@h]>@l
             @t[@h]=0
-    
+
     --ins: insert value in cell
     --out: get value from cell
-    
+
     ins:(i)=> @t[@h]=i if i~=nil
     out:   => @t[@h]   or 0
 
@@ -278,7 +279,7 @@ class Stack
 
 --automaton to execute the program
 class Automaton
-    
+
     new:(p,i,l,m)=>
         @t=Tape l,m --tape
         @s=Stack!   --stack
@@ -293,7 +294,7 @@ class Automaton
         b=@check!
         if b~=nil
             @e="brackets mismatch at "..b
-    
+
     --check for brackets mismatch
     check:=>
         s=Stack!
@@ -304,22 +305,22 @@ class Automaton
                 s\pop!
         return s\top! if #s.s> 0 
         return nil
-    
+
     --get char from input
     input:=>
         if @i==nil or @i=="" then return nil
         c1=@i\byte! --1st char of i
         @i=@i\sub 2 --remove 1st char
         return c1
-    
+
     --output:   add char to output
     --program:  get instruction at 'n'
     --continue: continue execution
-    
+
     output: (n)=> @o..=string.char n
     program:(n)=> @p\sub n,n
     continue:  => @r<=#@p and @e==nil
-    
+
     --find matching bracket
     match:(b)=>
         m=1
@@ -328,18 +329,18 @@ class Automaton
             if     @program(b)=='[' then m+=1
             elseif @program(b)==']' then m-=1
         return b
-    
+
     --opening bracket
     open:=>
      --jump to matching bracket
         if  (@t\out!)==0 then @r=@match @r
         else @s\push @r
-        
+
     --closing bracket
     clos:=>
         if    (@t\out!)==0   then    @s\pop!
         elseif @s\top! ~=nil then @r=@s\top!
-    
+
     --automaton's' execution step 
     step:=>
         switch @program @r
@@ -360,7 +361,7 @@ class Automaton
 
 --display to see the execution
 class Display
-    
+
     new:(a,s=1,f=nil)=>
         @a=a    --automaton
         @s=s/60 --number of update per second
@@ -368,13 +369,13 @@ class Display
         @f=3    --display format of cells
         if     f=="hexadecimal" then @f=2
         elseif f=="character"   then @f=1
-    
+
     --execute automaton all at once
     execute:=>
         while @a\continue!
             @a\step!
         @output!
-    
+
     --update automaton at given frame rate
     update:=>
         if @a\continue!
@@ -383,15 +384,15 @@ class Display
                 @c=0
                 @a\step!
                 @draw!
-    
+
     --draw automaton state and output
     draw:=>
         cls!
         @tape    8, 2
         @program 8,12
         @output 4
-        
-    
+
+
     --draw the tape
     tape:(w=6,h=0,c=1,a=3)=>
         rect 0,h,240,w,c
@@ -412,7 +413,7 @@ class Display
                 elseif @f==2 then v="%2x"\format v
                 elseif @f==1 then v=string.char  v
                 print v,(i+b)*q-d,h+p,c
-    
+
     --draw the program
     program:(w=6,h=6,c=1,a=3)=>
         rect   0,h,240,w,c
@@ -425,7 +426,7 @@ class Display
                 c=14 if i==@a.r
                 v=@a\program i
                 print v,(i+b)*6-2,h+p,c
-    
+
     --print result of execution
     output:(s=0)=>
         i=s
