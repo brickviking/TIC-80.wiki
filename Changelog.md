@@ -1,3 +1,15 @@
+### version 0.18.0
+
+- [github] Cartridge metadata editor #37
+- [github] Mouse support #36
+- [github] Add Palette in Metadata Cartdrige #38
+- [github] TIC's r-w directory requires root to edit and view on Android. #39
+- [github] Other Api method #41
+- [github] Console commands for export/import spritesheets. #20
+- [github] Add new console command 'folder' #30
+- added GIFLIB support
+- added number to name: TIC-80
+
 ### version 0.17.0
 
 - [github] DIR console command #24
