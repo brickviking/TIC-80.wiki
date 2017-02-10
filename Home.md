@@ -54,10 +54,12 @@
 * `save <cart>` - Save cartridge <cart> to the local filesystem
 * `run` - Run current project
 * `dir` - Show list of local files
+* `folder` - Open working directory in OS
 * `add` - Show file open dialog to add file to TIC
 * `del <file>` - Delete <file> from the filesystem
 * `get <file>` - Show file save dialog to download file
-* `export [html | native]` - Export HTML or NATIVE build of game
+* `export [html | native | sprites]` - Export HTML, NATIVE build of game or sprites
+* `import [sprites]` - Import sprites from .gif
 * `cls` - Clear screen
 * `demo` - Install demo carts
 * `config [save]` - Show **config.lua** file editor, use **save** param to save current configuration
