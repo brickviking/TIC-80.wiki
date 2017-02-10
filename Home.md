@@ -74,7 +74,7 @@
 -- title:  game title
 -- author: game developer
 -- desc:   short description
--- script: lua (or moonscript)
+-- script: lua (or moonscript or moon)
 -- input:  gamepad (or mouse)
 ```
 
@@ -95,6 +95,8 @@ To enable [mouse input](mouse input) (and turn off gamepad) add `-- input: mouse
 * [line](line) - Draw line
 * [rect](rect) - Draw filled rectangle
 * [rectb](rectb) - Draw rectangle border
+* [circ](circ) - Draw filled circle
+* [circb](circb) - Draw circle border
 * [spr](spr) - Draw sprite by ID, can rotate or flip
 * [btn](btn) - Get gamepad button state in current frame
 * [btnp](btnp) - Get gamepad button state according to previous frame
@@ -111,6 +113,7 @@ To enable [mouse input](mouse input) (and turn off gamepad) add `-- input: mouse
 * [pmem](pmem) - Save integer value to persistent memory
 * [trace](trace) - Trace string to the Console
 * [time](time) - Returns how many ticks passed from game started
+* [mouse](mouse) - Returns XY and press state of mouse/touch
 
 ## Sprite Editor
 
