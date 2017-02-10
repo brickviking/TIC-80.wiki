@@ -1,4 +1,4 @@
-### version 0.18.0
+### [version 0.18.0](https://github.com/nesbox/tic.computer/milestone/5?closed=1)
 
 - [github] Cartridge metadata editor #37
 - [github] Mouse support #36
