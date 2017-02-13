@@ -1,54 +1,27 @@
 ##pix
-pix  x y [color] -> color 
+pmem    index:0..16 [val] -> val    
 
 ##Parameters:
-* **x** : x [coordinate](coordinate) where color the pixel  
-* **y** : y [coordinate](coordinate) where color the pixel  
-* **color** : the index of the color in the [palette](palette) to apply at the desired [coordinate](coordinate)  
+* **index** : the index of the value you want to save/read in the persistent memory   
+* **val** : the value you want to store in the memory. Omit this parameter if you want to read the memory.
 
 ##Output:
-* **color** : the index in the color [palette](palette) to apply at the specify x and y [coordinates](coordinate).
+* **val** : when function is call with only **index** parameters it'll return the value saved in the slot memory.
 
 ##Description:
-This function color a pixel at the [coordinates](coordinates) specified.  
-The function can be used also to interrogate the **color** of a pixel in the screen. 
+This function allow to save and retrieve data in one of the 16 slots available in the persistent memory. This is useful to save high-score and any sort of advancement.  
+_Tip: pmem depends of cartridge hash (md5), so don't change your lua script if you want to keep the data._  
 
-##Example put a color
+##Example:
 ```lua
--- demo pix
-cls(0)
-function TIC()
-	for i=0,6000 do
-		x=math.random(240)
-		y=math.random(136)
-		--Put a math colored pixel at random place 
-		pix(x,y,(time()//1000*x*y)%60)
-	end
-end
-```
-
-##Example read a color
-```lua
---demo pix read
-t=0
---Draw some background
-cls(0)
-for i=0,15 do
- rect(9*i,6*i,6*i,3*i,i)
-end
+--pmem demo
+--load saved value at slot zero and save it back
+--incremented by 1
+pmem(0,pmem(0)+1)
 
 function TIC()
- if(t>12)then --wait some time
-  t=0
-  for x=0,240,2 do   --every 2 pixel in width
-   for y=0,136,2 do  --every 2 pixel in height
-    c=pix(x,y)       --take color
-    c=(c+1)%15       --change it
-    pix(x,y,c)       --put it back
-  end
- end
-end
-t=t+1
+ cls()
+ print("Started "..pmem(0).." times");
 end
 
 ```
