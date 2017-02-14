@@ -10,7 +10,7 @@ pix  x y [color] -> color
 * **color** : the index in the color [palette](palette) to apply at the specify x and y [coordinates](coordinate).
 
 ##Description:
-This function color a pixel at the [coordinates](coordinates) specified.  
+This function color a pixel at the [coordinates](coordinate) specified.  
 The function can be used also to interrogate the **color** of a pixel in the screen. 
 
 ##Example put a color
