@@ -28,11 +28,15 @@ You can customize the palette using [poke](poke) command or using [config.lua](c
 
 As of 0.18.0, you can also set a game's palette with Cartridge Metadata:
 
-`--pal: DB16`
+```lua
+--pal: DB16
+```
 
 You can even define a completely custom palette by setting the metadata as a concatenated hex color string:
 
-`--pal: 00000057420040318d5050508b542955a0498839327878788b3f967869c49f9f9f94e089b8696267b6bdbfce72ffffff`
+```lua
+--pal: 00000057420040318d5050508b542955a0498839327878788b3f967869c49f9f9f94e089b8696267b6bdbfce72ffffff
+```
 
 Here an example for the standard palette you can find packed with TIC:
 
