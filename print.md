@@ -5,7 +5,7 @@ print text [x y [color [fixed] ] ] -> text width
 * **text** : any string to be printed to the screen
 * **x** : x [coordinate](coordinate) where to print the text
 * **y** : y [coordinate](coordinate) where to print the text 
-* **color** : the index (0-15) of the color in the [palette](palette) at the desired [coordinate](coordinate)  
+* **color** : the color to use to draw the text to the screen  
 
 ##Output:
 * **text width** : returns the width of the text in pixels.
