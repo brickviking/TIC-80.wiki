@@ -6,6 +6,7 @@ print text [x y [color [fixed] ] ] -> text width
 * **x** : x [coordinate](coordinate) where to print the text
 * **y** : y [coordinate](coordinate) where to print the text 
 * **color** : the color to use to draw the text to the screen  
+* **fixed** : a flag indicating whether to fix the width of the characters, by default is not fixed
 
 ##Output:
 * **text width** : returns the width of the text in pixels.
