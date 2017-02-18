@@ -18,6 +18,8 @@
   * [btn](btn)
   * [btnp](btnp)
   * [cls](cls)
+  * [circ](circ)
+  * [circb](circb)
   * [font](font)
   * [line](line)
   * [map](map)
