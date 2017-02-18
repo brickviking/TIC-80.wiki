@@ -49,3 +49,28 @@ function TIC()
  end
 end
 ```
+##Example 2
+```lua
+-- title: circ example 
+-- author: Al Rado
+-- desc: particular qualities 'circ'
+-- script: lua
+
+poke(0x3FF8,2)
+cls(15)
+
+SCREEN_WIDTH=240
+SCREEN_HEIGHT=136
+STEP=20
+
+for radius=1, 6 do
+ --vertical
+ circ(radius,radius*STEP,radius,0)
+ circ(SCREEN_WIDTH-radius-1,radius*STEP,radius,0)-- minus one!
+ --horizontal
+ circ(radius*STEP,radius,radius,0)
+ circ(radius*STEP,SCREEN_HEIGHT-radius-1,radius,0)-- minus one!
+end	
+
+function TIC() end
+```
