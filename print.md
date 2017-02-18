@@ -15,3 +15,28 @@ print text [x y [color [fixed] ] ] -> text width
 This will simply print text to the screen using the font defined in config.
 * To use a custom rastered font, check out [font](font).
 * To print to the console, check out [trace](trace).
+
+##Example
+```lua
+-- title:  print demo
+-- author: Filippo
+-- desc:   print matrix
+-- script: lua
+-- input:  gamepad
+-- pal:00000000ff0000e50000cc0000b200009900007f00006600004c00003300001900000000b2ffb2ccffcce5ffe5ffffff
+
+msg="FNORD                      "
+t=0
+function TIC()
+ cls()
+ c=1
+ for x=0,29 do
+  for y=0,16 do
+   c=(c+1)%#msg
+   l=(c-math.floor(t))%#msg
+   print(msg:sub(l,l),x*8,y*8,y%12)
+  end  
+ end 
+ t=t+0.15
+end
+```
