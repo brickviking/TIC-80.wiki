@@ -14,7 +14,6 @@
 * [API](Home#code-api)
   * [TIC](tic)
   * [scanline](scanline)
-  *    
   * [btn](btn)
   * [btnp](btnp)
   * [cls](cls)
