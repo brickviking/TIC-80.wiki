@@ -35,12 +35,14 @@ function TIC()
  cls() 
  for k,b in pairs(balls) do
   b.x=b.x+b.dx
-  b.y=b.y+b.dy
-  if b.x > 240-b.r or b.x < b.r then
+  if b.x >= 240-b.r or b.x < b.r then
    b.dx=-b.dx
+   b.x=b.x+b.dx
   end
-  if b.y > 136-b.r or b.y < b.r then 
+  b.y=b.y+b.dy
+  if b.y >= 136-b.r or b.y < b.r then 
    b.dy=-b.dy
+   b.y=b.y+b.dy
   end 
   circ(b.x,b.y,b.r,b.c)
   circ(b.x+b.r/4,b.y-b.r/4,b.r/4,b.c+7)
