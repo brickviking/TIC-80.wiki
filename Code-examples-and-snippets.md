@@ -3,6 +3,13 @@
 1. [Draw ellipse function on Moonscript](#draw-ellipse-function-on-moonscript)
 1. [BrainF**k on Moonscript](#brainfk-on-moonscript)
 
+
+## [Some code snippets](https://itch.io/t/63610/some-code-snippets) made by Raidez
+Contains useful class for:
+- collision (rectangle and circle)
+- sprite
+- menu
+
 ## Set/Get spritesheet pixel
 
 The spritesheet isn't a 128x128 image in the memory, it's 256 consecutive 8x8 4 bit sprites
