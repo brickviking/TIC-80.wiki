@@ -1,3 +1,17 @@
+### [version 0.19.0](https://github.com/nesbox/tic.computer/milestone/6?closed=1)
+
+- [github] sprites flag #40
+- [github] Syntax coloring for moonscript #47
+- [github] Second gamepad not processed correctly. #43
+- [github] Error occurs when i try to import GIF, OS Windows 7 #50
+- [github] Add copy/cut/paste buttons to code and sprite editor #49
+- [github] Circ not draw correctly with x<0 #53
+- [github] A bug in Android version #4
+- [github] Export/Import on Android #54
+- [github] Moonscript: dynamic code preview does not display the names of methods #32
+- fixed gamepad B button in UWP version
+- win phone don't work with ctrl+c/v, added ctrl/shift+insert
+
 ### [version 0.18.0](https://github.com/nesbox/tic.computer/milestone/5?closed=1)
 
 - [github] Cartridge metadata editor #37
