@@ -39,6 +39,7 @@
   * [spr](spr)
   * [time](time)
   * [trace](trace)
+  * [mouse](mouse)
 
 * [Code examples and snippets](code-examples-and-snippets)
 * [Changelog](changelog)
