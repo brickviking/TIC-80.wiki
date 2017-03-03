@@ -15,15 +15,28 @@ It draw a triangle filled with **color**
 
 ##Example:
 ```lua
+-- title:  triangle demo
+-- author: Filippo
+-- desc:   wiki demo for tri
+-- script: lua
+-- input:  gamepad
 -- pal: ARNE16
-function TIC()
- cls()
- x=20*math.sin(time()/500)
- y=10*math.cos(time()/500)
 
- tri(20,116,120+x,68+y,220,116,15)
- tri(220,20,120+x,68+y,220,116,2)
- tri(20,20,120+x,68+y,20,116,8)
- tri(20,20,120+x,68+y,220,20,1)
+function Pir(x,y,w,h,cx,cy)
+ tri(x,y,w/2+cx,h/2+cy,x+w,y,1)
+ tri(x+w,y,w/2+cx,h/2+cy,x+w,y+h,2)
+ tri(x,y,w/2+cx,h/2+cy,x,y+h,8)
+ tri(x,y+h,w/2+cx,h/2+cy,x+w,y+h,15)
+end
+
+cls()
+function TIC()
+ for x=0,240,28 do
+  for y=0,136,28 do
+   cx=12*math.sin(time()/30000*(x+y+1))
+   cy=12*math.cos(time()/30000*(x+y+1))
+   Pir(x,y,25,25,x+cx,y+cy)
+  end
+ end
 end
 ```
