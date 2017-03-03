@@ -25,6 +25,7 @@
   * [memcpy](memcpy)
   * [memset](memset)
   * [mget](mget)
+  * [mouse](mouse)
   * [mset](mset)
   * [peek](peek)
   * [peek4](peek4)
@@ -39,7 +40,6 @@
   * [spr](spr)
   * [time](time)
   * [trace](trace)
-  * [mouse](mouse)
 
 * [Code examples and snippets](code-examples-and-snippets)
 * [Changelog](changelog)
