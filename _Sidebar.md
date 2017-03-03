@@ -40,6 +40,7 @@
   * [spr](spr)
   * [time](time)
   * [trace](trace)
+  * [tri](tri)
 
 * [Code examples and snippets](code-examples-and-snippets)
 * [Changelog](changelog)
