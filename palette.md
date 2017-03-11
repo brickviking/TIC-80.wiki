@@ -26,7 +26,7 @@
 
 You can customize the palette using [poke](poke) command or using [config.lua](config.lua).
 
-As of 0.18.0, you can also set a game's palette with Cartridge Metadata:
+As of 0.18.0, you can also set a game's palette with Cartridge [Metadata](Metadata):
 
 ```lua
 --pal: DB16
@@ -38,6 +38,6 @@ You can even define a completely custom palette by setting the metadata as a con
 --pal: 00000057420040318d5050508b542955a0498839327878788b3f967869c49f9f9f94e089b8696267b6bdbfce72ffffff
 ```
 
-Here an example for the standard palette you can find packed with TIC:
+An exposition of the palettes already included with TIC:
 
 ![TIC palettes](https://raw.githubusercontent.com/wiki/nesbox/tic.computer/images/palette.png)
