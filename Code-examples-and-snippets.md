@@ -1,4 +1,5 @@
 1. [Trace all global variables](#trace-all-global-variables-by-al-rado)
+1. [Simple Sprite Flags](#simple-sprite-flags)
 1. [Set/Get spritesheet pixel](#setget-spritesheet-pixel)
 1. [Draw circle function](#draw-circle-function)
 1. [Draw ellipse function on Moonscript](#draw-ellipse-function-on-moonscript)
@@ -43,6 +44,19 @@ trace("---------------------")
 print("See all global variables in console!")
 
 function TIC() end
+```
+
+## Simple Sprite Flags
+```lua
+FLAGS={}
+function fset(i,f)
+  local val=FLAGS[i] or 0
+  FLAGS[i]=val|(1<<f)
+end
+
+function fget(i,f)
+  return FLAGS[i]&(1<<f)
+end
 ```
 
 ## Set/Get spritesheet pixel
