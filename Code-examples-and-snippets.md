@@ -1,3 +1,4 @@
+1. [Shake screen](#shake-screen)
 1. [Trace all global variables](#trace-all-global-variables-by-al-rado)
 1. [Simple Sprite Flags](#simple-sprite-flags)
 1. [Set/Get spritesheet pixel](#setget-spritesheet-pixel)
@@ -5,6 +6,31 @@
 1. [Draw ellipse function on Moonscript](#draw-ellipse-function-on-moonscript)
 1. [BrainF**k on Moonscript](#brainfk-on-moonscript)
 1. [Some code snippets made by Raidez (contains useful class for: collision (rectangle and circle), sprite, menu)](https://itch.io/t/63610/some-code-snippets)
+
+## Shake screen
+```lua
+-- 'shake screen demo' demo
+-- author: Vadim
+
+shake=0
+d=4
+
+function TIC()
+
+	if btnp()~=0 then shake=30 end
+
+	if shake>0 then
+		poke(0x3FF9,math.random(-d,d))
+		poke(0x3FF9+1,math.random(-d,d))
+		shake=shake-1
+		
+		if shake==0 then memset(0x3FF9,0,2) end
+	end
+
+	cls(12)
+	print("PRESS ANY KEY TO SHAKE THE SCREEN!",24,64)
+end
+```
 
 ## Trace all global variables by Al Rado
 
