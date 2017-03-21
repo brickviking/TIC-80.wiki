@@ -3,7 +3,7 @@
 scanline() is called on every line render and allows you to execute some code between each line, like for scanline color trick
 
 Syntax:
-```
+``` lua
 function scanline(line)
   -- your code here
 end
@@ -11,7 +11,7 @@ end
 
 Following example creates all 256 possible shades of gray on screen, this can be done with any color.
 Example:
-```
+``` lua
 -- title:  256 shades of gray
 -- author: Marcuss2, fixed by nesbox
 -- desc:   Showoff of grayscale
