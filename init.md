@@ -1,6 +1,6 @@
 ##init
 
-TIC has only one core function in it's design. The [tic](tic) function.  
+TIC has only two core functions in it's design. The [tic](tic) function and the [scanline](scanline) function.  
 
 Anyway many user would like to have a **init** function, called only one time at the beginning of the code execution.
 Thanks to [LUA](LUA) flexibility, it's very easy to add it: 
