@@ -4,7 +4,8 @@ scanline is called on every line render and allows you to execute some code betw
 
 Following example creates all 256 possible shades of gray on screen, this can be done with any color.
 Example:
-`-- title:  256 shades of gray
+`
+-- title:  256 shades of gray
 -- author: Marcuss2, fixed by nesbox
 -- desc:   Showoff of grayscale
 -- script: lua
@@ -38,4 +39,5 @@ init()
 
 function TIC()
 	pallete = 0
-end`
+end
+`
