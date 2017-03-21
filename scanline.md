@@ -2,11 +2,6 @@
 
 scanline is called on every line render and allows you to execute some code between each line, like for scanline color trick
 
-Syntax:
-`function scanline(line)
-  -- Put your code in here
-end`
-
 Following example creates all 256 possible shades of gray on screen, this can be done with any color.
 Example:
 `-- title:  256 shades of gray
