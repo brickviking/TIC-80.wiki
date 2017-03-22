@@ -1,4 +1,4 @@
-##scanline
+## scanline
 
 scanline() is called on every line render and allows you to execute some code between each line, like for scanline color trick
 

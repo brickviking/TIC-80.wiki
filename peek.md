@@ -1,19 +1,19 @@
-##peek
+## peek
 peek    addr -> val
 
-##Parameters:
+## Parameters:
 * **addr** : any address of the 64k [RAM](RAM) byte you want to read
 
-##Output:
+## Output:
 * **val** : the value read from the **addr** parameter
 
-##Description:
+## Description:
 This function allow to read the memory from TIC.  
 It's useful to access resources created with the integrated tools like [sprite](sprite), maps, sounds, cartridges data?   Never dream to sound a sprite?  
 Address are in hexadecimal format but values are decimal.
 
-##Example peek/poke
-```lua
+## Example peek/poke
+``` lua
 -- demo peek/poke
 
 -- use poke to create a sprite from a hexadecimal data string

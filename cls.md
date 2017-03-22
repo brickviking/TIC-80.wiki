@@ -1,18 +1,18 @@
-##cls
+## cls
 cls[**color**]
 
-##Parameters:
+## Parameters:
 * **color** : a zero based *int* as index of the color in the [palette](palette) loaded  
 
-##Description:
+## Description:
 When called this function clear all the screen using the **color** passed as argument.  
 If no parameter is passed first color (0) is used.  
 Usually is called inside TIC() function, but it's not mandatory. You can make some strange effect by avoid calling it, or use it to "flash" the screen when some events occur.
 
 _Tips: Use a color over 15 to see some special fill pattern_
 
-##Example:
-```lua
+## Example:
+``` lua
 -- cls demo
 c=0
 function TIC()

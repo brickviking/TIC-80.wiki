@@ -1,4 +1,4 @@
-##TIC coordinate system
+## TIC coordinate system
 
 TIC native screen resolution is 240 pixel wide and 136 pixel tall. Proportion is keep when resizing, so any reference in the code is considered to be at the "virtual" native resolution, no matter if you are working with a 4K monitor at full screen.   
 
@@ -13,7 +13,7 @@ Here a picture:
 ![TIC coordinate](https://raw.githubusercontent.com/wiki/nesbox/tic.computer/images/coordinate.png)
 
 and the code for it:
-```lua
+``` lua
 --Coordinate system demo
 
 function TIC()

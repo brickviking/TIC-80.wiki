@@ -1,19 +1,19 @@
-##pmem
+## pmem
 pmem    index:0..15 [val] -> val    
 
-##Parameters:
+## Parameters:
 * **index** : the index of the value you want to save/read in the persistent memory   
 * **val** : the value you want to store in the memory. Omit this parameter if you want to read the memory.
 
-##Output:
+## Output:
 * **val** : when function is call with only **index** parameters it'll return the value saved in the slot memory.
 
-##Description:
+## Description:
 This function allow to save and retrieve data in one of the 16 slots available in the persistent memory. This is useful to save high-score and any sort of advancement.  
 _Tip: pmem depends of cartridge hash (md5), so don't change your lua script if you want to keep the data._  
 
-##Example:
-```lua
+## Example:
+``` lua
 --pmem demo
 --load saved value at slot zero and save it back
 --incremented by 1

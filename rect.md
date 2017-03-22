@@ -1,19 +1,19 @@
-##rect
+## rect
 rect  x y w h color 
 
-##Parameters:
+## Parameters:
 * **x** : x [coordinate](coordinate) of the top left corner of the rectangle   
 * **y** : y [coordinate](coordinate) of the top left corner of the rectangle   
 * **w** : the width in pixel of the rectangle   
 * **h** : the height in pixel of the rectangle  
 * **color** : the index of the color in the [palette](palette) that will be used to fill the rectangle area.    
 
-##Description:
+## Description:
 This function draw a colored filled rectangle at the position request.
 If you need to draw only the border see [rectb](rectb)  
 
-##Example
-```lua
+## Example
+``` lua
 -- rect demo
 x=120
 y=68

@@ -1,18 +1,18 @@
-##circb
+## circb
 circb x y radius color
 
-##Parameters:
+## Parameters:
 * **x** : the x [coordinate](coordinate) of the circumference center  
 * **y** : the y [coordinate](coordinate) of the circumference center  
 * **r** : the radius in pixel of the circumference
 * **color**: the index of the desired color in the current [palette](palette)  
 
-##Description:
+## Description:
 It draw a circumference with center **x** and **y** of the **radius** requested.  
 It use _bresenham_ algorithm.
 
-##Example
-```lua
+## Example
+``` lua
 -- title:  circb demo
 -- author: Filippo
 -- desc:   circb wiki demo

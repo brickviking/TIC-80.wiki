@@ -1,20 +1,20 @@
-##pix
+## pix
 pix  x y [color] -> color 
 
-##Parameters:
+## Parameters:
 * **x** : x [coordinate](coordinate) where color the pixel  
 * **y** : y [coordinate](coordinate) where color the pixel  
 * **color** : the index of the color in the [palette](palette) to apply at the desired [coordinate](coordinate)  
 
-##Output:
+## Output:
 * **color** : returns the index (0-15) in the color [palette](palette) at the specify x and y [coordinates](coordinate).
 
-##Description:
+## Description:
 This function color a pixel at the [coordinates](coordinate) specified.  
 The function can be used also to interrogate the **color** of a pixel in the screen. 
 
-##Example put a color
-```lua
+## Example put a color
+``` lua
 -- demo pix
 cls(0)
 function TIC()
@@ -27,8 +27,8 @@ function TIC()
 end
 ```
 
-##Example read a color
-```lua
+## Example read a color
+``` lua
 --demo pix read
 t=0
 --Draw some background

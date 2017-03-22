@@ -1,7 +1,7 @@
-##map
+## map
 [cellx celly cellw cellh [sx sy [colorkey] ] ]
 
-##Parameters:
+## Parameters:
 * cellx : The left-most cell to start drawing the map.
 * celly : The top-most cell to start drawing the map.
 * cellw : The amount of cells to draw horizontally from cellx.
@@ -10,13 +10,13 @@
 * sy : The y coordinate to draw the map to the screen.
 * colorkey : The indexed color (0-15) to use as the alpha channel. Not setting this parameter will apply no blending.
 
-##Description:
+## Description:
 
 The map is measured in cells, 8x8 blocks where you can place sprites in the map editor.
 This function will draw the entire map, or parts of it. The map's cell limit is 240x136. 
 
-##Example:
-```lua
+## Example:
+``` lua
 --divide the map into rooms
 rooms = {}
  for x = 0,240-30,30 do

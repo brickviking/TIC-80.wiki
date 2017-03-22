@@ -1,17 +1,17 @@
-##circ
+## circ
 circ x y radius color
 
-##Parameters:
+## Parameters:
 * **x** : the x [coordinate](coordinate) of the circle center  
 * **y** : the y [coordinate](coordinate) of the circle center  
 * **r** : the radius in pixel of the circle
 * **color**: the index of the desired color in the current [palette](palette)  
 
-##Description:
+## Description:
 It draw a filled circle with center **x** and **y** of the **radius** requested. It use _bresenham_ algorithm.
 
-##Example
-```lua
+## Example
+``` lua
 -- title:  circ demo
 -- author: Filippo
 -- desc:   circ wiki demo
@@ -60,8 +60,8 @@ function TIC()
  end 
 end
 ```
-##Example 2
-```lua
+## Example 2
+``` lua
 -- title: circ example 
 -- author: Al Rado
 -- desc: particular qualities 'circ'

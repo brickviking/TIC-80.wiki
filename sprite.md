@@ -1,4 +1,4 @@
-##Sprite
+## Sprite
 
 Sprites in TIC are images 8 pixel wide and 8 pixel tall. Each pixel is draw with one of the 16 available colors(4 bit) in the [palette](palette). 884bpp in short.  
 

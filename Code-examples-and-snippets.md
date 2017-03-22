@@ -8,7 +8,7 @@
 1. [Some code snippets made by Raidez (contains useful class for: collision (rectangle and circle), sprite, menu)](https://itch.io/t/63610/some-code-snippets)
 
 ## Shake screen
-```lua
+``` lua
 -- 'shake screen demo' demo
 -- author: Vadim
 
@@ -29,7 +29,7 @@ end
 
 ## Trace all global variables by Al Rado
 
-```lua
+``` lua
 -- title:  Trace all global variables
 -- author: Al Rado 28.02.2017
 -- desc:   Standard Lua demo
@@ -68,7 +68,7 @@ function TIC() end
 ```
 
 ## Simple Sprite Flags
-```lua
+``` lua
 FLAGS={}
 function fset(i,f)
   local val=FLAGS[i] or 0
@@ -84,14 +84,14 @@ end
 
 The spritesheet isn't a 128x128 image in the memory, it's 256 consecutive 8x8 4 bit sprites
 
-```lua
+``` lua
 -- set spriteheet pixel
 function sset(x,y,c)
     local addr=0x4000+(x//8+y//8*16)*32 -- get sprite address
     poke4(addr*2+x%8+y%8*8,c) -- set sprite pixel
 end
 ```
-```lua
+``` lua
 -- get spriteheet pixel
 function sget(x,y)
     local addr=0x4000+(x//8+y//8*16)*32 -- get sprite address
@@ -101,7 +101,7 @@ end
 
 ## Draw circle function
 made by [Raidez](https://itch.io/profile/raidez)
-```lua
+``` lua
 function _360(x,y,r,color,fill)
  if not fill then
   for a=1,360,1 do --draw outline only
@@ -255,7 +255,7 @@ end
 
 ## Draw ellipse function on Moonscript
 made by [harraps](https://itch.io/profile/harraps)
-```lua
+``` lua
 -- script: moon
 --function to draw an ellipse
 --x,y : position of the ellipse
@@ -288,7 +288,7 @@ ell=(x,y,A,B,ang,col)->
 
 ## BrainF**k on Moonscript
 made by [harraps](https://itch.io/profile/harraps)
-```lua
+``` lua
 -- script: moon
 -- title:  brainfuck interpreter
 -- author: by oSchyns

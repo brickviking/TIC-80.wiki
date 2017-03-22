@@ -1,19 +1,19 @@
-##line
+## line
 line x0 y0 x1 y1 color
 
-##Parameters:
+## Parameters:
 * **x0** : the x [coordinate](coordinate) where the line start  
 * **y0** : the y [coordinate](coordinate) where the line start  
 * **x1** : the x [coordinate](coordinate) where the line end  
 * **y1** : the y [coordinate](coordinate) where the line end  
 * **color**: the index of the desired color in the current [palette](palette)  
 
-##Description:
+## Description:
 It draw a straight colored line from (x0,y0) point to (x1,y1) point.
 
-##Example with only and only lines:
+## Example with only and only lines:
 (and very little math)
-```lua
+``` lua
 -- line demo
 pi8=math.pi/8
 pi2=math.pi*2

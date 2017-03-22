@@ -1,15 +1,15 @@
-##btn
+## btn
 btn [**id**: 0..5 8..13] -> pressed
 
-##Parameters:
+## Parameters:
 * **id** : the id of the key we need to interrogate, see the [key map](key-map) for reference  
 
-##Description:
+## Description:
 This function allow to read the status of one of the buttons attached to TIC.
 The function return *true* when the key interrogated using its **id**, is pressed.  
 
-##Example courtesy of Rain_Effect:
-```lua
+## Example courtesy of Rain_Effect:
+``` lua
 --Key Test Project
 --By Rain_Effect
 local x=70

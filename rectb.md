@@ -1,19 +1,19 @@
-##rectb
+## rectb
 rectb  x y w h color 
 
-##Parameters:
+## Parameters:
 * **x** : x [coordinate](coordinate) of the top left corner of the rectangle   
 * **y** : y [coordinate](coordinate) of the top left corner of the rectangle   
 * **w** : the width in pixel of the rectangle   
 * **h** : the height in pixel of the rectangle  
 * **color** : the index of the color in the [palette](palette) that will be used to fill the rectangle area.    
 
-##Description:
+## Description:
 This function draw a rectangle border of one pixel size at the position request.  
 If you need to fill the rectangle with a color see [rect](rect) instead.  
 
-##Example
-```lua
+## Example
+``` lua
 -- 'rectb' demo
 x=104
 y=60
@@ -31,7 +31,7 @@ end
 ```
 
 ## Second example
-```lua
+``` lua
 -- 'rectb' demo by Filippo, refactored by Al Rado
 
 HALF_SCR_W = 240/2

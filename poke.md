@@ -1,16 +1,16 @@
-##poke
+## poke
  poke    addr val
 
-##Parameters:
+## Parameters:
 * **addr** : any address of the 64k [RAM](RAM) byte you want to write
 * **val** : value you want write
 
-##Description:
+## Description:
 This function allow to write the [RAM](RAM) memory of TIC.  
 Address are in hexadecimal format, values are decimal.
 
-##Example poke
-```lua
+## Example poke
+``` lua
 -- demo poke
 function TIC()
 
@@ -33,8 +33,8 @@ poke(0xFF80+10,(f&0XFF00)>>8)
 end
 ```
 
-##Example poke (2 player mode)
-```lua
+## Example poke (2 player mode)
+``` lua
 -- demo poke
 l1=49
 w1=18

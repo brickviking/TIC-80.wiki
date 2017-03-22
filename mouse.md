@@ -1,12 +1,12 @@
-##mouse
+## mouse
 mouse -> x y pressed
 
-##Description:
+## Description:
 This function return mouse coordinate and pressed state.  
 For use this function you need to set [cartridge metadata](Home#cartridge-metadata) **input** to *mouse*.  
 Be careful, activate mouse support will turn off gamepad.
 
-##Example
+## Example
 ``` lua
 -- title:  mouse demo
 -- author: Raidez
@@ -31,7 +31,7 @@ function TIC()
 end
 ```
 
-##Example 2
+## Example 2
 ``` lua
 -- title:  demo mouse
 -- author: Filippo

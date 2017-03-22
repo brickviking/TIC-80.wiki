@@ -1,14 +1,14 @@
-##time
+## time
 time    -> ticks elapsed from game start
 
-##Output:
+## Output:
 * **ticks** : return the numbers of _milliseconds_ elapsed from the beginning of the application. 
 
-##Description:
+## Description:
 The function return elapsed time from the start of the cartridge expressed in _milliseconds_. Useful to take track of the time, animate items and rise events.
 
-##Example
-```lua
+## Example
+``` lua
 -- time demo
 
 function TIC()
