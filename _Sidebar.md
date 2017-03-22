@@ -11,7 +11,7 @@
 
 ***
 
-* [API](Home#code-api)
+* [API](Home#special-functions)
   * [TIC](tic)
   * [scanline](scanline)
   * [btn](btn)
