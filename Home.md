@@ -58,8 +58,8 @@
 * `add` - Show file open dialog to add file to TIC
 * `del <file>` - Delete <file> from the filesystem
 * `get <file>` - Show file save dialog to download file
-* `export [html | native | sprites]` - Export HTML, NATIVE build of game or sprites
-* `import [sprites]` - Import sprites from .gif
+* `export [html | native | sprites | cover]` - Export HTML, NATIVE build of game or sprites
+* `import [sprites | cover]` - Import sprites from .gif
 * `cls` - Clear screen
 * `demo` - Install demo carts
 * `config [save]` - Show **config.lua** file editor, use **save** param to save current configuration
@@ -144,6 +144,7 @@ To enable [mouse input](mouse-input) (and turn off gamepad) add `-- input: mouse
     CTRL+F                  find in code editor
     CTRL+G                  go to line in code editor
     CTRL+O                  show code outline
+    F7                      assign cover image
 
 ## Supported Platforms
 
@@ -155,11 +156,13 @@ That's why all have to work on all popular platforms without problems:
     Windows 10 UWP      done
     Linux 32/64bit      done
     Android             done
-    MacOSX              done
+    Mac OS X            done
     iOS
     Raspberry Pi
+    Pocket CHIP
 
 ## Credits
 
 Filippo Rivato - [Twitter @HomineLudens](https://twitter.com/HomineLudens)  
 Fred Bednarski - [Twitter @level27geek](https://twitter.com/level27geek)
+Al Rado - [Twitter @alrado2](https://twitter.com/alrado2)
