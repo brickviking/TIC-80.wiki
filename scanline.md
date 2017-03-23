@@ -19,14 +19,14 @@ Example:
 -- input:  mouse
 
 ADDR = 0x3FC0
-pallete = 0
+palette = 0
 
 function addLight()
  for i=0, 15 do
   for j=0, 2 do
-   poke(ADDR+(i*3)+j, pallete)
+   poke(ADDR+(i*3)+j, palette)
   end
-  pallete = pallete + 1
+  palette = palette + 1
  end	
 end
 
@@ -45,6 +45,6 @@ end
 init()
 
 function TIC()
- pallete = 0
+ palette = 0
 end
 ```
