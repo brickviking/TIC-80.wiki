@@ -103,8 +103,8 @@ To enable [mouse input](mouse-input) (and turn off gamepad) add `-- input: mouse
 * [btnp](btnp) - Get gamepad button state according to previous frame
 * [sfx](sfx) - Play SFX by ID on specific channel
 * [map](map) - Draw map region on the screen
-* [mget](mget) - Set map tile index
-* [mset](mset) - Get map tile index
+* [mget](mget) - Get map tile index
+* [mset](mset) - Set map tile index
 * [peek](peek) - Read a byte value from RAM
 * [poke](poke) - Write a byte value to RAM
 * [peek4](peek4) - Read a half byte value from RAM
