@@ -76,7 +76,8 @@ function fset(i,f)
 end
 
 function fget(i,f)
-  return FLAGS[i]&(1<<f)
+  local val=FLAGS[i] or 0
+  return val&(1<<f)
 end
 ```
 
