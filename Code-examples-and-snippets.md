@@ -70,14 +70,27 @@ function TIC() end
 ## Simple Sprite Flags
 ``` lua
 FLAGS={}
-function fset(i,f)
-  local val=FLAGS[i] or 0
-  FLAGS[i]=val|(1<<f)
+function fset(i,f,v)
+  local val=FLAGS[i] or 0
+  local mask=1<<f
+  FLAGS[i]=v 
+    and val|mask 
+    or val&~mask
 end
 
-function fget(i,f)
+function fget(i,f)
   local val=FLAGS[i] or 0
   return val&(1<<f)
+end
+
+fset(5,5,true)
+trace(fget(5,5))
+fset(5,5,false)
+trace(fget(5,5))
+
+cls()
+
+function TIC()
 end
 ```
 
