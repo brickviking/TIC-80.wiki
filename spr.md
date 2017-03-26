@@ -19,8 +19,8 @@ The sprite can be **scaled** up by a desired factor. As example: a scale of 2 me
   
 You can **flip** the sprite where: 
 * 0 = No Flip
-* 1 = Flip horizontally
-* 2 = Flip vertically
+* 1 = Flip vertically
+* 2 = Flip horizontally
 * 3 = Flip both vertically and horizontally
 
 When you **rotate** the sprite, it's rotated in 90° step clockwise:
