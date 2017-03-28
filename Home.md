@@ -15,7 +15,7 @@
 1. [SFX Editor](#sfx-editor)
 1. [Music Editor](#music-editor)
 1. [Hotkeys](#hotkeys)
-1. [Command Line Arguments](#command-line-argument)
+1. [Command Line Arguments](#command-line-arguments)
 1. [Supported Platforms](#supported-platforms)
 1. [Credits](#credits)
 
