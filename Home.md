@@ -15,6 +15,7 @@
 1. [SFX Editor](#sfx-editor)
 1. [Music Editor](#music-editor)
 1. [Hotkeys](#hotkeys)
+1. [Command Line Arguments](#command-line-argument)
 1. [Supported Platforms](#supported-platforms)
 1. [Credits](#credits)
 
@@ -145,6 +146,14 @@ To enable [mouse input](mouse-input) (and turn off gamepad) add `-- input: mouse
     CTRL+G                  go to line in code editor
     CTRL+O                  show code outline
     F7                      assign cover image
+
+## Command Line Arguments
+
+Native version of TIC support some arguments to be passed. Useful when used with external editors
+
+    tic game.tic ==> load cartridge and run game
+    tic -code game.lua ==> load and run the code without startup animation
+    tic game.tic -code game.lua ==> load cartridge, inject the code and run without startup animation
 
 ## Supported Platforms
 
