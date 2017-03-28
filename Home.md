@@ -149,9 +149,10 @@ To enable [mouse input](mouse-input) (and turn off gamepad) add `-- input: mouse
 
 ## Command Line Arguments
 
-Native version of TIC support some arguments to be passed. Useful when used with external editors
+Native versions of TIC support some arguments when call from console or other programs.  
+It supports absolute and relative paths. Useful when using external editors.
 
-    tic game.tic ==> load cartridge and run game
+    tic game.tic ==> load the cartridge and run game
     tic -code game.lua ==> load and run the code without startup animation
     tic game.tic -code game.lua ==> load cartridge, inject the code and run without startup animation
 
