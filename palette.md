@@ -41,3 +41,39 @@ You can even define a completely custom palette by setting the metadata as a con
 An exposition of the palettes already included with TIC:
 
 ![TIC palettes](https://raw.githubusercontent.com/wiki/nesbox/tic.computer/images/palette.png)
+
+Another 8 color palette for use in cartridge:
+Color palettes as is. Can be used as a palette for the game - the order of colors corresponds to the original.
+
+``` lua
+-- COMMODORE VIC-20 PALETTE
+-- pal: 000000ffffffa8734ae9b287772d26b6686285d4dcc5ffffa85fb4e99df5559e4a92df8742348b7e70cabdcc71ffffb0
+```
+``` lua
+-- STILL LIFE PALETTE
+-- pal: 3f28117a2222d13b27e07f8a5d853a68c127b3e868122615513155286fb89b8bffa8e4d4cc8218c7b581000000ffffff
+```
+``` lua
+-- JAPANESE MACHINE PALETTE 
+-- pal: 00000019102846af45a1d685453e787664fe8331299ec2e8dc534be18d79d6b97be9d8a1216c4bd365c8afaab9f5f4eb
+```
+``` lua
+-- CGARNE PALETTE
+-- pal: 0000005e606e2234d10c7e455c2e78b5b5b5FFFFFFffd93f7be2f98a36224c81fb44aacceb8a60aa5c3d6cd947e23d69
+```
+``` lua
+-- PSYGNOSIA PALETTE
+-- pal: 0000001b1e29362747443f4152524c64647c73615077785b9ea4a7cbe8f7e08b79a2324e003308084a3c546a00516cbf
+```
+``` lua
+-- COLOR GRAPHICS ADAPTER PALETTE
+-- pal: 000000555555AAAAAAFFFFFF0000AA5555FF00AA0055FF5500AAAA55FFFFAA0000FF5555AA00AAFF55FFAA5500FFFF55
+```
+<pre>
+-- EROGE COPPER PALETTE
+-- pal: 0d080d4f2b24825b31c59154f0bd77fbdf9bfff9e4bebbb27bb24e74adbb4180a032535f2a23497d3840c16c5be89973
+```
+<pre>
+-- EASTER ISLAND PALETTE 
+-- pal: f6f6bfe6d1d1868691794765f5e17aedc38dcc8d86ca657e39d4b98dbcd28184ab6860869dc0857ea788567864051625
+```
