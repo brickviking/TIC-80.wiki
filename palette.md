@@ -42,7 +42,8 @@ An exposition of the palettes already included with TIC:
 
 ![TIC palettes](https://raw.githubusercontent.com/wiki/nesbox/tic.computer/images/palette.png)
 
-Another 8 color palette for use in cartridge:
+Another 8 color palette for use in cartridge.
+
 Color palettes as is. Can be used as a palette for the game - the order of colors corresponds to the original.
 
 ``` lua
