@@ -9,6 +9,7 @@
 * sx : The x coordinate to draw the map to the screen.
 * sy : The y coordinate to draw the map to the screen.
 * colorkey : The indexed color (0-15) to use as the alpha channel. Not setting this parameter will apply no blending.
+* remap: function callback called before every tile drawing, you can reassign tile tile index in it
 
 ## Description:
 
