@@ -40,3 +40,20 @@ function TIC()
  t=t+0.15
 end
 ```
+
+## Example 2
+``` lua
+-- title:  print demo 2
+-- author: Vadim
+-- desc:   print text perfectly centered
+-- script: lua
+-- input:  gamepad
+
+cls()
+local string="my perfectly centered text"
+local width=print(string,0,-6)
+print(string,(240-width)//2,(136-6)//2)
+
+function TIC()end
+
+```
