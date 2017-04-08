@@ -80,7 +80,7 @@ end
 
 function fget(i,f)
   local val=FLAGS[i] or 0
-  return val&(1<<f)
+  return val&(1<<f)~=0
 end
 
 fset(5,5,true)
