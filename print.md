@@ -16,7 +16,15 @@ This will simply print text to the screen using the font defined in config.
 * To use a custom rastered font, check out [font](font).
 * To print to the console, check out [trace](trace).
 
-## Example
+## Printing Centered
+``` lua
+--Printing Centered Text by nesbox
+local string="my perfectly centered text"
+local width=print(string,0,-6)
+print(string,(240-width)//2,(136-6)//2)
+```
+
+##Example
 ``` lua
 -- title:  print demo
 -- author: Filippo
