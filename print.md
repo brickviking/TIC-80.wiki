@@ -24,7 +24,7 @@ local width=print(string,0,-6)
 print(string,(240-width)//2,(136-6)//2)
 ```
 
-##Example
+## Example
 ``` lua
 -- title:  print demo
 -- author: Filippo
