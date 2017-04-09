@@ -118,6 +118,12 @@ To enable [mouse input](mouse-input) (and turn off gamepad) add `-- input: mouse
 * [mouse](mouse) - Get XY and press state of mouse/touch
 * [tri](tri) - Draw filled triangle
 
+### Using external code editors
+
+There are two methods to edit code in external editor:
+* add `dofile('game.lua')` to the first line and place `game.lua` near TIC exe
+* or use `tic cart.tic -code game.lua` [command line parameters](#command-line-arguments) to inject your code to the cartridge
+
 ## Sprite Editor
 
 ![Sprite Editor Demo](https://raw.githubusercontent.com/wiki/nesbox/tic.computer/images/sprite.gif)
