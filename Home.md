@@ -124,6 +124,8 @@ There are two methods to edit code in external editor:
 * add `dofile('game.lua')` to the first line and place `game.lua` near TIC exe
 * or use `tic cart.tic -code game.lua` [command line parameters](#command-line-arguments) to inject your code to the cartridge
 
+There is also [Visual Studio Code extension](https://marketplace.visualstudio.com/items?itemName=Gi972.tic80-vscode) for TIC-80 made by [@Gi972](https://github.com/Gi972)
+
 ## Sprite Editor
 
 ![Sprite Editor Demo](https://raw.githubusercontent.com/wiki/nesbox/tic.computer/images/sprite.gif)
