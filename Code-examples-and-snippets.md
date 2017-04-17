@@ -1,3 +1,4 @@
+1. [Palette swapping](#palette-swapping)
 1. [Shake screen](#shake-screen)
 1. [Trace all global variables](#trace-all-global-variables-by-al-rado)
 1. [Simple Sprite Flags](#simple-sprite-flags)
@@ -6,6 +7,15 @@
 1. [Draw ellipse function on Moonscript](#draw-ellipse-function-on-moonscript)
 1. [BrainF**k on Moonscript](#brainfk-on-moonscript)
 1. [Some code snippets made by Raidez (contains useful class for: collision (rectangle and circle), sprite, menu)](https://itch.io/t/63610/some-code-snippets)
+
+## Palette swapping
+``` lua
+-- swap c0 and c1 colors, call pal() to reset
+function pal(c0,c1)
+	if(c0==nil and c1==nil)then for i=0,15 do poke4(0x3FF0*2+i,i)end
+	else poke4(0x3FF0*2+c0,c1)end
+end
+```
 
 ## Shake screen
 ``` lua
