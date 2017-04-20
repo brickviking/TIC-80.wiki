@@ -1,3 +1,7 @@
+### version 0.22.0
+- added first version of the Music Editor
+- redesigned SFX module, you can call sfx just by id (unfortunately you have to fix sfx in old carts)
+
 ### [version 0.21.0](https://github.com/nesbox/tic.computer/milestone/8?closed=1)
 
 - you can assign cart cover image by pressing [F7]
