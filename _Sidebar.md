@@ -27,6 +27,7 @@
   * [mget](mget)
   * [mouse](mouse)
   * [mset](mset)
+  * [music](music)
   * [peek](peek)
   * [peek4](peek4)
   * [pix](pix)  
