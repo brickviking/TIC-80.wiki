@@ -125,7 +125,9 @@ There are two methods to edit code in external editor:
 * add `dofile('game.lua')` to the first line and place `game.lua` near TIC exe
 * or use `tic cart.tic -code game.lua` [command line parameters](#command-line-arguments) to inject your code to the cartridge
 
-There is also [Visual Studio Code extension](https://marketplace.visualstudio.com/items?itemName=Gi972.tic80-vscode) for TIC-80 made by [@Gi972](https://github.com/Gi972)
+[Visual Studio Code extension](https://marketplace.visualstudio.com/items?itemName=Gi972.tic80-vscode) for TIC-80 made by [@Gi972](https://github.com/Gi972)
+
+[Sublime Text 3 package](https://github.com/AlRado/Sublime-TIC-80) - Syntax highlighting and auto-complete TIC-80 functions in Sublime Text. By [AlRado](https://github.com/AlRado)
 
 ## Sprite Editor
 
@@ -146,9 +148,9 @@ There is also [Visual Studio Code extension](https://marketplace.visualstudio.co
     ALT+5/F5                show music editor
     F11/ALT+ENTER           fullscreen/window mode
     CTRL+R/ENTER            run current project
-    CTRL+X/C/V              cut/copy/paste in code and sprite editors
+    CTRL+X/C/V              cut/copy/paste in code, sprite and sfx editors
     CTRL+S                  save cart
-    ARROWS                  navigate in sprite editor, move map in map editor
+    ARROWS                  navigate in sprite editor, move map in map editor, navigate music tracker
     CTRL                    show spritesheet in map editor
     CTRL+Z/y                undo/redo changes
     CTRL+F                  find in code editor
