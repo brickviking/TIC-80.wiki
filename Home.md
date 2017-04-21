@@ -106,6 +106,7 @@ To enable [mouse input](mouse-input) (and turn off gamepad) add `-- input: mouse
 * [map](map) - Draw map region on the screen
 * [mget](mget) - Get map tile index
 * [mset](mset) - Set map tile index
+* [music](music) - Play music track my ID
 * [peek](peek) - Read a byte value from RAM
 * [poke](poke) - Write a byte value to RAM
 * [peek4](peek4) - Read a half byte value from RAM
