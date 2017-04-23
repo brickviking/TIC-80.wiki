@@ -92,6 +92,7 @@ To enable [mouse input](mouse-input) (and turn off gamepad) add `-- input: mouse
 ### Functions
 * [print](print) - Print string with system font
 * [font](font) - Print string with font defined in foreground sprites
+* [clip](clip) - Set screen clipping region
 * [cls](cls) - Clear the screen
 * [pix](pix) - Set/Get pixel color on the screen
 * [line](line) - Draw line
