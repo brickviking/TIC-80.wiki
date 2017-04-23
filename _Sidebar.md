@@ -16,6 +16,7 @@
   * [scanline](scanline)
   * [btn](btn)
   * [btnp](btnp)
+  * [clip](clip)
   * [cls](cls)
   * [circ](circ)
   * [circb](circb)
