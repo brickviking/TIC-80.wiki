@@ -1,6 +1,7 @@
-### version 0.22.0
+### [version 0.22.0](https://github.com/nesbox/tic.computer/milestone/9?closed=1)
 - added first version of the Music Editor
 - redesigned SFX module, you can call sfx just by id (unfortunately you have to fix sfx in old carts)
+- added clip(x,y,w,h) api #81
 
 ### [version 0.21.0](https://github.com/nesbox/tic.computer/milestone/8?closed=1)
 
