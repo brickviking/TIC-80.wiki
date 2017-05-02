@@ -135,6 +135,9 @@ There are two methods to edit code in external editor:
 ![Sprite Editor Demo](https://raw.githubusercontent.com/wiki/nesbox/tic.computer/images/sprite.gif)
 
 ## Map Editor
+
+![Map Editor Demo](https://github.com/Redstoners/random/blob/master/tic-80/map_editor_demo.gif?raw=true)
+
 ## SFX Editor
 ## Music Editor
 
