@@ -1,5 +1,5 @@
 ## print
-print text [x y [color [fixed] ] ] -> text width
+`print text [x=0 y=0] [color=15] [fixed=false] [scale=1] -> width`
 
 ## Parameters:
 * **text** : any string to be printed to the screen
@@ -7,6 +7,7 @@ print text [x y [color [fixed] ] ] -> text width
 * **y** : y [coordinate](coordinate) where to print the text 
 * **color** : the color to use to draw the text to the screen  
 * **fixed** : a flag indicating whether to fix the width of the characters, by default is not fixed
+* **scale** : font scaling
 
 ## Output:
 * **text width** : returns the width of the text in pixels.

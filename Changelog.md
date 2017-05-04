@@ -1,3 +1,37 @@
+### [version 0.23.0](https://github.com/nesbox/tic.computer/milestone/10?closed=1)
+
+- sound module has been rewritten from scratch and got editable waveforms
+- added _Music_ category to the https://tic.computer/play?cat=3
+- added speed parameter to the tracker (for fine tune music speed, means how many 'ticks' to play each row)
+- fixed arpeggio note pitch
+- Map same keys for SFX and MUSIC Editor #112
+- Add the ability to output log to file. #109
+- btnp() hold parameter time resets when any other button is pressed #108
+- Cannot print newlines #90
+- Improvement the "world map" in the "map editor" #79
+- Show the tile's ID for the map editor. #105
+- Scaling the text with print() function #78
+- Cannot load files that includes whitespace in its filename #88
+- "sfx(-1)" is required before playing same sound, duration parameter to sfx api. #87
+- add hotkey for comment/uncomment #95
+- Sprite editor - Selection tool bug #102
+- feature: sspr() function: multi tile sprite operations and palette swapping #71
+
+**API changes:**
+
+- you can draw composite sprites, add _w_ and _h_ parameters
+`spr id x y [colorkey=-1] [scale=1] [flip=0] [rotate=0] [w=1 h=1]`
+
+- added _duration_ parameter to _sfx_, means how many ticks to play (`sfx == -1` by default to play sfx infinitely)
+`sfx id [note] [duration=-1] [channel=0] [volume=15] [speed]`
+where _note_ is `index = octave * 12 + note` or string like `C#4`
+
+- added _scale_ param to `print` and `font` api
+`print text [x=0 y=0] [color=15] [fixed=false] [scale=1] -> width`
+`font text [x=0 y=0] [color=15] [w=8 h=8] [fixed=false] [scale=1] -> width`
+where _w_ and _h_ size for empty symbol (space for example)
+also `print` and `font` can draw multiline text (use \n to wrap words)
+
 ### [version 0.22.0](https://github.com/nesbox/tic.computer/milestone/9?closed=1)
 - added first version of the Music Editor
 - redesigned SFX module, you can call sfx just by id (unfortunately you have to fix sfx in old carts)

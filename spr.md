@@ -1,5 +1,5 @@
 ## spr
-**id** **x** **y** [**colorkey** [**scale** [**flip**:0..3 [**rotate**:0..3] ] ] ]
+`spr id x y [colorkey=-1] [scale=1] [flip=0] [rotate=0] [w=1 h=1]`
 
 ## Parameters:
 * **id** : index of the [sprite](sprite)   
@@ -9,6 +9,8 @@
 * **scale** : scale factor applied  to [sprite](sprite).  
 * **flip** : flip the [sprite](sprite) vertically or horizontally or both.   
 * **rotate** : rotate the [sprite](sprite) by 0, 90, 180 or 270 degrees.
+* **w** : width of composite sprite
+* **h** : height of composite sprite
 
 ## Description:
 It will put the [sprite](sprite) number **index** in the **x** and **y** [coordinate](coordinate).  
