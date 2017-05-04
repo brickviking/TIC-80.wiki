@@ -1,5 +1,5 @@
 ## sfx
-'sfx id [note] [duration=-1] [channel=0] [volume=15] [speed]'
+`sfx id [note] [duration=-1] [channel=0] [volume=15] [speed]`
 
 ## Parameters:
 * **id** : From 0 to 63, -1 will stop playing the sfx on the channel.
