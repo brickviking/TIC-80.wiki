@@ -60,3 +60,34 @@ function TIC()
 end
 ```
 
+## Example 3
+``` lua
+-- title:  print demo scale
+-- author: Filippo
+-- desc:   scale print
+-- script: lua
+-- input:  gamepad
+
+t=0
+txt="[TIC]"
+
+function TIC()
+ for i=1,15 do
+ local of=3*i
+  poke(0x3FC0+of,100+i*10)
+  poke(0x3FC0+of+1,i*5)
+  poke(0x3FC0+of+2,32+32*math.sin(t/100))
+ end
+
+ cls()  
+ for z=15,0,-1 do
+  y=12*z*math.sin(z/5+t/50)
+  w=print(txt,0,-100,z,false,z)
+  print(txt,(240-w)/2,
+       68+y/1.5,
+       15-z,false,z)
+ end 
+ t=t+1
+end
+```
+
