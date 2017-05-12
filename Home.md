@@ -25,7 +25,7 @@
     Input       2 gamepads with 6 buttons or mouse
     Sprites     256 8x8 foreground sprites and 256 8x8 background tiles
     Map         240x136 cells, 1920x1088 pixels
-    Sound       4 channels (select square, triangle or noise)
+    Sound       4 channels (with editable waveform envelopes)
     Code        64KB of Lua or Moonscript
 
     64K RAM layout
@@ -39,8 +39,7 @@
     4000-SPRITES
     8000-MAP
     FF80-SOUND REGISTERS
-    FF90-PERSISTENT MEMORY
-    FFD0-(reserved for future use)
+    FFC8-PERSISTENT MEMORY
 
 ## Console
 
@@ -55,6 +54,8 @@
 * `save <cart>` - Save cartridge <cart> to the local filesystem
 * `run` - Run current project
 * `dir` - Show list of local files
+* `cd` - Change directory
+* `mkdir` - Make directory
 * `folder` - Open working directory in OS (Windows, Linux, MacOSX)
 * `add` - Show file open dialog to add file to TIC
 * `del <file>` - Delete <file> from the filesystem
@@ -64,6 +65,7 @@
 * `cls` - Clear screen
 * `demo` - Install demo carts
 * `config [save]` - Show **config.lua** file editor, use **save** param to save current configuration
+* `keymap` - Configure keyboard buttons mapping
 
 ## Code Editor
 
