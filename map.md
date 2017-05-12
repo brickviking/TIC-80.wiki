@@ -1,6 +1,5 @@
 ## map
 map [x=0 y=0] [w=30 h=17] [sx=0 sy=0] [colorkey=-1] [scale=1] [remap=nil]
-[cellx celly cellw cellh [sx sy [colorkey] ] ]
 
 ## Parameters:
 * x : The left-most cell to start drawing the map.
@@ -9,6 +8,7 @@ map [x=0 y=0] [w=30 h=17] [sx=0 sy=0] [colorkey=-1] [scale=1] [remap=nil]
 * h : The amount of cells to draw vertically from celly.
 * sx : The x coordinate to draw the map to the screen.
 * sy : The y coordinate to draw the map to the screen.
+* scale : Map scaling.
 * colorkey : The indexed color (0-15) to use as the alpha channel. Not setting this parameter will apply no blending.
 * remap: function callback called before every tile drawing, you can show/hide tiles on map rendering stage (also, you can remap tile index to make map animation or even flip/rotate): `callback [tile [x y] ] -> [tile [flip [rotate] ] ]`
 
