@@ -1,3 +1,15 @@
+### [version 0.24.0](https://github.com/nesbox/tic.computer/milestone/11?closed=1)
+
+- On V 0.23 Demo SOUND should be named SFX #118
+- SFX editor keybaord keys not working correctly if NumLock is active #114
+- Feature: Colored output of trace() #121
+- Sprite editor: copy > scale > paste bug #115
+- Scaling the map #75
+- Mouse cursor #116
+- Border scanline effect #126
+- Add "cd" command for the console #82
+- Configure buttons mapping #45
+
 ### [version 0.23.0](https://github.com/nesbox/tic.computer/milestone/10?closed=1)
 
 - sound module has been rewritten from scratch and got editable waveforms
