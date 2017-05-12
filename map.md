@@ -1,11 +1,12 @@
 ## map
+map [x=0 y=0] [w=30 h=17] [sx=0 sy=0] [colorkey=-1] [scale=1] [remap=nil]
 [cellx celly cellw cellh [sx sy [colorkey] ] ]
 
 ## Parameters:
-* cellx : The left-most cell to start drawing the map.
-* celly : The top-most cell to start drawing the map.
-* cellw : The amount of cells to draw horizontally from cellx.
-* cellh : The amount of cells to draw vertically from celly.
+* x : The left-most cell to start drawing the map.
+* y : The top-most cell to start drawing the map.
+* w : The amount of cells to draw horizontally from cellx.
+* h : The amount of cells to draw vertically from celly.
 * sx : The x coordinate to draw the map to the screen.
 * sy : The y coordinate to draw the map to the screen.
 * colorkey : The indexed color (0-15) to use as the alpha channel. Not setting this parameter will apply no blending.
