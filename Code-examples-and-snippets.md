@@ -5,6 +5,7 @@
 1. [Set/Get spritesheet pixel](#setget-spritesheet-pixel)
 1. [Draw circle function](#draw-circle-function)
 1. [Draw ellipse function on Moonscript](#draw-ellipse-function-on-moonscript)
+1. [Draw Bézier curves on Moonscript](#draw-bezier-curves-on-moonscript)
 1. [BrainF**k on Moonscript](#brainfk-on-moonscript)
 1. [Some code snippets made by Raidez (contains useful class for: collision (rectangle and circle), sprite, menu)](https://itch.io/t/63610/some-code-snippets)
 
@@ -308,6 +309,122 @@ ell=(x,y,A,B,ang,col)->
 			y1=(-sin*x0 + cos*y0)/B
 			if x1*x1 + y1*y1 < 1
 				pix x+x0,y+y0,col
+```
+
+## Draw Bézier curves on Moonscript
+made by [harraps](https://itch.io/profile/harraps)
+```
+-- title:  bezier
+-- desc:   function to draw Bezier curves
+-- script: moon
+-- input:  gamepad
+
+class Point
+	new:(x,y)=>
+		@x=x
+		@y=y
+
+Bezier =
+	-- simple line
+	linear:(t,p0,p1)->
+		return{
+			x:p0.x+t*(p1.x-p0.x)
+			y:p0.y+t*(p1.y-p0.y)
+			--z:p0.z+t*(p1.z-p0.z)
+		}
+	-- simple curve
+	quadratic:(t,p0,p1,p2)->
+		n =1-t
+		t0=n*n
+		t1=n*t*2
+		t2=t*t
+		return{
+			x:t0*p0.x+t1*p1.x+t2*p2.x
+			y:t0*p0.y+t1*p1.y+t2*p2.y
+			--z:t0*p0.z+t1*p1.z+t2*p2.z
+		}
+	--better curve
+	cubic:(t,p0,p1,p2,p3)->
+		n =1-t
+		t0=n*n*n
+		t1=3*n*n*t
+		t2=3*n*t*t
+		t3=t*t*t
+		return{
+			x:t0*p0.x+t1*p1.x+t2*p2.x+t3*p3.x
+			y:t0*p0.y+t1*p1.y+t2*p2.y+t3*p3.y
+			--z:t0*p0.z+t1*p1.z+t2*p2.z+t3*p3.z
+		}
+
+
+class Linear
+	
+	new:(col,seg,x0,y0,x1,y1)=>
+		@col=col
+		@seg=seg
+		@p0 =Point x0,y0
+		@p1 =Point x1,y1
+		
+	draw:=>
+		t=0
+		pad=1/@seg
+		pp=@p0
+		for i=1,@seg
+			t+=pad
+			np=Bezier.linear t,@p0,@p1
+			line pp.x,pp.y,np.x,np.y,@col
+			pp=np
+		line pp.x,pp.y,@p1.x,@p1.y,@col
+
+
+class Quadratic
+	
+	new:(col,seg,x0,y0,x1,y1,x2,y2)=>
+		@col=col
+		@seg=seg
+		@p0 =Point x0,y0
+		@p1 =Point x1,y1
+		@p2 =Point x2,y2
+		
+	draw:=>
+		t=0
+		pad=1/@seg
+		pp=@p0 
+		for i=1,@seg
+			t+=pad
+			np=Bezier.quadratic t,@p0,@p1,@p2
+			line pp.x,pp.y,np.x,np.y,@col
+			pp=np
+		line pp.x,pp.y,@p2.x,@p2.y,@col
+
+
+class Cubic
+	
+	new:(col,seg,x0,y0,x1,y1,x2,y2,x3,y3)=>
+		@col=col
+		@seg=seg
+		@p0 =Point x0,y0
+		@p1 =Point x1,y1
+		@p2 =Point x2,y2
+		@p3 =Point x3,y3
+		
+	draw:=>
+		t=0
+		pad=1/@seg
+		pp=@p0 
+		for i=1,@seg
+			t+=pad
+			np=Bezier.cubic t,@p0,@p1,@p2,@p3
+			line pp.x,pp.y,np.x,np.y,@col
+			pp=np
+		line pp.x,pp.y,@p3.x,@p3.y,@col
+
+c=Cubic 6,60, 0,0, 246,0, 0,136, 246,136
+
+cls 1
+c\draw!
+
+export TIC=->
 ```
 
 ## BrainF**k on Moonscript
