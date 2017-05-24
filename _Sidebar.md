@@ -45,4 +45,5 @@
   * [tri](tri)
 
 * [Code examples and snippets](code-examples-and-snippets)
+* [Libraries](libraries)
 * [Changelog](changelog)
