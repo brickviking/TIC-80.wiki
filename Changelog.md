@@ -1,3 +1,15 @@
+### [version 0.25.0](https://github.com/nesbox/tic.computer/milestone/12?closed=1)
+
+- Pre-seed the random generator in the Lua environment #127
+- Feature: Custom colors defined in metadata for sprites and palette in sprite editor #119
+- 0.24 crash with moonscript error #135
+- Browse and load carts directly from the tic.computer website #146
+- Change screen offset in every scanline #129
+- Command line argument to inject an image into the launched cart #141
+- Version mobile on scrolling #120
+- Soft Keyboard does not reappear after running game with mouse input. #66
+- Sfx editor improvements #140
+
 ### [version 0.24.0](https://github.com/nesbox/tic.computer/milestone/11?closed=1)
 
 - On V 0.23 Demo SOUND should be named SFX #118
