@@ -1,6 +1,7 @@
 1. [Glitch](#glitch)
 1. [Palette swapping](#palette-swapping)
 1. [Screen wave and sky gradient](#screen-wave-and-sky-gradient)
+1. [Pal function](#pal-function)
 1. [Shake screen](#shake-screen)
 1. [Trace all global variables](#trace-all-global-variables-by-al-rado)
 1. [Simple Sprite Flags](#simple-sprite-flags)
@@ -64,7 +65,31 @@ function scanline(row)
 		poke(0x3ff9,0)
 	end
 end
+```
 
+## pal function
+```lua
+--sets the palette indice i to specified rgb
+--or return the colors if no rgb values are declared.
+function pal(i,r,g,b)
+	--sanity checks
+	if i<0 then i=0 end
+	if i>15 then i=15 end
+	--returning color r,g,b of the color
+	if r==nil and g==nil and b==nil then
+		return peek(0x3fc0+(i*3)+2),peek(0x3fc0+(i*3)+1),peek(0x3fc0+(i*3))
+	else
+		if r==nil or r<0 then r=0 end
+		if g==nil or g<0 then g=0 end
+		if b==nil or b<0 then b=0 end
+		if r>255 then r=255 end
+		if g>255 then g=255 end
+		if b>255 then b=255 end
+		poke(0x3fc0+(i*3)+2,r)
+		poke(0x3fc0+(i*3)+1,g)
+		poke(0x3fc0+(i*3),b)
+	end
+end
 ```
 
 ## Shake screen
