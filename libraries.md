@@ -16,8 +16,9 @@ Lua collision-detection library for axis-aligned rectangles
 [Collision](https://itch.io/t/72354/collision-detection-library-bump-and-simple-demo-for-tic-80)
 
 ## Make Gradient
-[Make Gradient library](https://pastebin.com/kiVBG8HD)
 A library that will allow you to create color gradients easily. Details in the first comment. As a side bonus, you also get rgb/hsv conversion routines and lerp function since it requires these to work.
 ## Pico2Tic
+[Make Gradient library](https://pastebin.com/kiVBG8HD)
+
 PICO-8 API Wrapper for the TIC-80  
 [Pico2Tic](https://github.com/musurca/pico2tic)
