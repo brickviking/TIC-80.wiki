@@ -1,5 +1,6 @@
 1. [Glitch](#glitch)
 1. [Palette swapping](#palette-swapping)
+1. [Screen wave and sky gradient](#screenwave-and-sky-gradient)
 1. [Shake screen](#shake-screen)
 1. [Trace all global variables](#trace-all-global-variables-by-al-rado)
 1. [Simple Sprite Flags](#simple-sprite-flags)
