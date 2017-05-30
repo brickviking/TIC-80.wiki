@@ -41,6 +41,8 @@
     FF80-SOUND REGISTERS
     FFC8-PERSISTENT MEMORY
 
+[Sound Registers layout](Sound-Registers)
+
 ## Console
 
 ![Console Demo](https://raw.githubusercontent.com/wiki/nesbox/tic.computer/images/console.gif)
