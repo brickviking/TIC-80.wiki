@@ -3,6 +3,7 @@
 1. [Collision Detection](#collision-detection)
 1. [Make Gradient](#make-gradient)
 1. [Pico2Tic](#pico2tic)
+1. [LZW Image Compression](#lzw-image-compression)
 
 ## PSLIB
 All kind of particles  
@@ -23,3 +24,7 @@ A library that will allow you to create color gradients easily. Details in the f
 ## Pico2Tic
 PICO-8 API Wrapper for the TIC-80  
 [Pico2Tic](https://github.com/musurca/pico2tic)
+
+# LZW Image Compression
+Compress image and store it as string. Decompress in Lua.  
+[LZW](https://github.com/deck-dev/LZW-image-compression-for-TIC)
