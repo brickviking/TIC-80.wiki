@@ -1,5 +1,5 @@
 1. [PSLIB](#pslib)
-1. [UI Liibrary TICuare](#ui-library-ticuare)
+1. [UI Library TICuare](#ui-library-ticuare)
 1. [Collision Detection](#collision-detection)
 1. [Make Gradient](#make-gradient)
 1. [Pico2Tic](#pico2tic)
@@ -8,7 +8,7 @@
 All kind of particles  
 [PSLIB](http://tic.computer/play?cart=85)
 
-## UI library TICuare  
+## UI Library TICuare  
 Build great user interfaces, based on Uare  
 [TICuare](https://github.com/Crutiatix/TICuare)
 
