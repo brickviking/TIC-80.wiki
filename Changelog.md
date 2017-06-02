@@ -1,3 +1,13 @@
+### [version 0.26.0](https://github.com/nesbox/tic.computer/milestone/13?closed=1)
+
+- Restore sprites and map data on every game start #159
+- Update check or autoupdater #153
+- If custom cursor is defined in config.lua, it still doesn't allign with the resolution #155
+- Screenshots with Hotkey #144
+- You can cd into non-existing directories online #148
+- TIC doesn't load demo carts on win7 #142
+- Cover image palette changed #93
+
 ### [version 0.25.0](https://github.com/nesbox/tic.computer/milestone/12?closed=1)
 
 - Pre-seed the random generator in the Lua environment #127
