@@ -146,7 +146,16 @@ There are two methods to edit code in external editor:
 ![Map Editor Demo](https://github.com/Redstoners/random/blob/master/tic-80/map_editor_demo.gif?raw=true)
 
 ## SFX Editor
+
+You can define 64 sound effects which also can be used in the _Music Editor_ as instruments.
+
+So, we can play _8 octaves_ each with _12 semitones_ using predefined **Square**, **Triangle**, **Saw** or **Noise** wave (or you can design your own wave in the **Waveform Editor**). The whole point of the editor you can change base note _frequency_, _volume_ or _wavetype_ over time, on the Wave tab you can jump from wave to wave, on the Arpeggio - jump from note to note relative to base note, on Pitch - change base note frequency.
+
+Call `sfx(id)` to run your sound effect
+
 ## Music Editor
+
+Track is just a table with notes, click on color circle to enable pattern and press `Z` `S` `X` `D` `C` `V` `G` `B` `H` `N` `J` `M` buttons to enter notes.
 
 ## Hotkeys
 
