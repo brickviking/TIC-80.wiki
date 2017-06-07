@@ -186,7 +186,8 @@ It supports absolute and relative paths. Useful when using external editors.
     tic game.tic ==> load the cartridge and run game
     tic -code game.lua ==> load and run the code without startup animation
     tic game.tic -code game.lua ==> load cartridge, inject the code and run without startup animation
-    tic > log.txt ==> all trace output is redirect to file log.txt 
+    tic > log.txt ==> all trace output is redirect to file log.txt
+    tic | Out-File log.txt ==> same as upper one but in case of PowerShell
     tic cart.tic -sprites blahblah.gif ==> inject sprites to cart.tic
 
 ## Supported Platforms
