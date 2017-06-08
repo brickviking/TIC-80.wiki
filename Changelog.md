@@ -1,3 +1,15 @@
+### [version 0.27.0](https://github.com/nesbox/tic.computer/milestone/14?closed=1)
+
+- Record option for the music editor enhancement #167 
+- Sprite editor enhancements enhancement #128
+- Feature: Color picker and other keyboard shortcut in sprite editor. enhancement #124
+- Serious "loss of data" issue with new command bug #168
+- loadmusic/loadsfx/loadsprites/loadmap/loadcode commands enhancement #164
+- [0.26.0 dev Windows 10 exe] font function crashes program when given nil value bug #165
+- trace() is useless for truth/false values enhancement #163
+- Volume column in tracker? enhancement #161
+- Palette editor enhancement #166
+
 ### [version 0.26.0](https://github.com/nesbox/tic.computer/milestone/13?closed=1)
 
 - Restore sprites and map data on every game start #159
