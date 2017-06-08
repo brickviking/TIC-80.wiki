@@ -1,6 +1,6 @@
 ![TIC logo](https://raw.githubusercontent.com/wiki/nesbox/tic.computer/images/logo.png)
 
-# TIC-80 tiny computer [0.26.0 dev](changelog)
+# TIC-80 tiny computer [0.27.0 dev](changelog)
 ### https://tic.computer
 
 **TIC-80** is a tiny computer where you can make, play and share tiny games. There are built-in tools for development: code, sprites, maps, sound editors and the command ine, which is enough to create a mini retro game. At the exit you will get a cartridge file, which can be stored and played on the website. Also, the game can packed into a player that works on all popular platforms and distribute as you wish. To make a retro styled game the whole process of creation takes place under some technical limitations: 240x136 pixels [display](coordinate), 16 color [palette](palette), 256 8x8 color sprites, 4 channel sound and etc.
@@ -35,7 +35,8 @@
     3FF0-PALETTE MAP
     3FF8-BORDER COLOR (experimental)
     3FF9-SCREEN OFFSET (experimental)
-    3FFB-(reserved for future use)
+    3FFB-MOUSE CURSOR SPRITE
+    3FFC-(reserved for future use)
     4000-SPRITES
     8000-MAP
     FF80-SOUND REGISTERS
@@ -52,7 +53,7 @@
 * `ram` - Show 64K RAM layout
 * `exit` - Exit the application
 * `new` - Create new cartridge
-* `load <cart>` - Load cartridge <cart> from the local filesystem (you can type cart name without .tic extension)
+* `load <cart> [sprites | map | cover | code | sfx | music | palette]` - Load cartridge <cart> from the local filesystem (you can type cart name without .tic extension), also you can load only data section (sprites, map...) from other cart
 * `save <cart>` - Save cartridge <cart> to the local filesystem
 * `run` - Run current project
 * `dir` - Show list of local files
@@ -81,7 +82,6 @@
 -- desc:   short description
 -- script: lua (or moonscript or moon)
 -- input:  gamepad (or mouse)
--- pal:    DB16
 ```
 
 It's a good practice to declare all these tags on top of source code.  
@@ -177,6 +177,7 @@ Track is just a table with notes, click on color circle to enable pattern and pr
     CTRL+G                  go to line in code editor
     CTRL+O                  show code outline
     F7                      assign cover image
+    F8                      take a screenshot
 
 ## Command Line Arguments
 
