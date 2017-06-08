@@ -1,4 +1,4 @@
-#Palette
+# Palette
 
 **TIC** standard palette is DB16:
 
