@@ -77,7 +77,7 @@ function pal(i,r,g,b)
 	if i>15 then i=15 end
 	--returning color r,g,b of the color
 	if r==nil and g==nil and b==nil then
-		return peek(0x3fc0+(i*3)+2),peek(0x3fc0+(i*3)+1),peek(0x3fc0+(i*3))
+		return peek(0x3fc0+(i*3)),peek(0x3fc0+(i*3)+1),peek(0x3fc0+(i*3)+2)
 	else
 		if r==nil or r<0 then r=0 end
 		if g==nil or g<0 then g=0 end
@@ -85,9 +85,9 @@ function pal(i,r,g,b)
 		if r>255 then r=255 end
 		if g>255 then g=255 end
 		if b>255 then b=255 end
-		poke(0x3fc0+(i*3)+2,r)
+		poke(0x3fc0+(i*3)+2,b)
 		poke(0x3fc0+(i*3)+1,g)
-		poke(0x3fc0+(i*3),b)
+		poke(0x3fc0+(i*3),r)
 	end
 end
 ```
