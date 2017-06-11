@@ -12,6 +12,20 @@
 1. [BrainF**k on Moonscript](#brainfk-on-moonscript)
 1. [Some code snippets made by Raidez (contains useful class for: collision (rectangle and circle), sprite, menu)](https://itch.io/t/63610/some-code-snippets)
 
+## Inc and Dec
+These functions increment and decrement variables by 1. Works only for globals. 
+The use is for minifying the code when you have many somevar = somevar+1 calls
+which can waste many characters when names are very descriptive such as enemy_health,
+while still keeping the code readable.
+
+``` lua
+function inc(v)
+ _G[v] = _G[v] + 1
+end
+function dec(v)
+ _G[v] = _G[v] - 1
+end
+```
 ## Glitch
 ``` lua
 -- 'Change screen offset in every scanline' demo
