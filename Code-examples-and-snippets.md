@@ -1,3 +1,4 @@
+1. [Inc and Dec](#inc-and-dec)
 1. [Glitch](#glitch)
 1. [Palette swapping](#palette-swapping)
 1. [Screen wave and sky gradient](#screen-wave-and-sky-gradient)
