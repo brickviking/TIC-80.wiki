@@ -1,3 +1,4 @@
+1. [Load string palette](#load-string-palette)
 1. [Inc and Dec](#inc-and-dec)
 1. [Glitch](#glitch)
 1. [Palette swapping](#palette-swapping)
@@ -12,6 +13,22 @@
 1. [Draw Bézier curves on Moonscript](#draw-bezier-curves-on-moonscript)
 1. [BrainF**k on Moonscript](#brainfk-on-moonscript)
 1. [Some code snippets made by Raidez (contains useful class for: collision (rectangle and circle), sprite, menu)](https://itch.io/t/63610/some-code-snippets)
+
+
+## Load string palette
+Useable with palette string defined in [palette page](https://github.com/nesbox/tic.computer/wiki/palette)
+``` lua
+--Load palette string
+PAL_ARNE16="0000001b2632005784493c2ba4642244891abe26332f484e31a2f2eb89319d9d9da3ce27e06f8bb2dceff7e26bffffff"
+for i=0,15 do
+ r=tonumber(string.sub(PAL_ARNE16,i*6+1,i*6+2),16)
+ g=tonumber(string.sub(PAL_ARNE16,i*6+3,i*6+4),16)
+ b=tonumber(string.sub(PAL_ARNE16,i*6+5,i*6+6),16)
+ poke(0x3FC0+(i*3)+0,r)
+ poke(0x3FC0+(i*3)+1,g)
+ poke(0x3FC0+(i*3)+2,b)
+end
+``` 
 
 ## Inc and Dec
 These functions increment and decrement variables by 1. Works only for globals. 
