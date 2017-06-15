@@ -1,6 +1,6 @@
 ![TIC logo](https://raw.githubusercontent.com/wiki/nesbox/tic.computer/images/logo.png)
 
-# TIC-80 tiny computer [0.27.0 dev](changelog)
+# TIC-80 tiny computer
 ### https://tic.computer
 
 **TIC-80** is a tiny computer where you can make, play and share tiny games. There are built-in tools for development: code, sprites, maps, sound editors and the command ine, which is enough to create a mini retro game. At the exit you will get a cartridge file, which can be stored and played on the website. Also, the game can packed into a player that works on all popular platforms and distribute as you wish. To make a retro styled game the whole process of creation takes place under some technical limitations: 240x136 pixels [display](coordinate), 16 color [palette](palette), 256 8x8 color sprites, 4 channel sound and etc.
@@ -22,25 +22,38 @@
 ## Specification
 
     Display     240x136 pixels, 16 colors palette
-    Input       2 gamepads with 6 buttons or mouse
+    Input       2 gamepads with 8 buttons or mouse
     Sprites     256 8x8 foreground sprites and 256 8x8 background tiles
     Map         240x136 cells, 1920x1088 pixels
     Sound       4 channels (with editable waveform envelopes)
     Code        64KB of Lua or Moonscript
 
-    64K RAM layout
-    --------------
-    0000-SCREEN
-    3FC0-PALETTE
-    3FF0-PALETTE MAP
-    3FF8-BORDER COLOR (experimental)
-    3FF9-SCREEN OFFSET (experimental)
-    3FFB-MOUSE CURSOR SPRITE
-    3FFC-(reserved for future use)
-    4000-SPRITES
-    8000-MAP
-    FF80-SOUND REGISTERS
-    FFC8-PERSISTENT MEMORY
+```
++-----------------------------------+
+|           80K RAM LAYOUT          |
++-------+-------------------+-------+
+| ADDR  | INFO              | SIZE  |
++-------+-------------------+-------+
+| 00000 | SCREEN            | 16320 |
+| 03FC0 | PALETTE           | 48    |
+| 03FF0 | PALETTE MAP       | 8     |
+| 03FF8 | BORDER COLOR      | 1     |
+| 03FF9 | SCREEN OFFSET     | 2     |
+| 03FFB | GAMEPAD MASK      | 1     |
+| 03FFC | GAMEPAD           | 2     |
+| 03FFE | ...               | 2     |
+| 04000 | SPRITES           | 16384 |
+| 08000 | MAP               | 32640 |
+| 0FF80 | PERSISTENT MEMORY | 28    |
+| 0FF9C | SOUND REGISTERS   | 72    |
+| 0FFE4 | WAVEFORMS         | 256   |
+| 100E4 | SFX               | 4224  |
+| 11164 | MUSIC PATTERNS    | 11520 |
+| 13E64 | MUSIC TRACKS      | 408   |
+| 13FFC | MUSIC POS         | 4     |
+| 14000 | ...               | 0     |
++-------+-------------------+-------+
+```
 
 [Sound Registers layout](Sound-Registers)
 
