@@ -76,8 +76,8 @@
 * `add` - Show file open dialog to add file to TIC
 * `del <file>` - Delete <file> from the filesystem
 * `get <file>` - Show file save dialog to download file
-* `export [html | native | sprites | cover]` - Export HTML, NATIVE build of game or sprites and cover as .gif
-* `import [sprites | cover]` - Import sprites or cover from .gif
+* `export [html | native | sprites | cover | map]` - Export HTML, NATIVE build of game or sprites and cover as .gif
+* `import [sprites | cover | map]` - Import sprites or cover from .gif
 * `cls` - Clear screen
 * `demo` - Install demo carts
 * `config [save]` - Show **config.lua** file editor, use **save** param to save current configuration
