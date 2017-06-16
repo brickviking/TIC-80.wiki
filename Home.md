@@ -55,7 +55,7 @@
 +-------+-------------------+-------+
 ```
 
-[Sound Registers layout](Sound-Registers)
+[Full memory layout specification](RAM)
 
 ## Console
 
