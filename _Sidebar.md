@@ -40,6 +40,7 @@
   * [rectb](rectb)
   * [sfx](sfx)
   * [spr](spr)
+  * [sync](sync)
   * [time](time)
   * [trace](trace)
   * [tri](tri)
