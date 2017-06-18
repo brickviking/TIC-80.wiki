@@ -3,7 +3,7 @@
 # TIC-80 tiny computer
 ### https://tic.computer
 
-**TIC-80** is a tiny computer where you can make, play and share tiny games. There are built-in tools for development: code, sprites, maps, sound editors and the command ine, which is enough to create a mini retro game. At the exit you will get a cartridge file, which can be stored and played on the website. Also, the game can packed into a player that works on all popular platforms and distribute as you wish. To make a retro styled game the whole process of creation takes place under some technical limitations: 240x136 pixels [display](coordinate), 16 color [palette](palette), 256 8x8 color sprites, 4 channel sound and etc.
+**TIC-80** is a tiny computer which you can use to make, play, and share tiny games. There are built-in tools for development: code, sprites, maps, sound editors and the command line, which is enough to create a mini retro game. When you are finished, you can export a cartridge file, which can be stored and played on the website. Also, the game can be packed into a game player that works on all popular platforms and which you can distribute as you wish. To make a retro styled game, the whole process of creation takes place under some technical limitations: 240x136 pixels [display](coordinate), a 16 color [palette](palette), 256 8x8 color sprites, 4 channel sound, etc.
 
 ## Manual
 
@@ -140,7 +140,7 @@ To enable [mouse input](mouse-input) (and turn off gamepad) add `-- input: mouse
 
 ### Using external code editors
 
-There are two methods to edit code in external editor:
+There are two methods with which you can edit code in an external editor:
 * add `dofile('game.lua')` to the first line and place `game.lua` near TIC exe
 * or use `tic cart.tic -code game.lua` [command line parameters](#command-line-arguments) to inject your code to the cartridge
 
