@@ -63,7 +63,7 @@
 
 ### Available Commands
 * `help` - Show available commands
-* `ram` - Show 80K RAM layout
+* `ram` - Show 80K [RAM](RAM) layout
 * `exit` - Exit the application
 * `new` - Create new cartridge
 * `load <cart> [sprites | map | cover | code | sfx | music | palette]` - Load cartridge <cart> from the local filesystem (you can type cart name without .tic extension), also you can load only data section (sprites, map...) from other cart
