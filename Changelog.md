@@ -1,3 +1,25 @@
+### version 0.28.0
+- official 80K RAM layout
+you can access all the memory by peek/poke functions
+- TIC has 60 music patterns in total which can be assigned to any channel and any track
+fixed bug with sfx api, you couldn't play effect on two channels at the same time
+- add import/export map command to get the map as raw binary (240*136 bytes), also you can inject map from command line tic cart.tic -map world.map
+- added X Y gamepad buttons handling (also you can configure binding in keymap)
+- add gamepad mask to assign what buttons show and handle (00111100 by 0x03FFB address will show LRAB only)
+- add frame and loop parameters to music api
+music [track=-1] [frame=-1] [loop=true]
+- Loading cart and code via command line does not load the palette within the cart. #180
+
+#### 0.28.1 hotfix
+
+- double ESC returns to game
+- cursor doesn't render (only black box)
+- X Y touch buttons #186 #185
+- added NUMPAD support to enter numbers in the Music Editor
+- enable record mode in music editor and press Enter, cursor moves to pattern edit box!!!
+- fixed typo "ame is missing"
+- fixed cover loaded from the previous cart
+
 ### [version 0.27.0](https://github.com/nesbox/tic.computer/milestone/14?closed=1)
 
 - Record option for the music editor enhancement #167 
