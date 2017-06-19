@@ -1,5 +1,5 @@
 ## pmem
-pmem    index:0..15 [val] -> val    
+pmem    index:0..7 [val] -> val    
 
 ## Parameters:
 * **index** : the index of the value you want to save/read in the persistent memory   
