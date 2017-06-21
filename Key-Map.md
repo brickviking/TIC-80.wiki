@@ -13,5 +13,7 @@ Here a table that summarize the id to interrogate
 |Right  |Arrow Right|3      |G          |11     |
 |A      |Z  (or <)  |4      |A          |12     |
 |B      |X  (or >)  |5      |S          |13     |
+|X      |           |6      |           |14     |
+|Y      |           |7      |           |15     |
 
 
