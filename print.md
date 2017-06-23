@@ -34,6 +34,13 @@ print(string,(240-width)//2,(136-6)//2)
 function TIC()end
 
 ```
+```lua
+--Prints text where x is the center of text.
+function printc(s,x,y,c)
+    local w=print(s,0,-8)
+    print(s,x-(w/2),y,c or 15)
+end
+```
 
 ## Example 2
 ``` lua
