@@ -26,7 +26,7 @@
     Sprites     256 8x8 foreground sprites and 256 8x8 background tiles
     Map         240x136 cells, 1920x1088 pixels
     Sound       4 channels (with editable waveform envelopes)
-    Code        64KB of Lua or Moonscript
+    Code        64KB of Lua or Moonscript or JavaScript
 
 ```
 +-----------------------------------+
@@ -65,7 +65,7 @@
 * `help` - Show available commands
 * `ram` - Show 80K [RAM](RAM) layout
 * `exit` - Exit the application
-* `new` - Create new cartridge
+* `new [lua | moon | js]` - Create new _Hello World_ cartridge
 * `load <cart> [sprites | map | cover | code | sfx | music | palette]` - Load cartridge <cart> from the local filesystem (you can type cart name without .tic extension), also you can load only data section (sprites, map...) from other cart
 * `save <cart>` - Save cartridge <cart> to the local filesystem
 * `run` - Run current project
@@ -93,12 +93,13 @@
 -- title:  game title
 -- author: game developer
 -- desc:   short description
--- script: lua (or moonscript or moon)
+-- script: lua (or moonscript or moon or js)
 -- input:  gamepad (or mouse)
 ```
 
 It's a good practice to declare all these tags on top of source code.  
 If you want to enable [Moonscript](moonscript) support add `-- script: moon` tag  
+If you want to enable [Javascript](javascript) support add `// script: js` tag  
 To enable [mouse input](mouse-input) (and turn off gamepad) add `-- input: mouse` tag
 
 ### Special Functions
