@@ -9,7 +9,7 @@ pmem    index:0..6 [val] -> val
 * **val** : when function is call with only **index** parameters it'll return the value saved in the slot memory.
 
 ## Description:
-This function allow to save and retrieve data in one of the 16 slots available in the persistent memory. This is useful to save high-score and any sort of advancement.  
+This function allow to save and retrieve data in one of the 7 slots available in the persistent memory. This is useful to save high-score and any sort of advancement.  
 _Tip: pmem depends of cartridge hash (md5), so don't change your lua script if you want to keep the data._  
 
 ## Example:
