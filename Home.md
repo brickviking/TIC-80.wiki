@@ -102,6 +102,7 @@ It's a good practice to declare all these tags on top of source code.
 If you want to enable [Moonscript](moonscript) support add `-- script: moon` tag  
 If you want to enable [Javascript](javascript) support add `// script: js` tag  
 To enable [mouse input](mouse-input) (and turn off gamepad) add `-- input: mouse` tag
+
 Using a unique saveid for your game will keep pmem instead of relying on MD5 hash.
 
 ### Special Functions
