@@ -141,6 +141,7 @@ Using a unique saveid for your game will keep pmem instead of relying on MD5 has
 * [mouse](mouse) - Get XY and press state of mouse/touch
 * [sync](sync) - Copy modified sprites/map to the cartridge
 * [tri](tri) - Draw filled triangle
+* [exit](exit) - Interrupt program and return to console
 
 ### Using external code editors
 
