@@ -20,6 +20,7 @@
   * [cls](cls)
   * [circ](circ)
   * [circb](circb)
+  * [exit](exit)
   * [font](font)
   * [line](line)
   * [map](map)
