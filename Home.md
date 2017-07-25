@@ -222,7 +222,7 @@ That's why all have to work on all popular platforms without problems:
     Mac OS X            done
     iOS
     Raspberry Pi
-    Pocket CHIP
+    Pocket CHIP         done
 
 ## Credits
 
