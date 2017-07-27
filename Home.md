@@ -196,6 +196,7 @@ Track is just a table with notes, click on color circle to enable pattern and pr
     CTRL+O                  show code outline
     F7                      assign cover image
     F8                      take a screenshot
+    SHIFT+ENTER             play pattern from cursor position in the music editor
 
 ## Command Line Arguments
 
