@@ -46,7 +46,7 @@
   * [trace](trace)
   * [tri](tri)
 
-* [Tutorilas](tutorials)
+* [Tutorials](tutorials)
 * [Code examples and snippets](code-examples-and-snippets)
 * [Libraries](libraries)
 * [Changelog](changelog)
