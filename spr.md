@@ -5,7 +5,7 @@
 * **id** : index of the [sprite](sprite)   
 * **x** : x [coordinate](coordinate) where the [sprite](sprite) will be draw, starting from top left corner.    
 * **y** : y [coordinate](coordinate) where the [sprite](sprite) will be draw, starting from top left corner.       
-* **colorkey** : index of the color in the [sprite](sprite) that will be used as transparent color.  Use -1 if you want a opaque sprite.
+* **colorkey** : index (or array of indexes) of the color in the [sprite](sprite) that will be used as transparent color.  Use -1 if you want a opaque sprite.
 * **scale** : scale factor applied  to [sprite](sprite).  
 * **flip** : flip the [sprite](sprite) vertically or horizontally or both.   
 * **rotate** : rotate the [sprite](sprite) by 0, 90, 180 or 270 degrees.
