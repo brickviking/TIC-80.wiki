@@ -44,6 +44,8 @@ function dec(v)
  _G[v] = _G[v] - 1
 end
 ```
+With MoonScript you can use the `+=` and `-=` operators.
+
 ## Glitch
 ``` lua
 -- 'Change screen offset in every scanline' demo
