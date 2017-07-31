@@ -165,15 +165,38 @@ There are two methods with which you can edit code in an external editor:
 
 ## SFX Editor
 
+![SFX Editor Screen Capture](http://i.imgur.com/DBkl0C0.gif)
+
 You can define 64 sound effects which also can be used in the _Music Editor_ as instruments.
 
-So, we can play _8 octaves_ each with _12 semitones_ using predefined **Square**, **Triangle**, **Saw** or **Noise** wave (or you can design your own wave in the **Waveform Editor**). The whole point of the editor you can change base note _frequency_, _volume_ or _wavetype_ over time, on the Wave tab you can jump from wave to wave, on the Arpeggio - jump from note to note relative to base note, on Pitch - change base note frequency.
+
+Once in the editor you will see two inputs up top, **Index** (IDX) and **Speed** (SPD). Index controls what sound effect you are editing (from 00 to 63) and Speed controls how fast that sound effect plays (from -4 to 03). Next, there are 4 ways to affect how your instrument sounds, on the left. These are: 
+
+* **Wave** For changing the type of waveform your instrument uses. The options are **Square**, **Triangle**, **Saw** wave or **Noise** (Mainly used for percussion and explosions)
+* **Volume** How loud your instrument is. If you want your SFX to fade out, this is the way to do it.
+* **Arpeggio** Changing note, relative to the base note played. This can be used to play through chords.
+* **Pitch** Change the base note.
+
+The **Octave** (OCT) option at the bottom changes the octave your keyboard plays in. You can play notes with the `Z` `S` `X` `D` `C` `V` `G` `B` `H` `N` `J` `M` keys. The keys are mapped as if the bottom row on a standard qwerty keyboard are one octave of a piano, with sharps and flats on the row above. Pressing `SPACE` will play your last played key.
+
+The **Loop** function lets you repeat parts of your SFX. The first number controls the length of the loops (From 0-15) and the second number controls its position (Also 0-15). This will loop the current pattern for the selected option on the left. You can control the loops for all the options separately and they do not affect each other.
 
 Call `sfx(id)` to run your sound effect
 
 ## Music Editor
 
-Track is just a table with notes, click on color circle to enable pattern and press `Z` `S` `X` `D` `C` `V` `G` `B` `H` `N` `J` `M` buttons to enter notes.
+![Music Editor Screen Capture](http://i.imgur.com/Wr4vuRo.gif)
+
+You can store up to 8 **tracks** (0 to 7) that act like separate pieces of music. The **tempo** is how fast the music will go in BPM (Beats Per Minute). Rows controls how many beats are in track.
+
+To enter a note, click on a cell (or move to it using the arrow keys) and press a key on the bottom row of the keyboard in the same way you do in the SFX Editor. Once you have entered a note it will carry on as long as there are no different notes or breaks. A **break** can be made by pressing `A`. A **Note** on the track has for components. 
+
+![Note on a track](http://i.imgur.com/ISN4t95.png) 
+
+The first component is a letter from A to G which is the **note** (It can also have a # after to show that the note is sharp). The number next to it is the **octave** that note will be played in. Next to that there is an orange number from 00 to 63. This is the **index of the SFX voice** that note will use. Finally there is a single blue hexadecimal number. This is the **volume** of that note. F is 100% volume and 0 is 0%.
+
+You can press `SPACE` to preview the note you're currently on and `ENTER` to play the track.
+
 
 ## Hotkeys
 
@@ -189,7 +212,7 @@ Track is just a table with notes, click on color circle to enable pattern and pr
     CTRL+X/C/V              cut/copy/paste in code, sprite and sfx editors
     CTRL+S                  save cart
     ARROWS                  navigate in sprite editor, move map in map editor, navigate music tracker
-    CTRL                    show spritesheet in map editor
+    SHIFT                   show spritesheet in map editor
     CTRL+Z/y                undo/redo changes
     CTRL+F                  find in code editor
     CTRL+G                  go to line in code editor
