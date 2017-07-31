@@ -172,7 +172,7 @@ You can define 64 sound effects which also can be used in the _Music Editor_ as 
 
 Once in the editor you will see two inputs up top, **Index** (IDX) and **Speed** (SPD). Index controls what sound effect you are editing (from 00 to 63) and Speed controls how fast that sound effect plays (from -4 to 03). Next, there are 4 ways to affect how your instrument sounds, on the left. These are: 
 
-* **Wave** For changing the type of waveform your instrument uses. The options are **Square**, **Triangle**, **Saw** wave or **Noise** (Mainly used for percussion and explosions)
+* **Wave** For changing the type of waveform your instrument uses. The options are a set of waveforms defined in the waverform tab of the editor. A new cartridge will already have waverforms setup for **Square**, **Triangle**, **Saw** wave or **Noise** (Mainly used for percussion and explosions)
 * **Volume** How loud your instrument is. If you want your SFX to fade out, this is the way to do it.
 * **Arpeggio** Changing note, relative to the base note played. This can be used to play through chords.
 * **Pitch** Change the base note.
