@@ -29,41 +29,37 @@
 SOUND REGISTERS LAYOUT (72 bytes)
 
 0xFF9C...
-+-------------------------------------+
-|               CHANNEL #0            |
-+----------------------+--------------+
-|       8 bit          | frequency-lo |
-|       4 bit          | volume       |
-|       4 bit          | frequency-hi |
-| 32 * 4 bit = 128 bit | waveform     |
-+----------------------+--------------+
++----------------------------------+
+|             CHANNEL #0           |
++----------------------+-----------+
+|       4 bit          | volume    |
+|       12 bit         | frequency |
+| 32 * 4 bit = 128 bit | waveform  |
++----------------------+-----------+
 
-+-------------------------------------+
-|               CHANNEL #1            |
-+----------------------+--------------+
-|       8 bit          | frequency-lo |
-|       4 bit          | volume       |
-|       4 bit          | frequency-hi |
-| 32 * 4 bit = 128 bit | waveform     |
-+----------------------+--------------+
++----------------------------------+
+|             CHANNEL #1           |
++----------------------+-----------+
+|       4 bit          | volume    |
+|       12 bit         | frequency |
+| 32 * 4 bit = 128 bit | waveform  |
++----------------------+-----------+
 
-+-------------------------------------+
-|               CHANNEL #2            |
-+----------------------+--------------+
-|       8 bit          | frequency-lo |
-|       4 bit          | volume       |
-|       4 bit          | frequency-hi |
-| 32 * 4 bit = 128 bit | waveform     |
-+----------------------+--------------+
++----------------------------------+
+|             CHANNEL #2           |
++----------------------+-----------+
+|       4 bit          | volume    |
+|       12 bit         | frequency |
+| 32 * 4 bit = 128 bit | waveform  |
++----------------------+-----------+
 
-+-------------------------------------+
-|               CHANNEL #3            |
-+----------------------+--------------+
-|       8 bit          | frequency-lo |
-|       4 bit          | volume       |
-|       4 bit          | frequency-hi |
-| 32 * 4 bit = 128 bit | waveform     |
-+----------------------+--------------+
++----------------------------------+
+|             CHANNEL #3           |
++----------------------+-----------+
+|       4 bit          | volume    |
+|       12 bit         | frequency |
+| 32 * 4 bit = 128 bit | waveform  |
++----------------------+-----------+
 
 and empty waveform generates noise by default
 you can update Sound Registers every tick (60 times per second)
