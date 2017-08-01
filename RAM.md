@@ -63,4 +63,11 @@ SOUND REGISTERS LAYOUT (72 bytes)
 
 and empty waveform generates noise by default
 you can update Sound Registers every tick (60 times per second)
+
+to read frequency and volume use the following code:
+...
+value = peek(0xFF9C+18*channel+1)<<8|peek(0xFF9C+18*channel)
+frequency = (value&0x0fff)
+volume = (value&0xf000)>>12
+...
 ```
