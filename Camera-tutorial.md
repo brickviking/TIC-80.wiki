@@ -58,7 +58,7 @@ local ccx,ccy=cam.x/8,cam.y/8 -- camera cell x and y
 map(ccx-15,ccy-8,32,17,(cam.x%8)-8,(cam.y%8)-8)
 ```
 
-Because the map cells we draw will be constantly changing, drawing our map with the camera offsets will not work anymore. We can also use `math.min` to disable scrolling when the player is less than half way from the center of the screen relative to the map coordinates. This way there isn't and black space on the screen.
+Because the map cells we draw will be constantly changing, drawing our map with the camera offsets will not work anymore. We can also use `math.min` to disable scrolling when the player is less than half way from the center of the screen relative to the map coordinates. This way there isn't and black space on the screen. Also note that I draw the map with `(cam.x%8)-8` because we "overdraw" an extra map cell to avoid more clipping.
 
 We can use the modulo `%` operator to get the remainder of dividing the coordinates by 8, then drawing our map cells with this remainder offset. The modulo method works great, except when our camera's target's coordinates divide evenly by 8. The effect looks like the entire map gets shifted by a cell and needs a resolution. Below is an example of the jerky effect.
 
