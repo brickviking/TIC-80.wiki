@@ -10,7 +10,7 @@
 * [Music Editor](Home#music-editor)
 
 ***
-* [Display](Display)
+* [Display](coordinate)
 * [RAM](RAM)
 * [Palette](palette)
 
