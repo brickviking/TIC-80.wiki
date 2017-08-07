@@ -10,6 +10,11 @@
 * [Music Editor](Home#music-editor)
 
 ***
+* [Display](Display)
+* [RAM](RAM)
+* [Palette](palette)
+
+***
 
 * [API](Home#special-functions)
   * [TIC](tic)
