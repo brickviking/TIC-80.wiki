@@ -41,6 +41,7 @@ for i=0,31 do
 end
 -- print it to the console
 trace(msg)
+sync()
 
 function TIC()
  cls()
