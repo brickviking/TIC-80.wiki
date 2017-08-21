@@ -2,9 +2,9 @@
 mouse -> x y pressed
 
 ## Description:
-This function return mouse coordinate and pressed state.  
+This function returns mouse coordinates and pressed state.  
 For use this function you need to set [cartridge metadata](Home#cartridge-metadata) **input** to *mouse*.  
-Be careful, activate mouse support will turn off gamepad.
+Be careful, activating mouse support will turn off the gamepad.
 
 ## Example
 ``` lua
