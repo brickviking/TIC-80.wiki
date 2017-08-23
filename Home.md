@@ -1,4 +1,4 @@
-![TIC logo](https://raw.githubusercontent.com/wiki/nesbox/tic.computer/images/logo.png)
+![TIC logo](https://user-images.githubusercontent.com/13716824/29635937-a7456bae-8846-11e7-916e-f2582dc0d148.jpg)
 
 # TIC-80 tiny computer
 ### https://tic.computer
