@@ -1,4 +1,4 @@
-![TIC logo](https://user-images.githubusercontent.com/13716824/29635937-a7456bae-8846-11e7-916e-f2582dc0d148.jpg)
+<img src="https://user-images.githubusercontent.com/13716824/29663135-b23ead6a-88c1-11e7-865c-1f7dd3b2efcf.png" width="90">
 
 # TIC-80 tiny computer
 ### https://tic.computer
