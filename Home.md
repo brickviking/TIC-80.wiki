@@ -209,16 +209,17 @@ You can press `SPACE` to preview the note you're currently on and `ENTER` to pla
     ALT+5/F5                show music editor
     F11/ALT+ENTER           fullscreen/window mode
     CTRL+R/ENTER            run current project
-    CTRL+X/C/V              cut/copy/paste in code, sprite and sfx editors
+    CTRL+X/C/V              cut/copy/paste in the editors
     CTRL+S                  save cart
     ARROWS                  navigate in sprite editor, move map in map editor, navigate music tracker
     SHIFT                   show spritesheet in map editor
-    CTRL+Z/y                undo/redo changes
+    CTRL+Z/Y                undo/redo changes
     CTRL+F                  find in code editor
     CTRL+G                  go to line in code editor
     CTRL+O                  show code outline
     F7                      assign cover image
     F8                      take a screenshot
+    F9                      start/stop GIF video recording
     SHIFT+ENTER             play pattern from cursor position in the music editor
 
 ## Command Line Arguments
@@ -244,9 +245,9 @@ That's why all have to work on all popular platforms without problems:
     Linux 32/64bit      done
     Android             done
     Mac OS X            done
-    iOS
-    Raspberry Pi
+    Raspberry Pi        done
     Pocket CHIP         done
+    iOS
 
 ## Credits
 
