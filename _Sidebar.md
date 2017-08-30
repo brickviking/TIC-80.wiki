@@ -54,4 +54,4 @@
 * [Tutorials](tutorials)
 * [Code examples and snippets](code-examples-and-snippets)
 * [Libraries](libraries)
-* [Changelog](changelog)
+* [Changelog](https://github.com/nesbox/tic.computer/releases)
