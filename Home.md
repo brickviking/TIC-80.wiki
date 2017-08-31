@@ -252,6 +252,6 @@ That's why all have to work on all popular platforms without problems:
 ## Credits
 
 Filippo Rivato - [Twitter @HomineLudens](https://twitter.com/HomineLudens)  
-Fred Bednarski - [Twitter @level27geek](https://twitter.com/level27geek)  
+Fred Bednarski - [Twitter @FredBednarski](https://twitter.com/FredBednarski)  
 Al Rado - [Twitter @alrado2](https://twitter.com/alrado2)  
 Trevor Martin - [Twitter @trelemar](https://twitter.com/trelemar)  
