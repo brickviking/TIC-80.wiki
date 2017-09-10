@@ -218,14 +218,14 @@ end
 The spritesheet isn't a 128x128 image in the memory, it's 256 consecutive 8x8 4 bit sprites
 
 ``` lua
--- set spriteheet pixel
+-- set spritesheet pixel
 function sset(x,y,c)
     local addr=0x4000+(x//8+y//8*16)*32 -- get sprite address
     poke4(addr*2+x%8+y%8*8,c) -- set sprite pixel
 end
 ```
 ``` lua
--- get spriteheet pixel
+-- get spritesheet pixel
 function sget(x,y)
     local addr=0x4000+(x//8+y//8*16)*32 -- get sprite address
     return peek4(addr*2+x%8+y%8*8) -- get sprite pixel
