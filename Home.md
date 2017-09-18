@@ -69,6 +69,7 @@
 * `load <cart> [sprites | map | cover | code | sfx | music | palette]` - Load cartridge <cart> from the local filesystem (you can type cart name without .tic extension), also you can load only data section (sprites, map...) from other cart
 * `save <cart>` - Save cartridge <cart> to the local filesystem
 * `run` - Run current project
+* `resume` - Resume last loaded project
 * `dir` - Show list of local files
 * `cd` - Change directory
 * `mkdir` - Make directory
@@ -80,8 +81,9 @@
 * `import [sprites | cover | map]` - Import sprites or cover from .gif
 * `cls` - Clear screen
 * `demo` - Install demo carts
-* `config [save]` - Show **config.lua** file editor, use **save** param to save current configuration
+* `config [save | default]` - Show **config.tic** file editor, use **save** param to save current configuration, use **default** to edit default cart template
 * `keymap` - Configure keyboard buttons mapping
+* `surf` - Open carts browser
 
 ## Code Editor
 
