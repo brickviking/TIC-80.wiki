@@ -17,7 +17,7 @@ VARIABLES
 This is where you'll declare the ma jority of the game variables. These will contain game data such as character stats and inventories, or global variables like the game speed or size of the game board. Not every variable will be declared here, but the important ones should be.  
  
 (EXAMPLE)   
-  
+``` lua
     --VARIABLES
     GAMESPEED=100
     Time=0
@@ -30,7 +30,7 @@ This is where you'll declare the ma jority of the game variables. These will con
     player={
            x=15,
            y=8, }
-    
+```
 Here you can see a global variable GAMESPEED typed in all caps. These will never be altered during the game.  
 We have the time, name and capture level. These may change as the game progresses.  
 And finally we have a dictionary to log inventory, and another to log players coordinates. These will be updated as the game character moves.  
@@ -42,7 +42,7 @@ or blocks of code that work together to do some specific task (such as drawings 
 And all functions help to make your code easier to read and debug.    
   
 (EXAMPLE)  
-  
+``` lua
     --FUNCTIONS
     function moveplayer() --update players coordinates according to input
      if btn(3) then --if the player is pressing "right"
@@ -59,7 +59,7 @@ And all functions help to make your code easier to read and debug. 
       return true 
      else
       return false
-  
+```
 Here is two examples of functions. moveplayer() is a function that will only be called once each game loop, but packing all these commands under the descriptive name "moveplayer" makes everything easier to read.    
 As for isOutOfBounds(), it will likely be used multiple times to check if anything has left the game board. And packing all these commands into a function saves you from typing all that code each time you need to check that.  
   
@@ -69,14 +69,14 @@ This is a common section in game programming. It is simply a section where the g
 Remember, you don't have to use init() at all. It just makes starting/resetting a game simpler.  
   
 (EXAMPLE)  
-  
+``` lua
     Function init() --define our init() function
      score=0 --set score to zero
      player={
             x=0,
             y=0,} --set player at (0,0)
      lives=3 --set players lives to three 
-    
+```
   
 Now we can simply call init() before the game loop starts, and whenever we want to reset the game.  
   
@@ -85,7 +85,7 @@ This is where the game code actually gets executed.
 In tic-80, the game loop is defined as "function TIC()" and it will be run automatically when the game starts. This is where the game listens for user input, modifies the game data, and updates the graphics. A typical game loop might look like this:  
   
 (EXAMPLE)  
-  
+``` lua
     --VARIABLES
     Important variables here
     
@@ -121,12 +121,12 @@ In tic-80, the game loop is defined as "function TIC()" and it will be run autom
      drawGraphics(). --update the game graphics
      clock = clock+1 --update game clock
     end
-  
+```
 This is a rough idea, and some stuff has been simplified for easier reading. You can see where taking the time to write all of the functions beforehand made coding the actual game loop a piece of cake!   
   
   
 Now let's look at coding a simple game in tic-80  
-  
+``` lua
     -- title:  Coin Grab
     -- author: Bear Thorne
     -- desc:   Grab the coin before the cpu does
@@ -454,7 +454,7 @@ Now let's look at coding a simple game in tic-80
     --game loop
     clock=clock+1
     end
-  
+```
   
 Go ahead and copy the above code into TIC-80's code editor and run it.  
 you'll see that this game is incredibly simple, and not really that fun to play. but the idea is just to understand how the code works for game programming.  
