@@ -15,3 +15,5 @@ On this page you will find various tutorial by the community for TIC-80. If you 
 * [Complete platformer tutorial](https://medium.com/@btco_code/writing-a-platformer-for-the-tic-80-virtual-console-6fa737abe476) by [@bto_code](https://twitter.com/btco_code)
 
 ![8 Bit Panda](https://cdn-images-1.medium.com/max/880/1*E5GyBuA-m2b4uB3S5CdX3A.png)
+
+* [Intro to Game Programming in TIC-80](https://github.com/nesbox/tic.computer/wiki/Intro-to-Game-Programming-in-TIC-80) by Bear Thorne
