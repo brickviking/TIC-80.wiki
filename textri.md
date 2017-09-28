@@ -42,18 +42,22 @@ function TIC()
   if btn(2) then vsize=vsize-1 end
   if btn(3) then vsize=vsize+1 end
 
-    textri(0,0,
-                                64,0,
-                                0,64,    
-                                0,0,
-                                usize,0,
-                                0,vsize,true,14)
-    textri(64,0,
-                                0,64,
-                                64,64,    
-                                usize,0,
-                                0,vsize,
-                                usize,vsize,true,14)
+  textri(0,0,
+         64,0,
+         0,64,    
+         0,0,
+         usize,0,
+         0,vsize,
+         true,
+         14)
+  textri(64,0,
+         0,64,
+         64,64,    
+         usize,0,
+         0,vsize,
+         usize,vsize,
+         true,
+         14)
 end
 
 
