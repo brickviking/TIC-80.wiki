@@ -1,5 +1,5 @@
 ## textri
-textri x1 y1 x2 y2 x3 y3 u1 v1 u2 v2 u3 v3 use_map chroma
+`textri x1 y1 x2 y2 x3 y3 u1 v1 u2 v2 u3 v3 [use_map=false] [chroma=-1]`
 
 ## Parameters:
 * **x1** : the x [coordinate](coordinate) of the first triangle corner  
