@@ -42,6 +42,8 @@ function TIC()
   if btn(2) then vsize=vsize-1 end
   if btn(3) then vsize=vsize+1 end
 
+-- draw a scaling view into the map ram 
+
   textri(0,0,
          64,0,
          0,64,    
