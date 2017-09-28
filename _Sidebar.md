@@ -50,7 +50,7 @@
   * [time](time)
   * [trace](trace)
   * [tri](tri)
-  * [textri](textri)
+  * [textri](textri) (0.46)
 
 * [Tutorials](tutorials)
 * [Code examples and snippets](code-examples-and-snippets)
