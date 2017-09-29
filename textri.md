@@ -20,7 +20,7 @@ These can be thought of as the window inside image ram, or map ram
 * **v3** : the V [coordinate](coordinate) of the third triangle corner 
 
 * **use_map** : this is to use image vram directly , or map ram 
-* **chroma** : this is the color to ignore when drawing, transparent
+* **colorkey** : this is the color to ignore when drawing, transparent
 
 ## Description:
 It draw a triangle filled with texture from image ram or map ram
