@@ -26,11 +26,13 @@ function update()
 end
 
 function draw()
- -- so we can see anything
+ -- so we can see something
 end
 ```
 
-This structure is general, and you can use it for every game.
+This structure is general, and you can use it for every game. Be aware, that you have to call the init() function before the TIC() function.
+
+## Our player
 
 
 ```lua
