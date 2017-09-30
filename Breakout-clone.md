@@ -1,5 +1,37 @@
 # Simple Breakout clone
 
+In this short tutorial we are going to create a simple breakout clone.
+We will start with the following basic structure:
+
+```lua
+function init()
+ -- here we initialize all our variables and game objects
+end
+
+init()
+
+function TIC()
+ -- here we will place our main game loop
+ input()
+ update()
+ draw()
+end
+
+function input()
+ -- so that the player can actually do something
+end
+
+function update()
+ -- so that something is going on
+end
+
+function draw()
+ -- so we can see anything
+end
+```
+
+This structure is general, and you can use it for every game.
+
 
 ```lua
 function init()
