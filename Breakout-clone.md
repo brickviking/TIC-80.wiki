@@ -38,20 +38,16 @@ end
 This structure is general, and you can use it for every game. Be aware, that you have to call the init() function before the TIC() function.
 
 ## Our player
-
-
+So let's start with the player. We first do the initialisation and decide that we need a player position (x,y) obviously, a size definition of how big our player will be (width, height), the color and the speed definition (only x, because the player can only move to left and right and the max speed).
 ```lua
 function init()
- -- variables
- backgroundColor = 0
-
  -- our player
  player = {
   x = 50,
   y = 120,
   width = 24,
   height = 4,
-  color = 8,
+  color = 3,
   speed = {
    x = 0,
    max = 4
@@ -62,6 +58,8 @@ end
 init()
 
 function TIC()
- cls(backgroundColor)	
+ input()
+ update()
+ draw()
 end
 ```
