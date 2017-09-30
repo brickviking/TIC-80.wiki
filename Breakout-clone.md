@@ -66,3 +66,10 @@ function TIC()
  draw()
 end
 ```
+
+Now we finally want to see something on the screen, so let's skip the input() and update() functions for now and go directly to the draw() function.
+
+```lua
+function draw()
+end
+```
