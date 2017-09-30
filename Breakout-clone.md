@@ -39,11 +39,14 @@ This structure is general, and you can use it for every game. Be aware, that you
 
 ## Our player
 So let's start with the player. We first do the initialisation and decide that we need a player position (x,y) obviously, a size definition of how big our player will be (width, height), the color and the speed definition (only x, because the player can only move to left and right and the max speed).
+
+> The x position is (240/2)-12, so that it is exactly centered
+
 ```lua
 function init()
  -- our player
  player = {
-  x = 50,
+  x = (240/2)-12,
   y = 120,
   width = 24,
   height = 4,
