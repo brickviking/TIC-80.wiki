@@ -87,10 +87,10 @@ Drawing the player is as simple as this:
 ```lua
 function drawGameObjects()
  -- draw player
-rect(player.x,
- player.y,
- player.width,
- player.height,
- player.color)
+ rect(player.x,
+  player.y,
+  player.width,
+  player.height,
+  player.color)
 end
 ```
