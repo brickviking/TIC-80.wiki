@@ -4,6 +4,11 @@ In this short tutorial we are going to create a simple breakout clone.
 We will start with the following basic structure:
 
 ```lua
+-- title:  game title
+-- author: game developer
+-- desc:   short description
+-- script: lua
+
 function init()
  -- here we initialize all our variables and game objects
 end
