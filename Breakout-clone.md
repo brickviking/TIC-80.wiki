@@ -67,9 +67,14 @@ function TIC()
 end
 ```
 
-Now we finally want to see something on the screen, so let's skip the input() and update() functions for now and go directly to the draw() function.
+Now we finally want to see something on the screen, so let's skip the input() and update() functions for now and go directly to the draw() function. We will split it into two functions: One for the game objects and one for the GUI.
 
 ```lua
 function draw()
+ drawGameObjects()
+ drawGUI()
+end
+
+function drawGameObjects()
 end
 ```
