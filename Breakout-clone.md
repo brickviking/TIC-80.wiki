@@ -77,4 +77,7 @@ end
 
 function drawGameObjects()
 end
+
+function drawGUI()
+end
 ```
