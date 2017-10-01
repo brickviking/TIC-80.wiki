@@ -17,3 +17,7 @@ On this page you will find various tutorial by the community for TIC-80. If you 
 ![8 Bit Panda](https://cdn-images-1.medium.com/max/880/1*E5GyBuA-m2b4uB3S5CdX3A.png)
 
 * [Intro to Game Programming in TIC-80](https://github.com/nesbox/tic.computer/wiki/Intro-to-Game-Programming-in-TIC-80) by Bear Thorne
+
+* [Complete breakout clone tutorial](https://github.com/digitsensitive/tic-80-tutorials/tree/master/tutorials/breakout) by [@digitsensitive](https://twitter.com/digitsensitive)
+
+![Breakout clone](https://github.com/digitsensitive/tic-80-tutorials/raw/master/tutorials/breakout/screenshots/breakout.png)
