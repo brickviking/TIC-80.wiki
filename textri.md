@@ -23,7 +23,7 @@ These can be thought of as the window inside image ram, or map ram
 * **colorkey** : this is the color to ignore when drawing, transparent
 
 ## Description:
-It draw a triangle filled with texture from image ram or map ram
+It renders a triangle filled with texture from image ram or map ram
 
 ## Example:
 ``` lua
