@@ -155,6 +155,8 @@ There are two methods with which you can edit code in an external editor:
 
 [API user snippets for Visual Studio Code](https://gist.github.com/Viza74/40a180155049dd26af378f51a92b6033) made by [@Viza74](https://github.com/Viza74)
 
+[Visual Studio Code settings for TIC-80 game developers](https://github.com/AlRado/Visual-Code-TIC-80) - settings, user snippets, docs. Made by [@AlRado](https://github.com/AlRado)
+
 [Sublime Text 3 package](https://github.com/AlRado/Sublime-TIC-80) - Syntax highlighting and auto-complete TIC-80 functions in Sublime Text. By [@AlRado](https://github.com/AlRado)
 
 ## Sprite Editor
