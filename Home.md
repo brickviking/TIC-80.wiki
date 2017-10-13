@@ -251,7 +251,9 @@ That's why all have to work on all popular platforms without problems:
     Mac OS X            done
     Raspberry Pi        done
     Pocket CHIP         done
-    iOS
+    iOS                 done
+
+You can find iOS/tvOS version here https://github.com/CliffsDover/TIC-80
 
 ## Credits
 
@@ -261,3 +263,4 @@ Al Rado - [Twitter @alrado2](https://twitter.com/alrado2)
 Trevor Martin - [Twitter @trelemar](https://twitter.com/trelemar)  
 MonstersGoBoom - [Twitter @MonstersGoBoom](https://twitter.com/MonstersGo)  
 Matheus Lessa - [Twitter @matheuslrod](https://twitter.com/matheuslrod)  
+CliffsDover - [Twitter @DancingBottle](https://twitter.com/DancingBottle)  
