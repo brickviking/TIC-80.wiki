@@ -462,3 +462,5 @@ you'll see that this game is incredibly simple, and not really that fun to play.
 everything is about using variables to store game data,  
 use functions to alter and update the data,  
 and finally a way to draw that data to the screen for the player to see.
+
+If you've got questions or requests for another tutorial... You can email me at bearknucklesketching@gmail.com
