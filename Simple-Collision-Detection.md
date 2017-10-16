@@ -87,3 +87,74 @@ DIRECTIONS
     D={x= 0,y=+1}, --down
     L={x=-1,y= 0}, --left
     R={x=+1,y= 0}} --right
+  
+now we can write our function. We'll feed it the player's direction and it will check the cell ahead for obstacles.
+  
+    --check ahead of player for obstacles
+    function is_clear_ahead(dir)
+     --log the directions x,y for convenience
+     local x=dir.x
+     local y=dir.y
+
+     --the mget() function is the heart of the function. it takes an (x,y) coordinate, and checks the
+     --map cell at that point. then it returns the sprite id. when I build a game i keep all the collidable
+     --sprites past slot 17 on the sprite sheet, so if mget() returns anything less than 17 it won't 
+     --register as an obstacle.
+     if mget(p.x+x,p.y+y)<WALL then
+    
+      --we'll return true...as in it is clear ahead.
+      return true
+     
+     else
+      return false
+  
+and now we can use this function to check for obstacles before we allow the player to move in that direction. Here's the updated move() function.  
+  
+    function move()
+     --player presses "up" and up is clear
+     if btnp(0) and is_clear_ahead(U) then 
+      p.y=p.y-1 
+     end
+     --player presses "down" and down is clear
+     if btnp(1) and is_clear_ahead(D) then 
+      p.y=p.y+1 
+     end
+     --player presses "left" and left is clear
+     if btnp(2) and is_clear_ahead(L) then 
+      p.x=p.x-1 
+     end
+     --player presses "right" and right is clear
+     if btnp(3) and is_clear_ahead(D) then 
+      p.x=p.x+1 
+     end
+    end
+  
+This is "obstacle" collision detection. It makes it so the player can't walk into anything "solid". But what if we want the player to run into a coin? It shouldn't stop the player from moving, So we use another type of collision..."item" collision detection.  
+  
+For this type of collision, we'll need another object to collide with...let's make a coin object.  
+  
+    --coin object
+    coin={
+     x=10,
+     y=10}
+  
+Now let's write a function that takes two objects as arguments and checks if they have collided.
+  
+    --check for collision between two objects
+    function collision(obj1,obj2)
+     --check both objects (x,y) coors and return true if they are in the same cell.
+     if obj1.x==obj2.x and obj1.y==obj2.y then
+      return true
+     end
+    end
+  
+and now using this function is even easier than writing it.  
+  
+    --check for collision between player and coin
+    if collision(p,coin) then
+     --we'll relocate coin to another random cell
+     coin.x=math.random(2,27)
+     coin.y=math.random(2,14)
+    end
+  
+This is the two basic types of collision in games. It works much the same way with multiple objects, but spawning and managing multiple objects is something I will deal with in another tutorial.  
