@@ -1,9 +1,9 @@
 This tutorial deals with "grid movement"  
 
-![grid-movement](https://user-images.githubusercontent.com/32113404/31590159-24154952-b1d1-11e7-9285-0b459ca17aa6.gif)  
+![grid_movement](https://user-images.githubusercontent.com/32113404/31607301-749d1930-b231-11e7-92f4-6b6c80a176d1.gif)  
 
 as opposed to "free movement"  
-![free-movement](https://user-images.githubusercontent.com/32113404/31590121-d8e3ecae-b1d0-11e7-8900-1aa1d281d387.gif)   
+![free-movement](https://user-images.githubusercontent.com/32113404/31607365-a850cf2e-b231-11e7-8a78-509e0fb6bebc.gif)   
 
 It's a little simpler to handle, and I feel that grid movement has a more retro feel to it.  
 If your interested in free movement detection, then check out the "Simple Platformer Tutorial" by Tremelar.  
@@ -158,7 +158,14 @@ and now using this function is even easier than writing it.
   
 This is the two basic types of collision in games. It works much the same way with multiple objects, but spawning and managing multiple objects is something I will deal with in another tutorial.  
   
-Here's the complete (and debugged) script. I'll try and post the cartidge on the TIC website as soon as possible, but until then, you can just paste the whole thing into TIC-80 and draw the sprites in the appropriate slot. Plus you can experiment with drawing the walls around the map and trying to walk through them.  
+Here's a screenshot of the completed game running:  
+![collision_tut](https://user-images.githubusercontent.com/32113404/31607387-b56962e8-b231-11e7-8658-612e8dbb8425.gif)  
+  
+I'll try and post the cartidge on the TIC website as soon as possible,  
+but until then, you can just paste the following code into TIC-80 and draw the sprites in the appropriate slots.  
+![collision_sprites](https://user-images.githubusercontent.com/32113404/31607720-140fde3e-b233-11e7-89f1-7377082ceda7.jpg)  
+  
+Here's the complete (and debugged) script.
     
     -- title:  Collision Tutorial
     -- author: Bear Thorne
@@ -264,3 +271,5 @@ Here's the complete (and debugged) script. I'll try and post the cartidge on the
      end
     
     end
+
+If you've got questions, or requests for future tutorials, you can email me at bearknucklesketching@gmail.com
