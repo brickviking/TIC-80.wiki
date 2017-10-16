@@ -37,8 +37,7 @@ the basic code we will be using is:
     --FUNCTIONS    
 
     --player movement
-    --we'll use the btnp() function to detect a single button
-    --press, and then repeats at a given interval
+    --we'll use the btnp() function to detect a single button press
     function move()
         --player presses "up"
         if btnp(0) then 
@@ -158,3 +157,110 @@ and now using this function is even easier than writing it.
     end
   
 This is the two basic types of collision in games. It works much the same way with multiple objects, but spawning and managing multiple objects is something I will deal with in another tutorial.  
+  
+Here's the complete (and debugged) script. I'll try and post the cartidge on the TIC website as soon as possible, but until then, you can just paste the whole thing into TIC-80 and draw the sprites in the appropriate slot. Plus you can experiment with drawing the walls around the map and trying to walk through them.  
+    
+    -- title:  Collision Tutorial
+    -- author: Bear Thorne
+    -- desc:   Basic Collision Detection
+    -- script: lua
+    
+    --VARIABLES
+    
+    --sprite vars
+    FLOOR=1
+    COIN=2
+    WALL=17
+    DUDE=33
+    
+    --game constants
+    SCREEN_X=29
+    SCREEN_Y=16
+    
+    --Direction constants
+    U={x= 0,y=-1} --up
+    D={x= 0,y= 1} --down
+    L={x=-1,y= 0} --left
+    R={x= 1,y= 0} --right
+    
+    --player object
+    p={
+     x=SCREEN_X//2, --center of screen x
+     y=SCREEN_Y//2} --center of screen y
+    	
+    --coin object
+    coin={
+     x=10,
+     y=10}
+    
+    
+    --FUNCTIONS
+    
+    --check ahead of player for obstacles
+    function is_clear_ahead(dir)
+     --log the directions x,y for convenience
+     local x=dir.x
+     local y=dir.y
+    
+     --the mget() function is the heart of the function. it takes an (x,y) coordinate, and checks the
+     --map cell at that point. then it returns the sprite id. when I build a game i keep all the collidable
+     --sprites past slot 17 on the sprite sheet, so if mget() returns anything less than 17 it won't 
+     --register as an obstacle.
+     if mget(p.x+x,p.y+y)<WALL then
+    
+      --we'll return true...as in it is clear ahead.
+      return true
+    
+     else
+      return false
+     end
+    end
+    
+    --check for collision between two objects
+    function collision(obj1,obj2)
+     --check both objects (x,y) coors and return true if they are in the same cell.
+     if obj1.x==obj2.x and obj1.y==obj2.y then
+      return true
+     end
+    end
+    
+    function move()
+     --player presses "up" and up is clear
+     if btnp(0) and is_clear_ahead(U) then 
+      p.y=p.y-1 
+     end
+     --player presses "down" and down is clear
+     if btnp(1) and is_clear_ahead(D) then 
+      p.y=p.y+1 
+     end
+     --player presses "left" and left is clear
+     if btnp(2) and is_clear_ahead(L) then 
+      p.x=p.x-1 
+     end
+     --player presses "right" and right is clear
+     if btnp(3) and is_clear_ahead(R) then 
+      p.x=p.x+1 
+     end
+    end
+    
+    --draw screen graphics
+    function draw()
+     cls()
+	map(0,0,SCREEN_X+1,SCREEN_Y+1)
+	spr(DUDE,p.x*8,p.y*8,0)
+     spr(COIN,coin.x*8,coin.y*8,0)
+    end
+    
+    function TIC()
+ 
+	move()
+	draw()
+    
+     --check for collision between player and coin
+     if collision(p,coin) then
+      --we'll relocate coin to another random cell
+      coin.x=math.random(2,27)
+      coin.y=math.random(2,14)
+     end
+    
+    end
