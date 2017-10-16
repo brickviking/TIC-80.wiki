@@ -10,7 +10,7 @@
 1. [Specification](#specification)
 1. [Console](#console)
 1. [Code Editor](#code-editor)
-1. [Sprite Editor](#Sprite-editor)
+1. [Sprite Editor](#sprite-editor)
 1. [Map Editor](#map-editor)
 1. [SFX Editor](#sfx-editor)
 1. [Music Editor](#music-editor)
