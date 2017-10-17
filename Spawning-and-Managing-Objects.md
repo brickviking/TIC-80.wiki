@@ -3,32 +3,40 @@ Most games require objects to be dynamically created. It might be enemies that a
 We will write a game where sheep will spawn when the player presses A...each sheep will walk in their own direction. If they hit a wall they will change directions. If they fall in a hole, they will die and be removed from the game.  
 ![spawning objects](https://user-images.githubusercontent.com/32113404/31679667-6b5badd0-b337-11e7-915f-5ad172b9decb.gif)  
   
+I'll post the cart on the TIC-80 website soon...  
+  
 We want the sheep to be able to move on their own, so we need to make some direction constants...  
   
+``` lua
     U={x= 0,y=-1} --up
     D={x= 0,y= 1} --down
     L={x=-1,y= 0} --left
     R={x= 1,y= 0} --right
     
     DIRS={U,D,L,R}
-  
+```
 We need to make our objects and store them in a table...so let's make an empty table  
-      
-    --create an empty table for storing our
-    --objects as we create them
-    sheeps={}
+  
+``` lua    
+--create an empty table for storing our
+--objects as we create them
+sheeps={}
+```
   
 Now we can write some functions to handle building and updating the objects...  
 random numbers are used constantly throught game logic. so having them easy to get is a must...  
     
+``` lua
     --before we do anything, I always make
     --a shortcut for getting random numbers
     function r(a,b)
 	return math.random(a,b)
     end
+```
   
 now we need a function to build our objects. We want to test the object for certain flaws (like being spawned inside a wall or too close to the player) and log it into our table we wrote earlier.  
-    
+   
+``` lua 
     function build_sheep()
     
      --we want the sheep to pop up in a random
@@ -65,6 +73,7 @@ now we need a function to build our objects. We want to test the object for cert
 	--table
 	table.insert(sheeps,#sheeps+1,z)
     end
+```
   
 if you're confused about how I'm testing map cells for being "solid" then check out my other tutorial on collision detection. It will fill you in.  
 https://github.com/nesbox/TIC-80/wiki/Simple-Collision-Detection  
@@ -74,6 +83,7 @@ So next let's write a function to move and kill them!
 
 to do this, we need to use a for loop to read the info from each object.
   
+``` lua
     --this move function will iterate
     --over all our sheep and update them
     --based on their personal information
@@ -115,23 +125,33 @@ to do this, we need to use a for loop to read the info from each object.
     end
     end
     end
+```
   
 to understand what's going on here, we need to look at the pairs() function.  
 it takes a table as an argument, and returns the key, and the value. for example...  
   
+``` lua
     list={"spam","toast","blah"}
+```
   
 so if we called:  
   
+``` lua
     for key,item in pairs(list) do  
+```
   
 the first time the for loop is executed...  
+
+``` lua
     key=1       --the index of the value
     item="spam" --the value of the index
+```
   
 the second time the for loop is executed...  
+```lua
     key=2
     item="toast"
+```
   
 in this way we can use the "key" variable to remove the current item.  
   
@@ -139,6 +159,7 @@ this may be redundant for anyone fluent in lua, but I decided to include it beca
   
 finally we can draw all of the updates to the screen for the player to see!  
   
+``` lua
     --last we need a draw() function for
     --updating the screen
     function draw()
@@ -156,9 +177,11 @@ finally we can draw all of the updates to the screen for the player to see!
       end
      end
     end
+```
   
 and now we can write the game loop (FINALLY!)  
   
+``` lua
     t=0 --time
     function TIC()
      t=t+1
@@ -176,9 +199,11 @@ and now we can write the game loop (FINALLY!)
        draw()
       end
      end
+```
   
 and here's the completed code (with all the parts included that don't have to do with spawning)  
   
+```lua
     -- title:  Spawning
     -- author: Bear Thorne
     -- desc:   Spawning and managing objects
@@ -341,5 +366,6 @@ and here's the completed code (with all the parts included that don't have to do
       draw()
      end
     end
+```
   
 if you have questions or requests for future tutorials...you can email me at bearknucklesketching@gmail.com
