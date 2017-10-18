@@ -15,7 +15,7 @@ I did a quick google "free graphic generator" and found a ton of websites to gre
 https://cooltext.com  
   
 ## Generated Graphic  
-![push-em](https://user-images.githubusercontent.com/32113404/31718010-db323f1a-b3d3-11e7-9c89-dcf65bbda26b.gif}  
+![push-em-image](https://user-images.githubusercontent.com/32113404/31718010-db323f1a-b3d3-11e7-9c89-dcf65bbda26b.gif)  
   
 ## 8-bit Photo Lab  
 ![8-bit-photo](https://user-images.githubusercontent.com/32113404/31718682-6b30e380-b3d6-11e7-801e-41ef8064a88c.png)  
