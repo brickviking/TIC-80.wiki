@@ -3,6 +3,8 @@ https://github.com/nesbox/TIC-80/wiki/Camera-tutorial
   
 the above tutorial is really good, and even shows you how to make a "passive" camera!  
 but I prefer Grid-based Movement for my games. and it didn't work well for me to use a smooth moving camera when my character simply jumps from one tile to the next. So Here's a quick tutorial on camera movement for a Grid-based game.  
+
+## You can play the Completed Game here: https://tic.computer/play?cart=250  
   
 the entire code is only 29 lines, and half of those is just for making the player move in the first place!  
   
