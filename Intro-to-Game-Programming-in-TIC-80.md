@@ -1,5 +1,8 @@
 In this tutorial I will cover the basics of game programming using tic-80. It won't teach any programming, and assumes you already know some lua.  
-  
+  
+  
+## You can play the completed game here: https://tic.computer/play?cart=247  
+  
 Game programming follows a basic structure:.  
 
     VARIABLES  
@@ -12,9 +15,9 @@ Game programming follows a basic structure:.
         CHECK FOR GAME OVER  
 
 This is a loose template, but the majority of games follow something along these lines. Let's go over each section.  
-  
-VARIABLES  
-This is where you'll declare the ma jority of the game variables. These will contain game data such as character stats and inventories, or global variables like the game speed or size of the game board. Not every variable will be declared here, but the important ones should be.  
+  
+## VARIABLES  
+This is where you'll declare the majority of the game variables. These will contain game data such as character stats and inventories, or global variables like the game speed or size of the game board. Not every variable will be declared here, but the important ones should be.  
  
 (EXAMPLE)   
 ``` lua
@@ -35,7 +38,7 @@ Here you can see a global variable GAMESPEED typed in all caps. These will never
 We have the time, name and capture level. These may change as the game progresses.  
 And finally we have a dictionary to log inventory, and another to log players coordinates. These will be updated as the game character moves.  
   
-FUNCTIONS  
+## FUNCTIONS  
 This is where we declare the functions we will use during the game.    
 They can be blocks of code we will be using repeatedly (such as calculating a players coordinates)     
 or blocks of code that work together to do some specific task (such as drawings each bad guy in a level).   
@@ -63,7 +66,7 @@ And all functions help to make your code easier to read and debug. 
 Here is two examples of functions. moveplayer() is a function that will only be called once each game loop, but packing all these commands under the descriptive name "moveplayer" makes everything easier to read.    
 As for isOutOfBounds(), it will likely be used multiple times to check if anything has left the game board. And packing all these commands into a function saves you from typing all that code each time you need to check that.  
   
-INITIALIZE    
+## INITIALIZE    
 This is a common section in game programming. It is simply a section where the game is set up (or _initialized_) for the first time, or for restarting a game. Most languages/game engines will use the function init() which will be called automatically whenever the game run, and contains all the code you want run at the start of a game. However, tic-80 does not do this. Instead we have to manually call init() before starting the game loop.   
     
 Remember, you don't have to use init() at all. It just makes starting/resetting a game simpler.  
@@ -80,7 +83,7 @@ Remember, you don't have to use init() at all. It just makes starting/resetting 
   
 Now we can simply call init() before the game loop starts, and whenever we want to reset the game.  
   
-GAME LOOP  
+## GAME LOOP  
 This is where the game code actually gets executed.  
 In tic-80, the game loop is defined as "function TIC()" and it will be run automatically when the game starts. This is where the game listens for user input, modifies the game data, and updates the graphics. A typical game loop might look like this:  
   
@@ -455,12 +458,13 @@ Now let's look at coding a simple game in tic-80
     clock=clock+1
     end
 ```
-  
-Go ahead and copy the above code into TIC-80's code editor and run it.  
+    
 you'll see that this game is incredibly simple, and not really that fun to play. but the idea is just to understand how the code works for game programming.  
   
 everything is about using variables to store game data,  
 use functions to alter and update the data,  
 and finally a way to draw that data to the screen for the player to see.
+  
+Feel free to use any portion of this code in your own projects. If you're feeling generous, leave a credit for me in the top of your file!
 
 If you've got questions or requests for another tutorial... You can email me at bearknucklesketching@gmail.com
