@@ -6,12 +6,16 @@ as opposed to "free movement"
 ![free-movement](https://user-images.githubusercontent.com/32113404/31607365-a850cf2e-b231-11e7-8a78-509e0fb6bebc.gif)   
 
 It's a little simpler to handle, and I feel that grid movement has a more retro feel to it.  
-If your interested in free movement detection, then check out the "Simple Platformer Tutorial" by Tremelar.  
+  
+## you can play the completed game here: https://tic.computer/play?cart=248  
+  
+If your more interested in free movement detection, then check out the "Simple Platformer Tutorial" by Tremelar.  
 https://github.com/nesbox/TIC-80/wiki/Simple-Platformer-tutorial
 
 It deals with free movement collision pretty well. That being said, let's go.  
   
 the basic code we will be using is:  
+``` lua
     
     -- title:  simple collision detection
     -- author: Bear Thorne
@@ -74,21 +78,24 @@ the basic code we will be using is:
      move()
     	draw()
     end
-
+``` 
+  
 This code can move the player around the screen, but it doesn't deal with collision yet. The player can walk through walls like a ghost at the moment. we'll deal movement collision first.  
   
 the first step is to write a function for checking the map cell ahead of the player, and determining if it's clear or not. And to check that we need to include some direction constants like so...  
   
-DIRECTIONS  
-  
+``` lua
+    
     --Direction constants
     U={x= 0,y=-1}, --up
     D={x= 0,y=+1}, --down
     L={x=-1,y= 0}, --left
     R={x=+1,y= 0}} --right
   
+```
 now we can write our function. We'll feed it the player's direction and it will check the cell ahead for obstacles.
   
+``` lua
     --check ahead of player for obstacles
     function is_clear_ahead(dir)
      --log the directions x,y for convenience
@@ -106,9 +113,11 @@ now we can write our function. We'll feed it the player's direction and it will 
      
      else
       return false
+```
   
 and now we can use this function to check for obstacles before we allow the player to move in that direction. Here's the updated move() function.  
   
+``` lua
     function move()
      --player presses "up" and up is clear
      if btnp(0) and is_clear_ahead(U) then 
@@ -127,18 +136,22 @@ and now we can use this function to check for obstacles before we allow the play
       p.x=p.x+1 
      end
     end
+```
   
 This is "obstacle" collision detection. It makes it so the player can't walk into anything "solid". But what if we want the player to run into a coin? It shouldn't stop the player from moving, So we use another type of collision..."item" collision detection.  
   
 For this type of collision, we'll need another object to collide with...let's make a coin object.  
   
+``` lua
     --coin object
     coin={
      x=10,
      y=10}
+```
   
 Now let's write a function that takes two objects as arguments and checks if they have collided.
   
+``` lua
     --check for collision between two objects
     function collision(obj1,obj2)
      --check both objects (x,y) coors and return true if they are in the same cell.
@@ -146,27 +159,27 @@ Now let's write a function that takes two objects as arguments and checks if the
       return true
      end
     end
+```
   
 and now using this function is even easier than writing it.  
   
+``` lua
     --check for collision between player and coin
     if collision(p,coin) then
      --we'll relocate coin to another random cell
      coin.x=math.random(2,27)
      coin.y=math.random(2,14)
     end
+```
   
 This is the two basic types of collision in games. It works much the same way with multiple objects, but spawning and managing multiple objects is something I will deal with in another tutorial.  
   
 Here's a screenshot of the completed game running:  
 ![collision_tut](https://user-images.githubusercontent.com/32113404/31607387-b56962e8-b231-11e7-8658-612e8dbb8425.gif)  
-  
-I'll try and post the cartidge on the TIC website as soon as possible,  
-but until then, you can just paste the following code into TIC-80 and draw the sprites in the appropriate slots.  
-![collision_sprites](https://user-images.githubusercontent.com/32113404/31607720-140fde3e-b233-11e7-89f1-7377082ceda7.jpg)  
-  
-Here's the complete (and debugged) script.
     
+Here's the complete (and debugged) script.
+  
+``` lua  
     -- title:  Collision Tutorial
     -- author: Bear Thorne
     -- desc:   Basic Collision Detection
@@ -271,5 +284,8 @@ Here's the complete (and debugged) script.
      end
     
     end
-
+```
+  
+feel free to use any portion of this code in your own projects, if you're feeling generous, put a credit to me at the top of your file!  
+  
 If you've got questions, or requests for future tutorials, you can email me at bearknucklesketching@gmail.com
