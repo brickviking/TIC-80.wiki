@@ -45,3 +45,21 @@ for my image that would be:
   
 ditch the decimal to end up with 7%  
   
+## The Output Image
+![push-em-final](https://user-images.githubusercontent.com/32113404/31718716-8812aa4c-b3d6-11e7-8b7b-f99dbe38d626.gif)  
+  
+Now we have something like this...it looks 8-bit and will fit on a sprite sheet.  
+The next step is importing it.  
+If you haven't drawn any sprites yet then just load your cart, and type:  
+    >import sprites  
+navigate to your image and import it. It's no on your sprite sheet.  
+  
+but what if you've already got sprites?!  
+  
+load a new cart:  
+    >new
+import your image:  
+    >import sprites  
+save as a temp:  
+    >save temp  
+go into the 
