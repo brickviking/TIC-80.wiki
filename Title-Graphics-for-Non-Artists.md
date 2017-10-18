@@ -57,9 +57,23 @@ navigate to your image and import it. It's no on your sprite sheet.
 but what if you've already got sprites?!  
   
 load a new cart:  
+  
     >new
+  
 import your image:  
+  
     >import sprites  
+  
 save as a temp:  
+  
     >save temp  
-go into the 
+  
+go into the cart and look at the sprite sheet.  
+![sprite-sheet](https://user-images.githubusercontent.com/32113404/31719543-709249d8-b3d9-11e7-9203-653051de8be5.png)  
+  
+cut a piece of the image to the clipboard...  
+save temp cart...  
+load your game cart...
+go to you're sprite sheet and paste the chunk...  
+save your game cart...  
+repeat
