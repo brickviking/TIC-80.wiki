@@ -1,0 +1,47 @@
+Ever wanted a title Graphic for your game?  
+Something cool, and polished, and amazing?  
+Only to realize you can't do it a pixel at a time?!  
+YOU ARE NOT ALONE!  
+  
+This is the kind of graphic we'll end up with:  
+![push-em-menu](https://user-images.githubusercontent.com/32113404/31718764-a5a3d3f6-b3d6-11e7-8549-0d16ff9fd5ca.png)  
+  
+For this tutorial (I'm using android) you'll need:  
+8-bit Photo Lap (free app)
+Image Converter (free app)
+a hi-res graphic
+  
+I did a quick google "free graphic generator" and found a ton of websites to great web graphics, or small business logos. I used  
+https://cooltext.com  
+  
+## Generated Graphic  
+![push-em](https://user-images.githubusercontent.com/32113404/31718010-db323f1a-b3d3-11e7-9c89-dcf65bbda26b.gif}  
+  
+## 8-bit Photo Lab  
+![8-bit-photo](https://user-images.githubusercontent.com/32113404/31718682-6b30e380-b3d6-11e7-801e-41ef8064a88c.png)  
+  
+Load the image into 8-bit Photo Lab and go crazy making it look exactly like you want!  
+make sure to set the resolution to 128 width max...otherwise it'll never fit on TIC-80's sprite sheet.  
+Also remember that when it's imported, TIC will convert the colors to the closest equivelant.  
+  
+Save the image, and it'll be a .png at 1660 pixels wide!!  
+That's like a million times bigger than the size we need!!  
+
+## Image Converter
+![image-converter](https://user-images.githubusercontent.com/32113404/31718691-7777ecb0-b3d6-11e7-9e9e-04cd4aea74c9.png)  
+  
+load the image into Image Converter and hit next, it'll ask for the size percentage for the output.  
+if you used 8-bit Lab then just use 7% to get 127 pixels wide.  
+otherwise do the following math to get the percentage you need:  
+  
+take the hi-res image width:   hi-res-width  
+take the desired image width:  final-width  
+  
+    final-width X 100 / hi-res-width = required-percentage  
+  
+for my image that would be:  
+  
+    128 X 100 / 1660 = 7.7108433735
+  
+ditch the decimal to end up with 7%  
+  
