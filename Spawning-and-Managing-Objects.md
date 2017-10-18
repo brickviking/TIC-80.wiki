@@ -3,7 +3,7 @@ Most games require objects to be dynamically created. It might be enemies that a
 We will write a game where sheep will spawn when the player presses A...each sheep will walk in their own direction. If they hit a wall they will change directions. If they fall in a hole, they will die and be removed from the game.  
 ![spawning objects](https://user-images.githubusercontent.com/32113404/31679667-6b5badd0-b337-11e7-915f-5ad172b9decb.gif)  
   
-I'll post the cart on the TIC-80 website soon...  
+## You can play the completed game here: https://tic.computer/play?cart=249  
   
 We want the sheep to be able to move on their own, so we need to make some direction constants...  
   
@@ -367,5 +367,7 @@ and here's the completed code (with all the parts included that don't have to do
      end
     end
 ```
+  
+Feel free to use any portion of this code in your own projects, if you're feeling generous, put a credit to me at the top of your file!  
   
 if you have questions or requests for future tutorials...you can email me at bearknucklesketching@gmail.com
