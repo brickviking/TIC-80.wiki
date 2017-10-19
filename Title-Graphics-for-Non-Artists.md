@@ -6,6 +6,8 @@ YOU ARE NOT ALONE!
 This is the kind of graphic we'll end up with:  
 ![push-em-menu](https://user-images.githubusercontent.com/32113404/31718764-a5a3d3f6-b3d6-11e7-8549-0d16ff9fd5ca.png)  
   
+## You can play push-em here: https://tic.computer/play?cart=251  
+  
 For this tutorial (I'm using android) you'll need:  
 8-bit Photo Lap (free app)
 Image Converter (free app)
@@ -81,7 +83,5 @@ repeat until the entire graphic is copied to your game cart.
 ![game-cart](https://user-images.githubusercontent.com/32113404/31719557-7a6735c2-b3d9-11e7-984b-c85cda5182fd.png).  
   
 Now you have a great looking tile graphic to include in your menu screen!!  
-  
-## You can play push-em here: https://tic.computer/play?cart=251
   
 If you have questions, or requests for further tutorials that email me at bearknucklesketching@gmail.com
