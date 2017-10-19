@@ -9,9 +9,9 @@ This is the kind of graphic we'll end up with:
 ## You can play push-em here: https://tic.computer/play?cart=251  
   
 For this tutorial (I'm using android) you'll need:  
-8-bit Photo Lap (free app)
-Image Converter (free app)
-a hi-res graphic
+8-bit Photo Lap (free app)  
+Image Converter (free app)  
+a hi-res graphic  
   
 I did a quick google "free graphic generator" and found a ton of websites to great web graphics, or small business logos. I used  
 https://cooltext.com  
