@@ -19,12 +19,14 @@ https://cooltext.com
 ## Generated Graphic  
 ![push-em-image](https://user-images.githubusercontent.com/32113404/31718010-db323f1a-b3d3-11e7-9c89-dcf65bbda26b.gif)  
   
+Here's the logo I decided on.  
+  
 ## 8-bit Photo Lab  
 ![8-bit-photo](https://user-images.githubusercontent.com/32113404/31718682-6b30e380-b3d6-11e7-801e-41ef8064a88c.png)  
   
 Load the image into 8-bit Photo Lab and go crazy making it look exactly like you want!  
 make sure to set the resolution to 128 width max...otherwise it'll never fit on TIC-80's sprite sheet.  
-Also remember that when it's imported, TIC will convert the colors to the closest equivelant.  
+Also remember that when it's imported, TIC will convert the colors to the closest equivelant in the palette.  
   
 Save the image, and it'll be a .png at 1660 pixels wide!!  
 That's like a million times bigger than the size we need!!  
@@ -53,8 +55,10 @@ ditch the decimal to end up with 7%
 Now we have something like this...it looks 8-bit and will fit on a sprite sheet.  
 The next step is importing it.  
 If you haven't drawn any sprites yet then just load your cart, and type:  
+  
     >import sprites  
-navigate to your image and import it. It's no on your sprite sheet.  
+  
+navigate to your image and import it. It's now on your sprite sheet.  
   
 but what if you've already got sprites?!  
   
