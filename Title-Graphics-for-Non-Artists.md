@@ -82,6 +82,6 @@ repeat until the entire graphic is copied to your game cart.
   
 Now you have a great looking tile graphic to include in your menu screen!!  
   
-Push-em is a game I am developing, not just an example name. Please don't use it too... It will get confusing 😀
+## You can play push-em here: https://tic.computer/play?cart=251
   
 If you have questions, or requests for further tutorials that email me at bearknucklesketching@gmail.com
