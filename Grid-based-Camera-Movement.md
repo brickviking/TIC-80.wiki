@@ -6,6 +6,8 @@ but I prefer Grid-based Movement for my games. and it didn't work well for me to
 
 ## You can play the Complete Demo here: https://tic.computer/play?cart=250  
   
+First, Here's the full code:  
+  
 ```lua
 -- title:  Grid-Based Camera
 -- author: Bear Thorne
