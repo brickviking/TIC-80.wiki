@@ -14,30 +14,30 @@ but I prefer Grid-based Movement for my games. and it didn't work well for me to
 MAXX=30
 MAXY=17
 
-c={x=-7,y=2}      --cam
-p={x=8,y=10}     --player
-e={x=20,y=10}--npc
+c={x=-7,y=2}  --cam
+p={x=8,y=10}  --player
+e={x=20,y=10} --npc
 function TIC()
 
  if btnp(0,6,6) and mget(p.x,p.y-1)<1 then 
-	 p.y=p.y-1
-		c.y=c.y-1
-	end
-	if btnp(1,6,6) and mget(p.x,p.y+1)<1 then
-	 p.y=p.y+1
-		c.y=c.y+1
-	end
-	if btnp(2,6,6) and mget(p.x-1,p.y)<1 then
-	 p.x=p.x-1
-		c.x=c.x-1
-	end
-	if btnp(3,6,6) and mget(p.x+1,p.y)<1 then
-	 p.x=p.x+1
-		c.x=c.x+1
+  p.y=p.y-1
+  c.y=c.y-1
+ end
+ if btnp(1,6,6) and mget(p.x,p.y+1)<1 then
+  p.y=p.y+1
+  c.y=c.y+1
+ end
+ if btnp(2,6,6) and mget(p.x-1,p.y)<1 then
+  p.x=p.x-1
+  c.x=c.x-1
+ end
+ if btnp(3,6,6) and mget(p.x+1,p.y)<1 then
+  p.x=p.x+1
+  c.x=c.x+1
  end
 
- cls(3)
-	
+ --here we draw the screen graphics
+ cls(3)	
  map(p.x-15,p.y-8,MAXX,MAXY)
  spr(256,15*8,8*8,0)
  spr(272,(e.x-c.x)*8,(e.y-c.y)*8,0)
