@@ -2,6 +2,8 @@ In this tutorial we'll build a simple menu with a "PLAY" button and a "SETTINGS"
 Like this:  
 ![clingy_menu](https://user-images.githubusercontent.com/32113404/31818303-35993672-b55d-11e7-84ef-bd31539aa382.gif)  
   
+**You can play CLINGY here: https://tic.computer/play?cart=253**  
+  
 The basic method for creating menu screens, or minigames, or anything like that...  
 is to create an if/elseif statement, and a mode variable to keep track of the current state.  
   
