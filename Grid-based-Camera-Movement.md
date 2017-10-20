@@ -6,6 +6,7 @@ but I prefer Grid-based Movement for my games. and it didn't work well for me to
 
 ## You can play the Complete Demo here: https://tic.computer/play?cart=250  
   
+```lua
 -- title:  Grid-Based Camera
 -- author: Bear Thorne
 -- desc:   Scrolling Camera demo
@@ -41,7 +42,8 @@ function TIC()
  map(p.x-15,p.y-8,MAXX,MAXY)
  spr(256,15*8,8*8,0)
  spr(272,(e.x-c.x)*8,(e.y-c.y)*8,0)
-end```
+end
+```
   
 Here's how it works...notice our player object: 
 ``` lua
