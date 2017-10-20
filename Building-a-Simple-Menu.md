@@ -101,6 +101,17 @@ and then call the cursor placement by index:
 cursor=options[position]
 ```
   
+finally, assign mode the correct value depending on the cursor's placement:  
+``` lua
+if btn(4) then
+ if cursor==PLAY then mode="game end
+ if cursor==SETTINGS then mode="settings" end
+ if cursor==MINIGAME then mode="minigame" end
+ if cursor==TUTORIAL then mode="tutorial" end
+ if cursor==CREDITS then mode="credits" end
+end
+
+``` 
 Now we'll code the settings menu:  
 ``` lua
 
