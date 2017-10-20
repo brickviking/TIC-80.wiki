@@ -6,37 +6,42 @@ but I prefer Grid-based Movement for my games. and it didn't work well for me to
 
 ## You can play the Complete Demo here: https://tic.computer/play?cart=250  
   
-the entire code is only 29 lines, and half of those is just for making the player move in the first place!  
-  
 ``` lua
 -- title:  Grid-Based Camera
 -- author: Bear Thorne
--- desc:   A grid based scrolling camera demo
+-- desc:   Scrolling Camera demo
 -- script: lua
 
 MAXX=30
 MAXY=17
 
-p={x=0,y=0}
-
+c={x=0,y=0}      --cam
+p={x=8,y=10}     --player
+e={x=64+7,y=23-2}--stationary object
 function TIC()
 
- if btnp(0) and mget(p.x,p.y-1)<1 then 
-	 p.y=p.y-1 
-	end
-	if btnp(1) and mget(p.x,p.y+1)<1 then
-	 p.y=p.y+1
-	end
-	if btnp(2) and mget(p.x-1,p.y)<1 then
-	 p.x=p.x-1
-	end
-	if btnp(3) and mget(p.x+1,p.y)<1 then
-	 p.x=p.x+1
+ if btnp(0,6,6) and mget(p.x,p.y-1)<1 then 
+  p.y=p.y-1
+  c.y=c.y-1
+ end
+ if btnp(1,6,6) and mget(p.x,p.y+1)<1 then
+  p.y=p.y+1
+  c.y=c.y+1
+ end
+ if btnp(2,6,6) and mget(p.x-1,p.y)<1 then
+  p.x=p.x-1
+  c.x=c.x-1
+ end
+ if btnp(3,6,6) and mget(p.x+1,p.y)<1 then
+  p.x=p.x+1
+  c.x=c.x+1
  end
 
-	cls(3)
-	map(p.x-15,p.y-8,MAXX,MAXY)
-        spr(256,15*8,8*8,0)
+ cls(3)
+
+ map(p.x-15,p.y-8,MAXX,MAXY)
+ spr(256,15*8,8*8,0)
+ spr(272,(e.x-c.x)*8,(e.y-c.y)*8,0)
 end
 ```
   
@@ -58,8 +63,10 @@ map(p.x-15,p.y-8,MAXX,MAXY)
   
 this is where the magic happens. The map() function is told to draw the map starting at 15 cells to the left of the player, and 8 cells above the player. since that agrees with our player sprite's position...the "static" sprite always floats over our hero,
   
-NOTE...the various drawing functions in TIC-80: rect() circ() spr() etc. draw graphics to the screen space...NOT to the map space. I haven't had to deal with minions and NPC's running around my levels so I'm not sure how it will work yet. I'm pretty sure we're going to have to modify their (x,y) coors by the camera somehow to get them to move with the map...That other camera tutorial did mention something about that, but i'm just going to have to sit down and hammer out the details.
+but what about items, and NPCs and bad guys?! How do we draw them so they move with the map?  
+unfortunately, the drawing functions in TIC-80 draw things in screen coordinates, not map coordinates, so if you draw them on a portion of the map that's off-screen, they'll never be seen because they're actually drawn off the screen!  
 
+That's 
 feel free to use any of the above code in your own projects, and if you're feeling generous, leave a credit for me at the top of your file!
 
 if you have questions, or requests for future tutorials, you can email me at bearknucklesketching@gmail.com
