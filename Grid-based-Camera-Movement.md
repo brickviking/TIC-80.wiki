@@ -6,7 +6,6 @@ but I prefer Grid-based Movement for my games. and it didn't work well for me to
 
 ## You can play the Complete Demo here: https://tic.computer/play?cart=250  
   
-``` lua
 -- title:  Grid-Based Camera
 -- author: Bear Thorne
 -- desc:   Scrolling Camera demo
@@ -15,39 +14,38 @@ but I prefer Grid-based Movement for my games. and it didn't work well for me to
 MAXX=30
 MAXY=17
 
-c={x=0,y=0}      --cam
+c={x=-7,y=2}      --cam
 p={x=8,y=10}     --player
-e={x=64+7,y=23-2}--stationary object
+e={x=20,y=10}--npc
 function TIC()
 
  if btnp(0,6,6) and mget(p.x,p.y-1)<1 then 
-  p.y=p.y-1
-  c.y=c.y-1
- end
- if btnp(1,6,6) and mget(p.x,p.y+1)<1 then
-  p.y=p.y+1
-  c.y=c.y+1
- end
- if btnp(2,6,6) and mget(p.x-1,p.y)<1 then
-  p.x=p.x-1
-  c.x=c.x-1
- end
- if btnp(3,6,6) and mget(p.x+1,p.y)<1 then
-  p.x=p.x+1
-  c.x=c.x+1
+	 p.y=p.y-1
+		c.y=c.y-1
+	end
+	if btnp(1,6,6) and mget(p.x,p.y+1)<1 then
+	 p.y=p.y+1
+		c.y=c.y+1
+	end
+	if btnp(2,6,6) and mget(p.x-1,p.y)<1 then
+	 p.x=p.x-1
+		c.x=c.x-1
+	end
+	if btnp(3,6,6) and mget(p.x+1,p.y)<1 then
+	 p.x=p.x+1
+		c.x=c.x+1
  end
 
  cls(3)
-
+	
  map(p.x-15,p.y-8,MAXX,MAXY)
  spr(256,15*8,8*8,0)
  spr(272,(e.x-c.x)*8,(e.y-c.y)*8,0)
-end
-```
+end```
   
 Here's how it works...notice our player object: 
 ``` lua
-p={x=0,y=0}
+p={x=8,y=10}
 ```
   
 This keeps track of our player...sure that's normal. but look at the spr() function in charge of drawing the player to the screen:
@@ -66,7 +64,19 @@ this is where the magic happens. The map() function is told to draw the map star
 but what about items, and NPCs and bad guys?! How do we draw them so they move with the map?  
 unfortunately, the drawing functions in TIC-80 draw things in screen coordinates, not map coordinates, so if you draw them on a portion of the map that's off-screen, they'll never be seen because they're actually drawn off the screen!  
 
-That's 
+That's why we have a camera object.  
+```lua
+c={x=-7,y=2}
+```
+  
+now before you ask why it's (-7,2), I don't really know. Just by trial and error I found that if the camera offset is (-7,2) then the objects will be drawn at the correct place.  
+The way this works is that everytime we move our character, we log the change with our camera. Then we just subtract our camera coordinates from the objects coordinates:  
+``` lua 
+spr(272,(e.x-c.x)*8,(e.y-c.y)*8,0)
+```
+  
+so if we move up once, it moves the object down once to keep it correctly placed on the map.  
+  
 feel free to use any of the above code in your own projects, and if you're feeling generous, leave a credit for me at the top of your file!
 
 if you have questions, or requests for future tutorials, you can email me at bearknucklesketching@gmail.com
