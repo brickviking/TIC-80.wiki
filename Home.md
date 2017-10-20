@@ -148,7 +148,9 @@ Using a unique saveid for your game will keep pmem instead of relying on MD5 has
 ### Using external code editors
 
 There are two methods with which you can edit code in an external editor:
-* add `dofile('game.lua')` to the first line and place `game.lua` near TIC exe
+* add `dofile('game.lua')` to the first line and place `game.lua` by your current working directory.
+  * Windows: in the same folder as your your executable.
+  * Unix/Linux: in the current working directory that you started the `tic` binary from.
 * or use `tic cart.tic -code game.lua` [command line parameters](#command-line-arguments) to inject your code to the cartridge
 
 [Visual Studio Code extension](https://marketplace.visualstudio.com/items?itemName=Gi972.tic80-vscode) for TIC-80 made by [@Gi972](https://github.com/Gi972)
