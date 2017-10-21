@@ -234,7 +234,8 @@ function build_level()
  mode="initializing"
 end
 ```
-You can see that as long as the floor count is less than we asked for, it will continue to loop over move() and count(). Be careful about asking for more floor tiles than is in the level because then the bot will be doomed to wander aimlessly for eternity! forever doing a task he can never complete!! HOW HORRIBLE OF YOU EVIL OVERLORD!!  
+You can see that as long as the floor count is less than we asked for, it will continue to loop over move() and count(). Be careful about asking for more floor tiles than is in the level because then the bot will be doomed to wander aimlessly for eternity! forever doing a task he can never complete!! OH YOU EVIL OVERLORD!!  
+(plus it'll just crash TIC-80)
   
 After the level is complete, the **mode** is changed to "initializing". This is the step where we clean up the walls and add anything we need to before letting the player start. (coins, enemyies, etc...)  
   
