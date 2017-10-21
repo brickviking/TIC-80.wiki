@@ -165,7 +165,7 @@ function move()
 end
 ```
 
-##STOP WHEN THE DESIRED AMOUNT OF FLOOR SPACE IS REACHED
+## STOP WHEN THE DESIRED AMOUNT OF FLOOR SPACE IS REACHED  
 To do this we will make a global variable for the amount of floor tiles we want to end up with:  
 ``` lua
 MAX_FLOORS=200 --how many tiles in the level
@@ -191,7 +191,7 @@ This way we can test how many floor tiles are in the level.
   
 ## REMOVE UNNECESSARY WALL BLOCKS
 The point of this is more or less asthetic. It'll make a clean perimeter by removing the extra wall blocks.  
-The way we do this is pretty simple, once again we iterate over every cell, this time we test it has any floor tiles immediatly around it.  
+The way we do this is pretty simple, once again we iterate over every cell, this time we test if it has any floor tiles immediatly around it.  
 If it does than it's either a floor tile, or a perimeter wall.  
 any cell that doesn't meet this criteria is set to empty space.
 ``` lua
@@ -415,8 +415,7 @@ function TIC()
   mode="game"
 
  elseif mode=="game" then
- --gameplay code
-  print(bar,0,0,6)
+ --game code here--
   draw()
  end
  t=t+1
