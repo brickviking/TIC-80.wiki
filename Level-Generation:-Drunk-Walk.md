@@ -44,7 +44,7 @@ end
 ```
 "WALL" is just a variable with the id for the wall sprite.   
   
-##SPAWN A BOT##
+## SPAWN A BOT
 Spawning a bot in a random spot is super simple.  
 First let's create an easy way to get random numbers:  
 ```lua
@@ -62,12 +62,12 @@ Now we just randomize the bot's (x,y) when we initialize him:
 ```
 Notice we added added a 2 cell buffer around the border to keep the bot from spawning too close to the edge  
   
-##BOT WALKS RANDOMLY WITHOUT LEAVING LEVEL##
+## BOT WALKS RANDOMLY WITHOUT LEAVING LEVEL
 To do this we need four things:  
 a table of directions  
-a function for retrieving a random direction 
-to define what "leaving the board" means  
-to move the bot without "leaving the board"  
+a function for retrieving a random direction  
+define what "leaving the board" means  
+move the bot without "leaving the board"  
   
 **TABLE OF DIRECTIONS**  
 ``` lua
@@ -100,14 +100,16 @@ function get_dir()
  end
 end
 ```
+Here I decided to not let the bot pick the same direction he just came from.  
+this makes the bot move around the level instead of dancing back and forth between two tiles
   
 **DEFINE "LEAVING THE BOARD"**  
 ``` lua
 --check if the move is within the board
 --boundaries
 function move_is_valid(d)
- if bot.x+d.x>27 or bot.x+d.x<1
- or bot.y+d.y>14 or bot.y+d.y<1 then
+ if bot.x+d.x>MAXX-2 or bot.x+d.x<MAXX+1
+ or bot.y+d.y>MAXY-2 or bot.y+d.y<MAXY+1 then
   return false
  else
   return true
@@ -138,13 +140,107 @@ Notice that I made it more likely for the bot to keep moving in his current dire
 If you leave this out the levels turn out more open with less walkways.  
 Also see how I used the **move_is_valid()** function.
 
-
-
-
-
-
+## CARVE PATHWAYS WHERE THE BOT WALKS  
+to do this we need to add a single line of code into the bot's move() function:  
+```lua
+mset(bot.x,bot.y,FLOOR)
+```
+We'll put this in before we make him move. So he sets the map cell he's standing on to floor.  
+If he walks over the same cell twice, it's already set to floor so setting it again does nothing.  
+Here's the updated move() function:  
 ``` lua
--- title:  Level Generator
+function move()
+ mset(bot.x,bot.y,FLOOR)
+ --make it 1 in 2 chance for the bot
+ --to travel in the same direction
+ if r(1,2)==r(1,2) or d==nil then
+  d=get_dir()
+ end
+	
+ if move_is_valid(d) then
+  bot.d=d
+  bot.x=bot.x+d.x
+  bot.y=bot.y+d.y
+ end
+end
+```
+
+##STOP WHEN THE DESIRED AMOUNT OF FLOOR SPACE IS REACHED
+To do this we will make a global variable for the amount of floor tiles we want to end up with:  
+``` lua
+MAX_FLOORS=200 --how many tiles in the level
+```
+  
+Now we can iterate over every cell and count how many are floor tiles:  
+``` lua
+function count()
+ local temp=0
+ for x=MINX,MAXX do
+  for y=MINX,MAXX do
+   if mget(x,y)==FLOOR then
+    temp=temp+1
+   end
+  end
+ end
+ floors=temp
+end
+```
+Everytime this is called it sets temp to 0, and increments it for every floor tile.  
+Once it's checked every cell it assigns temp to floors.  
+This way we can test how many floor tiles are in the level.
+  
+## REMOVE UNNECESSARY WALL BLOCKS
+The point of this is more or less asthetic. It'll make a clean perimeter by removing the extra wall blocks.  
+The way we do this is pretty simple, once again we iterate over every cell, this time we test it has any floor tiles immediatly around it.  
+If it does than it's either a floor tile, or a perimeter wall.  
+any cell that doesn't meet this criteria is set to empty space.
+``` lua
+function wallbreak()
+ for x=MINX,MAXX do
+  for y=MINY,MAXY do
+
+      --check adjacent cells
+   if mget(x-1,y+0)~=FLOOR and --left
+      mget(x+1,y+0)~=FLOOR and --right
+      mget(x+0,y+1)~=FLOOR and --bottom
+      mget(x+0,y-1)~=FLOOR and --top
+
+      --also check diagonals
+      mget(x-1,y-1)~=FLOOR and --top-left
+      mget(x+1,y-1)~=FLOOR and --top-right
+      mget(x-1,y+1)~=FLOOR and --bottom-left
+      mget(x+1,y+1)~=FLOOR then--bottom-right
+   
+    --set the cell to empty
+    mset(x,y,0)
+   end
+  end
+ end
+end
+```
+  
+## PUTTING IT ALL TOGETHER
+Last we write a function that bundles all of these steps together.
+``` lua
+function build_level()
+ ::redo::
+ move()
+ count()
+
+ if floors<MAX_FLOORS then
+  goto redo
+ end
+
+ mode="initializing"
+end
+```
+You can see that as long as the floor count is less than we asked for, it will continue to loop over move() and count(). Be careful about asking for more floor tiles than is in the level because then the bot will be doomed to wander aimlessly for eternity! forever doing a task he can never complete!! HOW HORRIBLE OF YOU EVIL OVERLORD!!  
+  
+After the level is complete, the **mode** is changed to "initializing". This is the step where we clean up the walls and add anything we need to before letting the player start. (coins, enemyies, etc...)  
+  
+That's is all the steps involved. Here's the completed code to demonstrate how they're used.  
+``` lua
+-- title:  D-Walk
 -- author: Bear Thorne
 -- desc:   drunk walk algorithm
 -- script: lua
@@ -221,8 +317,8 @@ F
 --check if the move is within the board
 --boundaries
 function move_is_valid(d)
- if bot.x+d.x>27 or bot.x+d.x<1
- or bot.y+d.y>14 or bot.y+d.y<1 then
+ if bot.x+d.x>MAXX-2 or bot.x+d.x<MINX+1
+ or bot.y+d.y>MAXY-2 or bot.y+d.y<MINX+1 then
   return false
  else
   return true
@@ -232,67 +328,68 @@ end
 --move the carving bot
 function move()
  mset(bot.x,bot.y,FLOOR)
-	--make it 1 in 2 chance for the bot
-	--to travel in the same direction
+ --make it 1 in 2 chance for the bot
+ --to travel in the same direction
  if r(1,2)==r(1,2) or d==nil then
- 	d=get_dir()
-	end
-	
+  d=get_dir()
+ end
+ 
  if move_is_valid(d) then
- 	bot.d=d
-	 bot.x=bot.x+d.x
-	 bot.y=bot.y+d.y
-	end
+  bot.d=d
+  bot.x=bot.x+d.x
+  bot.y=bot.y+d.y
+ end
 end
 
 --count the floor tiles in the level
 function count()
  local temp=0
-	for x=1,28 do
-	 for y=1,15 do
+ for x=MINX,MAXX do
+  for y=MINX,MAXX do
    if mget(x,y)==FLOOR then
-			 temp=temp+1
-			end
-		end
-	end
-	floors=temp
+    temp=temp+1
+   end
+  end
+ end
+ floors=temp
 end
 
 --remove large blocks of walls to make
 --a clean perimeter
 function wallbreak()
-	for x=0,29 do
-	 for y=0,16 do
+ for x=MINX,MAXX do
+  for y=MINX,MAXX do
 
       --check adjacent cells
-		 if mget(x-1,y+0)~=FLOOR and --l
-			   mget(x+1,y+0)~=FLOOR and --r
-						mget(x+0,y+1)~=FLOOR and --b
-						mget(x+0,y-1)~=FLOOR and --t
-						
-						--also check diagonals
-						mget(x-1,y-1)~=FLOOR and --tl
-					 mget(x+1,y-1)~=FLOOR and --tr
-						mget(x-1,y+1)~=FLOOR and --bl
-						mget(x+1,y+1)~=FLOOR then--br
+   if mget(x-1,y+0)~=FLOOR and --left
+      mget(x+1,y+0)~=FLOOR and --right
+      mget(x+0,y+1)~=FLOOR and --bottom
+      mget(x+0,y-1)~=FLOOR and --top
+
+      --also check diagonals
+      mget(x-1,y-1)~=FLOOR and --top-left
+      mget(x+1,y-1)~=FLOOR and --top-right
+      mget(x-1,y+1)~=FLOOR and --bottom-left
+      mget(x+1,y+1)~=FLOOR then--bottom-right
+   
     --set the cell to empty
-				mset(x,y,0)
-	  end
-		end
-	end
+    mset(x,y,0)
+   end
+  end
+ end
 end
 
 
 function build_level()
-	::redo::
-	move()
-	count()
+ ::redo::
+ move()
+ count()
 
-	if floors<MAX_FLOORS then
-		goto redo
-	end
+ if floors<MAX_FLOORS then
+  goto redo
+ end
 
-	mode="initializing"
+ mode="initializing"
 end
 
 --------------------------
@@ -302,27 +399,33 @@ end
 --update the onscreen graphics
 function draw()
  cls()
- map(0,0,29,16)
+ map(MINX,MINY,MAXX+1,MAXY+1)
 end
 
 init()
 function TIC()
 
+ if mode=="generating" then
  --level generation code
-	if mode=="generating" then
   build_level()
 	
+ elseif mode=="initializing" then
  --level initializing code
-	--(placing objectives, enemies, etc...)
-	elseif mode=="initializing" then
-	 wallbreak()
-		mode="game"
+  wallbreak()
+  mode="game"
 
+ elseif mode=="game" then
  --gameplay code
-	elseif mode=="game" then
   print(bar,0,0,6)
-	 draw()
-	end
-	t=t+1
+  draw()
+ end
+ t=t+1
 end
 ```
+  
+As great as this generator turned out, it sadly didn't build suitable levels for my game...So instead I've started making a dungeon crawler built around it!...I'll link to it here when it's done!  
+And the search for that perfect Level Generator continues!!!
+  
+Please fell free to use any portion of this code in you own projects! Just throw a credit to me at the top of your file and we'll be cool. :)  
+  
+if you have questions or requests for future tutorials, email me at bearknucklesketching@gmail.com
