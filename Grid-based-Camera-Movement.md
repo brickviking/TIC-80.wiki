@@ -74,13 +74,33 @@ c={x=-7,y=2}
 ```
   
 now before you ask why it's (-7,2), I don't really know. Just by trial and error I found that if the camera offset is (-7,2) then the objects will be drawn at the correct place.  
+
+**Update**  
+I get it now...it depends on where you place the player to start out. Camera minus Player has to equal the offset we used on the map. in this case:  
+``` lua
+p={x=8,y=10}
+c={x=-7,y=2}
+map(p.x-15,p.y-8,MAXX,MAXY)
+
+--the map offset is 15x8
+
+p.x- c.x  =map x offset
+ 8 - (-7) = 15
+
+p.y-c.y=map x offset
+10 - 2 = 8
+```
+So if you put the player at (0,0) then start the camera at (15,8)  
+That puts the camera at the relative zero for the screen.  
+ 
 The way this works is that everytime we move our character, we log the change with our camera. Then we just subtract our camera coordinates from the objects coordinates:  
 ``` lua 
 spr(272,(e.x-c.x)*8,(e.y-c.y)*8,0)
 ```
   
 so if we move up once, it moves the object down once to keep it correctly placed on the map.  
-  
+This should also work for things that walk around...like enemies and NPCs  
+    
 feel free to use any of the above code in your own projects, and if you're feeling generous, leave a credit for me at the top of your file!
 
 if you have questions, or requests for future tutorials, you can email me at bearknucklesketching@gmail.com
