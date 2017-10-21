@@ -78,9 +78,9 @@ now before you ask why it's (-7,2), I don't really know. Just by trial and error
 **Update**  
 I get it now...it depends on where you place the player to start out. Camera minus Player has to equal the offset we used on the map. in this case:  
 ``` lua
-p={x=8,y=10}
-c={x=-7,y=2}
-map(p.x-15,p.y-8,MAXX,MAXY)
+p= {  x= 8,  y=10}
+c= {  x=-7,  y=2 }
+map(p.x-15,p.y-8, MAXX,MAXY)
 
 --the map offset is 15x8
 
