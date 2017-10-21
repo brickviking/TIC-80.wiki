@@ -10,7 +10,7 @@ Here's my first, and simplest generator.
   
 It's an algorithm I found called the "Drunk Walk" algorithm. (for obvious reasons)  
   
-Here's how it works:  
+**Here's how it works:**  
 fill the level with walls  
 spawn a bot in the area  
 bot walks randomly without leaving the level  
@@ -20,7 +20,7 @@ eliminate unnecessary wall blocks
   
 Now let's look at how to make each step happen  
 
-##FILL THE LEVEL WITH WALLS##
+## FILL THE LEVEL WITH WALLS
 To do this we need to iterate over every cell in the level.  
 I like to log the level area into variables for flexibility:  
 ```lua
@@ -59,7 +59,9 @@ Now we just randomize the bot's (x,y) when we initialize him:
    x=r(MINX+2,MAXX-2)
    y=r(MINY+2,MAXX-2)
   ld=nil} --last direction...don't worry about it right now
-
+```
+Notice we added added a 2 cell buffer around the border to keep the bot from spawning too close to the edge  
+  
 ##BOT WALKS RANDOMLY WITHOUT LEAVING LEVEL##
 To do this we need four things:  
 a table of directions  
@@ -97,8 +99,50 @@ function get_dir()
   end
  end
 end
-``
+```
   
+**DEFINE "LEAVING THE BOARD"**  
+``` lua
+--check if the move is within the board
+--boundaries
+function move_is_valid(d)
+ if bot.x+d.x>27 or bot.x+d.x<1
+ or bot.y+d.y>14 or bot.y+d.y<1 then
+  return false
+ else
+  return true
+ end
+end
+```
+So we can feed the bot's current direction into the function, and it tests if the next cell is out of bounds.  
+From there it returns TRUE or FALSE so we can use it for "if" statement testing.
+  
+**MOVE THE BOT WITHOUT LEAVING THE BOARD**  
+``` lua
+function move()
+
+ --make it 1 in 4 chance for the bot
+ --to travel in the same direction
+ if r(1,2)==r(1,2) or d==nil then
+  d=get_dir()
+ end
+
+ if move_is_valid(d) then
+  bot.d=d
+  bot.x=bot.x+d.x
+  bot.y=bot.y+d.y
+ end
+end
+```
+Notice that I made it more likely for the bot to keep moving in his current direction than to change directions.  
+If you leave this out the levels turn out more open with less walkways.  
+Also see how I used the **move_is_valid()** function.
+
+
+
+
+
+
 ``` lua
 -- title:  Level Generator
 -- author: Bear Thorne
