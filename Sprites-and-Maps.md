@@ -8,7 +8,14 @@ So let's take a look at using the map and sprite editors, as well as the map() a
    
 The Sprite editor is extremely simple. Just click on a slot and start drawing your sprite.  
 Be sure to try out all the different tools below the drawing area.  
-I suppose I could go into more detail than that...but it seems kinda pointless.
+**DRAW**  
+**COLOR PICK**  
+**SELECT**  
+**FLOOD FILL**  
+**MIRROR VERTICAL**  
+**MIRROR HORIZONTAL**  
+**FLIP**  
+**DELETE ALL**  
   
 Take note of the **Sprite ID#** at the top:  
 ![sprite_id](https://user-images.githubusercontent.com/32113404/31864407-74a33ea0-b722-11e7-9808-f2dfdc6409c8.jpg)  
@@ -34,7 +41,7 @@ just download it, then open TIC-80 and type:
   
 Navigate to the watchtower_sprites and select it.  
 TIC-80 will load it into the sprite editor of the cart you have up.  
-  
+Feel free to use it in any projects you want...just leave me a credit at the top of your file! :)
 ## MAP() FUNCTION  
 So at this point you should have a sprite sheet drawn, and a map built.  
   
