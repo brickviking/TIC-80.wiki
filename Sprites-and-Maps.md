@@ -124,7 +124,7 @@ In my games I prefer to use Black, and if you need to use black in a sprite you 
 Now we know how to display map areas, and how to draw sprites to the screen. But if you were to run a game with these right now you'd get something like this:  
 ![graphic_glitch](https://user-images.githubusercontent.com/32113404/31865747-7495326c-b739-11e7-85dd-3052567894c8.gif)  
   
-What's happening you see this kind of thing happening is the screen calls the sprite function repeatedly during   the game, and everytime it's called, it draws the sprite over the screen again! The way to fix this is with...  
+What's happening whenever you see this kind of thing, is the screen calls the sprite function repeatedly during   the game, and everytime it's called, it draws the sprite over the screen again, leaving a trail of everywhere it's ever been. The way to fix this is with...  
   
 ## THE CLS() FUNCTION  
 This function clears the screen of any previous graphics. If you don't call this at least once, the game will be drawn over the TIC-80 console!  
