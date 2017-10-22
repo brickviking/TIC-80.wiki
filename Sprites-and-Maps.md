@@ -137,6 +137,14 @@ cls(color_index)
 The color_index asks for a color to fill the screen with, as this is in fact how it "clears" the screen.  
 If no color is specified, it will use black (0) as a default.  
   
+So before we draw to the screen, we should clear it like so:  
+``` lua
+cls()
+map(0,0,30)
+spr(DUDE,p.x,p.y,0)
+```
+Don't bother setting cls() to a color, because as soon as we call map() the color won't be seen anyway.  
+  
 **NOTE**
 If you are using the map() function, it can work like a type of clear function itself.  
 Instead of filling the screen with a specific color, it fills it with a map section,  
