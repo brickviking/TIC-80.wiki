@@ -7,6 +7,7 @@ So let's take a look at using the map and sprite editors, as well as the map() a
 ![sprites](https://user-images.githubusercontent.com/32113404/31863785-6170da18-b718-11e7-9ea1-69fa9cd80f7f.gif)  
    
 The Sprite editor is extremely simple. Just click on a slot and start drawing your sprite.  
+Be sure to try out all the different tools below the drawing area.  
 I suppose I could go into more detail than that...but it seems kinda pointless.
   
 Take note of the **Sprite ID#** at the top:  
@@ -24,3 +25,27 @@ The map editor is nearly as simple as the sprite editor...just use the **Sprite 
 and start drawing your map...  
 ![map_editing](https://user-images.githubusercontent.com/32113404/31864412-9bd2a5d8-b722-11e7-9967-7f474e20a247.gif)  
   
+Here's the sprite sheet for this tutorial:  
+[watchtower_sprites](https://user-images.githubusercontent.com/32113404/31864649-8f9da002-b726-11e7-9c8f-c5a00b0c0e90.gif)  
+  
+just download it, then open TIC-80 and type:  
+  
+    >import sprites  
+  
+Navigate to the watchtower_sprites and select it.  
+TIC-80 will load it into the sprite editor of the cart you have up.  
+  
+## MAP() FUNCTION  
+So at this point you should have a sprite sheet drawn, and a map built.  
+  
+**NOTE**  
+if your map is larger than the screen area, you'll need to use a "camera" to follow your character.  
+Have a look at either of these tutorials to learn how to set that up:  
+[Camera Tutorial](https://github.com/nesbox/TIC-80/wiki/Camera-tutorial) by Trelemar  
+[Grid-Based Camera Movement](https://github.com/nesbox/TIC-80/wiki/Grid-based-Camera-Movement) By me :)  
+  
+In order to draw your map onscreen we'll need to call the map() function in your script:  
+``` lua
+map(start_x,start_y,width,height,)
+```
+There are more arguments available in the map function. For an overview of using them, look [here](https://github.com/nesbox/TIC-80/wiki/map)
