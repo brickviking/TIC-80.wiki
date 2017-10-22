@@ -51,6 +51,8 @@ map(start_x,start_y,width,height)
 There are more arguments available in the map function. For an overview of using them, look [here](https://github.com/nesbox/TIC-80/wiki/map)  
   
 The start_x and Start_y is looking for the map cell coordinate to start drawing from.  
+To find that, go to the map editor and select the top left cell in your map:  
+![map_start](https://user-images.githubusercontent.com/32113404/31864820-fb6b52c2-b729-11e7-8fac-55c2f5f084de.jpg)  
 In this case I drew my map starting at the first cell (0,0) so that's:  
 ```lua
 map(0,0,width,height)
@@ -61,4 +63,25 @@ Since the map is intended to take up the whole screen we'll use 30 and 17:
 ```lua
 map(0,0,30,17)
 ```
-now the largest visible map area is being draw to the screen.
+now the largest visible map area is being draw to the screen:  
+![screen](https://user-images.githubusercontent.com/32113404/31864841-6e0533fc-b72a-11e7-87a4-a1f17fbe8216.gif)  
+  
+Next we need to use sprites for objects and characters:  
+  
+## SPR() FUNCTION  
+The spr() function is how we can draw sprites to the screen.  
+It's called like this:  
+``` lua
+spr(sprite_id,x,y,alpha)
+```
+The sprite id is the number I pointed out to you in the sprite editor.  
+Now the easiest way to keep all the numbers straight is to store them in a variable with a descriptive name:  
+``` lua
+SPACE=0
+FLOOR=1
+WALL =17
+DUDE =33
+```
+You'll notice I'm only putting the first floor sprite id into the variable **FLOOR**...  
+Same with the **WALL** variable...  
+This is for collision detection, which is covered in [this](https://github.com/nesbox/TIC-80/wiki/Simple-Collision-Detection)  
