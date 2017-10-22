@@ -84,4 +84,19 @@ DUDE =33
 ```
 You'll notice I'm only putting the first floor sprite id into the variable **FLOOR**...  
 Same with the **WALL** variable...  
-This is for collision detection, which is covered in [this](https://github.com/nesbox/TIC-80/wiki/Simple-Collision-Detection)  
+This is for collision detection, which I already covered [here](https://github.com/nesbox/TIC-80/wiki/Simple-Collision-Detection) do don't worry about it.  
+  
+So now we can call spr() like this:  
+``` lua
+spr(DUDE,x,y,alpha)
+```
+This will draw the **DUDE** sprite at the x,y coordinates specified.  
+For those we can simply reference a player object:  
+```lua
+p={x=8,y=10}
+
+spr(DUDE,p.x,p.y)
+```
+Now for the **alpha** argument...  
+It specifies the color index to use as transparency.  
+for example:  
