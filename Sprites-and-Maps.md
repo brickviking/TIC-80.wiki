@@ -46,6 +46,19 @@ Have a look at either of these tutorials to learn how to set that up:
   
 In order to draw your map onscreen we'll need to call the map() function in your script:  
 ``` lua
-map(start_x,start_y,width,height,)
+map(start_x,start_y,width,height)
 ```
-There are more arguments available in the map function. For an overview of using them, look [here](https://github.com/nesbox/TIC-80/wiki/map)
+There are more arguments available in the map function. For an overview of using them, look [here](https://github.com/nesbox/TIC-80/wiki/map)  
+  
+The start_x and Start_y is looking for the map cell coordinate to start drawing from.  
+In this case I drew my map starting at the first cell (0,0) so that's:  
+```lua
+map(0,0,width,height)
+```
+Now for the width and height...  
+TIC-80's screen can display a maximum of 30x17 map cells onscreen.  
+Since the map is intended to take up the whole screen we'll use 30 and 17:  
+```lua
+map(0,0,30,17)
+```
+now the largest visible map area is being draw to the screen.
