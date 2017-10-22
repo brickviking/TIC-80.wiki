@@ -9,8 +9,7 @@ It's a little simpler to handle, and I feel that grid movement has a more retro 
   
 ## you can play the completed game here: https://tic.computer/play?cart=248  
   
-If your more interested in free movement detection, then check out the "Simple Platformer Tutorial" by Tremelar.  
-https://github.com/nesbox/TIC-80/wiki/Simple-Platformer-tutorial
+If your more interested in free movement detection, then check out the [Simple Platformer Tutorial](https://github.com/nesbox/TIC-80/wiki/Simple-Platformer-tutorial) by Tremelar.  
 
 It deals with free movement collision pretty well. That being said, let's go.  
   
