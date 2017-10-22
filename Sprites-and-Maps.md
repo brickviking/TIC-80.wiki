@@ -91,7 +91,7 @@ DUDE =33
 ```
 You'll notice I'm only putting the first floor sprite id into the variable **FLOOR**...  
 Same with the **WALL** variable...  
-This is for collision detection, which I already covered [here](https://github.com/nesbox/TIC-80/wiki/Simple-Collision-Detection) do don't worry about it.  
+This is for collision detection, which I already covered [here](https://github.com/nesbox/TIC-80/wiki/Simple-Collision-Detection) so don't worry about it.  
   
 So now we can call spr() like this:  
 ``` lua
