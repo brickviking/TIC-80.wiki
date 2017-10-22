@@ -115,3 +115,52 @@ Now the background will show through wherever Light Green was used.
 In my games I prefer to use Black, and if you need to use black in a sprite you can always use a different alpha index for that particluar sprite.  
   
 Now we know how to display map areas, and how to draw sprites to the screen. But if you were to run a game with these right now you'd get something like this:  
+![graphic_glitch](https://user-images.githubusercontent.com/32113404/31865747-7495326c-b739-11e7-85dd-3052567894c8.gif)  
+  
+What's happening you see this kind of thing happening is the screen calls the sprite function repeatedly during   the game, and everytime it's called, it draws the sprite over the screen again! The way to fix this is with...  
+  
+## THE CLS() FUNCTION  
+This function clears the screen of any previous graphics. If you don't call this at least once, the game will be drawn over the TIC-80 console!  
+(could have potential I guess)  
+  
+Calling it is incredibly easy:  
+``` lua
+cls(color_index)
+```
+The color_index asks for a color to fill the screen with, as this is in fact how it "clears" the screen.  
+If no color is specified, it will use black (0) as a default.  
+  
+**NOTE**
+If you are using the map() function, it can work like a type of clear function itself.  
+Instead of filling the screen with a specific color, it fills it with a map section,  
+  
+## ORDER OF DRAWING  
+If you are making a game, and find that your sprites aren't showing up, or the text you're printing isn't visible...then you may be ignoring the "ORDER OF DRAWING" rule.  
+  
+You want to place things onscreen in the order they should overlap.  
+This means that if you write this:  
+``` lua
+spr(DUDE,10,10,0)
+map(0,0,30,17)
+```
+you'll never see your dude because he's being drawn to screen, and then the map is being drawn OVER him!  
+you need to put it like this:  
+``` lua
+map(0,0,30,17)
+spr(DUDE,10,10,0)
+```
+Now the map is drawn, and then DUDE is placed on top of it.  
+This also applies to HUD elements.  
+So the ORDER OF DRAWING will be something like:  
+``` lua
+map
+sprites
+HUD
+text
+```
+This way nothing is covered by something else.  
+Anytime your sprites aren't displaying, check this rule.  
+  
+And that about wraps up this tutorial on drawing screen graphics!  
+
+If you have questions, or requests for future tutorials...you can email me at bearknucklesketching@gmail.com
