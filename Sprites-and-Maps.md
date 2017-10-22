@@ -82,7 +82,7 @@ It's called like this:
 spr(sprite_id,x,y,alpha)
 ```
 The sprite id is the number I pointed out to you in the sprite editor.  
-Now the easiest way to keep all the numbers straight is to store them in a variable with a descriptive name:  
+Now the easiest way to keep all the numbers straight is to store them in variables with descriptive names:  
 ``` lua
 SPACE=0
 FLOOR=1
