@@ -100,3 +100,18 @@ spr(DUDE,p.x,p.y)
 Now for the **alpha** argument...  
 It specifies the color index to use as transparency.  
 for example:  
+![img_20171022_1439073](https://user-images.githubusercontent.com/32113404/31865612-2c59e0c6-b737-11e7-9255-6d57f8ec02ff.jpg)  
+Here the color I'm using for transparency is **Light Green**...  
+And you can find a colors index by counting the slots from left to right (starting with 0) until you get to your color. So:  
+Black is 0...  
+Purple is 1...  
+Blue is 2...  
+etc.  
+The index number for Light Green is 11. That means if we want TIC-80 treat Light Green as transparent we do:  
+``` lua
+spr(DUDE,p.x,p.y,11)
+```
+Now the background will show through wherever Light Green was used.  
+In my games I prefer to use Black, and if you need to use black in a sprite you can always use a different alpha index for that particluar sprite.  
+  
+Now we know how to display map areas, and how to draw sprites to the screen. But if you were to run a game with these right now you'd get something like this:  
