@@ -4,7 +4,7 @@
 1. [Make Gradient](#make-gradient)
 1. [Pico2Tic](#pico2tic)
 1. [LZW Image Compression](#lzw-image-compression)
-1. [FC-RLE: RLE Image Compression](#fc-rle-image-compression)
+1. [FC-RLE: RLE Image Compression](#fc-rle-rle-image-compression)
 
 ## PSLIB
 All kind of particles  
