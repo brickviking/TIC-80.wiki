@@ -246,7 +246,7 @@ It supports absolute and relative paths. Useful when using external editors.
 TIC is developed with pure C language and with SDL, LUA libraries.
 That's why all have to work on all popular platforms without problems:
 
-    HMTL5               done
+    HTML5               done
     Windows             done
     Windows 10 UWP      done
     Linux 32/64bit      done
