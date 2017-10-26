@@ -4,6 +4,7 @@
 1. [Make Gradient](#make-gradient)
 1. [Pico2Tic](#pico2tic)
 1. [LZW Image Compression](#lzw-image-compression)
+1. [FC-RLE: RLE Image Compression](#fc-rle-image-compression)
 
 ## PSLIB
 All kind of particles  
@@ -25,6 +26,10 @@ A library that will allow you to create color gradients easily. Details in the f
 PICO-8 API Wrapper for the TIC-80  
 [Pico2Tic](https://github.com/musurca/pico2tic)
 
-# LZW Image Compression
+## LZW Image Compression
 Compress image and store it as string. Decompress in Lua.  
 [LZW](https://github.com/deck-dev/LZW-image-compression-for-TIC)
+
+## FC-RLE: RLE Image Compression
+Compress an image and store it as a string in run-length encoding. Decompress it in game with a few small helper functions.
+[fc-rle](https://github.com/josefnpat/fc-rle)
