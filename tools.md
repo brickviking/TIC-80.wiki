@@ -1,5 +1,5 @@
-1. [TiledMapEditor-TIC-80](#x)
-1. [Fantasy Console Map Tool](#x)
+1. [TiledMapEditor-TIC-80](#tiled-map-editor-for-tic-80)
+1. [Fantasy Console Map Tool](#fantasy-console-map-tool)
 
 ## Tiled Map Editor for TIC-80
 [TiledMapEditor-TIC-80](https://github.com/AlRado/TiledMapEditor-TIC-80)
