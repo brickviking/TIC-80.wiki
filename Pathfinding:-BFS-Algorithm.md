@@ -33,7 +33,7 @@ Here's the algorithm:
 4. set their "parent" to current  
 5. while the open list isn't empty and the goal hasn't been found do:  
    a. cycle through the "open" tiles in the order they were logged  
-   b. log the current "open" tile as "current" (starting point is no longer the current tile)  
+   b. label the current "open" tile as "current" (starting point is no longer the current tile)  
    c. label the current tile as "closed"  
    d. label the tiles around "current" as open  
    e. set their "parent" to current  
