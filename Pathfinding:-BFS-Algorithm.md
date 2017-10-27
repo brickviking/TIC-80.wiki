@@ -271,155 +271,33 @@ end
 ----------------------------------------
 ```
 
-
-
-
-
-
-
-
-
-  
+Now you will need your objects to have their attributes like this:
 ``` lua
--- title:  BFS Pathfinding
--- author: Bear Thorne
--- desc:   Breadth First Search algorithm
--- script: lua
+--player object
+p={
+x=x_coor,
+y=y_coor}
 
---sprite constants
-SPACE=0
-FLOOR=1
-WALL=17
-DUDE=33
-
-OPEN  =2
-CLOSED=3
-
-MINX=0
-MAXX=30
-MINY=0
-MAXY=17
-
-----------------------------------------
-------BFS PATHFINDING ALGORITHM---------
-----------------------------------------
-function bfs(a,b)
- local start={a.x,a.y}
- local goal ={b.x,b.y}
-
- local open  ={start}
- local	closed={}
- local	path  ={}
- local mode="search"	
-
- --a function to check if an item is 
- --already in a given list
- function is_in(item,list)
-  for i,ele in ipairs(list) do
-   if ele[1]==item[1] and ele[2]==item[2] then
-    return true
-   end
-  end 
- end
-
- --a function to get the four adjacents
- --to "cell" and log the valid ones
- function get_adjacents(cell)
-  local up   ={cell[1]  ,cell[2]-1}
-  local down ={cell[1]  ,cell[2]+1}
-  local left ={cell[1]-1,cell[2]  }
-  local right={cell[1]+1,cell[2]  }
-  local adjacents={up,down,left,right}
-
- --test each adjacent for validity
- for i,v in ipairs(adjacents) do
-  if not is_in(v,closed) and
-    not is_in(v,open  ) and
-    mget(v[1],v[2])<WALL then
-
- --build the object for logging
-    local z={v[1],v[2],cell}
-    --log it into open
-    table.insert(open,#open+1,z)
-   end
-  end
- end
-
- ::search::
- --search as long as there's places to search
- if #open>0 then
-  --get the first cell out of open
-  current=open[1]
-  table.remove(open,1)
-
-  --check if it's the goal
-  if current[1]==goal[1] and
-   current[2]==goal[2] then 
-  path_end=current
-  mode="path" 
-  end
-	
-  --log it's valid neighbors into open
-  get_adjacents(current,open,closed)
-  --log current into closed
-  table.insert(closed,#closed+1,current)
- end
-  
- if mode=="search" then goto search end
-	
- --pathbuilding	
- ::path_find::
- table.insert(path,#path+1,path_end)
- if path_end~=start then
-  path_end=path_end[3]
-  goto path_find
- end
-
- return path
-end
-----------------------------------------
---------END OF BFS ALGORITHM------------
-----------------------------------------
-
-function draw()
- cls()
- map(0,0,30,17)
-end
-
-function init()
- p={x=8 ,y=8 }
- e={x=27,y=14}
-end
-
-init()
-function TIC()
-
- --player movement
- if btn(0) and mget(p.x  ,p.y-1)<WALL then
-  p.y=p.y-1
- end
- if btn(1) and mget(p.x  ,p.y+1)<WALL then
-  p.y=p.y+1
- end
- if btn(2) and mget(p.x-1,p.y  )<WALL then
-  p.x=p.x-1
- end
- if btn(3) and mget(p.x+1,p.y  )<WALL then
-  p.x=p.x+1
- end
-
- --calling the bfs() function
- path=bfs(p,e)
-	
- --drawing the screen graphics
- draw()
-
- for i,v in ipairs(path) do
-  spr(4,v[1]*8,v[2]*8,0)
- end
-
- spr(2,p.x*8,p.y*8,0)
- spr(3,e.x*8,e.y*8,0)
-
-end
+enemy={
+    x=x_coor,
+    y=y_coor}
 ```
+they can have as many attributes as you want, but bfs() specifically looks for attributes labeled  
+any_obj.x and  
+any_obj.y  
+  
+now call the function like this:  
+``` lua
+path=bfs(start_obj, goal_obj)
+```
+path will be assigned a table of the steps needed to take to get to the goal.  
+the exact method you use to follow the path will depend on you're particular game.  
+for this reason I'll leave that up to you.
+
+**NOTE
+This is not a very efficient method for pathfinding, but is useful if you don't know the exact placement of the goal, (like in a generated level) or you want to check every possible path in a level (like for checking if every section of the level is accessible)
+We will go over a more efficient method in an upcoming tutorial on A*...  
+  
+feel free to use any portion of this code in your own projects, just give me a credit at the top of your file and we're all good!  
+  
+if you have questions, or requests for future tutorials, you can email me at bearknucklesketching@gmail.com
