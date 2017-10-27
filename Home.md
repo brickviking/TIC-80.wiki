@@ -24,7 +24,7 @@
     Display     240x136 pixels, 16-color palette
     Input       2 gamepads with 8 buttons or mouse
     Sprites     256 8x8 foreground sprites and 256 8x8 background tiles
-    Map         240x136 cells, 1920x1080 pixels
+    Map         240x136 cells, 1920x1088 pixels
     Sound       4 channels (with editable waveform envelopes)
     Code        64KB of Lua or MoonScript or JavaScript
 
