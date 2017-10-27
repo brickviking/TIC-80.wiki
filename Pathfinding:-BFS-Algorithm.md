@@ -24,7 +24,8 @@ The green tiles show the "frontier" of the algorithm. (the edge of the searched 
 Here's the algorithm:  
 1. label the starting point as the "current" tile  
 2. label the current tile as "closed"  
-3. label the tiles around "current" as "open" (but don't add wall tiles)  
+3. label the unset tiles around "current" as "open"  
+   (this means we ignore "open" tiles, "closed" tiles, and walls)
 4. set their "parent" to current  
 5. while the open list isn't empty and the goal hasn't been found do:  
    a. cycle through the "open" tiles in the order they were logged  
@@ -59,3 +60,5 @@ you will always arrive at the start!
 Here's the algorithm running in slow motion:  
 ![bfs_slow](https://user-images.githubusercontent.com/32113404/32107887-8951afb8-baf5-11e7-8d26-cfceb143ee0d.gif)  
   
+## BFS in Lua  
+Now let's look at how we do this in TIC-80!
