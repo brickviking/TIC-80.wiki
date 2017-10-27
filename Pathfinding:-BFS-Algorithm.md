@@ -62,7 +62,8 @@ Here's the algorithm running in slow motion:
   
 ## BFS in Lua  
 Now let's look at how we do this in TIC-80!  
-
+  
+``` lua
 -- title:  BFS Pathfinding
 -- author: Bear Thorne
 -- desc:   Breadth First Search algorithm
@@ -204,3 +205,4 @@ function TIC()
  spr(3,e.x*8,e.y*8,0)
 
 end
+```
