@@ -9,7 +9,7 @@
 V 03FF0 | PALETTE MAP       | 8     | 16 x 4bit color indexes
 R 03FF8 | BORDER COLOR      | 1     | 4bit color value
 A 03FF9 | SCREEN OFFSET     | 2     | horz/vert screen offset [-127...+127]
-M 03FFB | GAMEPAD MASK      | 1     | 
+M 03FFB | GAMEPAD MASK      | 1     | (Editor's note: Does this toggle gamepads on/off, or select the type of input?)
 | 03FFC | GAMEPAD STATE     | 2     | x 2 gamepads, 1bit for UP DOWN LEFT RIGHT A B X Y
 | 03FFE | ...               | 2     |
 +-------+-------------------+-------+
@@ -25,6 +25,7 @@ M 03FFB | GAMEPAD MASK      | 1     |
 | 13FFC | MUSIC POS         | 4     | ...
 | 14000 | ...               | 0     |
 +-------+-------------------+-------+
+(Editor's note: How is mouse input handled?)
 
 
 +-----------------------+
@@ -34,6 +35,16 @@ M 03FFB | GAMEPAD MASK      | 1     |
 | volume    | 4bit      |
 | waveform  | 32 x 4bit |
 +-----------+-----------+
+
+empty waveform generates noise by default
+you can update Sound Registers every tick (60 times per second)
+
+to read frequency and volume use the following code:
+...
+value = peek(0xFF9C+18*channel+1)<<8|peek(0xFF9C+18*channel)
+frequency = (value&0x0fff)
+volume = (value&0xf000)>>12
+...
 
 
 +--------------------------+
@@ -82,26 +93,27 @@ M 03FFB | GAMEPAD MASK      | 1     |
 | +--------+------+      |
 |                        |
 +------------------------+
+(Editor's note: Are effects really mapped in memory?)
 
 
-+----------------------------+
-|        MUSIC TRACK         |
-+----------------------------+
-|                            |
-| +------------+------+      |
-| | pattern #0 | 6bit |      |
-| | pattern #1 | 6bit | x 16 |
-| | pattern #2 | 6bit |      |
-| | pattern #3 | 6bit |      |
-| +------------+------+      | x 8 = 408 bytes
-|                            |
-| +-------+------+           |
-| | tempo | 8bit |           |
-| | rows  | 8bit |           |
-| | speed | 8bit |           |
-| +-------+------+           |
-|                            |
-+----------------------------+
++-----------------------------+
+|        MUSIC TRACK          |
++-----------------------------+
+|                             |
+| +-------------+------+      |
+| | pattern ch0 | 6bit |      |
+| | pattern ch1 | 6bit | x 16 |
+| | pattern ch2 | 6bit |      |
+| | pattern ch3 | 6bit |      |
+| +-------------+------+      | x 8 = 408 bytes
+|                             |
+| +-------+------+            |
+| | tempo | 8bit |            |
+| | rows  | 8bit |            |
+| | speed | 8bit |            |
+| +-------+------+            |
+|                             |
++-----------------------------+
 
 +-----------------+
 |     MUSIC POS   |
@@ -119,14 +131,7 @@ M 03FFB | GAMEPAD MASK      | 1     |
 | +------+------+ |
 |                 |
 +-----------------+
+(Editor's note: Are 8-bit values necessary? Track is 3-bit, frame is 4-bit, and row is 6-bit.)
 
-empty waveform generates noise by default
-you can update Sound Registers every tick (60 times per second)
 
-to read frequency and volume use the following code:
-...
-value = peek(0xFF9C+18*channel+1)<<8|peek(0xFF9C+18*channel)
-frequency = (value&0x0fff)
-volume = (value&0xf000)>>12
-...
 ```
