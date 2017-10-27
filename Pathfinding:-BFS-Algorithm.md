@@ -40,8 +40,9 @@ Here's the algorithm:
    f. check if the current tile is the goal  
 6. while the path_end isn't at the starting point do:  
    a.path_end is goals "parent" tile  
-   b.path_end is path_end's own parent  
-   c.check if path_end is at the starting point  
+   b.log path_end into path
+   c.path_end is path_end's own parent  
+   d.check if path_end is at the starting point  
   
 Don't worry if you don't follow this exactly...we're working towards it.  
 Here's some visual aids:  
