@@ -20,6 +20,10 @@ the orange tile is the goal
 the red tiles are the "closed" tiles (those that have already been checked)  
 the green tiles are the "open" tiles (those that we're currently checking)  
 The green tiles show the "frontier" of the algorithm. (the edge of the searched area)  
+
+**NOTE**
+if you don't care how it works, and just want to use it in your own project...  
+then skip down to the IMPORTING AND USING BFS() section
   
 Here's the algorithm:  
 1. label the starting point as the "current" tile  
@@ -62,6 +66,219 @@ Here's the algorithm running in slow motion:
   
 ## BFS in Lua  
 Now let's look at how we do this in TIC-80!  
+  
+We'll create tables to keep track of "open" and "closed" tiles
+``` lua
+ local open  ={start}
+ local	closed={}
+```
+BFS will be a self contained function that requires no external functions.  
+This means the few logic functions we need we will define within the main BFS() function.  
+This makes BFS() more portable.  
+``` lua
+function bfs(a,b)
+ --we will refer to the (x,y) coors by 
+ --number index so start[1] is start.x
+ local start={a.x,a.y}
+ local goal ={b.x,b.y}
+
+ --a function to check if an item is 
+ --already in a given list
+ function is_in(item,list)
+  for i,ele in ipairs(list) do
+   if ele[1]==item[1] and ele[2]==item[2] then
+    return true
+   end
+  end 
+ end
+
+ --a function to get the four adjacents
+ --to "cell" and log the valid ones
+ function get_adjacents(cell)
+  local up   ={cell[1]  ,cell[2]-1}
+  local down ={cell[1]  ,cell[2]+1}
+  local left ={cell[1]-1,cell[2]  }
+  local right={cell[1]+1,cell[2]  }
+  local adjacents={up,down,left,right}
+
+ --test each adjacent for validity
+ for i,v in ipairs(adjacents) do
+  if not is_in(v,closed) and     --the adjacent isn't already closed
+     not is_in(v,open  ) and     --the adjacent isn't already open
+     mget(v[1],v[2])<WALL then   --the adjacent isn't a wall
+
+ --build the object for logging
+    local z={v[1],v[2],cell}
+    --log it into open
+    table.insert(open,#open+1,z)
+   end
+  end
+ end
+```
+Notice our tiles are logged with three attributes:  
+``` lua
+z={x_coor, y_coor, parent_tile}  
+```
+this way we can call them like so:  
+``` lua
+z[1] -- x coordinate
+z[2] -- y coordinate
+z[3] -- parent tile
+```
+Now comes the BFS flood fill loop:  
+``` lua
+ ::search::
+ --search as long as there's places to search
+ if #open>0 then
+
+  --since we will log the open tiles at the end of the "open" table...
+  --we only need to pull the tile from the first slot
+
+  --get the first cell out of open
+  current=open[1]
+  table.remove(open,1)
+
+  --check if it's the goal
+  if current[1]==goal[1] and
+     current[2]==goal[2] then 
+
+  --it it is goal then log the current tile as the end of the path
+  path_end=current
+  --also start the pathfinding code
+  mode="path" 
+  end
+
+  --log it's valid neighbors into open
+  get_adjacents(current,open,closed)
+  --log current into closed
+  table.insert(closed,#closed+1,current)
+ end
+
+ --if we haven't found the goal then goto the start
+ --of the search loop
+ if mode=="search" then goto search end
+```
+The last step is to run the pathbuilding code
+``` lua
+ --pathbuilding	
+ ::path_find::
+
+ --log the path_end into the start of path
+ --this way you log the return path in reverse so
+ --it can be followed.
+ table.insert(path,1,path_end)
+ 
+ --check if it HASN'T reached the start
+ if path_end~=start then
+  
+  --set the path_end to it's own parent tile
+  path_end=path_end[3] --the parent is the third element
+  --continue the pathfinding code
+  goto path_find
+ end
+ 
+ --after the goal has been found, and the path has been built...
+ --return the path table.
+ return path
+end
+```
+
+## IMPORTING AND USING BFS()
+Here I will walk you through getting this function running in your own project.  
+  
+**COPY THE BFS() FUNCTION**
+copy the following code into your project:  
+``` lua
+----------------------------------------
+------BFS PATHFINDING ALGORITHM---------
+----------------------------------------
+function bfs(a,b)
+ local start={a.x,a.y}
+ local goal ={b.x,b.y}
+
+ local open  ={start}
+ local	closed={}
+ local	path  ={}
+ local mode="search"	
+
+ --a function to check if an item is 
+ --already in a given list
+ function is_in(item,list)
+  for i,ele in ipairs(list) do
+   if ele[1]==item[1] and ele[2]==item[2] then
+    return true
+   end
+  end 
+ end
+
+ --a function to get the four adjacents
+ --to "cell" and log the valid ones
+ function get_adjacents(cell)
+  local up   ={cell[1]  ,cell[2]-1}
+  local down ={cell[1]  ,cell[2]+1}
+  local left ={cell[1]-1,cell[2]  }
+  local right={cell[1]+1,cell[2]  }
+  local adjacents={up,down,left,right}
+
+ --test each adjacent for validity
+ for i,v in ipairs(adjacents) do
+  if not is_in(v,closed) and
+    not is_in(v,open  ) and
+    mget(v[1],v[2])<WALL then
+
+ --build the object for logging
+    local z={v[1],v[2],cell}
+    --log it into open
+    table.insert(open,#open+1,z)
+   end
+  end
+ end
+
+ ::search::
+ --search as long as there's places to search
+ if #open>0 then
+  --get the first cell out of open
+  current=open[1]
+  table.remove(open,1)
+
+  --check if it's the goal
+  if current[1]==goal[1] and
+   current[2]==goal[2] then 
+  path_end=current
+  mode="path" 
+  end
+	
+  --log it's valid neighbors into open
+  get_adjacents(current,open,closed)
+  --log current into closed
+  table.insert(closed,#closed+1,current)
+ end
+  
+ if mode=="search" then goto search end
+	
+ --pathbuilding	
+ ::path_find::
+ table.insert(path,#path+1,path_end)
+ if path_end~=start then
+  path_end=path_end[3]
+  goto path_find
+ end
+
+ return path
+end
+----------------------------------------
+--------END OF BFS ALGORITHM------------
+----------------------------------------
+```
+
+
+
+
+
+
+
+
+
   
 ``` lua
 -- title:  BFS Pathfinding
