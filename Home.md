@@ -3,7 +3,7 @@
 # TIC-80 tiny computer
 ### https://tic.computer
 
-**TIC-80** is a tiny computer which you can use to make, play, and share tiny games. There are built-in tools for development: code, sprites, maps, sound editors and the command line, which is enough to create a mini retro game. When you are finished, you can export a cartridge file, which can be stored and played on the website. Also, the game can be packed into a game player that works on all popular platforms and which you can distribute as you wish. To make a retro styled game, the whole process of creation takes place under some technical limitations: 240x136 pixels [display](coordinate), a 16 color [palette](palette), 256 8x8 color sprites, 4 channel sound, etc.
+**TIC-80** is a tiny computer which you can use to make, play, and share tiny games. There are built-in tools for development: code, sprites, maps, sound editors and the command line, which is enough to create a mini retro game. When you are finished, you can export a cartridge file, which can be stored and uploaded to the website. Also, the game can be packed into a game player that works on all popular platforms and which you can distribute as you wish. To make a retro styled game, the whole process of creation takes place under some technical limitations: 240x136 pixels [display](coordinate), a 16 color [palette](palette), 256 8x8 color sprites, 4 channel sound, etc.
 
 ## Manual
 
@@ -21,12 +21,12 @@
 
 ## Specification
 
-    Display     240x136 pixels, 16 colors palette
+    Display     240x136 pixels, 16-color palette
     Input       2 gamepads with 8 buttons or mouse
     Sprites     256 8x8 foreground sprites and 256 8x8 background tiles
-    Map         240x136 cells, 1920x1088 pixels
+    Map         240x136 cells, 1920x1080 pixels
     Sound       4 channels (with editable waveform envelopes)
-    Code        64KB of Lua or Moonscript or JavaScript
+    Code        64KB of Lua or MoonScript or JavaScript
 
 ```
 +-----------------------------------+
@@ -178,8 +178,8 @@ You can define 64 sound effects which also can be used in the _Music Editor_ as 
 
 Once in the editor you will see two inputs up top, **Index** (IDX) and **Speed** (SPD). Index controls what sound effect you are editing (from 00 to 63) and Speed controls how fast that sound effect plays (from -4 to 03). Next, there are 4 ways to affect how your instrument sounds, on the left. These are: 
 
-* **Wave** For changing the type of waveform your instrument uses. The options are a set of waveforms defined in the waverform tab of the editor. A new cartridge will already have waverforms setup for **Square**, **Triangle**, **Saw** wave or **Noise** (Mainly used for percussion and explosions)
-* **Volume** How loud your instrument is. If you want your SFX to fade out, this is the way to do it.
+* **Wave** For changing the type of waveform your instrument uses. The options are a set of waveforms defined in the waverform tab of the editor. A new cartridge will already have waveforms setup for **Square**, **Triangle**, **Saw** wave or **Noise** (Mainly used for percussion and explosions)
+* **Volume** How loud your instrument is. If you want your SFX to fade in or out, this is the way to do it.
 * **Arpeggio** Changing note, relative to the base note played. This can be used to play through chords.
 * **Pitch** Change the base note.
 
@@ -195,13 +195,13 @@ Call `sfx(id)` to run your sound effect
 
 You can store up to 8 **tracks** (0 to 7) that act like separate pieces of music. The **tempo** is how fast the music will go in BPM (Beats Per Minute). Rows controls how many beats are in track.
 
-To enter a note, click on a cell (or move to it using the arrow keys) and press a key on the bottom row of the keyboard in the same way you do in the SFX Editor. Once you have entered a note it will carry on as long as there are no different notes or breaks. A **break** can be made by pressing `A`. A **Note** on the track has for components. 
+To enter a note, click on a cell (or move to it using the arrow keys) and press a key on the bottom row of the keyboard in the same way you do in the SFX Editor. You can also enter notes from the next octave apart. Once you have entered a note it will carry on as long as there are no different notes or breaks. A **break** can be made by pressing `A` or `SPACE`. A **Note** on the track has for components. 
 
 ![Note on a track](http://i.imgur.com/ISN4t95.png) 
 
-The first component is a letter from A to G which is the **note** (It can also have a # after to show that the note is sharp). The number next to it is the **octave** that note will be played in. Next to that there is an orange number from 00 to 63. This is the **index of the SFX voice** that note will use. Finally there is a single blue hexadecimal number. This is the **volume** of that note. F is 100% volume and 0 is 0%.
+The first component is a letter from A to G which is the **note** (It can also have a # after to show that the note is sharp). The number next to it is the **octave** that note will be played in. Next to that there is an orange number from 00 to 63. This is the **index of the SFX voice** that note will use. Finally there is a single blue hexadecimal number. This is the **volume** of that note. F is 100% volume and 0 is 0%. **Effects** for notes and **Piano Mode** are in development.
 
-You can press `SPACE` to preview the note you're currently on and `ENTER` to play the track.
+You can press `SPACE` to preview the note you're currently on and `ENTER` to play the current frame.
 
 
 ## Hotkeys
@@ -254,7 +254,7 @@ That's why all have to work on all popular platforms without problems:
     Mac OS X            done
     Raspberry Pi        done
     Pocket CHIP         done
-    iOS                 done
+    iOS                 done (courtesy of CliffsDover)
 
 You can find iOS/tvOS version here https://github.com/CliffsDover/TIC-80
 
