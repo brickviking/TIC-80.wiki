@@ -29,7 +29,7 @@ Here's the algorithm:
 1. label the starting point as the "current" tile  
 2. label the current tile as "closed"  
 3. label the unset tiles around "current" as "open"  
-   (this means we ignore "open" tiles, "closed" tiles, and walls)
+   (Unset means we ignore "open" tiles, "closed" tiles, and walls)
 4. set their "parent" to current  
 5. while the open list isn't empty and the goal hasn't been found do:  
    a. cycle through the "open" tiles in the order they were logged  
