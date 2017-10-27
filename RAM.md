@@ -15,7 +15,7 @@ M 03FFB | GAMEPAD MASK      | 1     | (Editor's note: Does this toggle gamepads 
 +-------+-------------------+-------+
 | 04000 | SPRITES           | 16384 | 256 8x8 4bit sprites
 | 06000 | TILES             | 16384 | 256 8x8 4bit bg tiles
-| 08000 | MAP               | 32640 | 64 240x136 map cells
+| 08000 | MAP               | 32640 | 8x8 240x136 map cells
 | 0FF80 | PERSISTENT MEMORY | 28    |
 | 0FF9C | SOUND REGISTERS   | 72    | ...
 | 0FFE4 | WAVEFORMS         | 256   | 16 waveforms, each 32 x 4bit values
