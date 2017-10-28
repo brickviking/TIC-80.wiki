@@ -37,7 +37,7 @@ From here you would do what you needed to with the (x,y) returned from the mouse
 Although you could use the current mx and my directly:
 ``` lua
 if md then
- mset(1,mx,my)
+ pix(mx,my,15)
 end
 ```
-This code would draw the sprite from slot [1] to anywhere you touched/clicked onscreen.
+This code is a rudimentary paint program. It will draw a white pixel anywhere you touch.
