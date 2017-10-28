@@ -14,8 +14,8 @@ this means the top of you file should look like this:
 -- desc:   Short Game Description
 -- script: lua
 -- input:  mouse
-
-
+```
+  
 If you read the TIC-80 api then you'll see [mouse](https://github.com/nesbox/TIC-80/wiki/mouse) returns three values:   
 ``` lua
 {mouse_x_coordinate, mouse_y_coordinate, mouse_pressed_state}
