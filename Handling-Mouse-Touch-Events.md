@@ -5,7 +5,7 @@ While the gamepad is the go to thing for games...some games like match-3 or card
 Getting mouse events is TIC-80 is ridiculously easy!
 It's all handled with the the mouse() function.  
 
-**NOTE**
+**NOTE**  
 To enable mouse/touch functionality in TIC-80, alter the cart's metadata to look like this:  
 this means the top of you file should look like this:  
 ``` lua
