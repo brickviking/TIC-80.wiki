@@ -4,13 +4,13 @@ While the gamepad is the go to thing for games...some games like match-3 or card
   
 Getting mouse events is TIC-80 is ridiculously easy!
 It's all handled with the the mouse() function.  
-If you read the TIC-80 api then you'll see mouse() returns three values:   
+If you read the TIC-80 api then you'll see [mouse](https://github.com/nesbox/TIC-80/wiki/mouse) returns three values:   
 ``` lua
 {mouse_x_coordinate, mouse_y_coordinate, mouse_pressed_state}
 ```
 in that order.  
   
-The mouse_pressed_state return true if the mouse button is pressed, and false if the mouse button isn't pressed.  
+The mouse_pressed_state returns true if the mouse button is pressed, and false if the mouse button isn't pressed.  
 The way to catch all these values is to do a multiple variable declaration:  
 ``` lua
 var1, var2, var3= val1, val2, val3
@@ -44,3 +44,27 @@ end
 ```
 This code is a rudimentary paint program. It will place a white pixel anywhere you touch.  
 ![rudi_paint](https://user-images.githubusercontent.com/32113404/32138875-7ce974ac-bc00-11e7-814f-955f40d33c27.gif)  
+  
+Another handy thing to do is to be able to read a map cell at the point clicked.  
+To do this we need to take the pixel value and floor divide by 8 to get the map cell coordinate:
+**example**  
+you click at (102,86)  
+102/8=12.75  
+ 86/8=10.75  
+  
+floor division ignores the decimal so:  
+102//8=12  
+ 85//8=10  
+  
+In this way we know the player clicked the map cell at (12,10)  
+``` lua
+mx,my,md=mouse()
+
+if md then
+ x=mx//8
+ y=my//8
+ mset(x,y,1)
+end
+map(0,0,30,17)
+```
+This code will assign the click map cell to the sprite in slot [1].  
