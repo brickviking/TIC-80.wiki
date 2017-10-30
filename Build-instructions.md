@@ -18,13 +18,19 @@ made by [@matheuslessarodrigues](https://github.com/matheuslessarodrigues)
 
 ## Linux
 
-For debian based systems, run the following commands in your Terminal:
+### Debian
+
+For Debian based systems (e.g. Ubuntu), run the following commands in your Terminal:
 ```
 sudo apt-get install git build-essential libgtk-3-dev
 git clone https://github.com/nesbox/TIC-80
 cd TIC-80
 make linux32 (or linux64/arm depending on your system)
 ```
+
+### Arch
+
+Please see the AUR package, [`tic-80`](https://aur.archlinux.org/packages/tic-80/).
 
 ## iOS / tvOS
 You can find iOS/tvOS version here https://github.com/CliffsDover/TIC-80
