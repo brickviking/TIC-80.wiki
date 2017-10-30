@@ -1,5 +1,3 @@
-# Build instructions
-
 ## Windows
 ### with Visual Studio 2015
 - install Visual Studio 2015
