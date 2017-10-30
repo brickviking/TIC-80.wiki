@@ -17,7 +17,8 @@ follow the instructions in the tutorial https://matheuslessarodrigues.github.io/
 made by [@matheuslessarodrigues](https://github.com/matheuslessarodrigues)
 
 ## Linux
-run the following commands in the Terminal
+
+For debian based systems, run the following commands in your Terminal:
 ```
 sudo apt-get install git build-essential libgtk-3-dev
 git clone https://github.com/nesbox/TIC-80
