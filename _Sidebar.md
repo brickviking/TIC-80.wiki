@@ -57,3 +57,4 @@
 * [Libraries](libraries)
 * [Tools](tools)
 * [Changelog](https://github.com/nesbox/tic.computer/releases)
+* [Build instructions](build-instructions)
