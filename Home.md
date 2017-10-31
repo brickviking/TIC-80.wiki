@@ -81,6 +81,7 @@
 * `import [sprites | cover | map]` - Import sprites or cover from .gif
 * `cls` - Clear screen
 * `demo` - Install demo carts
+* `version` - Show the current version (0.48.0)
 * `config [save | default]` - Show **config.tic** file editor, use **save** param to save current configuration, use **default** to edit default cart template
 * `keymap` - Configure keyboard buttons mapping
 * `surf` - Open carts browser
