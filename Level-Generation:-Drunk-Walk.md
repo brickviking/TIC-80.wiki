@@ -176,7 +176,7 @@ Now we can iterate over every cell and count how many are floor tiles:
 function count()
  local temp=0
  for x=MINX,MAXX do
-  for y=MINX,MAXX do
+  for y=MINY,MAXY do
    if mget(x,y)==FLOOR then
     temp=temp+1
    end
@@ -251,7 +251,7 @@ That's is all the steps involved. Here's the completed code to demonstrate how t
 ---beginning of the generator script---
 ---------------------------------------
 
---sprite variables
+--sprite constants
 FLOOR=1
 WALL=17
 DUDE=33
