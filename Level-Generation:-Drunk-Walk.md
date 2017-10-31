@@ -108,8 +108,8 @@ this makes the bot move around the level instead of dancing back and forth betwe
 --check if the move is within the board
 --boundaries
 function move_is_valid(d)
- if bot.x+d.x>MAXX-2 or bot.x+d.x<MAXX+1
- or bot.y+d.y>MAXY-2 or bot.y+d.y<MAXY+1 then
+ if bot.x+d.x>MAXX-2 or bot.x+d.x<MINX+1
+ or bot.y+d.y>MAXY-2 or bot.y+d.y<MINY+1 then
   return false
  else
   return true
