@@ -1,5 +1,3 @@
-# !!PAGE UNDER CONSTRUCTION!!
-
 In it's most basic form, the map is a way of organizing graphics.  
 You can draw in your sprites in the map editor...but that's only half the story.  
 There wouldn't be much point if you couldn't read data back from the map.  
