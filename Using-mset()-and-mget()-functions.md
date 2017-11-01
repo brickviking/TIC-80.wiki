@@ -80,3 +80,8 @@ end
 The way this works is the **CLOSED DOOR** sprite is placed among the solid wall tiles, and the **OPEN DOOR** sprite is placed among the floor tiles.  
 This means that the player's collision detection will prevent the player from walking through the closed door (given it's sprite placement)  
 but will ignore the open door because it's placed among the floor tiles.  
+  
+## BUILDING LEVELS FROM BLUEPRINTS  
+One really cool thing you can do with these functions is level building.  
+The way this works is to use *nested for loops* to iterate over an area of the map and read each cell. from there we can build a level from it.  
+I've used this method in [Lights Off
