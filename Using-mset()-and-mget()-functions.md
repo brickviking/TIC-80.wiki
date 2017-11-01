@@ -7,7 +7,7 @@ To do this we use:
 ``` lua
 mget(cell_x,cell_y)
 ```
-This takes map coordinates as arguments, and returns the ID number of the sprite drawn in that cell.  
+This takes map coordinates as arguments, and returns the ID number of the sprite put in that cell.  
 In this way we can alter game behaviour based on sprites. Some options include:  
 **collision detection  
 trip wires  
@@ -58,4 +58,25 @@ if mget(player.x, player.y) < FIRST_SOLID_SPRITE then
 end
 ```
 for a full walkthrough on collision detection, check out my tutorial on it [here](https://github.com/nesbox/TIC-80/wiki/Simple-Collision-Detection)  
+  
+These can be expanded or reduced for as many properties as you need, and as many sprites as you need.  
+I have made games with as few as three sprites, but still end up placing them in rows out of protocol.  
+  
+## OPENING DOORS  
+For this example we'll assume all the doors will always be on the right side.  
+``` lua
+--first we'll put the door sprite ID into a variable
+DOOR=slot_you_put_door_in
 
+--and we'll put the open door sprite into another variable
+OPEN_DOOR=slot_you_put_open_door_in
+
+--check if the player is by a door and has pressed (A)
+if mget(player.x+1, player.y)==DOOR and btnp(4) then
+ --set the door tile to "OPEN_DOOR"
+ mset(player.x+1, player.y,OPEN_DOOR)
+end
+```
+The way this works is the **CLOSED DOOR** sprite is placed among the solid wall tiles, and the **OPEN DOOR** sprite is placed among the floor tiles.  
+This means that the player's collision detection will prevent the player from walking through the closed door (given it's sprite placement)  
+but will ignore the open door because it's placed among the floor tiles.  
