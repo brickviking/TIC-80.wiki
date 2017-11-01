@@ -84,4 +84,4 @@ but will ignore the open door because it's placed among the floor tiles.
 ## BUILDING LEVELS FROM BLUEPRINTS  
 One really cool thing you can do with these functions is level building.  
 The way this works is to use *nested for loops* to iterate over an area of the map and read each cell. from there we can build a level from it.  
-I've used this method in [Lights Off
+I've used this method in [Lights Off](https://tic.computer/play?cart=280) So that the game board could be in the same spot, and the variations of the game board could be saved on the map, and loaded into place.
