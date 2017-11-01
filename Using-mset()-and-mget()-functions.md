@@ -49,4 +49,12 @@ if tile>=33 and tile<=47 then
  reduce_player_health()
 end
 ```
-I will only place collidable tiles after the solids row
+I will only place solid tiles after the solids row (or decorative tiles the player will neve encounter like menu or HUD sprites)  
+This makes checking collision easier:
+``` lua
+FIRST_SOLID_SPRITES=66 --the sprite ID of the first wall
+if mget(player.x, player.y) < FIRST_SOLID_SPRITE then
+ --allow player to move
+end
+```
+for a full walkthrough on collision detection, check out my tutorial on it [here](https://github.com/nesbox/TIC-80/wiki/Simple-Collision-Detection)  
