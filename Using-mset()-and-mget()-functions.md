@@ -33,4 +33,20 @@ Let's look at a few examples:
   
 ## DETECTING TILE PROPERTIES
 The easiest way to assign properties to sprites is to arrange similar tiles together.  
-For example:
+For example:  
+![sprite_properties](https://user-images.githubusercontent.com/32113404/32290575-7c145424-bf08-11e7-9262-d6a32bd23fcb.gif)  
+The non-solid floor sprites are placed in the 1st row...slots 01-15    
+The non-solid damaging sprites are placed in the 3rd row...slots 33-47  
+The solid wall tiles are placed in the 5th row slots...slots 66-79  
+  
+Now we can test for sprite properties by checking it's ID:  
+``` lua
+--first we'll take the tile the player is standing on and log it into "tile"
+tile=mget(player.x, player.y)
+
+--now we'll test it for damage properties...remember they're stored between 33-47
+if tile>=33 and tile<=47 then
+ reduce_player_health()
+end
+```
+I will only place collidable tiles after the solids row
