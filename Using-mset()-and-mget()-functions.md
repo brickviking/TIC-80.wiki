@@ -58,3 +58,4 @@ if mget(player.x, player.y) < FIRST_SOLID_SPRITE then
 end
 ```
 for a full walkthrough on collision detection, check out my tutorial on it [here](https://github.com/nesbox/TIC-80/wiki/Simple-Collision-Detection)  
+
