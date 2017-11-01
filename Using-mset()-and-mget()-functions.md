@@ -84,4 +84,12 @@ but will ignore the open door because it's placed among the floor tiles.
 ## BUILDING LEVELS FROM BLUEPRINTS  
 One really cool thing you can do with these functions is level building.  
 The way this works is to use *nested for loops* to iterate over an area of the map and read each cell. from there we can build a level from it.  
-I've used this method in [Lights Off](https://tic.computer/play?cart=280) So that the game board could be in the same spot, and the variations of the game board could be saved on the map, and loaded into place.
+I've used this method in [Lights Off](https://tic.computer/play?cart=280) So that the game board could be in the same spot, and the variations of the game board could be saved on the map, and loaded into place.  
+![lights_off](https://user-images.githubusercontent.com/32113404/32300210-741e1af2-bf26-11e7-9f0b-805740e75a0d.gif)  
+Here's a screenshot of level 1  
+  
+![map_templates](https://user-images.githubusercontent.com/32113404/32293428-1b10f9da-bf11-11e7-9c2f-954717be63d6.gif)  
+here's a view of all the levels arranged on the map.  
+  
+and last here's the code I wrote to read a map:  
+``` lua
