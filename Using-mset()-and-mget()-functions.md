@@ -93,3 +93,25 @@ here's a view of all the levels arranged on the map.
   
 and last here's the code I wrote to read a map:  
 ``` lua
+--build a level given the level coor
+--a level is 17x17 tiles
+function build_level(L)
+ local level=LEVELS[L]
+ local levelx=level[1]
+ local levely=level[2]
+ for y=0,16 do
+  for x=0,16 do
+   --read the current tile in the level template
+   local tile=mget(x+levelx,y+levely)
+   --set the current tile in the game 
+   --level to the same value
+   mset(x,y,tile)
+  end
+ end
+end
+```
+This function takes a list as an argument, in this case it is a list of the (x,y) coordinates of a level, and reads it like a book, and copies it to the game board.  
+
+These are just a few of the things you can do with the mset() mget() functions.  
+  
+If you have questions or requests for future tutorials, then email me at bearknucklesketching@gmail.com
