@@ -49,7 +49,7 @@ if tile>=33 and tile<=47 then
  reduce_player_health()
 end
 ```
-I will only place solid tiles after the solids row (or decorative tiles the player will neve encounter like menu or HUD sprites)  
+I will only place solid tiles after the solids row (or decorative tiles the player will never encounter such as menu or HUD sprites)  
 This makes checking collision easier:
 ``` lua
 FIRST_SOLID_SPRITES=66 --the sprite ID of the first wall
