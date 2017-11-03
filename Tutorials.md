@@ -21,6 +21,4 @@ If you have written a tutorial you'd like to share, please add it to the list be
 | [Handling Mouse/Touch Events](https://github.com/nesbox/TIC-80/wiki/Handling-Mouse-Touch-Events)         | [@BearThorne](https://github.com/bearthorne)                                          |<img src="https://user-images.githubusercontent.com/32113404/32138875-7ce974ac-bc00-11e7-814f-955f40d33c27.gif" width="240">       |
 | [Level Generation: Drunk Walk](https://github.com/nesbox/TIC-80/wiki/Level-Generation:-Drunk-Walk)         | [@BearThorne](https://github.com/bearthorne)                                          |<img src="https://user-images.githubusercontent.com/32113404/31851393-7f805950-b62a-11e7-8902-93aa1ccb4175.gif" width="240">       |
 | [Pathfinding: BFS Algorithm](https://github.com/nesbox/TIC-80/wiki/Pathfinding:-BFS-Algorithm)         | [@BearThorne](https://github.com/bearthorne)                                          |<img src="https://user-images.githubusercontent.com/32113404/32105181-2e52b7c2-baed-11e7-848d-3c2bd2b689c5.gif" width="240">       |
-
-
-
+| [Pathfinding: GBF Algorithm](https://github.com/nesbox/TIC-80/wiki/Pathfinding:-GBF-Algorithm)         | [@BearThorne](https://github.com/bearthorne)                                          |<img src="https://user-images.githubusercontent.com/32113404/32371678-c62cb6e8-c05f-11e7-9e8c-b67cc07d7f58.gif" width="240">       |
