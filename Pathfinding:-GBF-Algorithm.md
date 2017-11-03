@@ -5,7 +5,8 @@ It's essentially a smarter version of the [BFS Algorithm](https://github.com/nes
   
 This is what the gbf looks like:  
 ![gbf_shortest_path](https://user-images.githubusercontent.com/32113404/32371678-c62cb6e8-c05f-11e7-9e8c-b67cc07d7f58.gif)  
-
+I'll link the cart here when it's uploaded.  
+  
 The thing that makes GBF smarter is it has a way of deciding what tiles to explore and which to ignore.  
 And any tiles we can ignore will boost the speed of the pathfinder.  
   
@@ -135,14 +136,15 @@ So by simply switching them, all the other tiles keep their relative positions.
 And with so with the addition of a scoring system (based on manhattan distance)  
 and a way to prioritize lists based on that score  
 we can make our pathfinder more efficient:  
-  
+
 But remember, this algorithm works by making *educated guesses*.  
 So what happens if it guesses wrong?  
 ![gbf_long_path](https://user-images.githubusercontent.com/32113404/32371687-d44c35aa-c05f-11e7-9ab1-9b8fd37e1936.gif)  
 The shortest path is not found!  
   
 The Greedy Best First Algorithm **does not guarantee the shortest path!!!**  
-But often enough (especially in simple or open levels) it will return a path faster then the BFS Algorithm.
+But often enough (especially in simple or open levels) it can return a path twice as fast as the BFS Algorithm.  
+![bfs_vs_gbf](https://user-images.githubusercontent.com/32113404/32376467-dae62d68-c072-11e7-9464-6efe4cf2e153.gif)  
   
 This makes it best suited for times when the shortest path isn't needed.  
 For example:  
@@ -297,6 +299,8 @@ function TIC()
 	spr(50,e.x*8,e.y*8,0)
 end
 ```
+  
+And the method for implementing it is identical to the way we did the BFS Algorithm in the previous tutorial!  
   
 please feel free to use any portion of this code in your own projects. Just throw a credit to me at the top of your file and call it a day! :)  
   
