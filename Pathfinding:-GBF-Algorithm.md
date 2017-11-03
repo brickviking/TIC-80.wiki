@@ -1,5 +1,3 @@
-# !!PAGE UNDER CONSTRUCTION!!
-
 The next pathfinding algorithm we'll be looking at is called **GREEDY BEST FIRST** (GBF).  
 It's essentially a smarter version of the [BFS Algorithm](https://github.com/nesbox/TIC-80/wiki/Pathfinding:-BFS-Algorithm) I covered in the previous tutorial. So if you haven't read that then you may get a little lost here.  
   
