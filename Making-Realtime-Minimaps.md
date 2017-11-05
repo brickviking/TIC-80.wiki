@@ -36,20 +36,100 @@ function minimap_simple()
  --nested for loops again
  for x=MINX,MAXX-1 do
   for y=MINY,MAXY-1 do
-   --check the cell property and assign an appropriate collor
+   --check the cell property and assign an appropriate color
+
+   --if it's a wall then make it DARK GREY
    if mget(x,y)>=WALL then pix(x,y,3) end
+
+   --if it's not a wall then make it LIGHT GREY
    if mget(x,y)<WALL then pix(x,y,10) end
-   if x==p.x and y==p.y then pix(x,y,6) end
+
+   --if it's a blank space then make it DARK BLUE
+   if mget(x,y)==SPACE then pix(x,y,2) end
   end
  end
 end
 ```
   
 What's happening is we've checked if the cell is a *solid* or not (based on sprite placement)  
+and draws the color we've chosen to represent that on the map.  
 If you're confused by this then you really need to check out that tutorial on mset() and mget() [here](https://github.com/nesbox/TIC-80/wiki/Using-mset()-and-mget()-functions)  
 It goes into detail about setting "sprite properties".  
   
+## DRAWING OBJECTS ON THE MAP  
+If you look at the minimap screenshot above, You'll notice it also has three colored dots:  
+RED GREEN and ORANGE.  
+These represent the:  
+PLAYER, EXIT, and ,KEY respectively.  
+The way we make this work is to add three lines to the bottom of our code:  
+``` lua
+  --if the current pixel is over the player then make it red
+  if p.x==x and p.y==y then pix(x,y,6) end
 
+  --if the current pixel is over the exit then make it green
+  if mset(x,y)==EXIT then pix(x,y,11) end
+
+  --if the current pixel is over the key then make it orange
+  if mset(x,y)==KEY then pix(x,y,9) end
+```
+This makes the little colored blips to help the player find all the stuff.   
+  
+## GOING FURTHER  
+This is just a simple version...  
+There's a few things we can do to make it even better.  
+We'll add an offset to allow us to move the map to other areas on the screen.  
+We'll also add more code to make a full colored map.  
+  
+``` lua
+--sprite constants
+SPACE=0
+WALL=17
+
+TILE_GREEN=1
+TILE_BROWN=2
+TILE_BLUE =3
+
+WALL_GREEN=17
+WALL_BROWN=18
+WALL_BLUE =19
+
+MOX=1     --minimap offset x
+MOY=15*8-3 --minimap offset y
+
+function mini_map()
+ for x=-1,30 do
+  for y=-1,17 do
+
+   if mget(x,y)==TILE_GREEN then
+    pix(x+MOX,y+MOY,11)
+
+   elseif mget(x,y)==TILE_BROWN then
+    pix(x+MOX,y+MOY,9)	
+
+   elseif mget(x,y)==TILE_BLUE then
+    pix(x+MOX,y+MOY,8)
+	
+   elseif mget(x,y)==WALL_GREEN then
+    pix(x+MOX,y+MOY,5)
+
+   elseif mget(x,y)==WALL_BROWN then
+    pix(x+MOX,y+MOY,4)
+	
+   elseif mget(x,y)==WALL_BLUE then
+    pix(x+MOX,y+MOY,2)
+
+   else
+    pix(x+MOX,y+MOY,7) --space color
+   end
+
+   if x==p.x and y==p.y then
+    pix(x+MOX,y+MOY,6) --player color
+   end
+  end
+ end
+end
+```
+  
 ``` lua
 -- title:  mini-map
 -- author: Bear Thorne
