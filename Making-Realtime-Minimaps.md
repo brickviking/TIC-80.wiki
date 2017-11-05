@@ -21,24 +21,34 @@ Again we will be using nested for loops to iterate over the entire map area.
 From there we will read each cell and decide what color pixel to draw based on the cell sprite's property.  
 Here's the basic version:  
 ``` lua
---first some spite
+--first some spite constants
 SPACE=0
 WALL=17
 
+--also the map size
+MINX=0
 MAXX=30
+MINY=0
 MAXY=17
 
+--here's the minimap function
 function minimap_simple()
- for x=0,MAXX-1 do
-  for y=0,MAXY-1 do
+ --nested for loops again
+ for x=MINX,MAXX-1 do
+  for y=MINY,MAXY-1 do
+   --check the cell property and assign an appropriate collor
    if mget(x,y)>=WALL then pix(x,y,3) end
    if mget(x,y)<WALL then pix(x,y,10) end
    if x==p.x and y==p.y then pix(x,y,6) end
   end
  end
 end
-
 ```
+  
+What's happening is we've checked if the cell is a *solid* or not (based on sprite placement)  
+If you're confused by this then you really need to check out that tutorial on mset() and mget() [here](https://github.com/nesbox/TIC-80/wiki/Using-mset()-and-mget()-functions)  
+It goes into detail about setting "sprite properties".  
+  
 
 ``` lua
 -- title:  mini-map
