@@ -1,6 +1,18 @@
 For one of my projects, (a dungeon crawler) I decided I wanted a minimap to help the player navigate the levels.  
-The levels are generated using the [Drunk Walk]() algorithm so 
- 
+The levels are generated using the [Drunk Walk](https://github.com/nesbox/TIC-80/wiki/Level-Generation:-Drunk-Walk) algorithm so I wasn't going to be able to draw them beforehand.  
+I needed a way to read the map and draw a minimap based on the layout.  
+Immediately I thought of the ```pix()``` function.  
+  
+## HOW TO USE PIX()  
+this function is very straightforward.  
+It takes two or three arguments, based on the function you want:  
+```pix( x_coor, y_coor, color_index)```
+This will take the pixel at the given (x,y) coordinates and make it the color you specified.  
+If you leave off the color_index, it will return the current color index of that pixel.  
+
+## DRAWING THE MAP  
+The idea of drawing the map is very similar to the 
+``` lua
 -- title:  mini-map
 -- author: Bear Thorne
 -- desc:   a dynamically drawn minimap
@@ -103,3 +115,4 @@ function TIC()
 
  draw()
 end
+```
