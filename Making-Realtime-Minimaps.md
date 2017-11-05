@@ -16,7 +16,30 @@ This will take the pixel at the given (x,y) coordinates and make it the color yo
 If you leave off the color_index, it will return the current color index of that pixel.  
 
 ## DRAWING THE MAP  
-The idea of drawing the map is very similar to the section "Building Levels From Blueprints" in my tutorial on the [mset() mget()]
+The idea of drawing the map is very similar to the section "Building Levels From Blueprints" in my tutorial on [Using mset() and mget()](https://github.com/nesbox/TIC-80/wiki/Using-mset()-and-mget()-functions).  
+Again we will be using nested for loops to iterate over the entire map area.  
+From there we will read each cell and decide what color pixel to draw based on the cell sprite's property.  
+Here's the basic version:  
+``` lua
+--first some spite
+SPACE=0
+WALL=17
+
+MAXX=30
+MAXY=17
+
+function minimap_simple()
+ for x=0,MAXX-1 do
+  for y=0,MAXY-1 do
+   if mget(x,y)>=WALL then pix(x,y,3) end
+   if mget(x,y)<WALL then pix(x,y,10) end
+   if x==p.x and y==p.y then pix(x,y,6) end
+  end
+ end
+end
+
+```
+
 ``` lua
 -- title:  mini-map
 -- author: Bear Thorne
