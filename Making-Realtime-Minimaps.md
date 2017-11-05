@@ -16,7 +16,7 @@ This will take the pixel at the given (x,y) coordinates and make it the color yo
 If you leave off the color_index, it will return the current color index of that pixel.  
 
 ## DRAWING THE MAP  
-The idea of drawing the map is very similar to the section "Building Levels From Blueprints" in my tutorial on [Using mset() and mget()](https://github.com/nesbox/TIC-80/wiki/Using-mset()-and-mget()-functions).  
+The idea of drawing the map is very similar to the section **"Building Levels From Blueprints"** in my tutorial on [Using mset() and mget()](https://github.com/nesbox/TIC-80/wiki/Using-mset()-and-mget()-functions).  
 Again we will be using nested for loops to iterate over the entire map area.  
 From there we will read each cell and decide what color pixel to draw based on the cell sprite's property.  
 Here's the basic version:  
@@ -76,7 +76,11 @@ This makes the little colored blips to help the player find all the stuff.
   
 ## GOING FURTHER  
 This is just a simple version...  
-There's a few things we can do to make it even better.  
+  
+Here's an example map, like you might find on a capture the flag game:  
+![color_minimap](https://user-images.githubusercontent.com/32113404/32418327-4e6a4240-c22d-11e7-87cd-9075adc13812.gif)  
+  
+There's a few things we'll be doing to make this work like you see here.  
 We'll add an offset to allow us to move the map to other areas on the screen.  
 We'll also add more code to make a full colored map.  
   
@@ -129,7 +133,12 @@ function mini_map()
  end
 end
 ```
+This will make a color map, but you'll have to manually assign colors to each sprite.  
+I am working towards making it read the average color of a sprite to use as the pixel color...  
+but this is a plan for some time in the future.  
   
+Here's the code for the complete minimap above.  
+It should be fairly straightforward to modify for other purposes:  
 ``` lua
 -- title:  mini-map
 -- author: Bear Thorne
@@ -234,3 +243,11 @@ function TIC()
  draw()
 end
 ```
+This is the basic idea for minimaps...  
+with a little work you could make it scroll to show a small portion of the map...  
+or you could make it toggle on and off...  
+or even use an item that could be found to show enemies or power-ups on the map.  
+  
+Please feel free to use any portion of this code in your own projects. Just leave me a small credit at the top of you're file and bob's your uncle! :)  
+  
+If you have questions or requests for future tutorials...email me at bearknucklesketching@gmail.com  
