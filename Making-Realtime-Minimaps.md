@@ -1,3 +1,4 @@
+# PAGE UNDER CONSTRUCTION
 For one of my projects, (a dungeon crawler) I decided I wanted a minimap to help the player navigate the levels.  
 The levels are generated using the [Drunk Walk](https://github.com/nesbox/TIC-80/wiki/Level-Generation:-Drunk-Walk) algorithm so I wasn't going to be able to draw them beforehand.  
 I needed a way to read the map and draw a minimap based on the layout.  
@@ -11,7 +12,7 @@ This will take the pixel at the given (x,y) coordinates and make it the color yo
 If you leave off the color_index, it will return the current color index of that pixel.  
 
 ## DRAWING THE MAP  
-The idea of drawing the map is very similar to the 
+The idea of drawing the map is very similar to "
 ``` lua
 -- title:  mini-map
 -- author: Bear Thorne
