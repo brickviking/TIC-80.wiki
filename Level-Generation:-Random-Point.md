@@ -1,4 +1,79 @@
-# PAGE UNDER CONSTRUCTION
+# !!!PAGE UNDER CONSTRUCTION!!!
+  
+This Level Generator is one I wrote myself.  
+The goal was to end up with a "braid" maze.  
+Which is just a maze without any dead-ends.  
+  
+This is opposite from the Drunk Walk Generator in that it starts with a blank room and adds the walls.  
+So the first step will be to make the blank room.  
+  
+We need to fill the level with floor tiles.  
+We'll use nested for loops to do that:  
+``` lua
+--map size constants
+MAXX=29
+MAXY=16
+MINX=0
+MINY=0
+
+--fill the screen with floor tiles
+function floor()
+ for x=MINX,MAXX do
+  for y=MINY,MAXY do
+   mset(x,y,TILE)
+  end 
+ end
+end
+```
+This is simple...iterate over every map cell and make it a floor.  
+  
+Next we'll add the perimeter wall.
+``` lua
+--create a perimeter wall
+function perimeter()
+ for x=MINX,MAXX do
+  for y=MINY,MAXY do
+   
+   --if x is 0 or 29 then it's a side wall
+   --and we want to put walls there
+   if x==MINX or x==MAXX then
+    mset(x,y,WALL)
+
+   --if y is 0 or 16 then it's a top or bottom wall
+   --and we want to put walls there too
+   elseif y==MINY or y==MAXY then
+    mset(x,y,WALL)
+   end
+  end
+ end
+end
+```
+This just builds a perimeter wall around the level.  
+  
+Now you could have the generator randomly pick tiles to build on...  
+but it would be repeatedly checking the same tiles.  
+This isn't efficient and will make the generator take longer than necessary.  
+The way to get around this is to build a list of all available tiles:  
+``` lua
+--first declare the empty tile list
+tiles={}
+
+--now more nested for loops to
+--build a table of available tiles
+function log_all_tiles()
+ for x=MINX,MAXX do
+  for y=MINY,MAXY do
+   --if the current cell is a floor tile then
+   if mget(x,y)==TILE then
+    --log it into the tiles list
+    table.insert(tiles,#tiles+1,{x,y})
+   end
+  end
+ end
+end
+```
+And now we randomly pick tiles from the list...then remove them as we use them.  
+In this way we never check the same tile twice!
 
 ``` lua
 -- title:  braid
