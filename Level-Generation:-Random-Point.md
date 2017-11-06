@@ -53,11 +53,57 @@ function perimeter()
  end
 end
 ```
-This just builds a perimeter wall around the level.  
+Here's the result of these two functions:  
+![blank_room](https://user-images.githubusercontent.com/32113404/32466867-0cfaf25a-c30e-11e7-9ebb-8fbebf881f07.gif)  
   
-Now you could have the generator randomly pick tiles to build on...  
+Now we'll code the rules the generator uses to decide wether or not to build a wall.  
+It works by checking certain tiles around the given cell.  
+That pattern is:  
+![rules_01](https://user-images.githubusercontent.com/32113404/32440735-0f17490c-c2ba-11e7-9d56-907e5d58789c.gif)  
+Here the red "X" shows the areas that must be clear if it will build a wall.  
+In the first rule it's:  
+Three above and Three below  
+In the second rule it's:  
+Three to the left and three to the right.  
+  
+if either of these rules are true then a wall is built.  
+The tiles without an "X" are ignored completely.  
+Here's the code to do this:  
+``` lua
+--check tile for buildability
+function tile_is_good(n)
+ --extract the (x,y) coors from the given cell.
+ local x=n[1]
+ local y=n[2]
+
+ if --top three are clear and
+    mget(x  ,y-1)<WALL and --top
+    mget(x+1,y-1)<WALL and --top right
+    mget(x-1,y-1)<WALL and --top left
+    --bottom three are clear or
+    mget(x  ,y+1)<WALL and --bottom
+    mget(x+1,y+1)<WALL and --bottom right
+    mget(x-1,y+1)<WALL or  --bottom left
+
+    --left three are clear and
+    mget(x-1,y  )<WALL and --left
+    mget(x-1,y-1)<WALL and --left top  
+    mget(x-1,y+1)<WALL and --left bottom
+    --right three are clear then
+    mget(x+1,y  )<WALL and --right
+    mget(x+1,y-1)<WALL and --right top
+    mget(x+1,y+1)<WALL then--right bottom
+  return true
+ else
+  return false
+ end
+end
+
+```
+
+Now you could have the generator randomly pick any tile to build on...  
 but it would be repeatedly checking the same tiles.  
-This isn't efficient and will make the generator take longer than necessary.  
+This is inefficient and will end up making the generator take longer than necessary.  
 The way to get around this is to build a list of all available tiles:  
 ``` lua
 --first declare the empty tile list
@@ -78,7 +124,11 @@ function log_all_tiles()
 end
 ```
 And now we can randomly pick tiles from the list...then remove them as we use them.  
-In this way we never check the same tile twice!
+In this way we will never check the same tile twice!  
+  
+
+
+
 
 ``` lua
 -- title:  braid
