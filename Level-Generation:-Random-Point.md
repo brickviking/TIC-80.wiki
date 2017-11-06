@@ -104,6 +104,7 @@ end
 Now you could have the generator randomly pick any tile to build on...  
 but it would be repeatedly checking the same tiles.  
 This is inefficient and will end up making the generator take longer than necessary.  
+(I used this method in my first version...and I gave up waiting for it to finish!)
 The way to get around this is to build a list of all available tiles:  
 ``` lua
 --first declare the empty tile list
@@ -126,9 +127,50 @@ end
 And now we can randomly pick tiles from the list...then remove them as we use them.  
 In this way we will never check the same tile twice!  
   
+We'll use this in the next function...  
+It's where we actually build the walls:  
+``` lua
+--lay a wall at a random point
+function lay_wall()
+ --pick a random index within the range of the "tiles" list
+ local index=math.random(1,#tiles)
+ --get the tile at that index and log it into "cell"
+ local cell=tiles[index]
+ --get the (x,y) for easier use
+ local x=cell[1]
+ local y=cell[2]
 
-
-
+ --here we evaluate the tile
+ if tile_is_good(cell) then
+  --if it passed then we build a wall there
+  mset(x,y,WALL)
+ end
+ --last we remove that tile...even if we didn't build a wall on it.
+ table.remove(tiles,index)
+end
+```
+As you can see, once the function evaluates a tile it either:  
+builds a wall then removes it from the list,  
+or simply removes it from the list.  
+  
+Here's I've drawn red dots to show every tile still in the list.  
+Watch them get removed as they're checked!  
+![tile_list_vis](https://user-images.githubusercontent.com/32113404/32462021-8ca1c27e-c2fd-11e7-9d62-1688c1dcbeeb.gif)  
+once the "tiles" list is empty...you're done!  
+  
+As you can see, this generator only makes rows and columns...  
+But you can change that by simply modifying the rules it follows!  
+  
+Here's an alternate set of rules:  
+![rules_02](https://user-images.githubusercontent.com/32113404/32440844-92b2640e-c2ba-11e7-8a82-2948ca986d6f.gif)  
+  
+And here's the result of those rules:  
+![braids_2](https://user-images.githubusercontent.com/32113404/32440757-270ced28-c2ba-11e7-874e-90a423c09278.gif)  
+  
+This set of rules allows corners, but also allows dead ends.  
+So by definition it isn't a "braid" maze.  
+However, you can try different rules to create different results!  
+  
 
 ``` lua
 -- title:  braid
