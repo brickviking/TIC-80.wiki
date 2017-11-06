@@ -1,8 +1,13 @@
 # !!!PAGE UNDER CONSTRUCTION!!!
-  
+![columns](https://user-images.githubusercontent.com/32113404/32440645-b87e3bc8-c2b9-11e7-9e37-0e21414d6b70.gif)  
 This Level Generator is one I wrote myself.  
 The goal was to end up with a "braid" maze.  
 Which is just a maze without any dead-ends.  
+  
+Here's how it works:  
+1. pick a **random point** in the level  
+2. evaluate it by certain rules  
+3. then decide wether to build a wall there or leave it blank  
   
 This is opposite from the Drunk Walk Generator in that it starts with a blank room and adds the walls.  
 So the first step will be to make the blank room.  
@@ -72,7 +77,7 @@ function log_all_tiles()
  end
 end
 ```
-And now we randomly pick tiles from the list...then remove them as we use them.  
+And now we can randomly pick tiles from the list...then remove them as we use them.  
 In this way we never check the same tile twice!
 
 ``` lua
