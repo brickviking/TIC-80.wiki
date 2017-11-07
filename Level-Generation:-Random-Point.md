@@ -104,7 +104,7 @@ end
 Now you could have the generator randomly pick any tile to build on...  
 but it would be repeatedly checking the same tiles.  
 This is inefficient and will end up making the generator take longer than necessary.  
-(I used this method in my first version...and I gave up waiting for it to finish!)
+(I used this method in my first version...and I gave up waiting for it to finish!)  
 The way to get around this is to build a list of all available tiles:  
 ``` lua
 --first declare the empty tile list
@@ -157,6 +157,22 @@ Here's I've drawn red dots to show every tile still in the list.
 Watch them get removed as they're checked!  
 ![tile_list_vis](https://user-images.githubusercontent.com/32113404/32462021-8ca1c27e-c2fd-11e7-9d62-1688c1dcbeeb.gif)  
 once the "tiles" list is empty...you're done!  
+
+Last we'll make a function to bundle all these steps together:  
+``` lua
+--build the game map
+function build_map()
+ --put a wall at a random point
+ lay_wall()
+ --if the "tiles" list isn't empty then
+ if #tiles>0 then
+  --do it again
+  build_map()
+ end
+end
+```
+Calling this function will build the level instantly...
+(or as fast as your system can crunch those numbers)
   
 As you can see, this generator only makes rows and columns...  
 But you can change that by simply modifying the rules it follows!  
@@ -171,11 +187,14 @@ This set of rules allows corners, but also allows dead ends.
 So by definition it isn't a "braid" maze.  
 However, you can try different rules to create different results!  
   
-
+I have written a better (and more complicated) generator that generates *true* braid mazes...  
+But it will be covered in another tutorial.  
+  
+Here's the complete code for this generator:  
 ``` lua
--- title:  braid
+-- title:  Braid Maze
 -- author: Bear Thorne
--- desc:   Braid Maze Algorithm
+-- desc:   Random Point Level Generator
 -- script: lua
 
 TILE=1
@@ -193,7 +212,7 @@ function floor()
  for x=MINX,MAXX do
   for y=MINY,MAXY do
    mset(x,y,TILE)
-  end 
+  end
  end
 end
 
@@ -226,23 +245,23 @@ function tile_is_good(n)
  local x=n[1]
  local y=n[2]
 
- if --top three are clear and
-    mget(x  ,y-1)<WALL and --top
-    mget(x+1,y-1)<WALL and --top right
-    mget(x-1,y-1)<WALL and --top left
+ if --top three are clear
+    mget(x  ,y-1)<WALL and
+    mget(x+1,y-1)<WALL and
+    mget(x-1,y-1)<WALL and
     --bottom three are clear
-    mget(x  ,y+1)<WALL and --bottom
-    mget(x+1,y+1)<WALL or  --bottom right
-    mget(x-1,y+1)<WALL or  --bottom left
+    mget(x  ,y+1)<WALL and
+    mget(x+1,y+1)<WALL and
+    mget(x-1,y+1)<WALL or
 
-    --left three are clear and
-    mget(x-1,y  )<WALL and --left
-    mget(x-1,y-1)<WALL and --left top  
-    mget(x-1,y+1)<WALL and --left bottom
+    --left three are clear
+    mget(x-1,y  )<WALL and
+    mget(x-1,y-1)<WALL and 
+    mget(x-1,y+1)<WALL and
     --right three are clear
-    mget(x+1,y  )<WALL and --right
-    mget(x+1,y-1)<WALL then--right top
-    mget(x+1,y+1)<WALL then--right bottom
+    mget(x+1,y  )<WALL and
+    mget(x+1,y-1)<WALL and
+    mget(x+1,y+1)<WALL then
   return true
  else
   return false
@@ -255,10 +274,18 @@ function lay_wall()
  local cell=tiles[index]
  local x=cell[1]
  local y=cell[2]
- if tile_is_good(cell) then
-  mset(x,y,WALL)
- end
+  if tile_is_good(cell) then
+   mset(x,y,WALL)
+  end
  table.remove(tiles,index)
+end
+
+--build the game map
+function build_map()
+ lay_wall()
+ if #tiles>0 then
+  build_map()
+ end
 end
 
 --draw screen
@@ -271,17 +298,20 @@ function init()
  floor()
  perimeter()
  log_all_tiles()
+ build_map()
 end
 
 init()
 function TIC()
-
- if #tiles>0 then
-  lay_wall()
- end
  draw()
+ --press (A) to build another maze
  if btnp(4) then
   init()
  end
 end
 ```
+  
+Feel free to use any portion of the above code in your own projects!  
+Just put a credit to me at the top of your file and we be having no problems :)  
+  
+If you have questions or requests for future tutorials then email me at bearknucklesketching@gmail.com
