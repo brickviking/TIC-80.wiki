@@ -33,13 +33,19 @@ make linux32 (or linux64/arm depending on your system)
 Please see the AUR package, [`tic-80`](https://aur.archlinux.org/packages/tic-80/).
 
 ### ALT Linux 64-bit
+Install devel packages needed to compile:
+
+```
+apt-get install git automake libgtk+3-devel libreadline-devel
+```
+We need to compile TIC and 3rd-party libs, precompiled libs are not suitable
 ```
 mkdir tic
 cd tic
 
 git clone https://github.com/nesbox/TIC-80
 ```
-Lets build 3rd-party libs first:
+Lets build 3rd-party libs:
 ```
 git clone https://github.com/nesbox/3rd-party
 cd 3rd-party
