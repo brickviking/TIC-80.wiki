@@ -5,6 +5,7 @@
 1. [Pico2Tic](#pico2tic)
 1. [LZW Image Compression](#lzw-image-compression)
 1. [FC-RLE: RLE Image Compression](#fc-rle-rle-image-compression)
+1. [LZW compression(JavaScript)](#lzw-compression-(javascript))
 
 ## PSLIB
 All kind of particles  
@@ -33,3 +34,7 @@ Compress image and store it as string. Decompress in Lua.
 ## FC-RLE: RLE Image Compression
 Compress an image and store it as a string in run-length encoding. Decompress it in game with a few small helper functions.
 [fc-rle](https://github.com/josefnpat/fc-rle)
+
+## LZW compression (JavaScript) 
+Javascript implementation of LZW compress and decompress algorithm. Copyright (C) 2009 Mark Lomas
+[LZW compress](https://tic.computer/play?cart=135)
