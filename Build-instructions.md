@@ -29,6 +29,28 @@ cd TIC-80
 make linux
 ```
 
+### Raspberry Pi
+Add jessie-backports repo to /etc/apt/sources.list:  
+`deb http://ftp.debian.org/debian jessie-backports main`  
+
+then run `apt-get update` (don't worry about GPG)  
+
+Install needed soft:  
+`sudo apt-get install git build-essential libgtk-3-dev libsdl2-dev zlib1g-dev`  
+
+Install liblua5.3-dev from jessie-backports:  
+`sudo apt-get install -t jessie-backports liblua5.3-dev` 
+ 
+Get fresh TIC-80 and compile  
+```
+git clone https://github.com/nesbox/TIC-80` 
+cd TIC-80 
+make linux
+```
+
+run it: `sh /bin/tic`  
+Enjoy!  
+
 ### Arch
 
 Please see the AUR package, [`tic-80`](https://aur.archlinux.org/packages/tic-80/).
