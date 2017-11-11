@@ -31,8 +31,11 @@ make linux
 
 ### Raspberry Pi (Retropie)
 Exit to shell by press F4 and upgrade the system:
+
+```
 sudo apt-get update
 sudo apt-get dist-upgrade
+```
 
 Add jessie-backports repo to /etc/apt/sources.list:  
 `deb http://ftp.debian.org/debian jessie-backports main`  
