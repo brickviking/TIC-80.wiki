@@ -7,6 +7,9 @@ For use this function you need to set [cartridge metadata](Home#cartridge-metada
 Be careful, activating mouse support will turn off the gamepad.
 
 ## Example
+
+![Example 1](https://imgur.com/XIdyNN1.gif)
+
 ``` lua
 -- title:  mouse demo
 -- author: Raidez
@@ -32,6 +35,9 @@ end
 ```
 
 ## Example 2
+
+![Example 2](https://imgur.com/JTDD67u.gif)
+
 ``` lua
 -- title:  demo mouse
 -- author: Filippo
