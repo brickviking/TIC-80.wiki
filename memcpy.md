@@ -11,6 +11,9 @@ This function allow to copy a continuous block of the [RAM](RAM) memory of TIC t
 Address are in hexadecimal format, values are decimal.
 
 ## Example memcpy
+
+![Example](https://imgur.com/azJq4Ak.png)
+
 ``` lua
 -- demo memcpy
 function TIC()
