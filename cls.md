@@ -12,6 +12,9 @@ Usually is called inside TIC() function, but it's not mandatory. You can make so
 _Tips: Use a color over 15 to see some special fill pattern_
 
 ## Example:
+
+![Example](https://imgur.com/IoKDAi0.gif)
+
 ``` lua
 -- cls demo
 c=0
