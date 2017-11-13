@@ -13,6 +13,9 @@ It can also be used with **hold** and **period** parameters that allow to return
 Time is expressed in ticks: at 60 fps it means you need to use 120 to wait 2 seconds.
 
 ## Example:
+
+![Example](https://imgur.com/jo323fP.gif)
+
 ``` lua
 -- btnp demo: move the rectangle in 10 pixels step, 
 -- every time one direction keys is pressed.
