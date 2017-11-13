@@ -13,6 +13,9 @@ This function draw a colored filled rectangle at the position request.
 If you need to draw only the border see [rectb](rectb)  
 
 ## Example
+
+![Example](https://imgur.com/CxKY5A2.gif)
+
 ``` lua
 -- rect demo
 x=120
