@@ -8,6 +8,9 @@ time    -> ticks elapsed from game start
 The function return elapsed time from the start of the cartridge expressed in _milliseconds_. Useful to take track of the time, animate items and rise events.
 
 ## Example
+
+![Example](https://imgur.com/A6apDDY.gif)
+
 ``` lua
 -- time demo
 
