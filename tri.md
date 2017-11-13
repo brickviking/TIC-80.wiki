@@ -14,6 +14,9 @@ tri x1 y1 x2 y2 x3 y3 color
 It draw a triangle filled with **color**
 
 ## Example:
+
+![Example](https://imgur.com/McGVad3.gif)
+
 ``` lua
 -- title:  triangle demo
 -- author: Filippo
