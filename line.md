@@ -13,6 +13,9 @@ It draw a straight colored line from (x0,y0) point to (x1,y1) point.
 
 ## Example with only and only lines:
 (and very little math)
+
+![Example](https://imgur.com/xhdT0tb.gif)
+
 ``` lua
 -- line demo
 pi8=math.pi/8
