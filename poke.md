@@ -11,7 +11,7 @@ The address should be specified in hexadecimal format, and values should be give
 
 ## Example of poke
 
-![Example 1](https://imgur.com/a/A93UW.gif)
+![Example 1](https://imgur.com/AOUr7qX.gif)
 
 ``` lua
 -- demo poke
