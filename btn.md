@@ -9,6 +9,9 @@ This function allow to read the status of one of the buttons attached to TIC.
 The function return *true* when the key interrogated using its **id**, is pressed.  
 
 ## Example courtesy of Rain_Effect:
+
+![Example](https://imgur.com/jKeP1h4.gif)
+
 ``` lua
 --Key Test Project
 --By Rain_Effect
