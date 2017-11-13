@@ -14,6 +14,9 @@ This function color a pixel at the [coordinates](coordinate) specified.
 The function can be used also to interrogate the **color** of a pixel in the screen. 
 
 ## Example put a color
+
+![Example 1](https://imgur.com/ydW0Ttm.gif)
+
 ``` lua
 -- demo pix
 cls(0)
@@ -28,6 +31,9 @@ end
 ```
 
 ## Example read a color
+
+![Example 2](https://imgur.com/HpYZqSw.gif)
+
 ``` lua
 --demo pix read
 t=0
