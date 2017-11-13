@@ -16,6 +16,9 @@ _Tip 1: pmem depends of cartridge hash (md5), so don't change your lua script if
 _Tip 2: use *saveid:* with a personalized string in the header [metadata](https://github.com/nesbox/tic.computer/wiki#cartridge-metadata)  to override default MD5 calculation. This allow user to update carts without losing saved state._
 
 ## Example:
+
+![Example](https://imgur.com/UVV00WN.png)
+
 ``` lua
 --pmem demo
 --load saved value at slot zero and save it back
