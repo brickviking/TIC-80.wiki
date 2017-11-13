@@ -13,6 +13,9 @@ _tips:_
 2. Use the command [cls](cls) from console to clean the output from trace   
 
 ## Example
+
+![Example](https://imgur.com/XtAHlsK.png)
+
 ``` lua
 -- trace demo
 cls()
