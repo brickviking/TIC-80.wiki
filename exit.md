@@ -5,6 +5,9 @@ exit
 Interrupt program execution and return to the console at the END of the TIC function.
 
 ## Example:
+
+![Example](https://imgur.com/67HwOmp.gif)
+
 ```
 -- title:  exit API Command Demo (Lua)
 -- author: StinkerB06
