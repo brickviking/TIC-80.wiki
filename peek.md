@@ -13,6 +13,9 @@ It's useful to access resources created with the integrated tools like [sprite](
 Address are in hexadecimal format but values are decimal.
 
 ## Example peek/poke
+
+![Example](https://imgur.com/TPRc4a7.png)
+
 ``` lua
 -- demo peek/poke
 
