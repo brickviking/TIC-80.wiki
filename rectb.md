@@ -13,6 +13,9 @@ This function draw a rectangle border of one pixel size at the position request.
 If you need to fill the rectangle with a color see [rect](rect) instead.  
 
 ## Example
+
+![Example 1](https://imgur.com/MN3cnaB.gif)
+
 ``` lua
 -- 'rectb' demo
 x=104
@@ -31,6 +34,9 @@ end
 ```
 
 ## Second example
+
+![Example 2](https://imgur.com/uDzfyeI.gif)
+
 ``` lua
 -- 'rectb' demo by Filippo, refactored by Al Rado
 
