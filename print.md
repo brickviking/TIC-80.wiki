@@ -19,6 +19,9 @@ This will simply print text to the screen using the font defined in config.
 
 
 ## Example 1
+
+![Example 1](https://i.imgur.com/FBEiXYY.png)
+
 ``` lua
 -- title:  print centered
 -- author: Vadim
@@ -43,6 +46,9 @@ end
 ```
 
 ## Example 2
+
+![Example 2](https://imgur.com/StAx2jX.gif)
+
 ``` lua
 -- title:  print demo
 -- author: Filippo
@@ -68,6 +74,9 @@ end
 ```
 
 ## Example 3
+
+![Example 3](https://imgur.com/tu6CEbp.gif)
+
 ``` lua
 -- title:  print demo scale
 -- author: Filippo
