@@ -10,6 +10,9 @@ This function allows you to write to the virtual [RAM](RAM) of TIC.
 The address should be specified in hexadecimal format, and values should be given in decimal.
 
 ## Example of poke
+
+![Example 1](https://imgur.com/a/A93UW.gif)
+
 ``` lua
 -- demo poke
 function TIC()
@@ -34,6 +37,9 @@ end
 ```
 
 ## Example poke (2 player mode)
+
+![Example 2](https://imgur.com/gcrReEf.gif)
+
 ``` lua
 -- demo poke
 l1=49
