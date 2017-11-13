@@ -11,6 +11,9 @@ circ x y radius color
 It draw a filled circle with center **x** and **y** of the **radius** requested. It use _bresenham_ algorithm.
 
 ## Example
+
+![Example 1](https://imgur.com/OfTnuCD.gif)
+
 ``` lua
 -- title:  circ demo
 -- author: Filippo
@@ -61,6 +64,9 @@ function TIC()
 end
 ```
 ## Example 2
+
+![Example 2](https://imgur.com/LPwwrzM.png)
+
 ``` lua
 -- title: circ example 
 -- author: Al Rado
