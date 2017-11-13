@@ -12,6 +12,9 @@ It draw a circumference with center **x** and **y** of the **radius** requested.
 It use _bresenham_ algorithm.
 
 ## Example
+
+![Example](https://imgur.com/LxXbA1H.gif)
+
 ``` lua
 -- title:  circb demo
 -- author: Filippo
