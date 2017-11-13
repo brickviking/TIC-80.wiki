@@ -32,6 +32,9 @@ When you **rotate** the sprite, it's rotated in 90° step clockwise:
 * 3 = 270° rotation
 
 ## Example
+
+![Example](https://imgur.com/q4QSxEq.gif)
+
 ``` lua
 -- spr demo
 
