@@ -1,4 +1,3 @@
-# PAGE UNDER CONSTRUCTION
 
 So you've spent alot of time drawing you're tileset for your game...you have all the parts you need!  
 Now comes the hard part...piecing your level together a tile at a time :(  
@@ -195,4 +194,13 @@ But this still looks boring...how about a rocky wall tileset?!
   
 And if we call bit_map() on every game cycle...any map changes will also affect the tile sprites!  
 ![bit_mapping_realtime](https://user-images.githubusercontent.com/32113404/32665582-6757dce2-c5fa-11e7-86dd-a7aa07a6badf.gif)  
+  
+And by calling '''sync()''' on every cycle, we can save our finished map to the cartridge for further work!
+![bit_mapping_map_sync](https://user-images.githubusercontent.com/32113404/32665609-81038600-c5fa-11e7-8c95-441ccacad98b.gif)  
 
+This is the basics of bit (binary) mapping.  
+I have used it for a snake game to make the segments display correctly.  
+  
+Feel free to use any portion of the above coffee in your own projects. Just sick a small credit to me at the top of your file and we're good.  
+  
+If you have questions or requests for future tutorials, email me at bearknucklesketching@Gmail.Com
