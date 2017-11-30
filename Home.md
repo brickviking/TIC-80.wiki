@@ -235,13 +235,14 @@ You can press `SPACE` to preview the note you're currently on and `ENTER` to pla
 Native versions of TIC support some arguments when call from console or other programs.  
 It supports absolute and relative paths. Useful when using external editors.
 
-    tic game.tic ==> load the cartridge and run game
-    tic -code game.lua ==> load and run the code without startup animation
-    tic -code-watch game.lua ==> same as -code but also reload it when TIC is focused
-    tic game.tic -code game.lua ==> load cartridge, inject the code and run without startup animation
-    tic > log.txt ==> all trace output is redirect to file log.txt
-    tic | Out-File log.txt ==> same as upper one but in case of PowerShell
-    tic cart.tic -sprites blahblah.gif ==> inject sprites to cart.tic
+    tic80 .                                  will use current directory as storage
+    tic80 ../path/to/cart.tic                will use ../path/to/ as storage and load cart.tic
+    tic80 -code game.lua                     load and run the code without startup animation
+    tic80 -code-watch game.lua               same as -code but also reload it when TIC is focused
+    tic80 game.tic -code game.lua            load cartridge, inject the code and run without startup animation
+    tic80 > log.txt                          all trace output is redirect to file log.txt
+    tic80 | Out-File log.txt                 same as upper one but in case of PowerShell
+    tic80 cart.tic -sprites blahblah.gif     inject sprites to cart.tic
 
 ## Supported Platforms
 
