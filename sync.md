@@ -1,3 +1,9 @@
+## sync
+sync  [toCart=true]
+
+## Parameters:
+* **toCart** : `true` - to move sprites/map/sound from runtime to cart, `false` - to restore data from cart (can be useful to reset all the data)
+
 sprite/map data restores on every startup.
 Call sync() api to save sprite/map data modified during runtime.
 
