@@ -1,4 +1,5 @@
-<img src="https://user-images.githubusercontent.com/13716824/29663135-b23ead6a-88c1-11e7-865c-1f7dd3b2efcf.png" width="90">
+![Logo](https://user-images.githubusercontent.com/13716824/29663135-b23ead6a-88c1-11e7-865c-1f7dd3b2efcf.png)
+
 
 # TIC-80 tiny computer
 ### https://tic.computer
@@ -65,9 +66,10 @@
 * `help` - Show available commands
 * `ram` - Show 80K [RAM](RAM) layout
 * `exit` - Exit the application
+* `edit` - Show editors
 * `new [lua | moon | js]` - Create new _Hello World_ cartridge
 * `load <cart> [sprites | map | cover | code | sfx | music | palette]` - Load cartridge <cart> from the local filesystem (you can type cart name without .tic extension), also you can load only data section (sprites, map...) from other cart
-* `save <cart>` - Save cartridge <cart> to the local filesystem
+* `save <cart>` - Save cartridge <cart> to the local filesystem, use `.lua / .js / .moon` cart extension to save it in text format **[PRO version]**
 * `run` - Run current project
 * `resume` - Resume last loaded project
 * `dir` - Show list of local files
@@ -243,6 +245,10 @@ It supports absolute and relative paths. Useful when using external editors.
     tic80 > log.txt                          all trace output is redirect to file log.txt
     tic80 | Out-File log.txt                 same as upper one but in case of PowerShell
     tic80 cart.tic -sprites blahblah.gif     inject sprites to cart.tic
+
+    tic80 -surf                              to start in SURF mode
+    tic80 -nosound                           to start in silent mode
+    tic80 -fullscreen                        to start in fullscreen mode
 
 ## Supported Platforms
 
