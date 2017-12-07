@@ -249,6 +249,7 @@ It supports absolute and relative paths. Useful when using external editors.
     tic80 -surf                              to start in SURF mode
     tic80 -nosound                           to start in silent mode
     tic80 -fullscreen                        to start in fullscreen mode
+    tic80 -skip                              to skip startup animation (0.60.0)
 
 ## Supported Platforms
 
