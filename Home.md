@@ -268,6 +268,10 @@ That's why all have to work on all popular platforms without problems:
 
 You can find iOS/tvOS version here https://github.com/CliffsDover/TIC-80
 
+## Mods
+
+There is a fork of TIC-80 that supports game scripting with Brainfuck language. See https://github.com/lolbot-iichan/TIC-80/wiki for details and samples.
+
 ## Credits
 
 Filippo Rivato - [Twitter @HomineLudens](https://twitter.com/HomineLudens)  
