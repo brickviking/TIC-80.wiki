@@ -18,6 +18,7 @@
 1. [Hotkeys](#hotkeys)
 1. [Command Line Arguments](#command-line-arguments)
 1. [Supported Platforms](#supported-platforms)
+1. [Mods](#mods)
 1. [Credits](#credits)
 
 ## Specification
