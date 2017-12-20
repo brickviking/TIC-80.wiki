@@ -139,6 +139,7 @@ Using a unique saveid for your game will keep pmem instead of relying on MD5 has
 * [poke](poke) - Write a byte value to RAM
 * [peek4](peek4) - Read a half byte value from RAM
 * [poke4](poke4) - Write a half byte value to RAM
+* [reset](reset) - Reset game to initial state (0.60)
 * [memcpy](memcpy) - Copy bytes in RAM
 * [memset](memset) - Set byte values in RAM
 * [pmem](pmem) - Save integer value to persistent memory
