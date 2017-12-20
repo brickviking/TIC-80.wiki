@@ -44,6 +44,7 @@
   * [print](print)  
   * [rect](rect)
   * [rectb](rectb)
+  * [reset](reset) (0.60)
   * [sfx](sfx)
   * [spr](spr)
   * [sync](sync)
