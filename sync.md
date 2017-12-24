@@ -25,5 +25,5 @@ palette = 1<<5 -- 32
 ```
 `0` - will switch all the sections  
 `1 | 2 | 4` - will switch _tiles_, _sprites_ and _map_ sections for example
-* **bank** : memory bank, can be 0...7
+* **bank** : memory bank, can be 0...7, code from all memory banks is put together automatically.
 * **toCart** : `true` - to move sprites/map/sound from runtime to cart, `false` - to restore data from cart (can be useful to reset all the data)
