@@ -46,7 +46,7 @@
 | 03FFE | ...               | 2     |
 | 04000 | SPRITES           | 16384 |
 | 08000 | MAP               | 32640 |
-| 0FF80 | PERSISTENT MEMORY | 28    |
+| 0FF80 | ...               | 28    |
 | 0FF9C | SOUND REGISTERS   | 72    |
 | 0FFE4 | WAVEFORMS         | 256   |
 | 100E4 | SFX               | 4224  |
