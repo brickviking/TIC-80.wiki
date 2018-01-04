@@ -13,6 +13,7 @@
 1. [Draw Bézier curves on Moonscript](#draw-bezier-curves-on-moonscript)
 1. [BrainF**k on Moonscript](#brainfk-on-moonscript)
 1. [Some code snippets made by Raidez (contains useful class for: collision (rectangle and circle), sprite, menu)](https://itch.io/t/63610/some-code-snippets)
+1. [Perlin Noise](https://gist.github.com/AnastasiaDunbar/d1ec3f0f678a00ddc5947b1a3fdd10ea)
 
 
 ## Load string palette
