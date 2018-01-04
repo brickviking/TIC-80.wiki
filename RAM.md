@@ -9,7 +9,7 @@
 V 03FF0 | PALETTE MAP       | 8     | 16 x 4bit color indexes
 R 03FF8 | BORDER COLOR      | 1     | 4bit color value
 A 03FF9 | SCREEN OFFSET     | 2     | horz/vert screen offset [-127...+127]
-M 03FFB | MOUSE CURSOR      | 1     | index of mouse cursor in foreground tile set (system cursor if 0)
+M 03FFB | MOUSE CURSOR      | 1     | index of mouse in fg tile set (system cursor if 0)
 | 03FFC | ...               | 4     |
 +-------+-------------------+-------+
 | 04000 | SPRITES           | 16384 | 256 8x8 4bit sprites
