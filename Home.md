@@ -24,7 +24,7 @@
 ## Specification
 
     Display     240x136 pixels, 16-color palette
-    Input       2 gamepads with 8 buttons or mouse
+    Input       4 gamepads with 8 buttons / mouse / keyboard
     Sprites     256 8x8 foreground sprites and 256 8x8 background tiles
     Map         240x136 cells, 1920x1088 pixels (240*8 x 136*8)
     Sound       4 channels (with editable waveform envelopes)
