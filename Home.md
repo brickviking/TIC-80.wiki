@@ -39,14 +39,17 @@
 | 00000 | SCREEN            | 16320 |
 | 03FC0 | PALETTE           | 48    |
 | 03FF0 | PALETTE MAP       | 8     |
-| 03FF8 | BORDER COLOR      | 1     |
+| 03FF8 | BORDER            | 1     |
 | 03FF9 | SCREEN OFFSET     | 2     |
-| 03FFB | GAMEPAD MASK      | 1     |
-| 03FFC | GAMEPAD           | 2     |
-| 03FFE | ...               | 2     |
-| 04000 | SPRITES           | 16384 |
+| 03FFB | MOUSE CURSOR      | 1     |
+| 03FFC | ...               | 4     |
+| 04000 | TILES             | 8192  |
+| 06000 | SPRITES           | 8192  |
 | 08000 | MAP               | 32640 |
-| 0FF80 | ...               | 28    |
+| 0FF80 | GAMEPADS          | 4     |
+| 0FF84 | MOUSE             | 4     |
+| 0FF88 | KEYBOARD          | 4     |
+| 0FF8C | ...               | 16    |
 | 0FF9C | SOUND REGISTERS   | 72    |
 | 0FFE4 | WAVEFORMS         | 256   |
 | 100E4 | SFX               | 4224  |
