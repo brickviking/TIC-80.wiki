@@ -27,6 +27,8 @@
   * [circb](circb)
   * [exit](exit)
   * [font](font)
+  * [key](key) (0.60.3)
+  * [keyp](keyp) (0.60.3)
   * [line](line)
   * [map](map)
   * [memcpy](memcpy)
