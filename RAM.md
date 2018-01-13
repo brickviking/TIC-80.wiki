@@ -15,7 +15,10 @@ M 03FFB | MOUSE CURSOR      | 1     | index of mouse cursor in foreground tile s
 | 04000 | SPRITES           | 16384 | 256 8x8 4bit sprites
 | 06000 | TILES             | 16384 | 256 8x8 4bit bg tiles
 | 08000 | MAP               | 32640 | 8x8 240x136 map cells
-| 0FF80 | ...               | 28    |
+| 0FF80 | GAMEPADS          | 4     | state for 4 gamepads
+| 0FF84 | MOUSE             | 4     | mouse state X / Y / buttons
+| 0FF88 | KEYBOARD          | 4     | keyboard state, codes for 4 pressed buttons
+| 0FF8C | ...               | 16    |
 | 0FF9C | SOUND REGISTERS   | 72    | ...
 | 0FFE4 | WAVEFORMS         | 256   | 16 waveforms, each 32 x 4bit values
 | 100E4 | SFX               | 4224  | ...
@@ -24,7 +27,6 @@ M 03FFB | MOUSE CURSOR      | 1     | index of mouse cursor in foreground tile s
 | 13FFC | MUSIC POS         | 4     | ...
 | 14000 | ...               | 0     |
 +-------+-------------------+-------+
-(Editor's note: How is mouse input handled?)
 
 
 +-----------------------+
