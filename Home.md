@@ -131,6 +131,8 @@ Using a unique saveid for your game will keep pmem instead of relying on MD5 has
 * [btn](btn) - Get gamepad button state in current frame
 * [btnp](btnp) - Get gamepad button state according to previous frame
 * [sfx](sfx) - Play SFX by ID on specific channel
+* [key](key) - Get keybaord button state in current frame
+* [keyp](keyp) - Get keyboard button state according to previous frame
 * [map](map) - Draw map region on the screen
 * [mget](mget) - Get map tile index
 * [mset](mset) - Set map tile index
