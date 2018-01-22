@@ -224,6 +224,7 @@ You can press `SPACE` to preview the note you're currently on and `ENTER` to pla
     ALT+3/F3                show map editor
     ALT+4/F4                show sfx editor
     ALT+5/F5                show music editor
+    CTRL+PGUP/PGDOWN        switch to previous/next editor mode (0.70.0)
     F11/ALT+ENTER           fullscreen/window mode
     CTRL+R/ENTER            run current project
     CTRL+X/C/V              cut/copy/paste in the editors
