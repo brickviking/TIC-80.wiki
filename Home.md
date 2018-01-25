@@ -23,12 +23,13 @@
 
 ## Specification
 
-    Display     240x136 pixels, 16-color palette
-    Input       4 gamepads with 8 buttons / mouse / keyboard
-    Sprites     256 8x8 foreground sprites and 256 8x8 background tiles
-    Map         240x136 cells, 1920x1088 pixels (240*8 x 136*8)
-    Sound       4 channels (with editable waveform envelopes)
-    Code        64KB of Lua or MoonScript or JavaScript
+    Display          240x136 pixels, 16-color palette
+    Input            4 gamepads with 8 buttons / mouse / keyboard
+    Sprites          256 8x8 foreground sprites and 256 8x8 background tiles
+    Map              240x136 cells, 1920x1088 pixels (240*8 x 136*8)
+    Sound            4 channels (with editable waveform envelopes)
+    Code             64KB (or 512KB in PRO bankswitching) of Lua or MoonScript or JavaScript
+    Bankswitching    Up to 8 banks in cart (PRO version only)
 
 ```
 +-----------------------------------+
@@ -36,25 +37,25 @@
 +-------+-------------------+-------+
 | ADDR  | INFO              | SIZE  |
 +-------+-------------------+-------+
-| 00000 | SCREEN            | 16320 |
-| 03FC0 | PALETTE           | 48    |
-| 03FF0 | PALETTE MAP       | 8     |
-| 03FF8 | BORDER            | 1     |
-| 03FF9 | SCREEN OFFSET     | 2     |
-| 03FFB | MOUSE CURSOR      | 1     |
+| 00000 | SCREEN            | 16320 | 240x136 4-bit screen
+| 03FC0 | PALETTE           | 48    | 16 24-bit RGB colors
+| 03FF0 | PALETTE MAP       | 8     | 16 4-bit colors assignment
+| 03FF8 | BORDER            | 1     | 4-bit border color
+| 03FF9 | SCREEN OFFSET     | 2     | Horizontal and vertical offsets
+| 03FFB | MOUSE CURSOR      | 1     | Set mode of mouse cursor
 | 03FFC | ...               | 4     |
-| 04000 | TILES             | 8192  |
-| 06000 | SPRITES           | 8192  |
-| 08000 | MAP               | 32640 |
-| 0FF80 | GAMEPADS          | 4     |
-| 0FF84 | MOUSE             | 4     |
-| 0FF88 | KEYBOARD          | 4     |
+| 04000 | TILES             | 8192  | 256 8x8 BG tiles
+| 06000 | SPRITES           | 8192  | 256 8x8 FG tiles
+| 08000 | MAP               | 32640 | 240x136 world from BG tiles
+| 0FF80 | GAMEPADS          | 4     | 4 gamepads x 8 buttons (Up Down Left Right A B X Y)
+| 0FF84 | MOUSE             | 4     | Mouse cursor X/Y and mouse buttons
+| 0FF88 | KEYBOARD          | 4     | 4 simultaneous keyboard indexes
 | 0FF8C | ...               | 16    |
-| 0FF9C | SOUND REGISTERS   | 72    |
-| 0FFE4 | WAVEFORMS         | 256   |
-| 100E4 | SFX               | 4224  |
-| 11164 | MUSIC PATTERNS    | 11520 |
-| 13E64 | MUSIC TRACKS      | 408   |
+| 0FF9C | SOUND REGISTERS   | 72    | 18 bytes x 4 channels
+| 0FFE4 | WAVEFORMS         | 256   | 16 32x4-bit waveforms
+| 100E4 | SFX               | 4224  | 64 x 30 samples
+| 11164 | MUSIC PATTERNS    | 11520 | 60 x 64 rows
+| 13E64 | MUSIC TRACKS      | 408   | 8 x 16 patterns x 4 channels 
 | 13FFC | MUSIC POS         | 4     |
 | 14000 | ...               | 0     |
 +-------+-------------------+-------+
@@ -87,7 +88,7 @@
 * `import [sprites | cover | map]` - Import sprites or cover from .gif
 * `cls` - Clear screen
 * `demo` - Install demo carts
-* `version` - Show the current version (0.48.0)
+* `version` - Show the current version (0.60.3)
 * `config [save | default]` - Show **config.tic** file editor, use **save** param to save current configuration, use **default** to edit default cart template
 * `keymap` - Configure keyboard buttons mapping
 * `surf` - Open carts browser
@@ -99,13 +100,17 @@
 ### Cartridge Metadata
 
 ``` lua
--- title:  game title
--- author: game developer
--- desc:   short description
--- script: lua (or moonscript or moon or js)
--- input:  gamepad (or mouse)
--- saveid: MyAwesomeGame
+dofile("example.lua") -- Can be used for saving a standalone Lua file in the TIC executable's directory.
+-- title:  game title                        -- Briefly shows the name of the cart.
+-- author: game developer                    -- Briefly shows who made the cart.
+-- desc:   short description                 -- Optional description of game, isn't necessary.
+-- script: lua (or moonscript or moon or js) -- Selects one of three script formats. The default and most popular is Lua.
+-- input:  gamepad (or mouse)                -- Selects either gamepad or mouse input usage. The default is gamepad.
+-- saveid: MyAwesomeGame                     -- Allows save data to be shared within multiple games on a copy of TIC.
 ```
+WARNINGS:
+* The **title** and **author** tags and a **cover image** are required for uploading to the official website.
+* **dofile** must be placed in the first line of the game source code.
 
 It's a good practice to declare all these tags on top of source code.  
 If you want to enable [Moonscript](moonscript) support add `-- script: moon` tag  
@@ -175,6 +180,24 @@ There are two methods with which you can edit code in an external editor:
 ## Sprite Editor
 
 ![Sprite Editor Demo](https://raw.githubusercontent.com/wiki/nesbox/tic.computer/images/sprite.gif)
+
+You can define two 128x128 sprite sheets in the game. One is for foreground objects and the other for backgrounds.
+
+At the top right, you'll see a slider for editing a 8x8, 16x16, 32x32, or 64x64 segment of a sprite sheet. There's also two tabs for selecting the **foreground** (FG) or **background** (BG) sheets. A new cart will initialize 2 frames of Ticsy's animation in the background set of sprites.
+
+On the left is a sprite-drawing portion, and the right is a view of the selected sprite sheet.
+
+A number at the top left shows the selected sprite index. Below it is a space for editing the selected sprite index. On the far left is a brush size selector, ranging from 1 pixel to 4 pixels squared. On the bottom of the tile editor is a basic drawing tool set.
+
+* **Brush** draws on the selected tile.
+* **Color Picker** chooses the color based on the pixel clicked.
+* **Select** allows you to move around a certain part of a portion of a tile and move it around.
+* **Fill** is a basic paint bucket tool. It allows you to fill in a mono-colored shape of the tile with a color.
+* **Flip Horz** and **Flip Vert** allows the tile to be flipped in either axis.
+* **Rotate** allows you to rotate a tile 90 degrees clockwise.
+* **Erase** clears out the entire tile.
+
+Below the tool set is a color selector with 16 colors. The system and a new cart initialize the palette to the default **DB16**. On the right is an RGB editor button for the palette colors.
 
 ## Map Editor
 
