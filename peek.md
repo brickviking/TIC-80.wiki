@@ -2,7 +2,7 @@
 peek    addr -> val
 
 ## Parameters:
-* **addr** : any address of the 64k [RAM](RAM) byte you want to read
+* **addr** : any address of the 80k [RAM](RAM) byte you want to read
 
 ## Output:
 * **val** : the value read from the **addr** parameter
