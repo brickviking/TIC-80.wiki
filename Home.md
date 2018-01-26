@@ -105,7 +105,7 @@ dofile("example.lua") -- Can be used for saving a standalone Lua file in the TIC
 -- author: game developer                    -- Briefly shows who made the cart.
 -- desc:   short description                 -- Optional description of game, isn't necessary.
 -- script: lua (or moonscript or moon or js) -- Selects one of three script formats. The default and most popular is Lua.
--- input:  gamepad (or mouse)                -- Selects either gamepad or mouse input usage. The default is gamepad.
+-- input:  gamepad (or mouse or keyboard)    -- Selects either gamepad or mouse or keyboard input usage. All the input types enabled by default.
 -- saveid: MyAwesomeGame                     -- Allows save data to be shared within multiple games on a copy of TIC.
 ```
 WARNINGS:
