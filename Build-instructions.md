@@ -52,6 +52,11 @@ cd TIC-80
 make linux
 ```
 
+If you are using a normal Raspberry Pi image (not Retropie) you may not
+have OpenGL drivers enabled. Run `sudo raspi-config`, then select 7
+for "Advanced Options", followed by 6 for "GL Drivers", and enable "GL
+(Fake KMS) Desktop Driver". After changing this setting it needs to reboot.
+
 run it: `bin/tic`  
 Enjoy!  
 
