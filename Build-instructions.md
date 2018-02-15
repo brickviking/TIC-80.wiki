@@ -41,7 +41,22 @@ cd build/macosx
 make
 ```
 
-You will be left with a nice shiny 'tic80' application in build/macosx, enjoy :)
+## WASM
+
+Download, install & configure emscripten as per your environment requires:
+
+[http://kripken.github.io/emscripten-site/docs/getting_started/downloads.html](http://kripken.github.io/emscripten-site/docs/getting_started/downloads.html)
+
+Run the following commands from terminal (tested on OSX, your mileage may vary):
+
+```
+git clone --recursive https://github.com/nesbox/TIC-80
+cd TIC-80
+make wasm
+cd build/html
+```
+
+A nice small & fast WASM file awaits you :)
 
 ### Raspberry Pi (Retropie)
 Exit to shell by press F4 and upgrade the system:
