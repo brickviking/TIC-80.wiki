@@ -13,21 +13,6 @@ git clone --recursive https://github.com/nesbox/TIC-80
 follow the instructions in the tutorial https://matheuslessarodrigues.github.io/tic80-build-tutorial/
 made by [@matheuslessarodrigues](https://github.com/matheuslessarodrigues)
 
-## Linux
-
-### Debian
-
-For Debian based systems (e.g. Ubuntu), run the following commands in your Terminal:
-run the following commands in the Terminal
-```
-sudo apt-get install git build-essential libgtk-3-dev libsdl2-dev lua5.3-dev zlib1g-dev
-git clone --recursive https://github.com/nesbox/TIC-80
-cd 3rd-party/wren-0.1.0/
-make static
-cd ../..
-make linux
-```
-
 ## MacOSX
 
 Run the following commands from terminal:
@@ -57,6 +42,22 @@ cd build/html
 ```
 
 A nice small & fast WASM file awaits you :)
+
+
+## Linux
+
+### Debian
+
+For Debian based systems (e.g. Ubuntu), run the following commands in your Terminal:
+run the following commands in the Terminal
+```
+sudo apt-get install git build-essential libgtk-3-dev libsdl2-dev lua5.3-dev zlib1g-dev
+git clone --recursive https://github.com/nesbox/TIC-80
+cd 3rd-party/wren-0.1.0/
+make static
+cd ../..
+make linux
+```
 
 ### Raspberry Pi (Retropie)
 Exit to shell by press F4 and upgrade the system:
