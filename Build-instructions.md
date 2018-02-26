@@ -53,9 +53,8 @@ run the following commands in the Terminal
 ```
 sudo apt-get install git build-essential libgtk-3-dev libsdl2-dev lua5.3-dev zlib1g-dev
 git clone --recursive https://github.com/nesbox/TIC-80
-cd 3rd-party/wren-0.1.0/
-make static
-cd ../..
+make static -C 3rd-party/wren-0.1.0/
+make -C 3rd-party/sdl-gpu/build/linux/
 make linux
 ```
 
@@ -81,9 +80,8 @@ Install liblua5.3-dev from jessie-backports:
 Get fresh TIC-80 and compile  
 ```
 git clone --recursive https://github.com/nesbox/TIC-80
-cd 3rd-party/wren-0.1.0/
-make static
-cd ../..
+make static -C 3rd-party/wren-0.1.0/
+make -C 3rd-party/sdl-gpu/build/linux/
 make linux
 ```
 
@@ -141,9 +139,8 @@ Our lib here: ./libz.a
 
 Copy compiled libs into /TIC-80/lib/linux directory and build TIC:
 ```
-cd 3rd-party/wren-0.1.0/
-make static
-cd ../..
+make static -C 3rd-party/wren-0.1.0/
+make -C 3rd-party/sdl-gpu/build/linux/
 make linux
 ```
 ## iOS / tvOS
