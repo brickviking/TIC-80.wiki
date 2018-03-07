@@ -291,10 +291,11 @@ function TIC()
 
  draw()
  for i,v in pairs(path) do
-	 spr(4, v[1]*8,v[2]*8,0)
-	end
-	spr(49,p.x*8,p.y*8,0)
-	spr(50,e.x*8,e.y*8,0)
+  spr(4, v[1]*8,v[2]*8,0)
+ end
+ 
+ spr(49,p.x*8,p.y*8,0)
+ spr(50,e.x*8,e.y*8,0)
 end
 ```
   
