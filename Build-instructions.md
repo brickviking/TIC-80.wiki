@@ -67,7 +67,15 @@ sudo apt-get dist-upgrade
 Add jessie-backports repo to /etc/apt/sources.list:  
 `deb http://ftp.debian.org/debian jessie-backports main`  
 
-then run `apt-get update` (don't worry about GPG)  
+Install required public keys:
+```
+gpg --keyserver pgpkeys.mit.edu --recv-key  8B48AD6246925553      
+gpg -a --export 8B48AD6246925553 | sudo apt-key add -
+gpg --keyserver pgpkeys.mit.edu --recv-key 7638D0442B90D010
+gpg -a --export 7638D0442B90D010 | sudo apt-key add -
+```
+
+then run `apt-get update`
 
 Install needed soft:  
 `sudo apt-get install git build-essential libgtk-3-dev libsdl2-dev zlib1g-dev`  
