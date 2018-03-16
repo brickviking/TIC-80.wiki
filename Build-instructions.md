@@ -51,9 +51,10 @@ A nice small & fast WASM file awaits you :)
 For Debian based systems (e.g. Ubuntu), run the following commands in your Terminal:
 run the following commands in the Terminal
 ```
-sudo apt-get install git build-essential libgtk-3-dev libsdl2-dev lua5.3-dev zlib1g-dev
+sudo apt-get install git 
 git clone --recursive https://github.com/nesbox/TIC-80
-make linux
+cd TIC-80
+./build.sh
 ```
 
 ### Raspberry Pi (Retropie)
@@ -85,8 +86,10 @@ Install liblua5.3-dev from jessie-backports:
  
 Get fresh TIC-80 and compile  
 ```
+sudo apt-get install git 
 git clone --recursive https://github.com/nesbox/TIC-80
-make linux
+cd TIC-80
+./build.sh
 ```
 
 If you are using a normal Raspberry Pi image (not Retropie) you may not
