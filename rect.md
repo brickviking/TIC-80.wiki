@@ -9,7 +9,7 @@ rect  x y w h color
 * **color** : the index of the color in the [palette](palette) that will be used to fill the rectangle area.    
 
 ## Description:
-This function draw a colored filled rectangle at the position request.
+This function draw a colored filled rectangle at the specified position.
 If you need to draw only the border see [rectb](rectb)  
 
 ## Example
