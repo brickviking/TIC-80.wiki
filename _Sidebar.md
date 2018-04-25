@@ -19,6 +19,7 @@
 * [API](Home#special-functions)
   * [TIC](tic)
   * [scanline](scanline)
+  * [OVR](OVR) (0.60.0)
   * [btn](btn)
   * [btnp](btnp)
   * [clip](clip)
