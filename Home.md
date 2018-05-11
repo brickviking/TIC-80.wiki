@@ -229,7 +229,7 @@ Call `sfx(id)` to run your sound effect
 
 You can store up to 8 **tracks** (0 to 7) that act like separate pieces of music. The **tempo** is how fast the music will go in BPM (Beats Per Minute). Rows controls how many beats are in track.
 
-To enter a note, click on a cell (or move to it using the arrow keys) and press a key on the bottom row of the keyboard in the same way you do in the SFX Editor. You can also enter notes from the next octave apart. Once you have entered a note it will carry on as long as there are no different notes or breaks. A **break** can be made by pressing `A` or `SPACE`. A **Note** on the track has for components. 
+To enter a note, click on a cell (or move to it using the arrow keys) and press a key on the bottom row of the keyboard in the same way you do in the SFX Editor. You can also enter notes from the next octave apart. Once you have entered a note it will carry on as long as there are no different notes or breaks. A **break** can be made by pressing `A` or `SPACE`. A **Note** on the track has four components. 
 
 ![Note on a track](http://i.imgur.com/ISN4t95.png) 
 
