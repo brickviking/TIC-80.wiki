@@ -28,7 +28,7 @@
     Sprites          256 8x8 foreground sprites and 256 8x8 background tiles
     Map              240x136 cells, 1920x1088 pixels (240*8 x 136*8)
     Sound            4 channels (with editable waveform envelopes)
-    Code             64KB (or 512KB in PRO bankswitching) of Lua or MoonScript or JavaScript
+    Code             64KB (or 512KB in PRO bankswitching)
     Bankswitching    Up to 8 banks in cart (PRO version only)
 
 ```
@@ -72,7 +72,7 @@
 * `ram` - Show 80K [RAM](RAM) layout
 * `exit` - Exit the application
 * `edit` - Show editors
-* `new [lua | moon | js]` - Create new _Hello World_ cartridge
+* `new [lua | moon | js | fennel]` - Create new _Hello World_ cartridge
 * `load <cart> [sprites | map | cover | code | sfx | music | palette]` - Load cartridge <cart> from the local filesystem (you can type cart name without .tic extension), also you can load only data section (sprites, map...) from other cart
 * `save <cart>` - Save cartridge <cart> to the local filesystem, use `.lua / .js / .moon` cart extension to save it in text format **[PRO version]**
 * `run` - Run current project
@@ -104,7 +104,7 @@ dofile("example.lua") -- Can be used for saving a standalone Lua file in the TIC
 -- title:  game title                        -- Briefly shows the name of the cart.
 -- author: game developer                    -- Briefly shows who made the cart.
 -- desc:   short description                 -- Optional description of game, isn't necessary.
--- script: lua (or moonscript or moon or js) -- Selects one of three script formats. The default and most popular is Lua.
+-- script: lua (or moon/wren/js/fennel)      -- Selects language. The default and most popular is Lua.
 -- input:  gamepad (or mouse or keyboard)    -- Selects either gamepad or mouse or keyboard input usage. All the input types enabled by default.
 -- saveid: MyAwesomeGame                     -- Allows save data to be shared within multiple games on a copy of TIC.
 ```
@@ -115,6 +115,7 @@ WARNINGS:
 It's a good practice to declare all these tags on top of source code.  
 If you want to enable [Moonscript](moonscript) support add `-- script: moon` tag  
 If you want to enable [Javascript](javascript) support add `// script: js` tag  
+If you want to enable [Fennel](https://fennel-lang.org) support add `;; script: fennel` tag
 To enable [mouse input](mouse-input) only (and disable gamepad/keyboard) add `-- input: mouse` tag
 
 Using a unique saveid for your game will keep pmem instead of relying on MD5 hash.
@@ -315,3 +316,4 @@ CliffsDover - [Twitter @DancingBottle](https://twitter.com/DancingBottle)
 Frantisek Jahoda - [GitHub @jahodfra](https://github.com/jahodfra)  
 Guilherme Medeiros - [GitHub @frenetic](https://github.com/frenetic)  
 Andrei Rudenko - [GitHub @RudenkoArts](https://github.com/RudenkoArts)
+Phil Hagelberg - [@technomancy](https://technomancy.us/colophon)
