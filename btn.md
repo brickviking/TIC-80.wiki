@@ -1,5 +1,5 @@
 ## btn
-btn [**id**: 0..5 8..13] -> pressed
+btn [**id**: 0..31] -> pressed
 
 ## Parameters:
 * **id** : the id of the key we need to interrogate, see the [key map](key-map) for reference  
@@ -8,7 +8,7 @@ btn [**id**: 0..5 8..13] -> pressed
 This function allow to read the status of one of the buttons attached to TIC.
 The function return *true* when the key interrogated using its **id**, is pressed.  
 
-## Example courtesy of Rain_Effect:
+## Old example courtesy of Rain_Effect:
 
 ![Example](https://imgur.com/jKeP1h4.gif)
 
