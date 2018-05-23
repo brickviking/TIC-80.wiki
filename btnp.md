@@ -1,16 +1,16 @@
 ## btnp
-btnp [**id**: 0..5 8..13 [**hold period**] ] -> pressed (but wasn't pressed in previous frame)
+btnp [[**id**: 0..31], [**hold**], [**period**] ] -> pressed (but wasn't pressed in previous frame)
 
 ## Parameters:
-* **id** : the id of the key we need to interrogate, see the [key map](key-map) for reference  
-* **hold** : the time (in ticks) the key must be pressed to consider it as "being pressed"  
-* **period** : the time (in ticks) after that the function will return **true** again  
+* **id** : The id of the key we need to interrogate, see the [key map](key-map) for reference  
+* **hold** : The time (in ticks) the key must be pressed to call **period**.
+* **period** : Within the amount of time (in ticks) after that, this function will return **true** again.
 
 ## Description:
 This function allow to read the status of one of the buttons attached to TIC.
-The function return *true* value only in the *moment* the key is pressed.  
-It can also be used with **hold** and **period** parameters that allow to return *true* keeping the key pressed. After the **hold** time is elapsed the function return *true* every time **period** is passed.  
-Time is expressed in ticks: at 60 fps it means you need to use 120 to wait 2 seconds.
+The function return *true* value only in the *moment* the key is depressed.  
+You can also argument the **hold** and **period** parameters that allows to return *true* keeping the key pressed. After the **hold** time is elapsed the function return *true* every time **period** is passed.  
+Time is expressed in ticks; at 60 fps it means you need to use 120 to wait 2 seconds.
 
 ## Example:
 
