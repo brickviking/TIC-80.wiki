@@ -538,6 +538,7 @@ export TIC=->
 ```
 
 ## <a name="peek4-and-poke4"></a>`peek4` and `poke4`
+Also see [this](https://github.com/nesbox/TIC-80/blob/fd3f316b1df7de867ed87a9f058ce921acee52e8/src/tools.h#L27).
 ```js
 // script: js
 function peek4(address){
@@ -566,7 +567,7 @@ end
 function poke4(address,value)
 	local tmp=peek(address//2)
 	value=value&0x0f
-	if(address&2)then
+	if(address%2)then
 		tmp=(address&0x0f)|(value<<4)
 	else
 		tmp=(address&0xf0)|value
