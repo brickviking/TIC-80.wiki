@@ -542,7 +542,7 @@ export TIC=->
 // script: js
 function peek4(address){
 	var value=peek((address/2)|0);
-	return address%2?value>>4:value&15;
+	return address%2?value>>4:value&0x0f;
 }
 function poke4(address,value){
 	var tmp=peek((adddress/2)|0);
@@ -560,7 +560,7 @@ function peek4(address)
 	if(address%2)then
 		return value>>4
 	else
-		return value&15
+		return value&0x0f
 	end
 end
 function poke4(address,value)
