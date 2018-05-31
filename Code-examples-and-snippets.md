@@ -14,6 +14,7 @@
 1. [BrainF**k on Moonscript](#brainfk-on-moonscript)
 1. [Some code snippets made by Raidez (contains useful class for: collision (rectangle and circle), sprite, menu)](https://itch.io/t/63610/some-code-snippets)
 1. [Perlin Noise](https://gist.github.com/AnastasiaDunbar/d1ec3f0f678a00ddc5947b1a3fdd10ea)
+1. [peek4 and poke4](#peek4-and-poke4)
 
 
 ## Load string palette
@@ -534,6 +535,44 @@ cls 1
 c\draw!
 
 export TIC=->
+```
+
+## <a name="peek4-and-poke4"></a>`peek4` and `poke4`
+```js
+// script: js
+function peek4(address){
+	var value=peek((address/2)|0);
+	return address%2?value>>4:value&15;
+}
+function poke4(address,value){
+	var tmp=peek((adddress/2)|0);
+	value&=0x0f;
+	poke(
+		(address/2)|0,
+		address%2?((tmp&0x0f)|(value<<4)):((tmp&0xf0)|value)
+	);
+}
+```
+```lua
+-- script: lua
+function peek4(address)
+	local value=peek(address//2)
+	if(address%2)then
+		return value>>4
+	else
+		return value&15
+	end
+end
+function poke4(address,value)
+	local tmp=peek(address//2)
+	value=value&0x0f
+	if(address&2)then
+		tmp=(address&0x0f)|(value<<4)
+	else
+		tmp=(address&0xf0)|value
+	end
+	poke(address//2,tmp)
+end
 ```
 
 ## BrainF**k on Moonscript
