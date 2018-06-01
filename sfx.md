@@ -10,4 +10,4 @@
 * **speed** : The speed, from -4 to 3 (0 by default), means how many 'ticks+1' to play each step, speed == 0 means 1 tick per step
 
 ## Description:
-This function will play a sound from the sfx editor. <sup>[how do you change channels' waveform?]</sup>
+This function will play a sound from the sfx editor.
