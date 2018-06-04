@@ -548,7 +548,7 @@ function peek4(address){
 function poke4(address,value){
 	var tmp=peek(address>>1);
 	value&=0x0f;
-	poke(address>>1,address&1?(tmp&0x0f)|(value<<4):(tmp&0xf0)|value);
+	poke(address>>1,address&1?(tmp&0x0f)|(value<<4):(tmp&0xf0)|(value&0x0f));
 }
 ```
 ```lua
@@ -567,7 +567,7 @@ function poke4(address,value)
 	if(address&1)then
 		tmp=(address&0x0f)|(value<<4)
 	else
-		tmp=(address&0xf0)|value
+		tmp=(address&0xf0)|(value&0x0f)
 	end
 	poke(address//2,tmp)
 end
