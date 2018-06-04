@@ -565,9 +565,9 @@ function poke4(address,value)
 	local tmp=peek(address//2)
 	value=value&0x0f
 	if(address&1)then
-		tmp=(address&0x0f)|(value<<4)
+		tmp=(tmp&0x0f)|(value<<4)
 	else
-		tmp=(address&0xf0)|(value&0x0f)
+		tmp=(tmp&0xf0)|(value&0x0f)
 	end
 	poke(address//2,tmp)
 end
