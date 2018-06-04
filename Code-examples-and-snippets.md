@@ -546,7 +546,7 @@ function peek4(address){
 	return address&1?value>>4:value&0x0f;
 }
 function poke4(address,value){
-	var tmp=peek((adddress/2)|0);
+	var tmp=peek((address/2)|0);
 	value&=0x0f;
 	poke(
 		(address/2)|0,
