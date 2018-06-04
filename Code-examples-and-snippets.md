@@ -550,7 +550,7 @@ function poke4(address,value){
 	value&=0x0f;
 	poke(
 		(address/2)|0,
-		address%2?((tmp&0x0f)|(value<<4)):((tmp&0xf0)|value)
+		address&1?((tmp&0x0f)|(value<<4)):((tmp&0xf0)|value)
 	);
 }
 ```
@@ -558,7 +558,7 @@ function poke4(address,value){
 -- script: lua
 function peek4(address)
 	local value=peek(address//2)
-	if(address%2)then
+	if(address&1)then
 		return value>>4
 	else
 		return value&0x0f
@@ -567,7 +567,7 @@ end
 function poke4(address,value)
 	local tmp=peek(address//2)
 	value=value&0x0f
-	if(address%2)then
+	if(address&1)then
 		tmp=(address&0x0f)|(value<<4)
 	else
 		tmp=(address&0xf0)|value
