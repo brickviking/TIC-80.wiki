@@ -543,7 +543,7 @@ Also see [this](https://github.com/nesbox/TIC-80/blob/fd3f316b1df7de867ed87a9f05
 // script: js
 function peek4(address){
 	var value=peek((address/2)|0);
-	return address%2?value>>4:value&0x0f;
+	return address&1?value>>4:value&0x0f;
 }
 function poke4(address,value){
 	var tmp=peek((adddress/2)|0);
