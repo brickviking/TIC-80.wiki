@@ -62,4 +62,4 @@ function TIC()
          14)
 end
 
-https://github.com/Nullious/TIC-80/blob/master/uvs.gif
+![UV](https://github.com/Nullious/TIC-80/blob/master/uvs.gif?raw=true)
