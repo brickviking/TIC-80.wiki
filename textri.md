@@ -62,4 +62,4 @@ function TIC()
          14)
 end
 
-[simple UV visualization](https://github.com/Nullious/TIC-80/blob/master/uvs.gif?raw=true)
+https://github.com/Nullious/TIC-80/blob/master/uvs.gif
