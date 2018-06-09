@@ -90,7 +90,7 @@
 * `demo` - Install demo carts
 * `version` - Show the current version (0.60.3)
 * `config [save | default]` - Show **config.tic** file editor, use **save** param to save current configuration, use **default** to edit default cart template
-* `keymap` - Configure keyboard buttons mapping
+* `keymap` - Configure keyboard buttons mapping ([got removed in later versions](https://twitter.com/tic_computer/status/1004349470396571648))
 * `surf` - Open carts browser
 
 ## Code Editor
@@ -115,7 +115,8 @@ WARNINGS:
 It's a good practice to declare all these tags on top of source code.  
 If you want to enable [Moonscript](moonscript) support add `-- script: moon` tag  
 If you want to enable [Javascript](javascript) support add `// script: js` tag  
-If you want to enable [Fennel](https://fennel-lang.org) support add `;; script: fennel` tag
+If you want to enable [Fennel](https://fennel-lang.org) support add `;; script: fennel` tag  
+If you want to enable [Wren](http://wren.io/) support add `// script: wren` tag  
 To enable [mouse input](mouse-input) only (and disable gamepad/keyboard) add `-- input: mouse` tag
 
 Using a unique saveid for your game will keep pmem instead of relying on MD5 hash.
