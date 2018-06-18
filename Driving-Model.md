@@ -217,7 +217,7 @@ Well that's our driving model, in the next installment we'll add other cars and 
 
 ### Bonus
 
-As a bonus for today, we'll remove our ball and pointer and put a proper sprite. We'll use @Fubuki wonderful production that comes in 4 basic directions, and we'll rotate them to cover 16 directions, which enought direction to feel continuous.
+As a bonus for today, we'll remove our ball and pointer and put a proper sprite. We'll use @Fubuki wonderful production that comes in 4 basic directions, and we'll rotate them to cover 16 directions, which is enought directions to feel continuous.
 
 ![sprite](https://user-images.githubusercontent.com/2278103/41541530-f9dd2c78-7312-11e8-8c0e-2407046d8761.gif)
 
