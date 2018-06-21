@@ -266,3 +266,5 @@ Ok, that's it, we developed a complete toolbox of vector math that let us manipu
 You can find a cart, [Fun With Vectors](https://tic.computer/play?cart=558), on the store with all the demos we discussed here. Please write any feedback to this article there.
 
 ![vectors](https://user-images.githubusercontent.com/2278103/41181568-7cc2b08e-6b72-11e8-92cc-3184fb834871.gif)
+
+Continue with the second part of the tutorial here: [[Driving-Model]]
