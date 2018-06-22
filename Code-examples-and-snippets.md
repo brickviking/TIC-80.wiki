@@ -10,11 +10,11 @@
 1. [Set/Get spritesheet pixel](#setget-spritesheet-pixel)
 1. [Draw circle function](#draw-circle-function)
 1. [Draw ellipse function on Moonscript](#draw-ellipse-function-on-moonscript)
-1. [Draw Bézier curves on Moonscript](#draw-bezier-curves-on-moonscript)
+1. [Draw Bézier curves on Moonscript](#draw-bézier-curves-on-moonscript)
+1. [peek4 and poke4](#peek4-and-poke4)
 1. [BrainF**k on Moonscript](#brainfk-on-moonscript)
 1. [Some code snippets made by Raidez (contains useful class for: collision (rectangle and circle), sprite, menu)](https://itch.io/t/63610/some-code-snippets)
 1. [Perlin Noise](https://gist.github.com/AnastasiaDunbar/d1ec3f0f678a00ddc5947b1a3fdd10ea)
-1. [peek4 and poke4](#peek4-and-poke4)
 
 
 ## Load string palette
