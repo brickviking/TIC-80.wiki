@@ -31,6 +31,15 @@ for i=0,15 do
  poke(0x3FC0+(i*3)+2,b)
 end
 ``` 
+```js
+function loadPalette(string){
+	for(var i=0;i<16;i++){
+		poke(0x03FC0+(i*3),parseInt(string.substr(i*6,2),16));
+		poke(0x03FC0+(i*3)+1,parseInt(string.substr((i*6)+2,2),16));
+		poke(0x03FC0+(i*3)+2,parseInt(string.substr((i*6)+4,2),16));
+	}
+}
+```
 
 ## Inc and Dec
 These functions increment and decrement variables by 1. Works only for globals. 
