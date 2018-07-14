@@ -17,7 +17,7 @@ The map function’s last parameter is a powerful callback function​ for chang
 
 ## Description:
 
-The map is measured in cells, 8x8 blocks where you can place sprites in the map editor.
+The map is measured in cells, 8x8 blocks which you can place sprites on in the map editor.
 This function will draw the entire map, or parts of it. The map's cell limit is 240x136. 
 
 ## Example:
