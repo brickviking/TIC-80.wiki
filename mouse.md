@@ -3,8 +3,6 @@ mouse -> x y left middle right
 
 ## Description:
 This function returns mouse coordinates, along with the buttons' pressed states. (Finger down registers as left.)
-For use this function you need to set [cartridge metadata](Home#cartridge-metadata) **input** to *mouse*.  
-Be careful, activating mouse support will turn off the gamepad.
 
 ## Example
 
