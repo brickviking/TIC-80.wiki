@@ -2,10 +2,10 @@
 clip  [x y w h]
 
 ## Parameters:
-* **x** : x [coordinate](coordinate) to allow drawing to screen
-* **y** : y [coordinate](coordinate) to allow drawing to screen
-* **w** : the width in pixels to limit draw area 
-* **h** : the height in pixels to limit draw area   
+* **x** : x [coordinate](coordinate) the drawing area should start on
+* **y** : y [coordinate](coordinate) the drawing area should start on
+* **w** : the drawing area's width in pixels
+* **h** : the drawing area's height in pixels
 
 ## Description:
 This function will limit what is drawn to the screen by x,y,w,h.
