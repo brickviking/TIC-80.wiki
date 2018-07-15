@@ -2,11 +2,11 @@
 btn [**id**: 0..31] -> pressed
 
 ## Parameters:
-* **id** : the id of the key we need to interrogate, see the [key map](key-map) for reference  
+* **id** : the id of the key we want to interrogate, see the [key map](key-map) for reference  
 
 ## Description:
-This function allow to read the status of one of the buttons attached to TIC.
-The function return *true* when the key interrogated using its **id**, is pressed.  
+This function allows to read the status of one of the buttons attached to TIC.
+The function returns *true* when the key interrogated using its **id** is currently pressed down.
 
 ## Old example courtesy of Rain_Effect:
 
