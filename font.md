@@ -16,7 +16,7 @@
 
 ## Description:
 
-This function will draw text to the screen using part of the spritesheet as the font. For an example of how this works check out the [In-Browser Demo](http://tic.computer/play?cart=20)
+This function will draw text to the screen using part of the spritesheet as the font. More specifically, sprite 256 is the ASCII character 0, 64 is uppercase A and so on. For an example of how this works check out the [In-Browser Demo](http://tic.computer/play?cart=20)
 
-* To simply print to the screen, check out [print](print).
+* To simply print text to the screen using the default font, check out [print](print).
 * To print to the console, check out [trace](trace)
