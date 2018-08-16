@@ -8,4 +8,4 @@ music [track=-1] [frame=-1] [row=-1] [loop=true]
 * **loop** : music loop or play once (true/false)
 
 ## Description:
-It starts playing the **track** created in the [Music Editor](Music-Editor). Call without arguments to stop the music.
+It starts playing the **track** created in the [Home#music-editor](Music-Editor). Call without arguments to stop the music.
