@@ -242,6 +242,11 @@ function sget(x,y)
     return peek4(addr*2+x%8+y%8*8) -- get sprite pixel
 end
 ```
+```js
+function sget(x,y){
+	return peek4(32768+56*Math.floor(x/8)+960*Math.floor(y/8)+x+8*y);
+}
+```
 
 ## Draw circle function
 made by [Raidez](https://itch.io/profile/raidez)
