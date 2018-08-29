@@ -244,7 +244,7 @@ end
 ```
 ```js
 function sget(x,y){
-	return peek4(32768+56*Math.floor(x/8)+960*Math.floor(y/8)+x+8*y);
+	return peek4(32768+56*((x/8)|0)+960*((y/8)|0)+x+8*(y|0));
 }
 ```
 
