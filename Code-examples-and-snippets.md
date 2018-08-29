@@ -246,6 +246,9 @@ end
 function sget(x,y){
 	return peek4(32768+56*(x/8|0)+960*(y/8|0)+x+8*(y|0));
 }
+function sset(x,y,c){
+	poke4(32768+56*(x/8|0)+960*(y/8|0)+x+8*(y|0),c);
+}
 ```
 
 ## Draw circle function
