@@ -145,6 +145,16 @@ function pal(i,r,g,b)
 	end
 end
 ```
+```js
+function pal(i,r,g,b){
+	i*=3;
+	if(r===undefined&&g===undefined&&b===undefined){
+		return[peek(16320+i),peek(16321+i),peek(16322+i)];
+	}else{
+		poke(16320+i,r);poke(16321+i,g);poke(16322+i,b);
+	}
+}
+```
 
 ## Shake screen
 ``` lua
