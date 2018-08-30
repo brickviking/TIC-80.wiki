@@ -147,7 +147,7 @@ end
 ```
 ```js
 function pal(i,r,g,b){
-	i*=3;
+	i=(i|0)*3;
 	if(r===undefined&&g===undefined&&b===undefined){
 		return[peek(16320+i),peek(16321+i),peek(16322+i)];
 	}else{
