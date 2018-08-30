@@ -89,6 +89,15 @@ function pal(c0,c1)
 	else poke4(0x3FF0*2+c0,c1)end
 end
 ```
+```js
+function pal(c0,c1){
+	if(c0===undefined&&c1===undefined){
+		for(var i=0;i<16;i++){poke4(32736+i,i);}
+	}else{
+		poke4(32736+c0,c1);
+	}
+}
+```
 
 ## Screen wave and sky gradient
 ``` lua
