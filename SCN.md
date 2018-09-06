@@ -1,6 +1,6 @@
 ## SCN
 
-scanline() is called on every line render and allows you to execute some code between each line, like for scanline color trick
+SCN() is called on every line render and allows you to execute some code between each line, like for scanline color trick
 
 Syntax:
 ``` lua
