@@ -18,7 +18,7 @@
 
 * [API](Home#special-functions)
   * [TIC](tic)
-  * [scanline](scanline)
+  * [SCN](SCN)
   * [OVR](OVR) (0.60.0)
   * [btn](btn)
   * [btnp](btnp)
