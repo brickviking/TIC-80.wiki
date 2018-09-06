@@ -123,8 +123,8 @@ Using a unique saveid for your game will keep pmem instead of relying on MD5 has
 
 ### Special Functions
 * [TIC](tic) - Main function called at 60 fps
-* [scanline](scanline) - Called on every line render, has one parameter
-* [init](init)
+* [SCN](SCN) - Called on every line render, has one parameter
+* [OVR](OVR) - Called on every frame. You can draw things like HUD on a separate layer (with own palette)
 
 ### Functions
 * [print](print) - Print string with system font
