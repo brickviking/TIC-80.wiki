@@ -1,10 +1,10 @@
-## scanline
+## SCN
 
 scanline() is called on every line render and allows you to execute some code between each line, like for scanline color trick
 
 Syntax:
 ``` lua
-function scanline(line)
+function SCN(line)
   -- your code here
 end
 ```
@@ -30,7 +30,7 @@ function addLight()
  end	
 end
 
-function scanline(scnline)
+function SCN(scnline)
  if scnline % 8 == 0 then
   addLight()
  end
