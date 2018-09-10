@@ -1,16 +1,18 @@
 ## peek
-peek    addr -> val
+peek    addr -> val (byte)
 
 ## Parameters:
 * **addr** : any address of the 80k [RAM](RAM) byte you want to read
 
 ## Output:
-* **val** : the value read from the **addr** parameter
+* **val** : the value read from the **addr** parameter. Each address stores a byte, so the value will be an integer from 0 to 255.
 
 ## Description:
 This function allow to read the memory from TIC.  
 It's useful to access resources created with the integrated tools like [sprite](sprite), maps, sounds, cartridges data?   Never dream to sound a sprite?  
 Address are in hexadecimal format but values are decimal.
+
+To write to a memory address, use [poke](poke).
 
 ## Example peek/poke
 
