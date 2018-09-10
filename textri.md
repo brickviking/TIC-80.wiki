@@ -10,7 +10,7 @@
 * **y3** : the y [coordinate](coordinate) of the third triangle corner  
 
 ## UV Coordinates
-These can be thought of as the window inside image ram, or map ram 
+These can be thought of as the window inside image ram (sprite sheet), or map ram. Note that the sprite sheet or map in this case is treated as a single large image, with U and V addressing its pixels directly, rather than by sprite ID. So for example the top right corner of sprite #2 would be located at u=16, v=0.
 
 * **u1** : the U [coordinate](coordinate) of the first triangle corner 
 * **v1** : the V [coordinate](coordinate) of the first triangle corner 
@@ -19,11 +19,14 @@ These can be thought of as the window inside image ram, or map ram
 * **u3** : the U [coordinate](coordinate) of the third triangle corner 
 * **v3** : the V [coordinate](coordinate) of the third triangle corner 
 
-* **use_map** : this is to use image vram directly , or map ram 
+* **use_map** : if false (default), the triangle's texture is read from the image vram (sprite sheet). If true, the texture comes from the map ram.
 * **colorkey** : this is the color to ignore when drawing, transparent
 
 ## Description:
 It renders a triangle filled with texture from image ram or map ram
+
+## Use in 3D graphics
+This function does **not** perform perspective correction, so it is not generally suitable for 3D graphics (except in some constrained scenarios). In particular, if the vertices in the triangle have different 3D depth, you may see some distortion.
 
 ## Example:
 ``` lua
