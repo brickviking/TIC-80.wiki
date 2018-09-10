@@ -31,6 +31,8 @@ When you **rotate** the sprite, it's rotated in 90° step clockwise:
 * 2 = 180° rotation
 * 3 = 270° rotation
 
+You can draw a **composite** sprite (consisting of a rectangular region of sprites from the sprite sheet) by specifying the **w** and **h** parameters (which default to 1).
+
 ## Example
 
 ![Example](https://imgur.com/q4QSxEq.gif)
