@@ -6,7 +6,7 @@ btn [**id**: 0..31] -> pressed
 
 ## Description:
 This function allows to read the status of one of the buttons attached to TIC.
-The function returns *true* when the key interrogated using its **id** is currently pressed down.
+The function returns *true* when the key interrogated using its **id** is currently in the pressed state. It remains **true** for as long as the key is held. If you want to test if a key was _just_ pressed, use [btnp](btnp) instead,
 
 ## Old example courtesy of Rain_Effect:
 
