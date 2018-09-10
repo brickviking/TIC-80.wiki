@@ -10,7 +10,7 @@
 * **y3** : the y [coordinate](coordinate) of the third triangle corner  
 
 ## UV Coordinates
-These can be thought of as the window inside image ram (sprite sheet), or map ram. Note that the sprite sheet or map in this case is treated as a single large image, with U and V addressing its pixels directly, rather than by sprite ID. So for example the top right corner of sprite #2 would be located at u=16, v=0.
+These can be thought of as the window inside image ram (sprite sheet), or map ram. Note that the sprite sheet or map in this case is treated as a single large image, with U and V addressing its pixels directly, rather than by sprite ID. So for example the top left corner of sprite #2 would be located at u=16, v=0.
 
 * **u1** : the U [coordinate](coordinate) of the first triangle corner 
 * **v1** : the V [coordinate](coordinate) of the first triangle corner 
