@@ -1,14 +1,18 @@
 Download TIC-80 [here](https://tic.computer/create). For additional help, the TIC-80 [wiki start page](https://github.com/nesbox/TIC-80/wiki) is a good place to start from!
 
+![command line view](https://user-images.githubusercontent.com/19384640/46818963-25047f00-cd8b-11e8-91f7-8042d9ef0637.gif)
+
 When you boot TIC-80 up, it opens in the **command line** view. Think of TIC as a tiny computer inside your computer - this is its **user interface**.
 
 TIC-80 games are stored as **.tic files**, commonly referred to as **cartridges** or **carts**.
 
-Let's open the **default cart** by typing **new** and pressing enter to *execute the command*.### ## #
+Let's open the **default cart** by typing **new** and pressing enter to *execute the command*.
 
      new cart is created
 
 , responds TIC. Now the default cart is loaded! It's not empty, and we're going to need to type another command to actually *see* what the cart actually contains. Let's execute the command **run**, which, well, *runs* the loaded cartridge. 
+
+![helloworld](https://user-images.githubusercontent.com/19384640/46818991-3e0d3000-cd8b-11e8-8972-c7596f49ccfc.gif)
 
 There's not much: a "`HELLO WORLD!`" text and an animated sprite which we can move with the arrow keys.
 
@@ -49,7 +53,7 @@ The code is just 21 lines, so let's go through it step by step here.
 
 The default cart is written in Lua, which is a programming language bit like Python, but it has some quirks we'll get to later on.
 
-In Lua, two dashes (--) mark the beginning of a *one-line comment*, marked grey. Normally, comments are *disregarded* when executing the program. HOWEVER, the first four lines of the default cart are *special comments,** ***in which you can write down info about your game. The fourth line tells TIC which programming language the cart is written with, let's stick with Lua for now.
+In Lua, two dashes (--) mark the beginning of a *one-line comment*, marked grey. Normally, comments are *disregarded* when executing the program. HOWEVER, the first four lines of the default cart are *special comments*, in which you can write down info about your game. The fourth line tells TIC which programming language the cart is written with, let's stick with Lua for now.
 
     -- title:  Fantas.tic
     -- author: Borb
@@ -70,6 +74,8 @@ The purpose of these three fellows (or at least x and y) might become a bit clea
     y=0
 
 To see what this accomplishes, we can run the cart again.
+
+![xy](https://user-images.githubusercontent.com/19384640/46819001-436a7a80-cd8b-11e8-8c9e-fc3ebc82008a.gif)
 
 The smiling sprite is now in the top-left corner! The top-left corner is indeed the *origin*, and (unlike in maths and physics) the positive values of `y` go *down* from the origin. The bottom-right corner has the coordinates `x=240, y=136`. The *resolution* of TIC-80 is just that, 240 by 136 pixels. 
 
@@ -137,6 +143,8 @@ This isn't inside any if statements, so it's called 60 times per second! What it
 
 We could take now a slight detour to the **sprite editor** by pressing **F2.**
 
+![sprite editor](https://user-images.githubusercontent.com/19384640/46818996-406f8a00-cd8b-11e8-8fca-6549a21ca833.gif)
+
 The colours are seen in the bottom left - as you can see, light blue is 13th in the list. We could fiddle with the pen tool and draw stuff (hey, we can see our moving sprite on the right side!), but let's go back to code editor by pressing the button on the top-left corner, or **F1**.
 
 It's easy to change the background colour by changing the *argument* of the cls() function to some other number from 1 to 16. We could also remove *the function call altogether* to get some interesting effects....
@@ -173,6 +181,8 @@ The function is `spr()`, which draws a sprite from the sprite memory to the scre
 
 Now we get...
 
+![spr](https://user-images.githubusercontent.com/19384640/46818993-3f3e5d00-cd8b-11e8-8239-77e3adc66dd1.gif)
+
 So, it still draws… something? At least the sprite is still drawn in the coordinates `x` and `y`, which change as we press the directional buttons.
 
 Let's take a look at the [sprite function description](https://github.com/nesbox/TIC-80/wiki/spr). It says
@@ -190,6 +200,8 @@ Mind that the arguments in `[brackets]` are optional, having their *default valu
 , like we just did! It's the same as `spr(1, x, y, -1, 1, 0, 0, 1, 1).`
 
 NOTE: Mind that the *order* of arguments can't change, so if you want to use the "rotate" argument, you have to include colorkey, scale and flip, too! 
+
+![spriteeditor-still](https://user-images.githubusercontent.com/19384640/46818998-42394d80-cd8b-11e8-8193-2549f0e85773.gif)
 
 The `id `argument tells which sprite to load from memory. You can see all the sprites saved to the *sprite memory* in **sprite editor**. It contains two sections (**FG** and **BG**, or foreground and background), each containing 256 8x8 sprites. BG contains sprites with ids 0-255 and FG 256-511. You can change between the slots by pressing **TAB**.
 
