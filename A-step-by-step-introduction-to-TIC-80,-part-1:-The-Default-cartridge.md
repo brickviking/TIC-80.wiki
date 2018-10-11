@@ -18,9 +18,9 @@ There's not much: a "`HELLO WORLD!`" text and an animated sprite which we can mo
 
 Exit the game by pressing the **ESC** button.
 
-At this point it would be nice to know *which rules make the cart act like it just did* - so we're going to take a look at the **source code**!
+At this point it would be nice to see *what made the cart act like it just did*. So, we're going to take a look at the **source code**!
 
-**Source code**
+### Source code
 
 Execute the command **edit** to reveal the **code editor**. (We can also use the shortcut button on the top left.)
 
@@ -271,4 +271,6 @@ jumps between `0` and `1` every 30 frames! To get the desired values `1` and `3`
 
     1+t%60//30*2
 
-So we're back in the beginning! Hopefully you now understand better the default cart's inner workings, so you can use the tools you've learned when starting to make your own project.
+And that's it! The animation works just like before. And not only that - we've gone through the whole default cart. 
+
+Hopefully you now understand better how things work in TIC-80. But that was (mostly) only about the `code` editor - in the next lesson we'll get acquainted with the other ones!
