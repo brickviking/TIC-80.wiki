@@ -1,8 +1,4 @@
-# A step-by-step introduction to TIC-80
-
 Download TIC-80 [here](https://tic.computer/create). For additional help, the TIC-80 [wiki start page](https://github.com/nesbox/TIC-80/wiki) is a good place to start from!
-
-## Part 1. Default cartridge
 
 When you boot TIC-80 up, it opens in the **command line** view. Think of TIC as a tiny computer inside your computer - this is its **user interface**.
 
