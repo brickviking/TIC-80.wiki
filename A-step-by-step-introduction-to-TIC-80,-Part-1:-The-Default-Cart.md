@@ -1,5 +1,7 @@
 Download TIC-80 [here](https://tic.computer/create). For additional help, the TIC-80 [wiki start page](https://github.com/nesbox/TIC-80/wiki) is a good place to start from!
 
+
+
 ![command line view](https://user-images.githubusercontent.com/19384640/46818963-25047f00-cd8b-11e8-91f7-8042d9ef0637.gif)
 
 When you boot TIC-80 up, it opens in the **command line** view. Think of TIC as a tiny computer inside your computer - this is its **user interface**.
@@ -129,23 +131,23 @@ But let's not get ahead of ourselves! Inside those four lines, we change the val
 
 Buttons are indexed with numbers in TIC-80:
 
-0 means up, 1 means down, 2 means left and 3 means right. Which number denotes which button is documented in the [key map](https://github.com/nesbox/TIC-80/wiki/key-map) page, and the function `btn()` has [its own wiki page](https://github.com/nesbox/TIC-80/wiki/btn) describing how it works, just like all the other functions available in TIC-80.
+0 means up, 1 means down, 2 means left and 3 means right. Which number denotes which button is documented in the [key map](https://github.com/nesbox/TIC-80/wiki/key-map) page, and the function `btn()` has [its own wiki page](https://github.com/nesbox/TIC-80/wiki/btn) describing how it works, like all the functions available in TIC-80 do.
 
 ### Clearing the screen and colour indices
 
-Then we have a function call
+After the button pressing lines we have this function call:
 
     cls(13)
 
-This isn't inside any if statements, so it's called 60 times per second! What it does is it _clears the screen_, or in other words _paints the screen with a solid colour_. The colours, like buttons, are indexed with numbers - we have 16 colours to use, and 13 is by default a light blue colour.
+It isn't inside any if statements, so it's called 60 times per second! What the function does is that it _clears the screen_. In other words it _paints the screen with a solid colour_. The colours, like buttons before, are indexed with numbers - we have 16 colours to use. The 13 which was seen here, corresponds to a light blue colour.
 
-We could take now a slight detour to the **sprite editor** by pressing **F2.**
+We could now take a slight detour to the **sprite editor** by pressing **F2**.
 
 ![sprite editor](https://user-images.githubusercontent.com/19384640/46818996-406f8a00-cd8b-11e8-8fca-6549a21ca833.gif)
 
-The colours are seen in the bottom left - as you can see, light blue is 13th in the list. We could fiddle with the pen tool and draw stuff (hey, we can see our moving sprite on the right side!), but let's go back to code editor by pressing the button on the top-left corner, or **F1**.
+The **colour palette** is located in the bottom left - and if we count from 0, light blue is number 13. We could fiddle with the pen tool and draw stuff (see our moving sprite on the right side!), but let's go back to code editor by pressing the button on the top-left corner, or **F1**.
 
-It's easy to change the background colour by changing the _argument_ of the `cls()` function to some other number from 1 to 16. We could also remove _the function call altogether_ to get some interesting effects...
+So it's possible to change the background colour by changing the _argument_ of the `cls()` function to some other number from 0 to 15. We could also remove _the function call altogether_ to get some interesting effects...
 
 ### "Hello world!" and incrementing values
 
