@@ -4,13 +4,11 @@ Download TIC-80 [here](https://tic.computer/create). For additional help, the TI
 
 When you boot TIC-80 up, it opens in the **command line** view. Think of TIC as a tiny computer inside your computer - this is its **user interface**.
 
-TIC-80 games are stored as **.tic files**, commonly referred to as **cartridges** or **carts**.
-
-Let's open the **default cart** by typing **new** and pressing enter to *execute the command*.
+TIC-80 games are stored as **.tic files**, commonly referred to as **cartridges** or **carts**. Let's open the **default cart** by typing `new` and pressing enter to _execute the command_.
 
      new cart is created
 
-, responds TIC. Now the default cart is loaded! It's not empty, and we're going to need to type another command to actually *see* what the cart actually contains. Let's execute the command **run**, which, well, *runs* the loaded cartridge. 
+, responds TIC. Now the default cart is loaded! It's not empty, and we're going to need to type another command to actually _see_ what the cart actually contains. Let's execute the command `run`, which, well, _runs_ the loaded cart. 
 
 ![helloworld](https://user-images.githubusercontent.com/19384640/46818991-3e0d3000-cd8b-11e8-8972-c7596f49ccfc.gif)
 
@@ -18,11 +16,11 @@ There's not much: a "`HELLO WORLD!`" text and an animated sprite which we can mo
 
 Exit the game by pressing the **ESC** button.
 
-At this point it would be nice to see *what made the cart act like it just did*. So, we're going to take a look at the **source code**!
+At this point it would be nice to see _what made the cart act like it just did_. So, we're going to take a look at the **source code**!
 
 ### Source code
 
-Execute the command **edit** to reveal the **code editor**. (We can also use the shortcut button on the top left.)
+Execute the command `edit` to reveal the **code editor**. (We can also use the shortcut button on the top left.)
 
    
     -- title:  game title
@@ -53,7 +51,7 @@ The code is just 21 lines, so let's go through it step by step here.
 
 The default cart is written in Lua, which is a programming language bit like Python, but it has some quirks we'll get to later on.
 
-In Lua, two dashes (--) mark the beginning of a *one-line comment*, marked grey. Normally, comments are *disregarded* when executing the program. HOWEVER, the first four lines of the default cart are *special comments*, in which you can write down info about your game. The fourth line tells TIC which programming language the cart is written with, let's stick with Lua for now.
+In Lua, two dashes (--) mark the beginning of a _one-line comment_, marked grey. Normally, comments are _disregarded_ when executing the program. HOWEVER, the first four lines of the default cart are _special comments_, in which you can write down info about your game. The fourth line tells TIC which programming language the cart is written with, let's stick with Lua for now.
 
     -- title:  Fantas.tic
     -- author: Borb
@@ -77,7 +75,7 @@ To see what this accomplishes, we can run the cart again.
 
 ![xy](https://user-images.githubusercontent.com/19384640/46819001-436a7a80-cd8b-11e8-8c9e-fc3ebc82008a.gif)
 
-The smiling sprite is now in the top-left corner! The top-left corner is indeed the *origin*, and (unlike in maths and physics) the positive values of `y` go *down* from the origin. The bottom-right corner has the coordinates `x=240, y=136`. The *resolution* of TIC-80 is just that, 240 by 136 pixels. 
+The smiling sprite is now in the top-left corner! The top-left corner is indeed the _origin_, and (unlike in maths and physics) the positive values of `y` go _down_ from the origin. The bottom-right corner has the coordinates `x=240, y=136`. The _resolution_ of TIC-80 is just that, 240 by 136 pixels. 
 
 ### The main loop and function declaration
 
@@ -87,7 +85,7 @@ Let's continue onwards! Now we get to the most important function, the **main lo
         ...
     end
 
-`TIC()` is *called* 60 times in a second. Here, we *declare*** **it: every time it's called, TIC-80 *executes* stuff inside. Inside it the game does its magic: we change values of some variables, draw all kinds of stuff on screen, etc. 
+`TIC()` is _called_ 60 times in a second. Here, we _declare_ it: every time it's called, TIC-80 _executes_ stuff inside. Inside it the game does its magic: we change values of some variables, draw all kinds of stuff on screen, etc. 
 
 All functions are declared the same way - starting with `function functionname()` and ending with `end`. For example, a sum function would be
 
@@ -98,7 +96,7 @@ All functions are declared the same way - starting with `function functionname()
 
 We could then call it with, say, `sum(5,2)` and get a satisfying result of `7`.  
 
-Unlike Python, Lua doesn't necessitate the use of *indentation*, but using it produces clearer code.
+Unlike Python, Lua doesn't necessitate the use of _indentation_, but using it produces clearer code.
 
 ### Pressing buttons and if statements
 
@@ -111,7 +109,7 @@ First, there were these four lines:
     if btn(2) then x=x-1 end
     if btn(3) then x=x+1 end
 
-A basic *if statement* in lua is of the form
+A basic _if statement_ in lua is of the form
 
     if something then
         dostuff()
@@ -139,7 +137,7 @@ Then we have a function call
 
     cls(13)
 
-This isn't inside any if statements, so it's called 60 times per second! What it does is it *clears the screen*, or in other words *paints the screen with a solid colour*. The colours, like buttons, are indexed with numbers - we have 16 colours to use, and 13 is by default a light blue colour.
+This isn't inside any if statements, so it's called 60 times per second! What it does is it _clears the screen_, or in other words _paints the screen with a solid colour_. The colours, like buttons, are indexed with numbers - we have 16 colours to use, and 13 is by default a light blue colour.
 
 We could take now a slight detour to the **sprite editor** by pressing **F2.**
 
@@ -147,15 +145,15 @@ We could take now a slight detour to the **sprite editor** by pressing **F2.**
 
 The colours are seen in the bottom left - as you can see, light blue is 13th in the list. We could fiddle with the pen tool and draw stuff (hey, we can see our moving sprite on the right side!), but let's go back to code editor by pressing the button on the top-left corner, or **F1**.
 
-It's easy to change the background colour by changing the *argument* of the cls() function to some other number from 1 to 16. We could also remove *the function call altogether* to get some interesting effects....
+It's easy to change the background colour by changing the _argument_ of the `cls()` function to some other number from 1 to 16. We could also remove _the function call altogether_ to get some interesting effects...
 
 ### "Hello world!" and incrementing values
 
-After cls() we have a rather nasty-looking statement. 
+After `cls()` we have a rather nasty-looking statement. 
 
-    spr(1+t%60//30*2,x,y,14,3,0,0,2,2)
+    spr(1+t%60//30_2,x,y,14,3,0,0,2,2)
 
-Let's… not dive into it yet. It's easier to explain first the last two lines:
+Let's... not dive into it yet. It's easier to explain first the last two lines:
 
     print("HELLO WORLD!",84,84)
 
@@ -165,9 +163,9 @@ And then we have
 
     t=t+1
 
-`TIC() `gets called 60 times per second, and every time t is increased by 1. So in one second, it gets increased by 60! It tells the passage of *time*, and its units are *frames*, not *seconds*. It will provide itself useful later! 
+`TIC() `gets called 60 times per second, and every time t is increased by 1. So in one second, it gets increased by 60! It tells the passage of _time_, and its units are _frames_, not _seconds_. It will provide itself useful later! 
 
-An important note: to be able to use the expression above, we have to have an *initial value* for `t`, and at the beginning, we declared it to be `0`. In Python we could use a shorthand `t+=1`, but on Lua this isn't unfortunately possible!
+An important note: to be able to use the expression above, we have to have an _initial value_ for `t`, and at the beginning, we declared it to be `0`. In Python we could use a shorthand `t+=1`, but on Lua this isn't unfortunately possible!
 
 ### Drawing a sprite 1: The sprite memory
 
@@ -183,7 +181,7 @@ Now we get...
 
 ![spr](https://user-images.githubusercontent.com/19384640/46818993-3f3e5d00-cd8b-11e8-8239-77e3adc66dd1.gif)
 
-So, it still draws… something? At least the sprite is still drawn in the coordinates `x` and `y`, which change as we press the directional buttons.
+So, it still draws... something? At least the sprite is still drawn in the coordinates `x` and `y`, which change as we press the directional buttons.
 
 Let's take a look at the [sprite function description](https://github.com/nesbox/TIC-80/wiki/spr). It says
 
@@ -193,17 +191,17 @@ This essentially means that the function is called like this:
 
     spr( id, x, y, colorkey, scale, flip, rotate, w, h )
 
-Mind that the arguments in `[brackets]` are optional, having their *default values* written out in description. That's why we can just call the function with
+Mind that the arguments in `[brackets]` are optional, having their _default values_ written out in description. That's why we can just call the function with
 
     spr(1, x, y)
 
 , like we just did! It's the same as `spr(1, x, y, -1, 1, 0, 0, 1, 1).`
 
-NOTE: Mind that the *order* of arguments can't change, so if you want to use the "rotate" argument, you have to include colorkey, scale and flip, too! 
+NOTE: Mind that the _order_ of arguments can't change, so if you want to use the "rotate" argument, you have to include colorkey, scale and flip, too! 
 
 ![spriteeditor-still](https://user-images.githubusercontent.com/19384640/46818998-42394d80-cd8b-11e8-8193-2549f0e85773.gif)
 
-The `id `argument tells which sprite to load from memory. You can see all the sprites saved to the *sprite memory* in **sprite editor**. It contains two sections (**FG** and **BG**, or foreground and background), each containing 256 8x8 sprites. BG contains sprites with ids 0-255 and FG 256-511. You can change between the slots by pressing **TAB**.
+The `id `argument tells which sprite to load from memory. You can see all the sprites saved to the _sprite memory_ in **sprite editor**. It contains two sections (**FG** and **BG**, or foreground and background), each containing 256 8x8 sprites. BG contains sprites with ids 0-255 and FG 256-511. You can change between the slots by pressing **TAB**.
 
 The only difference between FG and BG memory slots is this: we can use the sprites from the BG memory to draw the **map** in the **map editor** - more on that later! But for the spr(), we can call any sprite from BG or FG slots: just call the sprite with a number from 0 to 511.
 
@@ -211,7 +209,7 @@ But let's not get ahead of ourselves, let's go back to `spr()`!
 
 ### Drawing a sprite 2: Optional arguments
 
-The function description tells that if we want to draw *multiple sprites* with just one spr() call, we adjust the width and height arguments! If we change them both to 2 and call the function as
+The function description tells that if we want to draw _multiple sprites_ with just one spr() call, we adjust the width and height arguments! If we change them both to 2 and call the function as
 
     spr(1, x, y, -1, 1, 0, 0, 2, 2)
 
@@ -219,11 +217,11 @@ Now we see the whole 16x16 character! We can make it bigger by changing the scal
 
     spr(1, x, y, -1, 3, 0, 0, 2, 2)
 
-And then we'd like to get rid of the yellow background. There isn't a **transparent colour** in TIC-80, so we have to deliberately *choose* which colour will be transparent with `colorkey`. By default all colours are drawn (it's -1), so to make yellow transparent, we change it to
+And then we'd like to get rid of the yellow background. There isn't a **transparent colour** in TIC-80, so we have to deliberately _choose_ which colour will be transparent with `colorkey`. By default all colours are drawn (it's -1), so to make yellow transparent, we change it to
 
     spr(1, x, y, 14, 3, 0, 0, 2, 2)
 
-Now everything looks like before - *almost*. The original sprite was blinking - or jumping between two animation frames. We can get the other frame of the animation by calling spr like this:
+Now everything looks like before - _almost_. The original sprite was blinking - or jumping between two animation frames. We can get the other frame of the animation by calling spr like this:
 
     spr(3, x, y, 14, 3, 0, 0, 2, 2)
 
@@ -237,31 +235,27 @@ Let's break the value down:
 
     1+t%60//30*2
 
-% is the **modulo operator**, it tells us the *remainder* when dividing a number with another:
+% is the **modulo operator**, it tells us the _remainder_ when dividing a number with another:
 
-For example `150/60=2.something`:, or `*2, remains 30*`. Thus,
+For example `150/60=2.something`, or in other words _2, remains 30_. Thus,
 
     150%60=30
 
-And as we might remember from earlier, t tells *how many frames have passed* since the beginning of the game. By using the modulo operator we *limit* the values:
+And as we might remember from earlier, `t` tells _how many frames have passed_ since the beginning of the game. By using the modulo operator we _limit_ the values:
 
-`t%60` goes always `0,1,2,...58,59,0,1,2... `
+`t%60` returns values `0,1,2,...58,59,0,1,2... ` Similarly, `t%2 `returns values `0,1,0,1,0,1...`
 
-Similarly,
-
-`t%2 `gives values `0,1,0,1,0,1…`
-
-It could be used to get values `1` and `3` with
+The modulo expression can be utilised to only return values `1` and `3` with
 
     1+t%2*2
 
-But this changes *way too fast* to make for a readable animation. To make it slower we use the **floor division operator**  `//`, which isn't part of regular Lua but is added to TIC-80. It's basically a *counterpart* for the modulo operator, giving the result of division operation *without the remainder*, or in other terms *without any decimals* that we would get from regular division:
+But numbers we get from this statement change _way too fast_ to make for a readable animation. To make it slower we use the **floor division operator**  `//`, which isn't part of regular Lua but is added to TIC-80. It's basically a _counterpart_ for the modulo operator, giving the result of division operation _without the remainder_, or in other terms _without any decimals_ that we would get from regular division:
 
     150/60 = 2.5
 
     150//60 = 2
 
-So with floor division we always get *integers* as a result! It's indeed useful, as e.g. the *sprite ids* are always integers.
+So with floor division we always get _integers_ as a result! It's indeed useful, as e.g. the _sprite ids_ are always integers.
 
 So. `t%60` gives always numbers from `0` to `59`, which are then operated with `//30`. Let's denote `t%60` with `n`. If number `n` is under `30`, `n%30=0`. If `n` is 30 or over, but under `60,` `n%30=1`. Thus, 
 
