@@ -78,3 +78,6 @@ To jump between close-up view and a general view of the whole map, use **Tab**.
 
 To add stuff to the tile map, press and hold **Shift** and choose the tile you want to use.
 
+**music editor**
+press 1 to add "stop note" command
+press delete to remove a note OR aforementioned stop note command.
