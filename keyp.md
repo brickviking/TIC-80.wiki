@@ -2,7 +2,7 @@
 keyp [**code**: 1..65 [ **hold** **period**] ] -> pressed
 
 ## Parameters:
-* **code** : the key code we want to check (see codes here https://github.com/nesbox/TIC-80/wiki/key#parameters)
+* **code** : the key code we want to check (see codes [here](https://github.com/nesbox/TIC-80/wiki/key#parameters))
 * **hold** : time in ticks to start press autorepeat
 * **period** : time in ticks for press autorepeat
 
