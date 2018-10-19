@@ -12,8 +12,8 @@ A 03FF9 | SCREEN OFFSET     | 2     | horz/vert screen offset [-127...+127]
 M 03FFB | MOUSE CURSOR      | 1     | index of mouse cursor in foreground tile set (system cursor if 0)
 | 03FFC | ...               | 4     |
 +-------+-------------------+-------+
-| 04000 | SPRITES           | 8192  | 256 8x8 4bit sprites
-| 06000 | TILES             | 8192  | 256 8x8 4bit bg tiles
+| 04000 | BG SPRITES        | 8192  | 256 8x8 4bit bg sprites - #0 to #255
+| 06000 | FG SPRITES (TILES)| 8192  | 256 8x8 4bit fg sprites (tiles) - #256 to #511
 | 08000 | MAP               | 32640 | 8x8 240x136 map cells
 | 0FF80 | GAMEPADS          | 4     | state for 4 gamepads
 | 0FF84 | MOUSE             | 4     | mouse state X / Y / buttons
@@ -27,6 +27,22 @@ M 03FFB | MOUSE CURSOR      | 1     | index of mouse cursor in foreground tile s
 | 13FFC | MUSIC POS         | 4     | ...
 | 14000 | ...               | 0     |
 +-------+-------------------+-------+
+
+SPRITES: Each sprite/tile is laid out sequentially in memory. Each sprite/tile is 32 bytes long, so sprite #i starts at 0x4000+32*i. Each byte in the sprite represents a pair of pixels (since each pixels is 4 bits). The low 4 bits are the LEFT pixel, and the high 4 bits are the RIGHT pixel. Pixels are laid out from left to right, row by row.
+
+Example sprite          Representation
+(each hex digit
+represents a pixel)
+   01234567             0x10 0x32 0x54 0x76
+   89abcdef             0x98 0xba 0xdc 0xfe
+   01234567             0x10 0x32 0x54 0x76
+   89abcdef             0x98 0xba 0xdc 0xfe
+   01234567             0x10 0x32 0x54 0x76
+   89abcdef             0x98 0xba 0xdc 0xfe
+   01234567             0x10 0x32 0x54 0x76
+   89abcdef             0x98 0xba 0xdc 0xfe
+
+Sprites 0 to 255 are "background sprites" that can be part of a map; sprites 256 to 511 are "foreground sprites" that cannot be on the map (but can be drawn programatically). Foreground sprites are also called "tiles".
 
 
 +-----------------------+
