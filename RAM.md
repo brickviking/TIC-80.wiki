@@ -28,7 +28,11 @@ M 03FFB | MOUSE CURSOR      | 1     | index of mouse cursor in foreground tile s
 | 14000 | ...               | 0     |
 +-------+-------------------+-------+
 
-SPRITES: Each sprite/tile is laid out sequentially in memory. Each sprite/tile is 32 bytes long, so sprite #i starts at 0x4000+32*i. Each byte in the sprite represents a pair of pixels (since each pixels is 4 bits). The low 4 bits are the LEFT pixel, and the high 4 bits are the RIGHT pixel. Pixels are laid out from left to right, row by row.
+SPRITES: Each sprite/tile is laid out sequentially in memory. Each sprite/tile is
+32 bytes long, so sprite #i starts at 0x4000+32*i. Each byte in the sprite
+represents a pair of pixels (since each pixels is 4 bits). The low 4 bits are the
+LEFT pixel, and the high 4 bits are the RIGHT pixel. Pixels are laid out from
+left to right, row by row.
 
 Example sprite          Representation
 (each hex digit
@@ -42,7 +46,9 @@ represents a pixel)
    01234567             0x10 0x32 0x54 0x76
    89abcdef             0x98 0xba 0xdc 0xfe
 
-Sprites 0 to 255 are "background sprites" that can be part of a map; sprites 256 to 511 are "foreground sprites" that cannot be on the map (but can be drawn programatically). Foreground sprites are also called "tiles".
+Sprites 0 to 255 are "background sprites" that can be part of a map; 256 to
+511 are "foreground sprites" that cannot be on the map (but can be drawn
+programatically). Foreground sprites are also called "tiles".
 
 
 +-----------------------+
