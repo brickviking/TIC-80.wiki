@@ -4,6 +4,8 @@ Download TIC-80 [here](https://tic.computer/create). For additional help, the TI
 
 ![command line view](https://user-images.githubusercontent.com/19384640/46818963-25047f00-cd8b-11e8-91f7-8042d9ef0637.gif)
 
+## The command line
+
 When you boot TIC-80 up, it opens in the **command line** view. Think of TIC as a tiny computer inside your computer - this is its **user interface**.
 
 TIC-80 games are stored as **.tic files**, commonly referred to as **cartridges** or **carts**. Let's open the **default cart** by typing `new` and pressing enter to _execute the command_.
