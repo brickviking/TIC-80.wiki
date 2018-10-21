@@ -16,12 +16,15 @@ And similarly, a cart is loaded with command
 
 But where _are_ the carts? 
 
-They are inside the TIC's _data folder_, which can be revealed in Explorer with command `folder`.
+They are inside the TIC's _data folder_, the only folder visible to TIC-80. For easy access, the folder can be revealed in Explorer with command `folder`. 
 
-Execute the command `ls` or `dir` to see the folder contents.
+You can use file system commands akin to unix to navigate and manipulate the folders and files inside the data folder:
 
+Commands `ls` or `dir` show the contents of your current _working directory_. Folders are shown in gray inside `[brackets]`.
 
+Move to a folder with command `cd foldername`. To go back to the _parent directory_, use command `cd ..`.
 
+Additionally, you can use `mkdir foldername` to create a new, empty folder. Similarly, `del filename` can be used to delete files or folders. Be careful here, though!
 
 ## Adding demo carts 
 
