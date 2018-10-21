@@ -1,6 +1,6 @@
 In [Part 1](https://github.com/nesbox/TIC-80/wiki/A-step-by-step-introduction-to-TIC-80,-Part-1:-The-Default-Cart), we went through the default cart of TIC-80. Now it's time to make something with it...
 
-## TIC's file system
+## Saving and loading
 
 We already know we can create a new default cart with the command `new`. A sensible next step to creating your first TIC-80 game would be to _save_ the cart. That's done with the command
 
@@ -10,11 +10,20 @@ And similarly, a cart is loaded with command
 
     load cartname.tic
 
-(Tip: You can _autocomplete_ commands: In the previous command, you could just write `load c` and press *TAB* and TIC will complete the command!)
+(Tip: You can _autocomplete_ commands: In the previous command, you could just write `load c` and press **TAB** and TIC will complete the command!)
+
+## TIC's file system
+
+But where _are_ the carts? 
+
+They are inside the TIC's _data folder_, which can be revealed in Explorer with command `folder`.
+
+Execute the command `ls` or `dir` to see the folder contents.
 
 
 
-When executing the command `ls`, we see what carts do we currently have in the data folder (which we can reveal in Explorer with command `folder`).
+
+## Adding demo carts 
 
 If there isn't any carts to see, we see the prompt
 
@@ -26,7 +35,7 @@ If there isn't any carts to see, we see the prompt
 
 
 
-
+## Carts on TIC's website
 
 A good way to see the capabilities of any tool is to see what people have made with it. So where to start?
 
@@ -34,6 +43,7 @@ A good way to see the capabilities of any tool is to see what people have made w
 Well, there are many carts hosted on the [TIC's website!](https://tic.computer/play) 
 
 
+## My example cart
 
 [an example file ](url)`buut.tic` which contains some basic collision checking and some ideas for code structuring.
 
