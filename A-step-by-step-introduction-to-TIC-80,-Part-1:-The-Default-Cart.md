@@ -51,7 +51,7 @@ The code is just 21 lines, so let's go through it step by step here.
 
 ### Cart description
 
-The default cart is written in Lua, which is a programming language bit like Python, but it has some quirks we'll get to later on.
+The default cart is written in Lua, which is a programming language a bit like Python. [This page](http://tylerneylon.com/a/learn-lua/) is a great introduction to Lua!
 
 In Lua, two dashes (--) mark the beginning of a _one-line comment_, marked grey. Normally, comments are _disregarded_ when executing the program. HOWEVER, the first four lines of the default cart are _special comments_, in which you can write down info about your game. The fourth line tells TIC which programming language the cart is written with, let's stick with Lua for now.
 
