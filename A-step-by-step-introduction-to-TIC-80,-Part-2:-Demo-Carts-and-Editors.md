@@ -1,21 +1,26 @@
-In [Part 1](https://github.com/nesbox/TIC-80/wiki/A-step-by-step-introduction-to-TIC-80,-Part-1:-The-Default-Cart),
+In [Part 1](https://github.com/nesbox/TIC-80/wiki/A-step-by-step-introduction-to-TIC-80,-Part-1:-The-Default-Cart), we went through the default cart of TIC-80. Now it's time to make something with it...
 
-A good way to see the capabilities of any tool is to see what people have made with it. So where to start?
+## TIC's file system
 
-When executing the command `ls`, we see what carts we currently have in the data folder (which we can reveal in Explorer with `folder`).
+When executing the command `ls`, we see what carts do we currently have in the data folder (which we can reveal in Explorer with command `folder`).
 
 If there isn't any carts to see, we see the prompt
 
     use ADD or DEMO command to add carts
 
-`add` copies a cart from a folder of your choice (e.g. Downloads folder) to TIC's data folder. You can alternatively just move the cart in File Explorer by yourself.
+`add` copies a cart from any folder to TIC's data folder.
 
-`demo`'s a more interesting one, it adds nine demo carts to the data folder. Let's dig in!
-
-
+`demo` is a more interesting command: it adds nine _demo carts_ to the data folder.
 
 
-And There are many carts right on the [TIC's website!](https://tic.computer/play)
+
+
+
+A good way to see the capabilities of any tool is to see what people have made with it. So where to start?
+
+
+Well, there are many carts hosted on the [TIC's website!](https://tic.computer/play) 
+
 
 
 [an example file ](url)`buut.tic` which contains some basic collision checking and some ideas for code structuring.
