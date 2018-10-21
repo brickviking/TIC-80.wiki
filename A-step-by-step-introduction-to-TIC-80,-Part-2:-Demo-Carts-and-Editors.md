@@ -1,4 +1,6 @@
-A good way to get acquainted with a (game making) tool is to see what people have made with it before. So where to start?
+In [Part 1](https://github.com/nesbox/TIC-80/wiki/A-step-by-step-introduction-to-TIC-80,-Part-1:-The-Default-Cart),
+
+A good way to see the capabilities of any tool is to see what people have made with it. So where to start?
 
 When executing the command `ls`, we see what carts we currently have in the data folder (which we can reveal in Explorer with `folder`).
 
