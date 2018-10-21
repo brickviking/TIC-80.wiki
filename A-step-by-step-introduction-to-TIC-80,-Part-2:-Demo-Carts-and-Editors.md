@@ -2,6 +2,18 @@ In [Part 1](https://github.com/nesbox/TIC-80/wiki/A-step-by-step-introduction-to
 
 ## TIC's file system
 
+We already know we can create a new default cart with the command `new`. A sensible next step to creating your first TIC-80 game would be to _save_ the cart. That's done with the command
+
+    save cartname.tic
+
+And similarly, a cart is loaded with command 
+
+    load cartname.tic
+
+(Tip: You can _autocomplete_ commands: In the previous command, you could just write `load c` and press *TAB* and TIC will complete the command!)
+
+
+
 When executing the command `ls`, we see what carts do we currently have in the data folder (which we can reveal in Explorer with command `folder`).
 
 If there isn't any carts to see, we see the prompt
