@@ -20,7 +20,7 @@ Exit the game by pressing the **ESC** button.
 
 At this point it would be nice to see _what made the cart act like it just did_. So, we're going to take a look at the **source code**!
 
-### Source code
+## Source code
 
 Execute the command `edit` to reveal the **code editor**. (We can also use the shortcut button on the top left.)
 
@@ -49,7 +49,7 @@ Execute the command `edit` to reveal the **code editor**. (We can also use the s
 
 The code is just 21 lines, so let's go through it step by step here.
 
-### Cart description
+## Cart description
 
 The default cart is written in Lua, which is a programming language a bit like Python. [This page](http://tylerneylon.com/a/learn-lua/) is a great introduction to Lua!
 
@@ -60,7 +60,7 @@ In Lua, two dashes (--) mark the beginning of a _one-line comment_, marked grey.
     -- desc:   An action-adventure game
     -- script: lua
 
-### Variables and coordinates
+## Variables and coordinates
 
 Then, we declare some variables and give them values. It's easy in lua:
 
@@ -79,7 +79,7 @@ To see what this accomplishes, we can run the cart again.
 
 The smiling sprite is now in the top-left corner! The top-left corner is indeed the _origin_, and (unlike in maths and physics) the positive values of `y` go _down_ from the origin. The bottom-right corner has the coordinates `x=240, y=136`. The _resolution_ of TIC-80 is just that, 240 by 136 pixels. 
 
-### The main loop and function declaration
+## The main loop and function declaration
 
 Let's continue onwards! Now we get to the most important function, the **main loop** of the game, `TIC()`.
 
@@ -100,7 +100,7 @@ We could then call it with, say, `sum(5,2)` and get a satisfying result of `7`.
 
 Unlike Python, Lua doesn't necessitate the use of _indentation_, but using it produces clearer code.
 
-### Pressing buttons and if statements
+## Pressing buttons and if statements
 
 But what did we have inside `TIC()`, again?
 
@@ -133,7 +133,7 @@ Buttons are indexed with numbers in TIC-80:
 
 0 means up, 1 means down, 2 means left and 3 means right. Which number denotes which button is documented in the [key map](https://github.com/nesbox/TIC-80/wiki/key-map) page, and the function `btn()` has [its own wiki page](https://github.com/nesbox/TIC-80/wiki/btn) describing how it works, like all the functions available in TIC-80 do.
 
-### Clearing the screen and colour indices
+## Clearing the screen and colour indices
 
 After the button pressing lines we have this function call:
 
@@ -149,7 +149,7 @@ The **colour palette** is located in the bottom left - and if we count from 0, l
 
 So it's possible to change the background colour by changing the _argument_ of the `cls()` function to some other number from 0 to 15. We could also remove _the function call altogether_ to get some interesting effects...
 
-### "Hello world!" and incrementing values
+## "Hello world!" and incrementing values
 
 After `cls()` we have a rather nasty-looking statement. 
 
@@ -169,7 +169,7 @@ And then we have
 
 An important note: to be able to use the expression above, we have to have an _initial value_ for `t`, and at the beginning, we declared it to be `0`. In Python we could use a shorthand `t+=1`, but on Lua this isn't unfortunately possible!
 
-### Drawing a sprite 1: The sprite memory
+## Drawing a sprite 1: The sprite memory
 
 But now the `TIC()` function has reached its end, so it's time to get back to this:
 
@@ -209,7 +209,7 @@ The only difference between FG and BG memory slots is this: we can use the sprit
 
 But let's not get ahead of ourselves, let's go back to `spr()`!
 
-### Drawing a sprite 2: Optional arguments
+## Drawing a sprite 2: Optional arguments
 
 The function description tells that if we want to draw _multiple sprites_ with just one spr() call, we adjust the width and height arguments! If we change them both to 2 and call the function as
 
@@ -227,7 +227,7 @@ Now everything looks like before - _almost_. The original sprite was blinking - 
 
     spr(3, x, y, 14, 3, 0, 0, 2, 2)
 
-### Drawing a sprite 3: Animation
+## Drawing a sprite 3: Animation
 
 The original sprite call used a clever trick to make the value jump between 1 and 3 every half seconds (or 30 frames). We can test it by printing its value in the print() function:
 
