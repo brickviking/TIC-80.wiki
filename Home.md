@@ -121,6 +121,7 @@ To enable [mouse input](mouse-input) only (and disable gamepad/keyboard) add `--
 
 Using a unique saveid for your game will keep pmem instead of relying on MD5 hash.
 
+Quick function reference for print: [PDF](https://cdn.discordapp.com/attachments/290475506875367424/504321039732310031/tic80_reference.pdf) or [PNG](https://wow.thanos.church/i/9hx9.png)
 ### Special Functions
 * [TIC](tic) - Main function called at 60 fps
 * [SCN](SCN) - Called on every line render, has one parameter
