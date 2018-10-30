@@ -12,7 +12,7 @@ TIC-80 games are stored as **.tic files**, commonly referred to as **cartridges*
 
      new cart is created
 
-, responds TIC. Now the default cart is loaded! It's not empty, and we're going to need to type another command to actually _see_ what the cart actually contains. Let's execute the command `run`, which, well, _runs_ the loaded cart. 
+, responds TIC. Now the default cart is loaded! It's not empty, and we're going to need to type another command to actually _see_ what the cart actually contains. Let's execute the command `run`, which, well, _runs_ the loaded cart. Alternatively, you can just press **CTRL+R**.
 
 ![helloworld](https://user-images.githubusercontent.com/19384640/46818991-3e0d3000-cd8b-11e8-8972-c7596f49ccfc.gif)
 
