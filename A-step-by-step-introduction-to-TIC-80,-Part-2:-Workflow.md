@@ -1,11 +1,12 @@
-In [Part 1](https://github.com/nesbox/TIC-80/wiki/A-step-by-step-introduction-to-TIC-80,-Part-1:-The-Default-Cart), we went through the default cart of TIC-80. Now it's time to make something with it...
+In [Part 1](https://github.com/nesbox/TIC-80/wiki/A-step-by-step-introduction-to-TIC-80,-Part-1:-The-Default-Cart), we went through the default cart of TIC-80. Now it's time to go through the general workflow of making games with TIC-80.
 
 ## Saving and loading
 
-We already know we can create a new default cart with the command `new`. A sensible next step to creating your first TIC-80 game would be to _save_ the cart. That's done with the command
+In the previous part, we created a new default cart with the command `new`. It might be a good idea to now _save_ it! That's done with the command
 
     save cartname.tic
 
+After the first save we can just save the cart with plain `save` or by pressing **CTRL+S**.
 And similarly, a cart is loaded with command 
 
     load cartname.tic
