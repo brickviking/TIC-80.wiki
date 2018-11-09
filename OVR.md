@@ -22,7 +22,7 @@ SCR_HEI=136
 x=96
 y=24
 
-function scanline(line)
+function SCN(line)
   --[[
     Gradient background
   ]]
