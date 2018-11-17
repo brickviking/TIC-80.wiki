@@ -157,7 +157,7 @@ Quick function reference for print: [PDF](https://cdn.discordapp.com/attachments
 * [memset](memset) - Set byte values in RAM
 * [pmem](pmem) - Save integer value to persistent memory
 * [trace](trace) - Trace string to the Console
-* [time](time) - Returns how many ticks passed from game started
+* [time](time) - Returns how many milliseconds passed since game started
 * [mouse](mouse) - Get XY and press state of mouse/touch
 * [sync](sync) - Copy modified sprites/map to the cartridge
 * [tri](tri) - Draw filled triangle
