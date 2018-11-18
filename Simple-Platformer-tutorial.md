@@ -35,7 +35,7 @@ function TIC()
 end
 ```
 
-Setting up our Player
+## Setting up our Player
 This section is the most basic of basic Lua. We're going to create table to store all of the player's properties in:
 
 ```lua
