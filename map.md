@@ -8,12 +8,12 @@ map [x=0 y=0] [w=30 h=17] [sx=0 sy=0] [colorkey=-1] [scale=1] [remap=nil]
 * h : The amount of cells to draw vertically from celly.
 * sx : The x coordinate to draw the map to the screen.
 * sy : The y coordinate to draw the map to the screen.
-* colorkey : The indexed color (0-15) to use as the alpha channel. Not setting this parameter will apply no blending.
+* colorkey : The indexed color (0-15) to use as the alpha channel. Not setting this parameter will make the map opaque.
 * scale : Map scaling.
 * remap: function callback called before every tile drawing, you can show/hide tiles on map rendering stage (also, you can remap tile index to make map animation or even flip/rotate): `callback [tile [x y] ] -> [tile [flip [rotate] ] ]`
 
 ## Remap:
-The map function’s last parameter is a powerful callback function​ for changing the sprites that are drawn while calling map. This remap function can be used to rotate, flip and replace sprites while the game is running. Unlike mset that saves changes to the map. This special function can be used to create animated tiles or replace the tiles completely. Some examples like changing sprites to open doorways, hide sprites used to spawn objects in your game, and even to emit the objects themselves.
+The map function’s last parameter is a powerful callback function​ for changing the sprites that are drawn while calling map. This remap function can be used to rotate, flip and replace sprites while the game is running. Unlike mset that saves changes to the map, this special function can be used to create animated tiles or replace the tiles completely. Some examples include changing sprites to open doorways, hide sprites used to spawn objects in your game, and even to emit the objects themselves.
 
 ## Description:
 
