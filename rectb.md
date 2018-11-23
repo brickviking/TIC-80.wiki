@@ -4,12 +4,12 @@ rectb  x y w h color
 ## Parameters:
 * **x** : x [coordinate](coordinate) of the top left corner of the rectangle   
 * **y** : y [coordinate](coordinate) of the top left corner of the rectangle   
-* **w** : the width in pixel of the rectangle   
-* **h** : the height in pixel of the rectangle  
-* **color** : the index of the color in the [palette](palette) that will be used to fill the rectangle area.    
+* **w** : the rectangle's width in pixels
+* **h** : the rectangle's height in pixels
+* **color** : the index of the color in the [palette](palette) that will be used to color the rectangle's border. 
 
 ## Description:
-This function draw a rectangle border of one pixel size at the position request.  
+This function draws a one pixel thick rectangle border at the position requested.  
 If you need to fill the rectangle with a color see [rect](rect) instead.  
 
 ## Example
