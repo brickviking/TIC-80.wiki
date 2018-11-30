@@ -258,7 +258,7 @@ DUDE=33
 
 MINX=0
 MAXX=29
-MINX=0
+MINY=0
 MAXY=16
 
 MAX_FLOORS=200 --how many tiles in the level
@@ -288,7 +288,7 @@ function init()
  floors=0
 
  --set the level to all walls
- for x=MINX,MAXY do
+ for x=MINX,MAXX do
   for y=MINY,MAXY do
    mset(x,y,WALL)
   end
@@ -314,12 +314,12 @@ function get_dir()
   end
  end
 end
-F
+
 --check if the move is within the board
 --boundaries
 function move_is_valid(d)
  if bot.x+d.x>MAXX-2 or bot.x+d.x<MINX+1
- or bot.y+d.y>MAXY-2 or bot.y+d.y<MINX+1 then
+ or bot.y+d.y>MAXY-2 or bot.y+d.y<MINY+1 then
   return false
  else
   return true
@@ -346,7 +346,7 @@ end
 function count()
  local temp=0
  for x=MINX,MAXX do
-  for y=MINX,MAXX do
+  for y=MINY,MAXY do
    if mget(x,y)==FLOOR then
     temp=temp+1
    end
@@ -359,7 +359,7 @@ end
 --a clean perimeter
 function wallbreak()
  for x=MINX,MAXX do
-  for y=MINX,MAXX do
+  for y=MINY,MAXY do
 
       --check adjacent cells
    if mget(x-1,y+0)~=FLOOR and --left
