@@ -7,7 +7,7 @@ You will learn a hacky way to access and edit your TIC carts from multiple compu
 3. Open TIC-80 and use command `folder` to go to TIC's appdata folder (it's where TIC carts are stored.)
 4. Go one folder up (to folder `Appdata/roaming/com.nesbox.tic/`)
 5. Rename folder TIC-80 to TIC-80-temp or something, you won't be using it anymore...
-6. Make a SYMLINK ([symbolic link](https://en.wikipedia.org/wiki/Symbolic_link)) to your previously created folder with command (you can copy the exact folder names by clicking the address panel in File Explorer).
+6. Make a symlink ([symbolic link](https://en.wikipedia.org/wiki/Symbolic_link)) to your previously created folder with command (you can copy the exact folder names by clicking the address panel in File Explorer).
    * (You'll need an elevated (admin) command prompt! open it by right-clicking Command Prompt -> run as administrator)
    * Use the command `Mklink /D C:\Users\your_username\AppData\Roaming\com.nesbox.tic\TIC-80 "C:\Users\your_username\Drive\TIC-80\appdata"`
 
