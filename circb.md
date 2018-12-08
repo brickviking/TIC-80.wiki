@@ -8,8 +8,8 @@ circb x y radius color
 * **color**: the index of the desired color in the current [palette](palette)  
 
 ## Description:
-It draw a circumference with center **x** and **y** of the **radius** requested.  
-It use _bresenham_ algorithm.
+It draws a circumference with center **x** and **y** of the **radius** requested.  
+It uses the _bresenham_ algorithm.
 
 ## Example
 
