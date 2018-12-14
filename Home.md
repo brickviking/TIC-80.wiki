@@ -175,7 +175,7 @@ There are two methods with which you can edit code in an external editor:
 
 [Visual Studio Code extension](https://marketplace.visualstudio.com/items?itemName=Gi972.tic80-vscode) for TIC-80 made by [@Gi972](https://github.com/Gi972)
 
-[VSCode Extension for TIC-80 Pro Users](https://marketplace.visualstudio.com/items?itemName=justinwash.tic80-pro-vscode) made by [@Trifectuh], forked from Gi972's extension above.
+[VSCode Extension for TIC-80 Pro Users](https://marketplace.visualstudio.com/items?itemName=justinwash.tic80-pro-vscode) made by [@Trifectuh](https://github.com/Trifectuh), forked from Gi972's extension above.
 
 [API user snippets for Visual Studio Code](https://gist.github.com/Viza74/40a180155049dd26af378f51a92b6033) made by [@Viza74](https://github.com/Viza74)
 
