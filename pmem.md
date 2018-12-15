@@ -9,11 +9,13 @@ pmem    index:0..255 [val] -> val
 * **val** : when function is call with only **index** parameters it'll return the value saved in the slot memory.
 
 ## Description:
-This function allow to save and retrieve data in one of the 256 slots available in the persistent memory.  
-This is useful to save high-score and any sort of advancement.  
-FYI pmem read 4 bytes(32 bit) at time.
-_Tip 1: pmem depends of cartridge hash (md5), so don't change your lua script if you want to keep the data._  
-_Tip 2: use *saveid:* with a personalized string in the header [metadata](https://github.com/nesbox/tic.computer/wiki#cartridge-metadata)  to override default MD5 calculation. This allow user to update carts without losing saved state._
+This function allow to save and retrieve data in one of the 256 individual 32bit slots available in the persistent memory.  
+This is useful to save high-score and any sort of advancement.
+
+### Tips:
+* pmem depends on the cartridge hash (md5), so don't change your lua script if you want to keep the data.  
+* Use *saveid:* with a personalized string in the header [metadata](https://github.com/nesbox/tic.computer/wiki#cartridge-metadata)  to override default MD5 calculation.  
+This allows the user to update carts without losing their saved data.
 
 ## Example:
 
