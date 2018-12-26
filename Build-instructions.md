@@ -53,7 +53,8 @@ For Debian based systems (e.g. Ubuntu), run the following commands in your Termi
 sudo apt-get install git 
 git clone --recursive https://github.com/nesbox/TIC-80
 cd TIC-80
-./build.sh
+cmake .
+make
 ```
 
 ### Raspberry Pi (Retropie)
