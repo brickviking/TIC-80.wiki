@@ -89,7 +89,8 @@ Get fresh TIC-80 and compile
 sudo apt-get install git 
 git clone --recursive https://github.com/nesbox/TIC-80
 cd TIC-80
-./build.sh
+cmake .
+make
 ```
 
 If you are using a normal Raspberry Pi image (not Retropie) you may not
