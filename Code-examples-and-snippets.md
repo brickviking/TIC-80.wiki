@@ -916,7 +916,8 @@ exit()
 function TIC() end 
 ```
 
-After the function is written to the cartridge memory, it can be read and run:
+After the function is written to the cartridge memory, it can be read and run.
+It is important to specify the length of the code block (LEN) shown in the previous example
 
 ```lua
 -- title:  Read function from memory
