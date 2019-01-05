@@ -15,6 +15,7 @@
 1. [BrainF**k on Moonscript](#brainfk-on-moonscript)
 1. [Some code snippets made by Raidez (contains useful class for: collision (rectangle and circle), sprite, menu)](https://itch.io/t/63610/some-code-snippets)
 1. [Perlin Noise](https://gist.github.com/AnastasiaDunbar/d1ec3f0f678a00ddc5947b1a3fdd10ea)
+1. [Write and read function from memory](#write-read-function-from-memory)
 
 
 ## Load string palette
@@ -877,4 +878,71 @@ export TIC=->
 --http://moonscript.org/compiler/
 --https://esolangs.org/wiki/Brainfuck
 --http://zacstewart.com/2013/09/15/learning-cpp-a-brainfuck-interpreter.html
+```
+
+## Write and read function from memory
+
+```lua
+-- title:  Write function to memory
+-- author: Al Rado
+-- desc:   Shows how write code to memory
+-- script: lua
+
+-- addres to write code block / sprites addres
+ADDR = 0x4000
+
+-- target function, for example
+function prints(msg,x,y,c)
+	for i=-1,1 do
+		for j=-1,1 do
+			print(msg,x+i,y+j,0);
+		end
+	end
+	print(msg,x,y,c);
+end
+
+-- write dump of target function to memory
+local funcBin = string.dump(prints, true) 
+for i=1,#funcBin do 
+  local code = funcBin:byte(i) 
+  poke(ADDR+i-1,code) 
+end 
+sync(0,0,true)
+
+-- trace lenght of memory block
+trace("len: "..#funcBin) 
+exit()
+
+function TIC() end 
+```
+
+After the function is written to the cartridge memory, it can be read and run:
+
+```lua
+-- title:  Read function from memory
+-- author: Al Rado
+-- desc:   Shows how read code from memory
+-- script: lua
+
+-- addres of code block / sprites addres
+ADDR = 0x4000
+
+-- lenght of memory block in bytes
+LEN = 211
+
+-- get dump of function from memory
+local funcStr=""
+for i=1,LEN do
+  local code = peek(ADDR+i-1)   
+  funcStr=funcStr..string.char(code) 
+end
+
+-- load function from string
+local prints = assert(load(funcStr));
+
+-- call target function
+cls(3) 
+prints("HELLO WORLD!",84,84,15) 
+
+function TIC() end
 ```
