@@ -315,7 +315,7 @@ There is a fork of TIC-80 that supports game scripting with Brainfuck language. 
 
 ## Translate
 
-French translation (WIP) : [GitHub @Red-Rapious](https://https://github.com/Red-Rapious/TIC-80/blob/master/README.md)
+French translation (WIP) : [GitHub @Red-Rapious](https://github.com/Red-Rapious/TIC-80/blob/master/README.md)
 
 ## Credits
 
