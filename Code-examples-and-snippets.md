@@ -950,14 +950,14 @@ function TIC() end
 
 ## Mute one channel of a music track
 
-The 6-bit structure of the music tracks makes muting a single channel tricky. One 6-bit pattern is always span across two nibbles (a half-byte) that are from separate bytes. The other nibble also contains data from some other pattern, which should be left intact. To mute all patterns of the channel in a song, some bitmasking is needed.
+The 6-bit structure of the music tracks makes muting a single channel tricky. A channel consists of 16 patterns, and one 6-bit pattern is always span across two nibbles (a half-byte) that are from separate bytes. The other nibble also contains data from some other pattern, which should be left intact. To mute all patterns of the channel in a song, some bitmasking is needed.
 
 ```lua
 -- title:  Mute one channel of a music track
--- author: Borb
+-- author: @oggborbis
 -- script: lua
 
-function mutechannel(track, channel) --track 0-8, channel 1-4
+function mutechannel(track, channel) --tracks 0-8, channels 1-4
     local offset=3*(channel+channel%2)/2-2-channel%2
     local mask
     if channel%2==0 then
@@ -965,8 +965,8 @@ function mutechannel(track, channel) --track 0-8, channel 1-4
     else
         mask=0xc --the low nibble is bitmasked empty for channels 1&3
     end
-    for i=0,15 do --there are 16 patterns in a song, each taking 3 bytes.
-        local adr=(0x13e64+51*track+3*i)*2 --one track is 51 bytes long.
+    for i=0,15 do --there are 16 sections in a track, each one taking 3 bytes for four 6-bit patterns
+        local adr=(0x13e64+51*track+3*i)*2 --a track is 51 bytes long
 		local q=adr+offset+channel%2
 		poke4(q,peek4(q)&mask) --one half of this nibble (2bit) is bitmasked empty
 		poke4(adr+offset+1-channel%2,0) --the other nibble (4bit) can be emptied
