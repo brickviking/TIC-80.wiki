@@ -952,7 +952,8 @@ function TIC() end
 
 The 6-bit structure of the music tracks makes muting a single channel tricky. One 6-bit pattern is always span across two nibbles (a half-byte) that are from separate bytes. The other nibble also contains data from some other pattern, which should be left intact. To mute all patterns of the channel in a song, some bitmasking is needed.
 
-```-- title:  Mute one channel of a music track
+```lua
+-- title:  Mute one channel of a music track
 -- author: Borb
 -- script: lua
 
