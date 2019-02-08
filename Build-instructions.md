@@ -21,8 +21,7 @@ Run the following commands from terminal:
 cd ~/Documents
 git clone --recursive https://github.com/nesbox/TIC-80
 cd TIC-80
-make macosx
-cd build/macosx
+cmake .
 make
 ```
 
