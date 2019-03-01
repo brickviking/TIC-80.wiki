@@ -312,6 +312,8 @@ You can find iOS/tvOS version here
 
 There is a fork of TIC-80 that supports game scripting with Brainfuck language. See https://github.com/lolbot-iichan/TIC-80/wiki for details and samples.
 
+There is a fork of TIC-80 that supports exercises within Lua (with multiple unit tests, progress save, and other features) to help with programming teaching, more specifically game development. This fork was renamed to FEUP-8, due to it being a university project and it can be found here [afonsojramos/feup-8](https://github.com/afonsojramos/feup-8/).
+
 
 ## Translate
 
