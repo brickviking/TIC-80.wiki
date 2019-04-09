@@ -149,7 +149,7 @@ Now comes the BFS flood fill loop:
   mode="path" 
   end
 
-  --log it's valid neighbors into open
+  --log its valid neighbors into open
   get_adjacents(current,open,closed)
   --log current into closed
   table.insert(closed,#closed+1,current)
@@ -172,7 +172,7 @@ The last step is to run the pathbuilding code
  --check if it HASN'T reached the start
  if path_end~=start then
   
-  --set the path_end to it's own parent tile
+  --set the path_end to its own parent tile
   path_end=path_end[3] --the parent is the third element
   --continue the pathfinding code
   goto path_find
@@ -249,7 +249,7 @@ function bfs(a,b)
   mode="path" 
   end
 	
-  --log it's valid neighbors into open
+  --log its valid neighbors into open
   get_adjacents(current,open,closed)
   --log current into closed
   table.insert(closed,#closed+1,current)
