@@ -131,4 +131,9 @@ function hexToRgbArray(string){
 function makeSortedPalette(string){
 	return rgbArrayToHex(sortPaletteByBrightness(string.split(/\s+/).filter(x=>x)));
 }
+function visualizePalette(string){ //Normal TIC-80 palette string as a parameter.
+	chunkString(string,6).forEach((x,i)=>{
+		console.log(`${i}: %c${x}`,`background-color:#${x};color:#${perceivedBrightness(...hexTo24RGB(x))<100?"fff":"000"}`);
+	});
+}
 ```
