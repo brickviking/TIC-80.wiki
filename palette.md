@@ -107,7 +107,7 @@ function hexTo24RGB(string){
 function perceivedBrightness(R,G,B){ //Doesn't matter what range R, G and B is within.
 	return Math.sqrt((.299*(R**2))+(.587*(G**2))+(.114*(B**2)));
 }
-function sortPaletteByBrightness(array){
+function sortPaletteByBrightness(array){ //From dark to bright.
 	array=array.map(x=>{
 		if(typeof x==="string"){return hexTo24RGB(x);}
 		return x;
