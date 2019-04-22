@@ -92,6 +92,7 @@ Color palettes as is. Can be used as a palette for the game - the order of color
 
 Some useful JavaScript functions for color palettes:
 ```js
+function reverse(x){return typeof x==="string"?x.split("").reverse().join(""):x.reverse();}
 function chunkString(string,n){
 	var chunks=[];
 	for(var i=0;i<string.length;i+=n){
