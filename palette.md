@@ -99,8 +99,9 @@ function chunkString(string,n){
 	}
 	return chunks;
 }
+function hexChars(string){return string.replace(/[^0-9A-F]/gi,"");}
 function hexTo24RGB(string){
-	return chunkString(string.replace(/[^0-9A-F]/gi,"").substring(0,6),2).map(x=>parseInt(x,16));
+	return chunkString(hexChars(string).substring(0,6),2).map(x=>parseInt(x,16));
 }
 function perceivedBrightness(R,G,B){ //Doesn't matter what range R, G and B is within.
 	return Math.sqrt((.299*(R**2))+(.587*(G**2))+(.114*(B**2)));
