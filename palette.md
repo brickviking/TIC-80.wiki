@@ -87,3 +87,30 @@ Color palettes as is. Can be used as a palette for the game - the order of color
 -- GRAYSCALE
 -- pal: 000000111111222222333333444444555555666666777777888888999999aaaaaabbbbbbccccccddddddeeeeeeffffff
 ```
+
+---
+
+Some useful JavaScript functions for color palettes:
+```js
+function chunkString(string,n){
+	var chunks=[];
+	for(var i=0;i<string.length;i+=n){
+		chunks.push(string.substring(i,i+n));
+	}
+	return chunks;
+}
+function hexTo24RGB(string){
+	return chunkString(string.replace(/[^0-9A-F]/gi,"").substring(0,6),2).map(x=>parseInt(x,16));
+}
+function perceivedBrightness(R,G,B){ //Doesn't matter what range R, G and B is within.
+	return Math.sqrt((.299*(R**2))+(.587*(G**2))+(.114*(B**2)));
+}
+function sortPaletteByBrightness(array){
+	array=array.map(x=>{
+		if(typeof x==="string"){
+			return hexTo24RGB(x);
+		}
+	});
+	return array.sort((x,y)=>perceivedBrightness(...x)-perceivedBrightness(...y));
+}
+```
