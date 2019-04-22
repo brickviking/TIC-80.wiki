@@ -76,6 +76,8 @@ Color palettes as is. Can be used as a palette for the game - the order of color
 ```lua
 -- EASTER ISLAND PALETTE 
 -- pal: f6f6bfe6d1d1868691794765f5e17aedc38dcc8d86ca657e39d4b98dbcd28184ab6860869dc0857ea788567864051625
+-- From dark to light below:
+-- pal: 0516255678647ea7889dc0856860868184ab8dbcd239d4b9ca657ecc8d86edc38df5e17a794765868691e6d1d1f6f6bf
 ```
 ```lua
 -- PICO-8 PALETTE 
