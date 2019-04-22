@@ -115,4 +115,7 @@ function sortPaletteByBrightness(array){
 function rgbArrayToHex(array){
 	return array.flat().map(x=>x.toString(16).padStart(2,"0")).join("");
 }
+function makeSortedPalette(string){
+	return rgbArrayToHex(sortPaletteByBrightness(string.split(/\s+/).filter(x=>x)));
+}
 ```
