@@ -107,10 +107,12 @@ function perceivedBrightness(R,G,B){ //Doesn't matter what range R, G and B is w
 }
 function sortPaletteByBrightness(array){
 	array=array.map(x=>{
-		if(typeof x==="string"){
-			return hexTo24RGB(x);
-		}
+		if(typeof x==="string"){return hexTo24RGB(x);}
+		return x;
 	});
 	return array.sort((x,y)=>perceivedBrightness(...x)-perceivedBrightness(...y));
+}
+function rgbArrayToHex(array){
+	return array.flat().map(x=>x.toString(16).padStart(2,"0")).join("");
 }
 ```
