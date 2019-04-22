@@ -87,10 +87,14 @@ Color palettes as is. Can be used as a palette for the game - the order of color
 -- GRAYSCALE
 -- pal: 000000111111222222333333444444555555666666777777888888999999aaaaaabbbbbbccccccddddddeeeeeeffffff
 ```
+```lua
+-- SWEETIE 16 PALETTE
+-- pal: 1a1c2c5d275db13e53ef7d57ffcd75a7f07038b76425717929366f3b5dc941a6f673eff7f4f4f494b0c2566c86333c57
+```
 
 ---
 
-Some useful JavaScript functions for color palettes:
+Some useful JavaScript functions for 16-color palettes:
 ```js
 function reverse(x){return typeof x==="string"?x.split("").reverse().join(""):x.reverse();}
 function chunkString(string,n){
