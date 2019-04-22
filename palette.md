@@ -98,7 +98,7 @@ Color palettes as is. Can be used as a palette for the game - the order of color
 
 ---
 
-Some useful JavaScript functions for 16-color palettes:
+Some useful JavaScript 16-color palette functions for the console in your browser:
 ```js
 function reverse(x){return typeof x==="string"?x.split("").reverse().join(""):x.reverse();}
 function chunkString(string,n){
@@ -133,7 +133,7 @@ function makeSortedPalette(string){
 }
 function visualizePalette(string){ //Normal TIC-80 palette string as a parameter.
 	chunkString(string,6).forEach((x,i)=>{
-		console.log(`${i}: %c${x}`,`background-color:#${x};color:#${perceivedBrightness(...hexTo24RGB(x))<100?"fff":"000"}`);
+		console.log(`${String(i).padStart(2)}: %c${x}`,`background-color:#${x};color:#${perceivedBrightness(...hexTo24RGB(x))<100?"fff":"000"}`);
 	});
 }
 ```
