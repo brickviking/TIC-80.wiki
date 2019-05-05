@@ -150,7 +150,7 @@ Now let's look at coding a simple game in tic-80
     --how many frames to skip.
     GAMESPEED = 8
     
-    --tic-80 references it's 16 color pallete
+    --tic-80 references its 16 color pallete
     --by number, so we will be assigning each
     --colors number to a variable with the
     --appropriate name. this will make using
