@@ -113,8 +113,8 @@ WARNINGS:
 * **dofile** must be placed in the first line of the game source code.
 
 It's a good practice to declare all these tags on top of source code.  
-If you want to enable [Moonscript](moonscript) support add `-- script: moon` tag  
-If you want to enable [Javascript](javascript) support add `// script: js` tag  
+If you want to enable [Moonscript](https://github.com/leafo/moonscript) support add `-- script: moon` tag  
+If you want to enable [Javascript (ES5)](javascript) support add `// script: js` tag  
 If you want to enable [Fennel](https://fennel-lang.org) support add `;; script: fennel` tag  
 If you want to enable [Wren](http://wren.io/) support add `// script: wren` tag  
 To enable [mouse input](mouse-input) only (and disable gamepad/keyboard) add `-- input: mouse` tag
