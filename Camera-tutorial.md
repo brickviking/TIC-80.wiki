@@ -102,4 +102,4 @@ function TIC()
 end
 ```
 
-Adjusting the last agrument will make the camera slower or faster. I used `0.05` for this example but feel free to use whatever you prefer.
+Adjusting the last argument will make the camera slower or faster. I used `0.05` for this example but feel free to use whatever you prefer.
