@@ -1,5 +1,3 @@
-**If you're new to TIC-80 and you'd like to make a YouTube video tutorial about it, it MUST be in ENGLISH. No other languages are allowed.**
-
 ![Logo](https://user-images.githubusercontent.com/13716824/29663135-b23ead6a-88c1-11e7-865c-1f7dd3b2efcf.png)
 
 
