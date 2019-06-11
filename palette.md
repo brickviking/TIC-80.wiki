@@ -140,4 +140,6 @@ function visualizePalette(string){ //Normal TIC-80 palette string as a parameter
 }
 ```
 
+## Online Palette Editor
+
 See also, an online [TIC-80 palette-editing tool](https://aaronsnoswell.github.io/blog/tic-80-color-palette-tool).
