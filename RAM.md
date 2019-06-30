@@ -1,9 +1,9 @@
 ```
-+-----------------------------------+
+.-----------------------------------.
 |           80K RAM LAYOUT          |
-+-------+-------------------+-------+
+|-----------------------------------|
 | ADDR  | INFO              | SIZE  |
-+-------+-------------------+-------+
+|-------+-------------------+-------|
 | 00000 | SCREEN            | 16320 | 240x136 = 32640 4bit pixels
 | 03FC0 | PALETTE           | 48    | 16 x 24bit RGB color values
 V 03FF0 | PALETTE MAP       | 8     | 16 x 4bit color indexes
@@ -11,7 +11,7 @@ R 03FF8 | BORDER COLOR      | 1     | 4bit color value
 A 03FF9 | SCREEN OFFSET     | 2     | horz/vert screen offset [-127...+127]
 M 03FFB | MOUSE CURSOR      | 1     | index of mouse cursor in foreground tile set (system cursor if 0)
 | 03FFC | ...               | 4     |
-+-------+-------------------+-------+
+|-------+-------------------+-------|
 | 04000 | BG SPRITES        | 8192  | 256 8x8 4bit bg sprites - #0 to #255
 | 06000 | FG SPRITES (TILES)| 8192  | 256 8x8 4bit fg sprites (tiles) - #256 to #511
 | 08000 | MAP               | 32640 | 8x8 240x136 map cells
@@ -26,7 +26,7 @@ M 03FFB | MOUSE CURSOR      | 1     | index of mouse cursor in foreground tile s
 | 13E64 | MUSIC TRACKS      | 408   | ...
 | 13FFC | MUSIC POS         | 4     | ...
 | 14000 | ...               | 0     |
-+-------+-------------------+-------+
+'-----------------------------------'
 
 SPRITES: Each sprite/tile is laid out sequentially in memory. Each sprite/tile is
 32 bytes long, so sprite #i starts at 0x4000+32*i. Each byte in the sprite
@@ -51,13 +51,13 @@ Sprites 0 to 255 are "background sprites" that can be part of a map; 256 to
 programatically). Foreground sprites are also called "tiles".
 
 
-+-----------------------+
+.-----------------------.
 |    SOUND REGISTER     |
-+-----------+-----------+
+|-----------------------|
 | frequency | 12bit     | x 4 channels = 72 bytes
 | volume    | 4bit      |
 | waveform  | 32 x 4bit |
-+-----------+-----------+
+'-----------------------'
 
 empty waveform generates noise by default
 you can update Sound Registers every tick (60 times per second)
@@ -70,90 +70,90 @@ volume = (value&0xf000)>>12
 ...
 
 
-+--------------------------+
+.--------------------------.
 |           SFX            |
-+--------------------------+
+|--------------------------|
 |                          |
-| +----------+------+      |
+| .-----------------.      |
 | | volume   | 4bit |      |
 | | wave     | 4bit | x 30 |
 | | arpeggio | 4bit |      |
 | | pitch    | 4bit |      |
-| +----------+------+      |
+| '-----------------'      |
 |                          |
-| +----------+------+      |
+| .-----------------.      |
 | | octave   | 3bit |      | x 64 = 4224 bytes
 | | pitch16x | 1bit |      |
 | | speed    | 3bit |      |
 | | reverse  | 1bit |      |
 | | note     | 4bit |      |
 | | temp     | 4bit |      |
-| +----------+------+      |
+| '-----------------'      |
 |                          |
-| +--------------+         |
+| .--------------.         |
 | |     LOOP     |         |
-| +-------+------+ x 4     |
+| |--------------| x 4     |
 | | start | 4bit |         |
 | | size  | 4bit |         |
-| +-------+------+         |
+| '--------------'         |
 |                          |
-+--------------------------+
+'--------------------------'
 
 
-+------------------------+
+.------------------------.
 |      MUSIC PATTERN     |
-+------------------------+
+|------------------------|
 |                        |
-| +---------------+      |
+| .---------------.      |
 | |  PATTERN ROW  |      |
-| +--------+------+      |
+| |---------------|      |
 | | note   | 4bit |      |
 | | volume | 4bit |      |
 | | param  | 4bit | x 64 | x 60 = 11520 bytes
 | | effect | 3bit |      |
 | | sfx    | 6bit |      |
 | | octave | 3bit |      |
-| +--------+------+      |
+| '---------------'      |
 |                        |
-+------------------------+
+'------------------------'
 (Editor's note: Are effects really mapped in memory?)
 
 
-+-----------------------------+
+.-----------------------------.
 |        MUSIC TRACK          |
-+-----------------------------+
+|-----------------------------|
 |                             |
-| +-------------+------+      |
+| .--------------------.      |
 | | pattern ch0 | 6bit |      |
 | | pattern ch1 | 6bit | x 16 |
 | | pattern ch2 | 6bit |      |
 | | pattern ch3 | 6bit |      |
-| +-------------+------+      | x 8 = 408 bytes
+| '--------------------'      | x 8 = 408 bytes
 |                             |
-| +-------+------+            |
+| .--------------.            |
 | | tempo | 8bit |            |
 | | rows  | 8bit |            |
 | | speed | 8bit |            |
-| +-------+------+            |
+| '--------------'            |
 |                             |
-+-----------------------------+
+'-----------------------------'
 
-+-----------------+
+.-----------------.
 |     MUSIC POS   |
-+-------+---------+
+|-----------------|
 | track | 8bit    |
 | frame | 8bit    |
 | row   | 8bit    |
-+-------+---------+
+|-----------------|
 |                 | = 4 bytes
-| +-------------+ |
+| .-------------. |
 | |    FLAGS    | |
-| +------+------+ |
+| |-------------| |
 | | loop | 1bit | |
 | | ...  | 7bit | |
-| +------+------+ |
+| '-------------' |
 |                 |
-+-----------------+
+'-----------------'
 (Editor's note: Are 8-bit values necessary? Track is 3-bit, frame is 4-bit, and row is 6-bit.)
 
 
