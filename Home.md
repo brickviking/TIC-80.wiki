@@ -32,11 +32,11 @@
     Bankswitching    Up to 8 banks in cart (PRO version only)
 
 ```
-+-----------------------------------+
+.-----------------------------------.
 |           80K RAM LAYOUT          |
-+-------+-------------------+-------+
+|-----------------------------------|
 | ADDR  | INFO              | SIZE  |
-+-------+-------------------+-------+
+|-------+-------------------+-------|
 | 00000 | SCREEN            | 16320 | 240x136 4-bit screen
 | 03FC0 | PALETTE           | 48    | 16 24-bit RGB colors
 | 03FF0 | PALETTE MAP       | 8     | 16 4-bit colors assignment
@@ -58,7 +58,7 @@
 | 13E64 | MUSIC TRACKS      | 408   | 8 x 16 patterns x 4 channels 
 | 13FFC | MUSIC POS         | 4     |
 | 14000 | ...               | 0     |
-+-------+-------------------+-------+
+'-----------------------------------'
 ```
 
 [Full memory layout specification](RAM)
