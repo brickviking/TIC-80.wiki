@@ -303,6 +303,7 @@ That's why all have to work on all popular platforms without problems:
     Raspberry Pi        done
     Pocket CHIP         done
     iOS                 done (courtesy of CliffsDover and Bruno Philipe)
+    libretro            done
 
 You can find iOS/tvOS version here 
 - 0.60.3: https://github.com/brunophilipe/TIC-80
