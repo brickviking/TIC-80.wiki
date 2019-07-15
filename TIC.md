@@ -4,23 +4,27 @@ It has no parameters and is the core where all the magic happens.
 It's the only function that _must_ be present in the code:
 
 ``` lua
+-- script: lua
 function TIC()
   -- Put your stuff here
 end
 ```
 
 ``` moonscript
+-- script: moonscript
 export TIC=->
   -- Put your stuff here
 ```
 
 ``` js
+// script: js
 function TIC() {
   // Put your stuff here
 }
 ```
 
-``` wren
+``` js
+// script: wren
 class Game is TIC {
   TIC() {
     // Put your stuff here
@@ -29,8 +33,10 @@ class Game is TIC {
 ```
 
 ``` fennel
+;; script: fennel
 (global TIC
   (fn tic []
     ;; Put your stuff here
   )
 )
+```
