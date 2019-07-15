@@ -11,7 +11,7 @@ end
 ```
 
 ``` moonscript
--- script: moonscript
+-- script: moon
 export TIC=->
   -- Put your stuff here
 ```
