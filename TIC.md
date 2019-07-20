@@ -40,3 +40,10 @@ class Game is TIC {
   )
 )
 ```
+
+``` squirrel
+// script: squirrel
+function TIC() {
+  // Put your stuff here
+}
+```
