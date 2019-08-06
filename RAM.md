@@ -6,7 +6,7 @@
 |-------+-------------------+-------|
 | 00000 | SCREEN            | 16320 | 240x136 = 32640 4bit pixels
 | 03FC0 | PALETTE           | 48    | 16 x 24bit RGB color values
-V 03FF0 | PALETTE MAP       | 8     | 16 x 4bit color indexes (for palette remapping of individual sprites)
+V 03FF0 | PALETTE MAP       | 8     | 16 x 4bit color indexes (for palette swapping of individual sprites)
 R 03FF8 | BORDER COLOR      | 1     | 4bit color value
 A 03FF9 | SCREEN OFFSET     | 2     | horz/vert screen offset [-128...+127]
 M 03FFB | MOUSE CURSOR      | 1     | index of mouse cursor in foreground tile set (system cursor if 0)
@@ -27,13 +27,9 @@ M 03FFB | MOUSE CURSOR      | 1     | index of mouse cursor in foreground tile s
 | 13FFC | MUSIC POS         | 4     | ...
 | 14000 | ...               | 0     |
 '-----------------------------------'
-
-SPRITES: Each sprite/tile is laid out sequentially in memory. Each sprite/tile is
-32 bytes long, so sprite #i starts at 0x4000+32*i. Each byte in the sprite
-represents a pair of pixels (since each pixels is 4 bits). The low 4 bits are the
-LEFT pixel, and the high 4 bits are the RIGHT pixel. Pixels are laid out from
-left to right, row by row.
-
+```
+SPRITES: Each sprite/tile is laid out sequentially in memory. Each sprite/tile is 32 bytes long, so sprite #i starts at 0x4000+32*i. Each byte in the sprite represents a pair of pixels (since each pixels is 4 bits). The low 4 bits are the LEFT pixel, and the high 4 bits are the RIGHT pixel. Pixels are laid out from left to right, row by row.
+```
 Example sprite          Representation
 (each hex digit
 represents a pixel)
@@ -45,12 +41,10 @@ represents a pixel)
    89abcdef             0x98 0xba 0xdc 0xfe
    01234567             0x10 0x32 0x54 0x76
    89abcdef             0x98 0xba 0xdc 0xfe
+```
+Sprites 0 to 255 are "background sprites" that can be part of a map; 256 to 511 are "foreground sprites" that cannot be on the map (but can be drawn programatically). Background sprites are also called "tiles".
 
-Sprites 0 to 255 are "background sprites" that can be part of a map; 256 to
-511 are "foreground sprites" that cannot be on the map (but can be drawn
-programatically). Background sprites are also called "tiles".
-
-
+```
 .-----------------------.
 |    SOUND REGISTER     |
 |-----------------------|
@@ -58,18 +52,19 @@ programatically). Background sprites are also called "tiles".
 | volume    | 4bit      |
 | waveform  | 32 x 4bit |
 '-----------------------'
-
+```
 Empty waveform generates noise by default.
+
 You can update the Sound Registers every tick (60 times per second) for software-generated sound.
 
 To read the frequency and volume, use the following code:
-...
+```
 value = peek(0xFF9C+18*channel+1)<<8|peek(0xFF9C+18*channel)
 frequency = (value&0x0fff)
 volume = (value&0xf000)>>12
-...
+```
 
-
+```
 .--------------------------.
 |           SFX            |
 |--------------------------|
@@ -98,12 +93,16 @@ volume = (value&0xf000)>>12
 | '--------------'         |
 |                          |
 '--------------------------'
-Volume is inverted, so volumes 15...0 in the graph editor are treated as values 0...15 in these volume samples.
+```
+Volume is inverted, so volumes 15...0 in the volume editor are treated as values 0...15 in these volume samples.
+
 The octave value is one lower than described in the editor. As such, values 0...7 correspond with SFX octaves 1...8.
+
 The speed value and the pitch values are all two's complement numbers.
+
 Note numbers 0...11 are mapped to C...B.
 
-
+```
 .------------------------.
 |      MUSIC PATTERN     |
 |------------------------|
@@ -120,16 +119,21 @@ Note numbers 0...11 are mapped to C...B.
 | '---------------'      |
 |                        |
 '------------------------'
+```
 Note Numbers:
+```
 0 = No Action
 1 = Note Off
 2,3 = Reserved
 4...15 = Notes C...B
+```
 Volume is inverted, so volumes F...0 in the tracker are treated as values 0...15 in these bits. This prevents breaking old music tracks (before the volume column was added).
+
 The SFX number is oriented as bits 432105 instead of 543210, because the value is spliced between two individual bytes.
+
 The octave value is one lower than described in the editor. As such, values 0...7 correspond with SFX octaves 1...8.
 
-
+```
 .-----------------------------.
 |        MUSIC TRACK          |
 |-----------------------------|
@@ -165,6 +169,5 @@ The octave value is one lower than described in the editor. As such, values 0...
 | '-------------' |
 |                 |
 '-----------------'
-
 
 ```
