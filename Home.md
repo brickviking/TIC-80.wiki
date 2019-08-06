@@ -37,26 +37,27 @@
 |-----------------------------------|
 | ADDR  | INFO              | SIZE  |
 |-------+-------------------+-------|
-| 00000 | SCREEN            | 16320 | 240x136 4-bit screen
-| 03FC0 | PALETTE           | 48    | 16 24-bit RGB colors
-| 03FF0 | PALETTE MAP       | 8     | 16 4-bit colors assignment
-| 03FF8 | BORDER            | 1     | 4-bit border color
-| 03FF9 | SCREEN OFFSET     | 2     | Horizontal and vertical offsets
-| 03FFB | MOUSE CURSOR      | 1     | Set mode of mouse cursor
+| 00000 | SCREEN            | 16320 | 240x136 = 32640 4bit pixels
+| 03FC0 | PALETTE           | 48    | 16 x 24bit RGB color values
+V 03FF0 | PALETTE MAP       | 8     | 16 x 4bit color indexes (for palette swapping of individual sprites)
+R 03FF8 | BORDER COLOR      | 1     | 4bit color value
+A 03FF9 | SCREEN OFFSET     | 2     | horz/vert screen offset [-128...+127]
+M 03FFB | MOUSE CURSOR      | 1     | index of mouse cursor in foreground tile set (system cursor if 0)
 | 03FFC | ...               | 4     |
-| 04000 | TILES             | 8192  | 256 8x8 BG tiles
-| 06000 | SPRITES           | 8192  | 256 8x8 FG tiles
-| 08000 | MAP               | 32640 | 240x136 world from BG tiles
-| 0FF80 | GAMEPADS          | 4     | 4 gamepads x 8 buttons (Up Down Left Right A B X Y)
-| 0FF84 | MOUSE             | 4     | Mouse cursor X/Y and mouse buttons
-| 0FF88 | KEYBOARD          | 4     | 4 simultaneous keyboard indexes
+|-------+-------------------+-------|
+| 04000 | BG SPRITES        | 8192  | 256 8x8 4bit bg sprites - #0 to #255
+| 06000 | FG SPRITES (TILES)| 8192  | 256 8x8 4bit fg sprites (tiles) - #256 to #511
+| 08000 | MAP               | 32640 | 8x8 240x136 map cells
+| 0FF80 | GAMEPADS          | 4     | state for 4 gamepads
+| 0FF84 | MOUSE             | 4     | mouse state X / Y / buttons
+| 0FF88 | KEYBOARD          | 4     | keyboard state, codes for 4 pressed buttons
 | 0FF8C | ...               | 16    |
 | 0FF9C | SOUND REGISTERS   | 72    | 18 bytes x 4 channels
-| 0FFE4 | WAVEFORMS         | 256   | 16 32x4-bit waveforms
-| 100E4 | SFX               | 4224  | 64 x 30 samples
-| 11164 | MUSIC PATTERNS    | 11520 | 60 x 64 rows
-| 13E64 | MUSIC TRACKS      | 408   | 8 x 16 patterns x 4 channels 
-| 13FFC | MUSIC POS         | 4     |
+| 0FFE4 | WAVEFORMS         | 256   | 16 waveforms, each 32 x 4bit values
+| 100E4 | SFX               | 4224  | 64 sounds
+| 11164 | MUSIC PATTERNS    | 11520 | 64 rows x 60 patterns
+| 13E64 | MUSIC TRACKS      | 408   | 8 tracks
+| 13FFC | MUSIC POS         | 4     | state of music engine
 | 14000 | ...               | 0     |
 '-----------------------------------'
 ```
@@ -100,17 +101,17 @@
 ### Cartridge Metadata
 
 ``` lua
-dofile("example.lua") -- Can be used for saving a standalone Lua file in the TIC executable's directory.
--- title:  game title                        -- Briefly shows the name of the cart.
--- author: game developer                    -- Briefly shows who made the cart.
--- desc:   short description                 -- Optional description of game, isn't necessary.
--- script: lua (or moon/wren/js/fennel)      -- Selects language. The default and most popular is Lua.
--- input:  gamepad (or mouse or keyboard)    -- Selects either gamepad or mouse or keyboard input usage. All the input types enabled by default.
--- saveid: MyAwesomeGame                     -- Allows save data to be shared within multiple games on a copy of TIC.
+dofile("example.lua") -- Can be used for loading a standalone Lua code file in the TIC-80 executable's directory.
+-- title:  game title                     -- Briefly shows the name of the cart.
+-- author: game developer                 -- Briefly shows who made the cart.
+-- desc:   short description              -- Optional description of game, isn't necessary.
+-- script: lua (or moon/wren/js/fennel)   -- Selects language. The default and most-used in TIC-80 is Lua.
+-- input:  gamepad (or mouse or keyboard) -- Selects either gamepad or mouse or keyboard input usage. All the input types enabled by default.
+-- saveid: MyAwesomeGame                  -- Allows save data to be shared within multiple games on a copy of TIC.
 ```
-WARNINGS:
+NOTES:
 * The **title** and **author** tags and a **cover image** are required for uploading to the official website.
-* **dofile** must be placed in the first line of the game source code.
+* **dofile** must be placed in the first line of the game source code. Therefore, the Lua code is swapped out with the file specified by dofile.
 
 It's a good practice to declare all these tags on top of source code.  
 If you want to enable [Moonscript](https://github.com/leafo/moonscript) support add `-- script: moon` tag  
