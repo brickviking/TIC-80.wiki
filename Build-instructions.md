@@ -1,6 +1,6 @@
 ## Windows
-### with Visual Studio 2015
-- install Visual Studio 2015
+### with Visual Studio 2019
+- install Visual Studio 2019
 - install GIT
 - run following commands in `cmd`
 ```
