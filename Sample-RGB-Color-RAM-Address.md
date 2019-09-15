@@ -39,7 +39,7 @@ This **Black** color can be through changing color using **sync()**
 
 Code
 
-
+```lua
 -- title:  RGB color animation test
 -- author: masternama
 -- script: lua
@@ -47,24 +47,28 @@ Code
 sw=0 -- screen wait
 
 function TIC()
-if sw>0 then
-cls() -- black color
-poke(0x3FC0,255)end -- Red
+  if sw>0 then
+  cls() -- black color
+  poke(0x3FC0,255) -- Red
+end
 
 if sw>10 then
-cls() -- black color
-poke(0x3FC1,255)end -- Green
+  cls() -- black color
+  poke(0x3FC1,255) -- Green
+end
 
 if sw>20 then
-cls() -- black color
-poke(0x3FC2,255)end -- Blue
+  cls() -- black color
+  poke(0x3FC2,255) -- Blue
+end
 
 if sw>30 then
-reset()end -- Loop reset
+  reset() -- Loop reset
+end
 
 print("HELLO WORLD!",88,70)
 --sync(0,0,true)
 
 sw=sw+1
 end
-
+```
