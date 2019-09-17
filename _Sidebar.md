@@ -14,7 +14,7 @@
 * [RAM](RAM)
 * [Palette](palette)
 * [*.tic File Format](tic-File-Format)
-* https://github.com/nesbox/TIC-80/wiki/Sample-RGB-Color-RAM-Address
+* [Sample RGB Color RAM Address](Sample-RGB-Color-RAM-Address)
 ***
 
 * [API](Home#special-functions)
