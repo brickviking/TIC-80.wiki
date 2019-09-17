@@ -10,11 +10,12 @@
 * [Music Editor](Home#music-editor)
 
 ***
+
 * [Display](coordinate)
 * [RAM](RAM)
 * [Palette](palette)
 * [*.tic File Format](tic-File-Format)
-* [Sample RGB Color RAM Address](Sample-RGB-Color-RAM-Address)
+
 ***
 
 * [API](Home#special-functions)
