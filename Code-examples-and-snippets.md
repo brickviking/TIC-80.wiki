@@ -17,6 +17,7 @@
 1. [Perlin Noise](https://gist.github.com/AnastasiaDunbar/d1ec3f0f678a00ddc5947b1a3fdd10ea)
 1. [Write and read function from memory](#write-and-read-function-from-memory)
 1. [Mute one channel of a music track](#mute-one-channel-of-a-music-track)
+1. [Sample RGB Color RAM Address](https://github.com/nesbox/TIC-80/wiki/Sample-RGB-Color-RAM-Address)
 
 ## Load string palette
 Useable with palette string defined in [palette page](https://github.com/nesbox/tic.computer/wiki/palette)
