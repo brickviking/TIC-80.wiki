@@ -75,7 +75,7 @@ end
 
 ## 
 
-**Link**
+## Link ##
 
 TIC-80 VRAM/RAM are available show Name, RAM Address & size.
 
