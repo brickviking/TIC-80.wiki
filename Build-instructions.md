@@ -1,12 +1,15 @@
+# Build instructions
+
 ## Windows
-### with Visual Studio 2019
-- install Visual Studio 2019
-- install GIT
+### with Visual Studio 2017
+- install `Visual Studio 2017`
+- install `git`
 - run following commands in `cmd`
 ```
 git clone --recursive https://github.com/nesbox/TIC-80
+cmake -G "Visual Studio 15 2017 Win64"
 ```
-- open `TIC-80\build\windows\tic\tic.sln` and build
+- open `TIC-80.sln` and build
 - enjoy :)
 
 ### with MinGW32
