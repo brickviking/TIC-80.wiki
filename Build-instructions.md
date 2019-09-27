@@ -6,8 +6,8 @@
 - install `git`
 - run following commands in `cmd`
 ```
-git clone --recursive https://github.com/nesbox/TIC-80
-cmake -G "Visual Studio 15 2017 Win64"
+git clone --recursive https://github.com/nesbox/TIC-80 && cd TIC-80/build
+cmake -G "Visual Studio 15 2017 Win64" ..
 ```
 - open `TIC-80.sln` and build
 - enjoy :)
@@ -21,30 +21,11 @@ made by [@matheuslessarodrigues](https://github.com/matheuslessarodrigues)
 Run the following commands from terminal:
 
 ```
-cd ~/Documents
-git clone --recursive https://github.com/nesbox/TIC-80
-cd TIC-80
-cmake .
-make
+brew install git cmake
+git clone --recursive https://github.com/nesbox/TIC-80 && cd TIC-80/build
+cmake ..
+make -j4
 ```
-
-## WASM
-
-Download, install & configure emscripten as per your environment requires:
-
-[http://kripken.github.io/emscripten-site/docs/getting_started/downloads.html](http://kripken.github.io/emscripten-site/docs/getting_started/downloads.html)
-
-Run the following commands from terminal (tested on OSX, your mileage may vary):
-
-```
-git clone --recursive https://github.com/nesbox/TIC-80
-cd TIC-80
-make wasm
-cd build/html
-```
-
-A nice small & fast WASM file awaits you :)
-
 
 ## Linux
 
@@ -54,8 +35,8 @@ For Debian based systems (e.g. Ubuntu), run the following commands in your Termi
 ```
 sudo apt-get install git 
 git clone --recursive https://github.com/nesbox/TIC-80
-cd TIC-80
-cmake .
+cd TIC-80/build
+cmake ..
 make
 ```
 
@@ -90,8 +71,8 @@ Get fresh TIC-80 and compile
 ```
 sudo apt-get install git 
 git clone --recursive https://github.com/nesbox/TIC-80
-cd TIC-80
-cmake .
+cd TIC-80/build
+cmake ..
 make
 ```
 
