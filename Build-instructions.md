@@ -16,6 +16,17 @@ cmake -G "Visual Studio 15 2017 Win64" ..
 follow the instructions in the tutorial https://matheuslessarodrigues.github.io/tic80-build-tutorial/
 made by [@matheuslessarodrigues](https://github.com/matheuslessarodrigues)
 
+### with MinGW64
+- install `mingw-w64` (http://mingw-w64.org) and add `.../mingw/bin` path to the *System Variables Path*
+- install `git`
+- install `cmake` (https://cmake.org)
+- run following commands in `terminal`
+```
+git clone --recursive https://github.com/nesbox/TIC-80 && cd TIC-80/build
+cmake -G "MinGW Makefiles" ..
+mingw64-make -j4
+```
+
 ## MacOSX
 
 Run the following commands from terminal:
