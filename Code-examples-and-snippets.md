@@ -972,7 +972,8 @@ function mutechannel(track, channel) --tracks 0-8, channels 1-4
 		poke4(q,peek4(q)&mask) --one half of this nibble (2bit) is bitmasked empty
 		poke4(adr+offset+1-channel%2,0) --the other nibble (4bit) can be emptied
 	end
-end```
+end
+```
 
 ## Sample RGB Color RAM Address
 Go to page here [RGB Address Page](https://github.com/nesbox/TIC-80/wiki/Sample-RGB-Color-RAM-Address)
