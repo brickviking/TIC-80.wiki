@@ -978,7 +978,7 @@ end
 ## Sample RGB Color RAM Address
 Go to page here [RGB Address Page](https://github.com/nesbox/TIC-80/wiki/Sample-RGB-Color-RAM-Address)
 
-This RGB color **(Red Green Blue)** is mixed colors. Can make fade in. 
+This RGB color **(Red Green Blue)** is mixed colors. Can make fade in with color. 
 Be simple code example. Easy to use animate colors.
 
 ```lua
