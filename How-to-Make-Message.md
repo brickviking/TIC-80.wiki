@@ -29,7 +29,7 @@ text=1, -- text states
 ### Adding Message
 Message can see appear screen inside the `gui()`. Now add text code 
 
-Sample
+Example
 
 ```lua
 variables_put_here.option_put_here
