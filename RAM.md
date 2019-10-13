@@ -28,7 +28,7 @@ M 03FFB | MOUSE CURSOR      | 1     | index of mouse cursor in foreground tile s
 | 14000 | ...               | 0     |
 '-----------------------------------'
 ```
-SPRITES: Each sprite/tile is laid out sequentially in memory. Each sprite/tile is 32 bytes long, so sprite #i starts at 0x4000+32*i. Each byte in the sprite represents a pair of pixels (since each pixels is 4 bits). The low 4 bits are the LEFT pixel, and the high 4 bits are the RIGHT pixel. Pixels are laid out from left to right, row by row.
+SPRITES: Each sprite/tile is laid out sequentially in memory. Each sprite/tile is 32 bytes long, so sprite #i starts at `0x4000+(32*i)`. Each byte in the sprite represents a pair of pixels (since each pixel is 4 bits). The low 4 bits are the _left_ pixel, and the high 4 bits are the _right_ pixel. Pixels are laid out from left to right, top to bottom row.
 ```
 Example sprite          Representation
 (each hex digit
@@ -42,22 +42,22 @@ represents a pixel)
    01234567             0x10 0x32 0x54 0x76
    89abcdef             0x98 0xba 0xdc 0xfe
 ```
-Sprites 0 to 255 are "background sprites" that can be part of a map; 256 to 511 are "foreground sprites" that cannot be on the map (but can be drawn programatically). Background sprites are also called "tiles".
+Sprites 0 to 255 are "background sprites" that can be part of a map; 256 to 511 are "foreground sprites" that cannot be on the map (but can still be drawn using [spr()](https://github.com/nesbox/TIC-80/wiki/spr)). Background sprites are also called "tiles".
 
 ```
 .-----------------------.
-|    SOUND REGISTER     |
+|     SOUND REGISTER    |
 |-----------------------|
 | frequency | 12bit     | x 4 channels = 72 bytes
 | volume    | 4bit      |
 | waveform  | 32 x 4bit |
 '-----------------------'
 ```
-Empty waveform generates noise by default.
+The frequency value is converted to a period value (clamped to 10...4096) suited for a virtual 1.8 MHz clock. This period value produces an update frequency that is close to `32*frequency` (for waveform envelopes) or `16*frequency` (for noise output). At the update frequency, the 32-step counter pointing to the current waveform step will increment, or the noise [LFSR](https://en.wikipedia.org/wiki/Linear-feedback_shift_register) will update.
 
-You can update the Sound Registers every tick (60 times per second) for software-generated sound.
+Noise output occurs when the waveform is empty (zero-filled). This produces a pseudo-random binary output sequence, with a length of 32767 samples. The noise sequence is the same as the NES.
 
-To read the frequency and volume, use the following code:
+You can update the Sound Registers every tick (60 times per second) to generate sound independently from the built-in API functions. To read the frequency and volume, use the following code:
 ```
 value = peek(0xFF9C+18*channel+1)<<8|peek(0xFF9C+18*channel)
 frequency = (value&0x0fff)
@@ -94,13 +94,13 @@ volume = (value&0xf000)>>12
 |                          |
 '--------------------------'
 ```
-Volume is inverted, so volumes 15...0 in the volume editor are treated as values 0...15 in these volume samples.
+Volume is inverted, so volumes 15...0 in the volume macro editor are treated as values 0...15 in these volume samples.
 
 The octave value is one lower than described in the editor. As such, values 0...7 correspond with SFX octaves 1...8.
 
 The speed value and the pitch values are all two's complement numbers.
 
-Note numbers 0...11 are mapped to C...B.
+Note numbers 0...11 are mapped to C...B. Note numbers 12...15 are mapped to C...D# on the next higher octave, which is an "undocumented" SFX feature.
 
 ```
 .------------------------.
@@ -124,18 +124,18 @@ Note Numbers:
 ```
 0 = No Action
 1 = Note Off
-2,3 = Reserved
+2,3 = Reserved (same as 0)
 4...15 = Notes C...B
 ```
 Volume is inverted, so volumes F...0 in the tracker are treated as values 0...15 in these bits. This prevents breaking old music tracks (before the volume column was added).
 
-The SFX number is oriented as bits 432105 instead of 543210, because the value is spliced between two individual bytes.
+The bit order of the SFX index value is `432105`, not `543210`. For example, SFX indexes `05` and `33` in the tracker come back as 10 and 3 when read _incorrectly_.
 
-The octave value is one lower than described in the editor. As such, values 0...7 correspond with SFX octaves 1...8.
+The octave value is one lower than described in the tracker. As such, values 0...7 correspond with octaves 1...8.
 
 ```
 .-----------------------------.
-|        MUSIC TRACK          |
+|         MUSIC TRACK         |
 |-----------------------------|
 |                             |
 | .--------------------.      |
@@ -152,9 +152,18 @@ The octave value is one lower than described in the editor. As such, values 0...
 | '--------------'            |
 |                             |
 '-----------------------------'
+```
+The `TEMPO` of the music track is 150 plus the Tempo value.
 
+The number of `ROWS` in the music track is 64 minus the Rows value.
+
+The `SPD` of the music track is 6 plus the Speed value.
+
+Note: All three of these values are signed integers.
+
+```
 .-----------------.
-|     MUSIC POS   |
+|    MUSIC POS    |
 |-----------------|
 | track | 8bit    |
 | frame | 8bit    |
@@ -169,5 +178,5 @@ The octave value is one lower than described in the editor. As such, values 0...
 | '-------------' |
 |                 |
 '-----------------'
-
 ```
+The Track value is 255 (-1) when no track is playing.
