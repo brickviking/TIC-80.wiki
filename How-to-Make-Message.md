@@ -65,6 +65,8 @@ print("Text",14,14)end
 
 ![](https://i.ibb.co/q14JwQG/message2.gif)
 
+Complete your text states a few work in progress...
+
 # Lesson 2
 ## Adding GUI message variables
 
@@ -101,7 +103,6 @@ print(gui_message.textbutton,208,119)end
 
 ![](https://i.ibb.co/Xsg85Nj/message3.gif)
 
-Complete your text states a few work in progress...
 
 ### Adding **gamepad** button
 
