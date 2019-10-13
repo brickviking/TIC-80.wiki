@@ -134,4 +134,4 @@ if btnp(5) then reset()end
 ![](https://i.ibb.co/nC910wW/message.gif)
 
 I maked **The send message**. So learned code can make
- _window computer message, chat message, note message, story message, funny message, comic message, etc_
+ _window computer message, chat message, note message, story message, funny message, comic message, etc_.
