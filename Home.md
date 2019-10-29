@@ -266,6 +266,7 @@ You can press `SPACE` to preview the note you're currently on and `ENTER` to pla
     CTRL+F                  find in code editor
     CTRL+G                  go to line in code editor
     CTRL+O                  show code outline
+    F6                      toggle CRT filter
     F7                      assign cover image
     F8                      take a screenshot
     F9                      start/stop GIF video recording
