@@ -9,11 +9,11 @@
 V 03FF0 | PALETTE MAP       | 8     | 16 x 4bit color indexes (for palette swapping of individual sprites)
 R 03FF8 | BORDER COLOR      | 1     | 4bit color value
 A 03FF9 | SCREEN OFFSET     | 2     | horz/vert screen offset [-128...+127]
-M 03FFB | MOUSE CURSOR      | 1     | index of mouse cursor in foreground tile set (system cursor if 0)
+M 03FFB | MOUSE CURSOR      | 1     |
 | 03FFC | ...               | 4     |
 |-------+-------------------+-------|
-| 04000 | BG SPRITES        | 8192  | 256 8x8 4bit bg sprites (tiles) - #0 to #255
-| 06000 | FG SPRITES (TILES)| 8192  | 256 8x8 4bit fg sprites - #256 to #511
+| 04000 | BG SPRITES (TILES)| 8192  | 256 8x8 4bit bg sprites (tiles) - #0 to #255
+| 06000 | FG SPRITES        | 8192  | 256 8x8 4bit fg sprites - #256 to #511
 | 08000 | MAP               | 32640 | 8x8 240x136 map cells
 | 0FF80 | GAMEPADS          | 4     | state for 4 gamepads
 | 0FF84 | MOUSE             | 4     | mouse state X / Y / buttons
@@ -28,6 +28,16 @@ M 03FFB | MOUSE CURSOR      | 1     | index of mouse cursor in foreground tile s
 | 14000 | ...               | 0     |
 '-----------------------------------'
 ```
+`MOUSE CURSOR` specifies which cursor to use:
+```
+0 = Disabled
+1...127 = FG Sprite (#257 to #383)
+128 = ARROW
+129 = HAND
+130 = IBEAM
+131...255 = Reserved
+```
+
 SPRITES: Each sprite/tile is laid out sequentially in memory. Each sprite/tile is 32 bytes long, so sprite #i starts at `0x4000+(32*i)`. Each byte in the sprite represents a pair of pixels (since each pixel is 4 bits). The low 4 bits are the _left_ pixel, and the high 4 bits are the _right_ pixel. Pixels are laid out from left to right, top to bottom row.
 ```
 Example sprite          Representation
@@ -42,7 +52,9 @@ represents a pixel)
    01234567             0x10 0x32 0x54 0x76
    89abcdef             0x98 0xba 0xdc 0xfe
 ```
-Sprites 0 to 255 are "background sprites" that can be part of a map; 256 to 511 are "foreground sprites" that cannot be on the map (but can still be drawn using [spr()](https://github.com/nesbox/TIC-80/wiki/spr)). Background sprites are also called "tiles".
+Sprites 0 to 255 are "background sprites" that can be part of a map; 256 to 511 are "foreground sprites" that cannot be on the map (but can still be drawn by other means.) Background sprites are also called "tiles".
+
+The map is a grid of 240x136 tiles. Each byte represents a single tile of the map. Like the sprites, the map's tiles are laid out from left to right, top to bottom row.
 
 ```
 .-----------------------.
@@ -58,7 +70,7 @@ The frequency value is converted to a period value (clamped to 10...4096) suited
 Noise output occurs when the waveform is empty (zero-filled). This produces a pseudo-random binary output sequence, with a length of 32767 samples. The noise sequence is the same as the NES.
 
 You can update the Sound Registers every tick (60 times per second) to generate sound independently from the built-in API functions. To read the frequency and volume, use the following code:
-```
+```lua
 value = peek(0xFF9C+18*channel+1)<<8|peek(0xFF9C+18*channel)
 frequency = (value&0x0fff)
 volume = (value&0xf000)>>12
