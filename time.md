@@ -2,10 +2,10 @@
 time    -> milliseconds elapsed since game start
 
 ## Output:
-* **ticks** : returns the number of _milliseconds_ elapsed from the beginning of the application. 
+* **ticks** : the number of _milliseconds_ elapsed since the application began. 
 
 ## Description:
-The function returns the  elapsed time from the start of the cartridge expressed in _milliseconds_. Useful to keep track of time, animate items and trigger events.
+This function returns the number of _milliseconds_ elapsed since the cartridge began execution. Useful for keeping track of time, animating items and triggering events.
 
 ## Example
 
