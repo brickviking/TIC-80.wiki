@@ -2,8 +2,8 @@
 circb x y radius color
 
 ## Parameters:
-* **x** : the x [coordinate](coordinate) of the circumference center  
-* **y** : the y [coordinate](coordinate) of the circumference center  
+* **x** : the x [coordinate](coordinate) of the circle's center  
+* **y** : the y [coordinate](coordinate) of the circle's center  
 * **r** : the radius of the circle in pixels
 * **color**: the index of the desired color in the current [palette](palette)  
 
