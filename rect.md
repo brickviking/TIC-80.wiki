@@ -4,13 +4,13 @@ rect  x y w h color
 ## Parameters:
 * **x** : x [coordinate](coordinate) of the top left corner of the rectangle   
 * **y** : y [coordinate](coordinate) of the top left corner of the rectangle   
-* **w** : the width in pixel of the rectangle   
-* **h** : the height in pixel of the rectangle  
-* **color** : the index of the color in the [palette](palette) that will be used to fill the rectangle area.    
+* **w** : the width the rectangle in pixels  
+* **h** : the height of the rectangle in pixels 
+* **color** : the index of the color in the [palette](palette) that will be used to fill the rectangle    
 
 ## Description:
-This function draw a colored filled rectangle at the specified position.
-If you need to draw only the border see [rectb](rectb)  
+This function draws a filled rectangle of the desired size and color at the specified position.
+If you only need to draw the the border or outline of a rectangle (ie not filled) see [rectb](rectb)  
 
 ## Example
 
