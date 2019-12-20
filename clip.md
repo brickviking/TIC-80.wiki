@@ -11,7 +11,7 @@ clip  [x y w h]
 This function limits drawing to a clipping region or 'viewport' defined by x,y,w,h.
 Things drawn outside of this area will not be visible.
 
-Calling ```clip()``` with no parameters will reset the draw area to the entire screen.
+Calling ```clip()``` with no parameters will reset the drawing area to the entire screen.
 
 ## Example:
 ``` lua
