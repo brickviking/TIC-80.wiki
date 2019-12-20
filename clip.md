@@ -26,7 +26,7 @@ function TIC()
 		-- limit drawing to a 100 pixel wide/high
 		-- region, with top left at 60,20
 		clip(60,20,100,100)
-		-- clear screen is also affected by
+		-- cls() is also affected by
 		-- the clipping region 
 		cls(BLUE)
 	else
@@ -34,7 +34,7 @@ function TIC()
 		clip()
 	end
 	print("Press 'Up' To Toggle",60,0)
-	print('Clipping',90,20)
+	print("Clipping",90,20)
 	if btnp(0) then c=not c end
 	
 end
