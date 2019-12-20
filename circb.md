@@ -4,12 +4,12 @@ circb x y radius color
 ## Parameters:
 * **x** : the x [coordinate](coordinate) of the circumference center  
 * **y** : the y [coordinate](coordinate) of the circumference center  
-* **r** : the radius in pixel of the circumference
+* **r** : the radius of the circle in pixels
 * **color**: the index of the desired color in the current [palette](palette)  
 
 ## Description:
-It draws a circumference with center **x** and **y** of the **radius** requested.  
-It uses the _bresenham_ algorithm.
+Draws the circumference of a circle with its center at **x**, **y** using the **radius** and **color** requested.  
+It uses the _Bresenham_ algorithm.
 
 ## Example
 
