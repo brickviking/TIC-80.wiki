@@ -4,11 +4,11 @@ circ x y radius color
 ## Parameters:
 * **x** : the x [coordinate](coordinate) of the circle center  
 * **y** : the y [coordinate](coordinate) of the circle center  
-* **r** : the radius in pixel of the circle
+* **r** : the radius of the circle in pixels
 * **color**: the index of the desired color in the current [palette](palette)  
 
 ## Description:
-It draws a filled circle with center **x** and **y** of the **radius** requested. It uses the _bresenham_ algorithm.
+This function draws a filled circle of the desired **radius** and **color** with its center at **x**, **y**. It uses the _Bresenham_ algorithm.
 
 ## Example
 
