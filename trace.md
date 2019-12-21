@@ -6,20 +6,21 @@ trace msg [color]
 * **color** : color for the _msg_ text
 
 ## Description:
-This is a service function useful to debug your [LUA](lua) code. It will print back in the console the parameter passed. 
+This is a service function, useful for debugging your [LUA](lua) code. It prints message parameter to the console in the (optional) color specified. 
 
 _tips:_   
-1. [LUA](lua) concatenator for string is **..** (two points)   
-2. Use the command [cls](cls) from console to clean the output from trace   
+1. The [LUA](lua) concatenator for strings is **..** (two points)   
+2. Use console [cls](cls) command to clear the output from trace
 
 ## Example
 
-![Example](https://imgur.com/XtAHlsK.png)
+![Example](https://imgur.com/Pk31XXa)
 
 ``` lua
 -- trace demo
 cls()
 function TIC()
- trace('hello console:'..time())	
+	trace('Hello console:'..time())
+	trace('This text is blue',8)	
 end
 ```
