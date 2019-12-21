@@ -2,16 +2,15 @@
 pix  x y [color] -> color 
 
 ## Parameters:
-* **x** : x [coordinate](coordinate) where to color the pixel  
-* **y** : y [coordinate](coordinate) where to color the pixel  
+* **x** : x [coordinate](coordinate) of the pixel to write  
+* **y** : y [coordinate](coordinate) of the pixel to write  
 * **color** : the index of the color in the [palette](palette) to apply at the desired [coordinates](coordinate)
 
 ## Output:
 * **color** : returns the index (0-15) in the color [palette](palette) at the specified x and y [coordinates](coordinate).
 
 ## Description:
-This function colors a pixel at the specified [coordinates](coordinate).
-The function can be used also to interrogate the **color** of a pixel on the screen. 
+This function can read or write pixel color values. When called with a color parameter, the pixel at the specified [coordinates](coordinate) is set to that color. Calling the function _without_ a color parameter returns the **color** of the pixel at specified position. 
 
 ## Example put a color
 
