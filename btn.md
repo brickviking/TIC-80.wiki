@@ -5,8 +5,8 @@ btn [**id**: 0..31] -> pressed
 * **id** : the id of the key we want to interrogate, see the [key map](key-map) for reference  
 
 ## Description:
-This function allows to read the status of one of the buttons attached to TIC.
-The function returns *true* when the key interrogated using its **id** is currently in the pressed state. It remains **true** for as long as the key is held. If you want to test if a key was _just_ pressed, use [btnp](btnp) instead,
+This function allows you to read the status of one of the buttons attached to TIC.
+The function returns *true* if the key with the supplied **id** is currently in the pressed state. It remains **true** for as long as the key is held down. If you want to test if a key was _just_ pressed, use [btnp](btnp) instead,
 
 ## Old example courtesy of Rain_Effect:
 
