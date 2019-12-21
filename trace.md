@@ -14,7 +14,7 @@ _tips:_
 
 ## Example
 
-![Example](https://imgur.com/Pk31XXa)
+![Example](https://i.imgur.com/Pk31XXa.png)
 
 ``` lua
 -- trace demo
