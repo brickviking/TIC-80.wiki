@@ -113,7 +113,7 @@ NOTES:
 * The **title** and **author** tags and a **cover image** are required for uploading to the official website.
 * **dofile** must be placed in the first line of the game source code. Therefore, the Lua code is swapped out with the file specified by dofile.
 
-It's a good practice to declare all these tags on top of source code.  
+It's good practice to declare all these tags at the top of your source code.  
 If you want to enable [Moonscript](https://github.com/leafo/moonscript) support add `-- script: moon` tag  
 If you want to enable [Javascript (ES5)](javascript) support add `// script: js` tag  
 If you want to enable [Fennel](https://fennel-lang.org) support add `;; script: fennel` tag  
@@ -126,7 +126,7 @@ Quick function reference for print: [PDF](https://cdn.discordapp.com/attachments
 ### Special Functions
 * [TIC](tic) - Main function called at 60 fps
 * [SCN](SCN) - Called on every line render, has one parameter
-* [OVR](OVR) - Called on every frame. You can draw things like HUD on a separate layer (with own palette)
+* [OVR](OVR) - Called on every frame. You can draw things like a HUD on a separate layer (with own palette)
 
 ### Functions
 * [print](print) - Print string with system font
@@ -143,7 +143,7 @@ Quick function reference for print: [PDF](https://cdn.discordapp.com/attachments
 * [btn](btn) - Get gamepad button state in current frame
 * [btnp](btnp) - Get gamepad button state according to previous frame
 * [sfx](sfx) - Play SFX by ID on specific channel
-* [key](key) - Get keybaord button state in current frame
+* [key](key) - Get keyboard button state in current frame
 * [keyp](keyp) - Get keyboard button state according to previous frame
 * [map](map) - Draw map region on the screen
 * [mget](mget) - Get map tile index
