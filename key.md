@@ -94,4 +94,4 @@ key [**code**: 1..65] -> pressed
 ```
 
 ## Description:
-The function returns *true* the *keycode* pressed. 
+The function returns *true* if the key denoted by *keycode* is pressed. 
