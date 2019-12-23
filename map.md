@@ -2,23 +2,22 @@
 map [x=0 y=0] [w=30 h=17] [sx=0 sy=0] [colorkey=-1] [scale=1] [remap=nil]
 
 ## Parameters:
-* x : The left-most cell to start drawing the map.
-* y : The top-most cell to start drawing the map.
-* w : The amount of cells to draw horizontally from cellx.
-* h : The amount of cells to draw vertically from celly.
-* sx : The x coordinate to draw the map to the screen.
-* sy : The y coordinate to draw the map to the screen.
-* colorkey : The indexed color (0-15) to use as the alpha channel. Not setting this parameter will make the map opaque.
+* x : The leftmost map cell to be drawn.
+* y : The uppermost map cell to be drawn.
+* w : The number of cells to draw horizontally.
+* h : The number of cells to draw vertically.
+* sx : The screen x coordinate where drawing of the map section will start.
+* sy : The screen y coordinate where drawing of the map section will start.
+* colorkey : The indexed color (0-15) to use for transparency. Not setting this parameter will make the map opaque.
 * scale : Map scaling.
-* remap: function callback called before every tile drawing, you can show/hide tiles on map rendering stage (also, you can remap tile index to make map animation or even flip/rotate): `callback [tile [x y] ] -> [tile [flip [rotate] ] ]`
+* remap: An optional function called before every tile is drawn. Using this callback function you can show or hide tiles, create tile animations or flip/rotate tiles during the map rendering stage: `callback [tile [x y] ] -> [tile [flip [rotate] ] ]`
 
 ## Remap:
-The map function’s last parameter is a powerful callback function​ for changing the sprites that are drawn while calling map. This remap function can be used to rotate, flip and replace sprites while the game is running. Unlike mset that saves changes to the map, this special function can be used to create animated tiles or replace the tiles completely. Some examples include changing sprites to open doorways, hide sprites used to spawn objects in your game, and even to emit the objects themselves.
+The map function’s last parameter is a powerful callback function​ for changing how map cells (sprites) are drawn when map is called. It can be used to rotate, flip and replace sprites while the game is running. Unlike mset, which saves changes to the map, this special function can be used to create animated tiles or replace them completely. Some examples include changing sprites to open doorways, hiding sprites used to spawn objects in your game and even to emit the objects themselves.
 
 ## Description:
-
-The map is measured in cells, 8x8 blocks which you can place sprites on in the map editor.
-This function will draw the entire map, or parts of it. The map's cell limit is 240x136. 
+The map consists of cells of 8x8 pixels, each of which can be filled with a sprite using the map editor.
+The map can be up to 240 cells wide by 136 deep. This function will draw the desired area of the map to a specified screen position. For example, map(5,5,12,10,0,0) will draw a 12x10 section of the map, starting from map co-ordinates (5,5) to screen position (0,0).
 
 ## Examples:
 ``` lua
