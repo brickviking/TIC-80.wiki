@@ -20,22 +20,24 @@ The map function’s last parameter is a powerful callback function​ for chang
 
 ## Examples:
 ``` lua
---divide the map into rooms
-rooms = {}
- for x = 0,240-30,30 do
-  for y = 0,136-17,17 do
-   table.insert(rooms, {x,y})
-  end
- end
+-- title:  map() example
+-- author: Paul59
 
---returns the room by index (1-64)
-function rget(i)
- return rooms[i][1],rooms[i][2],30,17
+-- start a new cart before running this example
+-- (so we have Ticsy's sprite available)
+
+-- fill some of the map with the top left quarter of Ticsy's sprite
+-- (sprite id#1)
+for x=0,30 do
+	for y=0,30 do
+		mset(x,y,1)
+	end
 end
 
 function TIC()
- cls()
- map(rget(64))
+	cls(13)
+	-- draw a 12x10 section of the map to screen pos (0,0)
+	map(5,5,12,10,0,0)
 end
 ```
 
