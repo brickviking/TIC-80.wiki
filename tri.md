@@ -11,7 +11,7 @@ tri x1 y1 x2 y2 x3 y3 color
 * **color**: the index of the desired color in the current [palette](palette)  
 
 ## Description:
-It draw a triangle filled with **color**
+This function draws a triangle filled with **color**, using the supplied vertices.
 
 ## Example:
 
