@@ -4,7 +4,7 @@
 # TIC-80 tiny computer
 ### https://tic.computer
 
-**TIC-80** is a tiny computer which you can use to make, play, and share tiny games. There are built-in tools for development: code, sprites, maps, sound editors and the command line, which is enough to create a mini retro game. When you are finished, you can export a cartridge file, which can be stored and uploaded to the website. Also, the game can be packed into a game player that works on all popular platforms and which you can distribute as you wish. To make a retro styled game, the whole process of creation takes place under some technical limitations: 240x136 pixels [display](coordinate), a 16 color [palette](palette), 256 8x8 color sprites, 4 channel sound, etc.
+**TIC-80** is a tiny computer which you can use to make, play, and share tiny games. Built-in development tools include code, sprite, map and sound editors which along with the command line tools, provide everything you need to create a mini retro game. Once your game is finished you can export it to a cartridge file, which can be stored and uploaded to the website. Alternatively, it can be packed into a stand-alone player that works on all popular platforms and which you can distribute as you wish. To make a retro styled game, the whole process of creation takes place under some technical limitations: 240x136 pixels [display](coordinate), a 16 color [palette](palette), 256 8x8 color sprites, 4 channel sound, etc.
 
 ## Manual
 
@@ -101,7 +101,7 @@ M 03FFB | MOUSE CURSOR      | 1     | index of mouse cursor in foreground tile s
 ### Cartridge Metadata
 
 ``` lua
-dofile("example.lua") -- Can be used for loading a standalone Lua code file in the TIC-80 executable's directory.
+dofile("example.lua")                     -- Can be used to load a Lua file from the TIC-80 executable's directory.                    
 -- title:  game title                     -- Briefly shows the name of the cart.
 -- author: game developer                 -- Briefly shows who made the cart.
 -- desc:   short description              -- Optional description of game, isn't necessary.
@@ -110,7 +110,7 @@ dofile("example.lua") -- Can be used for loading a standalone Lua code file in t
 -- saveid: MyAwesomeGame                  -- Allows save data to be shared within multiple games on a copy of TIC.
 ```
 NOTES:
-* The **title** and **author** tags and a **cover image** are required for uploading to the official website.
+* The **title** and **author** tags and a **cover image** are **required** for uploading to the official website.
 * **dofile** must be placed in the first line of the game source code. Therefore, the Lua code is swapped out with the file specified by dofile.
 
 It's good practice to declare all these tags at the top of your source code.  
@@ -139,12 +139,12 @@ Quick function reference for print: [PDF](https://cdn.discordapp.com/attachments
 * [rectb](rectb) - Draw rectangle border
 * [circ](circ) - Draw filled circle
 * [circb](circb) - Draw circle border
-* [spr](spr) - Draw sprite by ID, can rotate or flip
+* [spr](spr) - Draw sprite by ID, can be rotated or flipped
 * [btn](btn) - Get gamepad button state in current frame
 * [btnp](btnp) - Get gamepad button state according to previous frame
 * [sfx](sfx) - Play SFX by ID on specific channel
 * [key](key) - Get keyboard button state in current frame
-* [keyp](keyp) - Get keyboard button state according to previous frame
+* [keyp](keyp) - Get keyboard button state relative to previous frame
 * [map](map) - Draw map region on the screen
 * [mget](mget) - Get map tile index
 * [mset](mset) - Set map tile index
@@ -158,7 +158,7 @@ Quick function reference for print: [PDF](https://cdn.discordapp.com/attachments
 * [memset](memset) - Set byte values in RAM
 * [pmem](pmem) - Save integer value to persistent memory
 * [trace](trace) - Trace string to the Console
-* [time](time) - Returns how many milliseconds passed since game started
+* [time](time) - Returns how many milliseconds have passed since game started
 * [mouse](mouse) - Get XY and press state of mouse/touch
 * [sync](sync) - Copy modified sprites/map to the cartridge
 * [tri](tri) - Draw filled triangle
@@ -168,7 +168,7 @@ Quick function reference for print: [PDF](https://cdn.discordapp.com/attachments
 ### Using external code editors
 
 There are two methods with which you can edit code in an external editor:
-* add `dofile('game.lua')` to the first line and place `game.lua` by your current working directory.
+* add `dofile('game.lua')` as the first line of the built-in editor and place `game.lua` in your current working directory:
   * Windows: in the same folder as your your executable.
   * Unix/Linux: in the current working directory that you started the `tic` binary from.
   * Android: use the full path to your LUA file. For example, `dofile('/sdcard/game.lua')`.
@@ -188,21 +188,21 @@ There are two methods with which you can edit code in an external editor:
 
 ![Sprite Editor Demo](https://raw.githubusercontent.com/wiki/nesbox/tic.computer/images/sprite.gif)
 
-You can define two 128x128 sprite sheets in the game. One is for foreground objects and the other for backgrounds.
+You can define two 128x128 sprite sheets in the game. One is for foreground objects and the other for backgrounds. The terms 'sprite' and 'tile' are used interchangeably as they are essentially the same thing.
 
-At the top right, you'll see a slider for editing a 8x8, 16x16, 32x32, or 64x64 segment of a sprite sheet. There's also two tabs for selecting the **foreground** (FG) or **background** (BG) sheets. A new cart will initialize 2 frames of Ticsy's animation in the background set of sprites.
+At the top right, you'll see a slider for editing a 8x8, 16x16, 32x32, or 64x64 segment of a sprite sheet. There are also two tabs for selecting the **foreground** (FG) or **background** (BG) sheets. A new cart will initialize 2 frames of Ticsy's animation in the background set of sprites.
 
-On the left is a sprite-drawing portion, and the right is a view of the selected sprite sheet.
+On the left is a sprite-drawing area and on the right is a view of the selected sprite sheet (FG or BG).
 
-A number at the top left shows the selected sprite index. Below it is a space for editing the selected sprite index. On the far left is a brush size selector, ranging from 1 pixel to 4 pixels squared. On the bottom of the tile editor is a basic drawing tool set.
+A number at top left shows the selected sprite index. On the far left is a brush size selector, ranging from 1 pixel to 4 pixels square. On the bottom of the tile editor is a basic drawing tool set.
 
 * **Brush** draws on the selected tile.
 * **Color Picker** chooses the color based on the pixel clicked.
-* **Select** allows you to move around a certain part of a portion of a tile and move it around.
-* **Fill** is a basic paint bucket tool. It allows you to fill in a mono-colored shape of the tile with a color.
-* **Flip Horz** and **Flip Vert** allows the tile to be flipped in either axis.
+* **Select** allows you to select any part of a sprite and move it around using the arrows near each edge of the drawing area
+* **Fill** is a basic paint bucket tool. It allows you to fill in a mono-colored area of the tile with the current color.
+* **Flip Horizontal** and **Flip Vertical** allow the tile to be flipped in either axis.
 * **Rotate** allows you to rotate a tile 90 degrees clockwise.
-* **Erase** clears out the entire tile.
+* **Erase** clears the entire tile.
 
 Below the tool set is a color selector with 16 colors. The system and a new cart initialize the palette to the default **DB16**. On the right is an RGB editor button for the palette colors.
 
@@ -216,10 +216,9 @@ Below the tool set is a color selector with 16 colors. The system and a new cart
 
 You can define 64 sound effects which also can be used in the _Music Editor_ as instruments.
 
-
 Once in the editor you will see two inputs up top, **Index** (IDX) and **Speed** (SPD). Index controls what sound effect you are editing (from 00 to 63) and Speed controls how fast that sound effect plays (from -4 to 03). Next, there are 4 ways to affect how your instrument sounds, on the left. These are: 
 
-* **Wave** For changing the type of waveform your instrument uses. The options are a set of waveforms defined in the waverform tab of the editor. A new cartridge will already have waveforms setup for **Square**, **Triangle**, **Saw** wave or **Noise** (Mainly used for percussion and explosions)
+* **Wave** For changing the type of waveform your instrument uses. The options are a set of waveforms defined in the waveform tab of the editor. A new cartridge will already have waveforms setup for **Square**, **Triangle**, **Saw** wave or **Noise** (Mainly used for percussion and explosions)
 * **Volume** How loud your instrument is. If you want your SFX to fade in or out, this is the way to do it.
 * **Arpeggio** Changing note, relative to the base note played. This can be used to play through chords.
 * **Pitch** Change the base note.
