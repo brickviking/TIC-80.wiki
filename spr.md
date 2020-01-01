@@ -108,3 +108,29 @@ function TIC()
 
 end
 ```
+
+## Getting a sprite to memory
+
+sometimes you want a sprite in memory as a table not on the screen directly. This uses the sget method to implement this:
+
+```lua
+function sget(x,y) 
+ local addr=0x4000+(x//8+y//8*16)*32 -- get sprite address
+ return peek4(addr*2+x%8+y%8*8) -- get sprite pixel
+end
+-- sprite number 0 based, and width and height of the sprites. 
+-- returns table with pixel data
+function gspr(num, w, h)
+  local offset = w * num % 128
+  local hoffset= h * math.floor((w*num)/128)		
+  local g = {}
+		
+  for x=0,w-1 do
+    g[x] = {}
+    for y=0, h-1 do
+     g[x][y] = sget(x+offset, y+hoffset)
+    end
+  end
+  return g
+end
+```
