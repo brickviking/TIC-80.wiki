@@ -28,10 +28,10 @@ Certain chunk types are zero-extended (e.g. to fill remaining sprite pixel pairs
 The following numbers are based on the `ChunkType` enum in [tic.c](https://github.com/nesbox/TIC-80/blob/master/src/tic.c):
 
 ## 1 (`0x01`) - Tiles
-This represents sprites 0...255. This is copied to `0x4000`...`0x5FFF`.
+This represents the BG sprites (0...255). This is copied to `0x4000`...`0x5FFF`.
 
 ## 2 (`0x02`) - Sprites
-This represents sprites 256...511. This is copied to `0x6000`...`0x7FFF`.
+This represents the FG sprites (256...511). This is copied to `0x6000`...`0x7FFF`.
 
 ## 3 (`0x03`) - Cover
 This is the GIF image file that is displayed to the user in SURF mode and appears on the website. The bank bits are ignored.
@@ -40,10 +40,10 @@ This is the GIF image file that is displayed to the user in SURF mode and appear
 This represents the map data. This is copied to `0x8000`...`0xFF7F`.
 
 ## 5 (`0x05`) - Code
-This represents the game code, in [ASCII](https://en.wikipedia.org/wiki/ASCII) text format. Banks other than 0 are discarded in 0.80.0.
+This represents the game code, in [ASCII](https://en.wikipedia.org/wiki/ASCII) text format. Banks other than 0 are discarded in 0.80.0-dev.
 
-## 6 (`0x06`) - Flags (0.80.0)
-This represents the sprite flags data, copied to `0x14000`...`0x141FF`. This is not used on versions prior to this.
+## 6 (`0x06`) - Flags (0.80.0-dev)
+This represents the sprite flags data, copied to `0x14400`...`0x145FF`. This is not used on versions prior to this.
 
 ## 9 (`0x09`) - SFX
 This represents the sound effect data. This is copied to `0x100E4`...`0x11163`.
@@ -54,10 +54,13 @@ This represents the sound wavetable data. This is copied to `0x0FFE4`...`0x100E3
 ## 12 (`0x0C`) - Palette
 This represents the palette data. This is copied to `0x3FC0`...`0x3FEF` on cart boot. Prior to 0.70.6, the bank bits were ignored and the palette was used across all graphics/map banks. In 0.70.6 and above, each bank gets its own palette.
 
-## 13 (`0x0D`) - Music Patterns
-This represents the music pattern data. This is copied to `0x11164`...`0x13E63`.
+## 13 (`0x0D`) - Music Patterns (pre-0.80.0-dev)
+This represents the music pattern data. This is copied to `0x11164`...`0x13E63`. This is the old variation used in the current official release of TIC-80. In 0.80.0-dev, it is automatically converted to a new format used by type 15 (`0x0F`).
 
 ## 14 (`0x0E`) - Music Tracks
 This represents the music track data. This is copied to `0x13E64`...`0x13FFB`.
 
-Any chunk type not described above doesn't have any useful purpose, as of the time of writing.
+## 15 (`0x0F`) - Music Patterns (0.80.0-dev)
+This represents the music pattern data. This is copied to `0x11164`...`0x13E63`. This is a new variation with support for effect commands.
+
+Any chunk type not described above is reserved for future use and should likely be avoided.
