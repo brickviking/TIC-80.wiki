@@ -16,7 +16,7 @@ M 03FFB | MOUSE CURSOR      | 1     |
 | 06000 | FG SPRITES        | 8192  | 256 8x8 4bit fg sprites - #256 to #511
 | 08000 | MAP               | 32640 | 8x8 240x136 map cells
 | 0FF80 | GAMEPADS          | 4     | state for 4 gamepads
-| 0FF84 | MOUSE             | 4     | mouse state X / Y / buttons
+| 0FF84 | MOUSE             | 4     | mouse state X / Y / buttons / scroll
 | 0FF88 | KEYBOARD          | 4     | keyboard state, codes for 4 pressed buttons
 | 0FF8C | ...               | 16    |
 | 0FF9C | SOUND REGISTERS   | 72    | ...
@@ -55,6 +55,24 @@ represents a pixel)
 Sprites 0 to 255 are "background sprites" that can be part of a map; 256 to 511 are "foreground sprites" that cannot be on the map (but can still be drawn by other means.) Background sprites are also called "tiles".
 
 The map is a grid of 240x136 tiles. Each byte represents a single tile of the map. Like the sprites, the map's tiles are laid out from left to right, top to bottom row.
+
+```
+.-------------------.
+|       MOUSE       |
+|-------------------|
+| x position | 8bit |
+| y position | 8bit |
+| left       | 1bit | = 4 bytes
+| center     | 1bit |
+| right      | 1bit |
+| h delta    | 6bit |
+| v delta    | 6bit |
+| temp       | 1bit |
+'-------------------'
+```
+The X and Y position values represent _where_ in the TIC-80 screen the mouse is pointing to, but they may exceed the 240x136 range of the screen.
+
+The H and V delta is used for horizontal and vertical mouse wheel scroll. These represent the amount of "steps" they had moved in the last frame. These are two's complement numbers, with their sign indicating which direction they're scrolling. These are undocumented registers and aren't provided through the API.
 
 ```
 .-----------------------.
@@ -106,13 +124,16 @@ volume = (value&0xf000)>>12
 |                          |
 '--------------------------'
 ```
-Volume is inverted, so volumes 15...0 in the volume macro editor are treated as values 0...15 in these volume samples.
+Volume is inverted, so volumes 15...0 in the volume macro editor are treated as values 0...15 in these volume values.
 
 The octave value is one lower than described in the editor. As such, values 0...7 correspond with SFX octaves 1...8.
 
 The speed value and the pitch values are all two's complement numbers.
 
 Note numbers 0...11 are mapped to C...B. Note numbers 12...15 are mapped to C...D# on the next higher octave, which is an "undocumented" SFX feature.
+
+There are four loop fields, each with a start index and loop size. The order of the fields is:
+Wave, Volume, Arpeggio, Pitch
 
 ```
 .------------------------.
@@ -123,9 +144,8 @@ Note numbers 0...11 are mapped to C...B. Note numbers 12...15 are mapped to C...
 | |  PATTERN ROW  |      |
 | |---------------|      |
 | | note   | 4bit |      |
-| | volume | 4bit |      |
-| | param  | 4bit | x 64 | x 60 = 11520 bytes
-| | effect | 3bit |      |
+| | volume | 4bit | x 64 | x 60 = 11520 bytes
+| | unused | 7bit |      |
 | | sfx    | 6bit |      |
 | | octave | 3bit |      |
 | '---------------'      |
