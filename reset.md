@@ -1,7 +1,7 @@
 # reset
 reset
 # Description:
-Resets the cartridge and returns to its initial state. Also see the [exit](https://github.com/nesbox/TIC-80/wiki/exit) function.
+Resets the cartridge and returns to its initial state. See the similar [exit](https://github.com/nesbox/TIC-80/wiki/exit) function which return to the command prompt.
 # Example:
 ```lua
 -- title:  reset API Command Demo (Lua)
