@@ -2,13 +2,13 @@
  memset    addr val len
 
 ## Parameters:
-* **addr** : any address of the 64k [RAM](RAM) byte you want to write
-* **val** : value you want write
+* **addr** : the address of the first byte of 64k [RAM](RAM) you want to write to
+* **val** : the value you want to write
 * **len** : the length of the memory block you want to set
 
 ## Description:
-This function allow to write a continuous block of the same value to the [RAM](RAM) memory of TIC.
-Address are in hexadecimal format, values are decimal.
+This function allows you to set a continuous block of any part of TIC's [RAM](RAM) to the same value.
+The address is specified in hexadecimal format, the value in decimal.
 
 ## Example memset
 ``` lua
