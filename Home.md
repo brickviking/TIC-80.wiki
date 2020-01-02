@@ -317,11 +317,10 @@ There is a fork of TIC-80 that supports game scripting with Brainfuck language. 
 There is a fork of TIC-80 that supports exercises within Lua (with multiple unit tests, progress save, and other features) to help with programming teaching, more specifically game development. This fork was renamed to FEUP-8, due to it being a university project and it can be found here [afonsojramos/feup-8](https://github.com/afonsojramos/feup-8/).
 
 
-## Translate
+## Translators
 
-French translation (WIP) : [GitHub @Red-Rapious](https://github.com/Red-Rapious/TIC-80/blob/master/README.md)
-
-Chinese translation      : [GitHub @Ark2000](https://github.com/Ark2000/TIC-80/blob/master/README.md)
+* French translation (WIP) : [GitHub @Red-Rapious](https://github.com/Red-Rapious/TIC-80/blob/master/README.md)
+* Chinese translation      : [GitHub @Ark2000](https://github.com/Ark2000/TIC-80/blob/master/README.md)
 
 ## Credits
 
