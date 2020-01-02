@@ -1,7 +1,7 @@
 # reset
 reset
 # Description:
-Reset cartridge execution and retrieve to initial state. It is very similar to the [exit](https://github.com/nesbox/TIC-80/wiki/exit) function.
+Resets the cartridge and returns to its initial state. Also see the [exit](https://github.com/nesbox/TIC-80/wiki/exit) function.
 # Example:
 ![](https://www.dropbox.com/pri/get/Reset%20Demo.gif?_subject_uid=687124481&raw=1&size=1280x960&size_mode=3&w=AAAQb8pVVgOHaiwIb_YGm8HHAipy5oRd7mvc4bYA5w5J_g)
 ```
