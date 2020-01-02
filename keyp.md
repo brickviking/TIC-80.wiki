@@ -7,7 +7,7 @@ keyp [**code**: 1..65 [ **hold** **period**] ] -> pressed
 * **period** : time in ticks for press autorepeat
 
 ## Description:
-The function return *true* if key is pressed in current frame and wasn't pressed in previous (same as [btnp](btnp))
+This function returns *true* if the given key is pressed but wasn't pressed in the previous frame. Refer to [btnp](btnp) for an explanation of the optional **hold** and **period** parameters
 
 ## Example:
 
