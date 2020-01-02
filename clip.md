@@ -16,6 +16,9 @@ Calling ```clip()``` with no parameters will reset the drawing area to the entir
 ## Example:
 ``` lua
 -- clip example
+-- author: PaulR
+-- script: lua
+
 local BLACK=0
 local BLUE=8
 local c=false
