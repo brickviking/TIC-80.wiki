@@ -3,8 +3,8 @@ keyp [**code**: 1..65 [ **hold** **period**] ] -> pressed
 
 ## Parameters:
 * **code** : the key code we want to check (see codes [here](https://github.com/nesbox/TIC-80/wiki/key#parameters))
-* **hold** : time in ticks to start press autorepeat
-* **period** : time in ticks for press autorepeat
+* **hold** : time in ticks before autorepeat
+* **period** : time in ticks for autorepeat interval
 
 ## Description:
 This function returns *true* if the given key is pressed but wasn't pressed in the previous frame. Refer to [btnp](btnp) for an explanation of the optional **hold** and **period** parameters
