@@ -24,5 +24,24 @@ The **channel** parameter indicates which of the four channels to use. Allowed v
 
 ## Example:
 ``` lua
+-- title:  sfx example
+-- author: PaulR
+-- script: lua
+
+local t=0
+function TIC()
+	t=t+1
+	-- play note 14 (D in octave 2)
+	-- every half second with a duration of 
+	-- 20 ticks
+	if t%30==0 then sfx(0,14,20) end
+	-- play D in octave 4 every second
+	-- with a duration of 20 ticks
+	-- use channel 1 and volume 12
+	if t%60==0 then sfx(0,'D-4',20,1,10) end
+	-- every 2 seconds
+	-- play D quietly in octave 5
+	if t%120==0 then sfx(0,'D-5',20,1,4) end
+end
 
 ```
