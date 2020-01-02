@@ -2,15 +2,14 @@
 btnp [[**id**: 0..31], [**hold**], [**period**] ] -> pressed (but wasn't pressed in previous frame)
 
 ## Parameters:
-* **id** : The id of the key we need to interrogate, see the [key map](key-map) for reference  
-* **hold** : The time (in ticks) the key must be pressed to call **period**.
-* **period** : Within the amount of time (in ticks) after that, this function will return **true** again.
+* **id** : The id of the key we wish to interrogate - see the [key map](key-map) for reference
+* **hold** : The time (in ticks) the key must be pressed before re-checking
+* **period** : The the amount of time (in ticks) after **hold** before this function will return **true** again.
 
 ## Description:
-This function allow to read the status of one of the buttons attached to TIC.
-The function return *true* value only in the *moment* the key is depressed.  
-You can also argument the **hold** and **period** parameters that allows to return *true* keeping the key pressed. After the **hold** time is elapsed the function return *true* every time **period** is passed.  
-Time is expressed in ticks; at 60 fps it means you need to use 120 to wait 2 seconds.
+This function allows you to read the status of one of TIC's buttons. It returns *true* only if the key has been pressed since the last frame.
+  
+You can also use the optional **hold** and **period** parameters which allow you to check if a button is being held down. After the time specified by **hold** has elapsed, btnp will return *true* each time **period** is passed if the key is still down. For example, to re-examine the state of button '0' after 2 seconds and continue to check its state every 1/10th of a second, you would use btnp(0, 120, 6). Since time is expressed in ticks and TIC runs at 60 frames per second, we use the value of 120 to wait 2 seconds and 6 ticks (ie 60/10) as the interval for re-checking.
 
 ## Example:
 
