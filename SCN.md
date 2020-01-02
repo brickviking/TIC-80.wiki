@@ -1,6 +1,6 @@
 ## SCN
 
-SCN() is called on every line render and allows you to execute some code between each line, like for scanline color trick
+SCN() allows you to execute code between the drawing of each scan line, for example, to manipulate the palette.
 
 Syntax:
 ``` lua
