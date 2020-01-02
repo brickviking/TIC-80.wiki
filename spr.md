@@ -109,17 +109,17 @@ function TIC()
 end
 ```
 
-## Getting a sprite to memory
+## Example
 
-sometimes you want a sprite in memory as a table not on the screen directly. This uses the sget method to implement this:
+Sometimes you might want to copy sprite data to a table for manipulation, rather than display it on the screen directly. This example shows how to get pixel data for a given sprite by supplying its ID, width and height:
 
 ```lua
 function sget(x,y) 
  local addr=0x4000+(x//8+y//8*16)*32 -- get sprite address
  return peek4(addr*2+x%8+y%8*8) -- get sprite pixel
 end
--- sprite number 0 based, and width and height of the sprites. 
--- returns table with pixel data
+-- parameters: sprite number (0 based), width and height of the sprite(s). 
+-- returns a table containing pixel data
 function gspr(num, w, h)
   local offset = w * num % 128
   local hoffset= h * math.floor((w*num)/128)		
