@@ -22,3 +22,7 @@ The **channel** parameter indicates which of the four channels to use. Allowed v
 
 **Speed** in the range -4 to 3 can be specified and means how many 'ticks+1' to play each step, so speed==0 means 1 tick per step.
 
+## Example:
+``` lua
+
+```
