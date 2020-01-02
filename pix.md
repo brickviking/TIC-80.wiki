@@ -10,7 +10,7 @@ pix  x y [color] -> color
 * **color** : returns the index (0-15) in the color [palette](palette) at the specified x and y [coordinates](coordinate).
 
 ## Description:
-This function can read or write pixel color values. When called with a color parameter, the pixel at the specified [coordinates](coordinate) is set to that color. Calling the function _without_ a color parameter returns the **color** of the pixel at specified position. 
+This function can read or write pixel color values. When called with a color parameter, the pixel at the specified [coordinates](coordinate) is set to that color. Calling the function _without_ a color parameter returns the **color** of the pixel at the specified position. 
 
 ## Example put a color
 
