@@ -2,7 +2,26 @@
 mouse -> x y left middle right
 
 ## Description:
-This function returns mouse coordinates, along with the buttons' pressed states. (Finger down registers as left.)
+This function returns the mouse coordinates and a boolean value for the state of each mouse button, with true indicating that a button is pressed. 
+
+## Example
+```lua
+
+-- title:  mouse position and buttons
+-- author: PaulR
+-- script: lua
+-- input:  mouse	
+
+function TIC()
+	local x,y,left,right,middle=mouse()
+	cls(1)
+        print('Position '..string.format('x=%03i y=%03i',x,y),10,10)
+	print('Left '..tostring(left),10,20)
+	print('Right '..tostring(right),10,30)
+	print('Middle '..tostring(middle),10,40)		
+end
+
+```
 
 ## Example
 
@@ -32,7 +51,7 @@ function TIC()
 end
 ```
 
-## Example 2
+## Example
 
 ![Example 2](https://imgur.com/JTDD67u.gif)
 
