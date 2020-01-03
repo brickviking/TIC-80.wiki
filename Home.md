@@ -120,7 +120,7 @@ It's good practice to declare all these tags at the top of your source code. You
 * For [Fennel](https://fennel-lang.org) support add `;; script: fennel` tag  
 * For [Wren](http://wren.io/) support add `// script: wren` tag  
 
-To enable [mouse input](mouse-input) only (and thereby disable gamepad/keyboard input) add the `-- input: mouse` tag.
+To enable [mouse input](mouse-input) only (and disable gamepad/keyboard input) add the `-- input: mouse` tag.
 
 Using a unique saveid for your game will keep pmem instead of relying on MD5 hash.
 
