@@ -4,7 +4,7 @@
 # TIC-80 tiny computer
 ### https://tic.computer
 
-**TIC-80** is a tiny computer which you can use to make, play, and share tiny games. Built-in development tools include code, sprite, map and sound editors which along with the command line tools, provide everything you need to create a mini retro game. Once your game is finished you can export it to a cartridge file, which can be stored and uploaded to the website. Alternatively, it can be packed into a stand-alone player that works on all popular platforms and which you can distribute as you wish. To make a retro styled game, the whole process of creation takes place under some technical limitations: 240x136 pixels [display](coordinate), a 16 color [palette](palette), 256 8x8 color sprites, 4 channel sound, etc.
+**TIC-80** is a tiny computer which you can use to make, play, and share tiny games. Built-in development tools include code, sprite, map and sound editors which along with the command line tools, provide everything you need to create a mini retro game. Once your game is finished you can export it to a cartridge file, which can be stored and uploaded to the [TIC-80 website](https://tic.computer/). Alternatively, it can be packed into a stand-alone player that works on all popular platforms and can be distributed as you wish. To make a retro styled game, the whole process of creation takes place under some technical limitations: 240x136 pixels [display](coordinate), a 16 color [palette](palette), 256 8x8 color sprites, 4 channel sound, etc.
 
 ## Manual
 
@@ -111,18 +111,20 @@ dofile("example.lua")                     -- Can be used to load a Lua file from
 ```
 NOTES:
 * The **title** and **author** tags and a **cover image** are **required** for uploading to the official website.
-* **dofile** must be placed in the first line of the game source code. Therefore, the Lua code is swapped out with the file specified by dofile.
+* If your code is in an external file, **dofile** must be placed in the very first line, before the metadata. 
 
-It's good practice to declare all these tags at the top of your source code.  
-If you want to enable [Moonscript](https://github.com/leafo/moonscript) support add `-- script: moon` tag  
-If you want to enable [Javascript (ES5)](javascript) support add `// script: js` tag  
-If you want to enable [Fennel](https://fennel-lang.org) support add `;; script: fennel` tag  
-If you want to enable [Wren](http://wren.io/) support add `// script: wren` tag  
-To enable [mouse input](mouse-input) only (and disable gamepad/keyboard) add `-- input: mouse` tag
+It's good practice to declare all these tags at the top of your source code. You can use one of the other scripting languages that TIC-80 supports by adding one the following to the metadata:
+
+* For [Moonscript](https://github.com/leafo/moonscript) support add `-- script: moon` tag  
+* For [Javascript (ES5)](javascript) support add `// script: js` tag  
+* For [Fennel](https://fennel-lang.org) support add `;; script: fennel` tag  
+* For [Wren](http://wren.io/) support add `// script: wren` tag  
+
+To enable [mouse input](mouse-input) only (and thereby disable gamepad/keyboard input) add the `-- input: mouse` tag.
 
 Using a unique saveid for your game will keep pmem instead of relying on MD5 hash.
 
-Quick function reference for print: [PDF](https://cdn.discordapp.com/attachments/290475506875367424/504321039732310031/tic80_reference.pdf) or [PNG](https://wow.thanos.church/i/9hx9.png)
+You can download a quick function reference sheet suitable for viewing or printing here: [PDF](https://cdn.discordapp.com/attachments/290475506875367424/504321039732310031/tic80_reference.pdf) or [PNG](https://wow.thanos.church/i/9hx9.png)
 ### Special Functions
 * [TIC](tic) - Main function called at 60 fps
 * [SCN](SCN) - Called on every line render, has one parameter
@@ -167,12 +169,12 @@ Quick function reference for print: [PDF](https://cdn.discordapp.com/attachments
 
 ### Using external code editors
 
-There are two methods with which you can edit code in an external editor:
-* add `dofile('game.lua')` as the first line of the built-in editor and place `game.lua` in your current working directory:
-  * Windows: in the same folder as your your executable.
-  * Unix/Linux: in the current working directory that you started the `tic` binary from.
-  * Android: use the full path to your LUA file. For example, `dofile('/sdcard/game.lua')`.
-* or use `tic cart.tic -code game.lua` [command line parameters](#command-line-arguments) to inject your code to the cartridge
+There are two methods by which you can run code from an external Lua file:
+1. add `dofile('game.lua')` as the first line of the built-in editor and place `game.lua` in the correct location:
+  * For Windows, the file should be in the same folder as your your executable.
+  * For Unix/Linux it should be in the directory from which you started the `tic` binary.
+  * For Android you need to specify the full path to your Lua file. For example, `dofile('/sdcard/game.lua')`.
+2.  use `tic cart.tic -code game.lua` [command line parameters](#command-line-arguments) to inject your code to the cartridge
 
 [Visual Studio Code extension](https://marketplace.visualstudio.com/items?itemName=Gi972.tic80-vscode) for TIC-80 made by [@Gi972](https://github.com/Gi972)
 
@@ -188,7 +190,7 @@ There are two methods with which you can edit code in an external editor:
 
 ![Sprite Editor Demo](https://raw.githubusercontent.com/wiki/nesbox/tic.computer/images/sprite.gif)
 
-You can define two 128x128 sprite sheets in the game. One is for foreground objects and the other for backgrounds. The terms 'sprite' and 'tile' are used interchangeably as they are essentially the same thing.
+You can define two 128x128 sprite sheets in the game, one for foreground objects and the other for backgrounds. The terms 'sprite' and 'tile' are used interchangeably as they are essentially the same thing although 'tile' is usually used when referring to sprites that make up the game map (if any).
 
 At the top right, you'll see a slider for editing a 8x8, 16x16, 32x32, or 64x64 segment of a sprite sheet. There are also two tabs for selecting the **foreground** (FG) or **background** (BG) sheets. A new cart will initialize 2 frames of Ticsy's animation in the background set of sprites.
 
