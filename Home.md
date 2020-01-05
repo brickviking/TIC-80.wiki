@@ -206,7 +206,7 @@ A number at top left shows the selected sprite index. On the far left is a brush
 * **Rotate** allows you to rotate a tile 90 degrees clockwise.
 * **Erase** clears the entire tile.
 
-Below the tool set is a color selector with 16 colors. The system and a new cart initialize the palette to the default **DB16**. On the right is an RGB editor button for the palette colors.
+Below the tool set is a color selector with 16 colors. Starting the system or a new cart initializes the palette to the default **DB16**. On the right is an RGB editor button for the palette colors.
 
 ## Map Editor
 
@@ -218,9 +218,9 @@ Below the tool set is a color selector with 16 colors. The system and a new cart
 
 You can define 64 sound effects which also can be used in the _Music Editor_ as instruments.
 
-Once in the editor you will see two inputs up top, **Index** (IDX) and **Speed** (SPD). Index controls what sound effect you are editing (from 00 to 63) and Speed controls how fast that sound effect plays (from -4 to 03). Next, there are 4 ways to affect how your instrument sounds, on the left. These are: 
+Once in the editor you will see two inputs near the top, **Index** (IDX) and **Speed** (SPD). Index controls which sound effect you are editing (from 00 to 63) and Speed controls how fast that sound effect plays (from -4 to 03). Next, there are 4 ways to affect how your instrument sounds, on the left. These are: 
 
-* **Wave** For changing the type of waveform your instrument uses. The options are a set of waveforms defined in the waveform tab of the editor. A new cartridge will already have waveforms setup for **Square**, **Triangle**, **Saw** wave or **Noise** (Mainly used for percussion and explosions)
+* **Wave** For changing the type of waveform your instrument uses. The options are a set of waveforms defined in the waveform tab of the editor. A new cartridge will already have waveforms setup for **Square**, **Triangle**, **Saw** or **Noise** (usually used for percussion, explosions etc)
 * **Volume** How loud your instrument is. If you want your SFX to fade in or out, this is the way to do it.
 * **Arpeggio** Changing note, relative to the base note played. This can be used to play through chords.
 * **Pitch** Change the base note.
@@ -275,48 +275,45 @@ You can press `SPACE` to preview the note you're currently on and `ENTER` to pla
 
 ## Command Line Arguments
 
-Native versions of TIC support some arguments when call from console or other programs.  
-It supports absolute and relative paths. Useful when using external editors.
+Native versions of TIC support some arguments when called from the command line or other programs (such as an external editor). Absolute and relative file paths are supported.
 
-    tic80 .                                  will use current directory as storage
-    tic80 ../path/to/cart.tic                will use ../path/to/ as storage and load cart.tic
+    tic80 .                                  use current directory as storage
+    tic80 ../path/to/cart.tic                use ../path/to/ as storage and load cart.tic
     tic80 -code game.lua                     load and run the code without startup animation
     tic80 -code-watch game.lua               same as -code but also reload it when TIC is focused
     tic80 game.tic -code game.lua            load cartridge, inject the code and run without startup animation
-    tic80 > log.txt                          all trace output is redirect to file log.txt
-    tic80 | Out-File log.txt                 same as upper one but in case of PowerShell
-    tic80 cart.tic -sprites blahblah.gif     inject sprites to cart.tic
-
-    tic80 -surf                              to start in SURF mode
-    tic80 -nosound                           to start in silent mode
-    tic80 -fullscreen                        to start in fullscreen mode
-    tic80 -skip                              to skip startup animation (0.60.0)
+    tic80 > log.txt                          all trace output is redirected to the named file
+    tic80 | Out-File log.txt                 same as above for PowerShell users
+    tic80 cart.tic -sprites blahblah.gif     inject sprites from the given gif format file to cart.tic
+    tic80 -surf                              start TIC-80 in SURF mode
+    tic80 -nosound                           start in silent mode
+    tic80 -fullscreen                        start in fullscreen mode
+    tic80 -skip                              skip startup animation (0.60.0)
 
 ## Supported Platforms
 
-TIC is developed with pure C language and with SDL, LUA libraries.
-That's why all have to work on all popular platforms without problems:
+TIC is developed with pure C language and with SDL and LUA libraries. It works on all popular platforms, including:
 
-    HTML5               done
-    Windows             done
-    Windows 10 UWP      done
-    Linux 32/64bit      done
-    Android             done
-    Mac OS X            done
-    Raspberry Pi        done
-    Pocket CHIP         done
-    iOS                 done (courtesy of CliffsDover and Bruno Philipe)
-    libretro            done
+    HTML5               
+    Windows             
+    Windows 10 UWP      
+    Linux 32/64bit      
+    Android             
+    Mac OS X            
+    Raspberry Pi        
+    Pocket CHIP         
+    iOS (courtesy of CliffsDover and Bruno Philipe)
+    libretro            
 
-You can find iOS/tvOS version here 
+You can find the iOS/tvOS version here 
 - 0.60.3: https://github.com/brunophilipe/TIC-80
 - 0.45.0: https://github.com/CliffsDover/TIC-80
 
 ## Mods
 
-There is a fork of TIC-80 that supports game scripting with Brainfuck language. See https://github.com/lolbot-iichan/TIC-80/wiki for details and samples.
+There is a fork of TIC-80 that supports game scripting with the Brainfuck language. See https://github.com/lolbot-iichan/TIC-80/wiki for details and samples.
 
-There is a fork of TIC-80 that supports exercises within Lua (with multiple unit tests, progress save, and other features) to help with programming teaching, more specifically game development. This fork was renamed to FEUP-8, due to it being a university project and it can be found here [afonsojramos/feup-8](https://github.com/afonsojramos/feup-8/).
+There is a fork of TIC-80 that supports exercises within Lua (with multiple unit tests, progress save, and other features) to help with teaching programming and game development. This university project was renamed 'FEUP-8' and can be found here [afonsojramos/feup-8](https://github.com/afonsojramos/feup-8/).
 
 
 ## Translators
