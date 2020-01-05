@@ -125,7 +125,7 @@ function gspr(num, w, h)
   for x=0,w-1 do
     g[x] = {}
     for y=0, h-1 do
-     g[x][y] = peek4((addr + (x//8+y//8*16)*32) *2+x%8+y%8*8) -- g
+     g[x][y] = peek4((addr + (x//8+y//8*16)*32) *2+x%8+y%8*8) 
     end
   end
   return g
