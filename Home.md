@@ -320,7 +320,7 @@ There is a fork of TIC-80 that supports exercises within Lua (with multiple unit
 
 * French translation (WIP)         : [GitHub @Red-Rapious](https://github.com/Red-Rapious/TIC-80/blob/master/README.md)
 * Chinese translation              : [GitHub @Ark2000](https://github.com/Ark2000/TIC-80/blob/master/README.md)
-* Brazilian Portuguese translation : [GitHub @Ark2000](https://github.com/h3nr1ke/TIC-80/blob/master/README.md)
+* Brazilian Portuguese translation : [GitHub @h3nr1ke](https://github.com/h3nr1ke/TIC-80/blob/master/README.md)
 
 ## Credits
 
