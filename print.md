@@ -6,7 +6,7 @@
 * **x** : x [coordinate](coordinate) where to print the text
 * **y** : y [coordinate](coordinate) where to print the text 
 * **color** : the [color](Palette) to use to draw the text to the screen  
-* **fixed** : a flag indicating whether to fix the width of the characters, by default is not fixed
+* **fixed** : a flag indicating whether fixed width printing is required
 * **scale** : font scaling  
 * **smallfont** : use small font if true
 
@@ -14,7 +14,8 @@
 * **text width** : returns the width of the text in pixels.
 
 ## Description:
-This will simply print text to the screen using the font defined in config.
+This will simply print text to the screen using the font defined in config. When set to true, the fixed width option ensures that each character will be printed in a 'box' of the same size, so the character 'i' will occupy the same width as the character 'w' for example. When fixed width is false, there will be a single space between each character. Refer to the example for an illustration.
+
 * To use a custom rastered font, check out [font](font).
 * To print to the console, check out [trace](trace).
 
