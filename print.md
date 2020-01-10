@@ -47,7 +47,7 @@ end
 ```
 ## Example 2
 
-![Example 2](https://i.imgur.com/lR279OS.png)
+![Example 2](https://i.imgur.com/lR279OS.png?2)
 
 ```lua
 -- title:  Fixed width demo
