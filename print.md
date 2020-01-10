@@ -45,10 +45,34 @@ function printc(s,x,y,c)
     print(s,x-(w/2),y,c or 15)
 end
 ```
-
 ## Example 2
 
-![Example 2](https://imgur.com/StAx2jX.gif)
+![Example 2](https://i.imgur.com/lR279OS.png)
+
+```lua
+-- title:  Fixed width demo
+-- author: PaulR
+-- desc:   Show effect of fixed width flag
+-- script: Lua
+
+function TIC()
+  cls(0)
+  print('FIXED',0,0,15,true)
+  print('FIXED',0,8,15,false)
+  print('width',0,32,15,true)
+  print('width',0,40,15,false)
+  for i=0,30,6 do
+    line(i,0,i,6,8)
+    line(i,8,i,16,9)
+    line(i,32,i,40,8)
+    line(i,40,i,48,9)
+  end		
+end
+```
+
+## Example 3
+
+![Example 3](https://imgur.com/StAx2jX.gif)
 
 ``` lua
 -- title:  print demo
@@ -74,9 +98,9 @@ function TIC()
 end
 ```
 
-## Example 3
+## Example 4
 
-![Example 3](https://imgur.com/tu6CEbp.gif)
+![Example 4](https://imgur.com/tu6CEbp.gif)
 
 ``` lua
 -- title:  print demo scale
