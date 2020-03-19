@@ -23,10 +23,12 @@ function TIC() {
 }
 ```
 
-``` js
+```js
 // script: wren
 class Game is TIC {
-  TIC() {
+  construct new() {
+  }
+  TIC(){
     // Put your stuff here
   }
 }
