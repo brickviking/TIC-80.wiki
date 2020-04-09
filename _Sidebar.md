@@ -54,6 +54,7 @@
   * [spr](spr)
   * [sync](sync)
   * [time](time)
+  * [timestamp](timestamp) (0.80)
   * [trace](trace)
   * [tri](tri)
   * [textri](textri) (0.46)
