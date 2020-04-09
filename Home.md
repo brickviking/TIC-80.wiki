@@ -161,6 +161,7 @@ You can download a quick function reference sheet suitable for viewing or printi
 * [pmem](pmem) - Save integer value to persistent memory
 * [trace](trace) - Trace string to the Console
 * [time](time) - Returns how many milliseconds have passed since game started
+* [timestamp](timestamp) - Returns the current Unix timestamp in seconds (0.80)
 * [mouse](mouse) - Get XY and press state of mouse/touch
 * [sync](sync) - Copy modified sprites/map to the cartridge
 * [tri](tri) - Draw filled triangle
