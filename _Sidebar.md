@@ -29,6 +29,8 @@
   * [circ](circ)
   * [circb](circb)
   * [exit](exit)
+  * [fget](fget) (0.80)
+  * [fset](fset) (0.80)
   * [font](font)
   * [key](key) (0.60.3)
   * [keyp](keyp) (0.60.3)
