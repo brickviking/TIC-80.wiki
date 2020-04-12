@@ -28,6 +28,8 @@ M 03FFB | MOUSE CURSOR      | 1     |
 | 14000 | ...               | 0     |
 '-----------------------------------'
 ```
+
+# Mouse Cursor
 `MOUSE CURSOR` specifies which cursor to use:
 ```
 0 = Disabled
@@ -38,6 +40,7 @@ M 03FFB | MOUSE CURSOR      | 1     |
 131...255 = Reserved
 ```
 
+# Tiles/Sprites
 SPRITES: Each sprite/tile is laid out sequentially in memory. Each sprite/tile is 32 bytes long, so sprite #i starts at `0x4000+(32*i)`. Each byte in the sprite represents a pair of pixels (since each pixel is 4 bits). The low 4 bits are the _left_ pixel, and the high 4 bits are the _right_ pixel. Pixels are laid out from left to right, top to bottom row.
 ```
 Example sprite          Representation
@@ -54,8 +57,10 @@ represents a pixel)
 ```
 Sprites 0 to 255 are "background sprites" that can be part of a map; 256 to 511 are "foreground sprites" that cannot be on the map (but can still be drawn by other means.) Background sprites are also called "tiles".
 
+# Map
 The map is a grid of 240x136 tiles. Each byte represents a single tile of the map. Like the sprites, the map's tiles are laid out from left to right, top to bottom row.
 
+# Mouse
 ```
 .-------------------.
 |       MOUSE       |
@@ -65,15 +70,16 @@ The map is a grid of 240x136 tiles. Each byte represents a single tile of the ma
 | left       | 1bit | = 4 bytes
 | center     | 1bit |
 | right      | 1bit |
-| h delta    | 6bit |
-| v delta    | 6bit |
+| h scroll   | 6bit |
+| v scroll   | 6bit |
 | temp       | 1bit |
 '-------------------'
 ```
 The X and Y position values represent _where_ in the TIC-80 screen the mouse is pointing to, but they may exceed the 240x136 range of the screen.
 
-The H and V delta is used for horizontal and vertical mouse wheel scroll. These represent the amount of "steps" they had moved in the last frame. These are two's complement numbers, with their sign indicating which direction they're scrolling. These are undocumented registers and aren't provided through the API.
+The H and V scroll values are used for the horizontal and vertical mouse wheel delta. These represent the amount of "steps" they had moved in the last frame. These are two's complement numbers, with their sign indicating which direction they're scrolling. These are undocumented registers and aren't provided through the API, however these have been added in 0.80.
 
+# Sound Registers
 ```
 .-----------------------.
 |     SOUND REGISTER    |
@@ -94,6 +100,7 @@ frequency = (value&0x0fff)
 volume = (value&0xf000)>>12
 ```
 
+# SFX
 ```
 .--------------------------.
 |           SFX            |
@@ -135,6 +142,7 @@ Note numbers 0...11 are mapped to C...B. Note numbers 12...15 are mapped to C...
 There are four loop fields, each with a start index and loop size. The order of the fields is:
 Wave, Volume, Arpeggio, Pitch
 
+# Music Patterns
 ```
 .------------------------.
 |      MUSIC PATTERN     |
@@ -165,6 +173,7 @@ The bit order of the SFX index value is `432105`, not `543210`. For example, SFX
 
 The octave value is one lower than described in the tracker. As such, values 0...7 correspond with octaves 1...8.
 
+# Music Tracks
 ```
 .-----------------------------.
 |         MUSIC TRACK         |
@@ -193,6 +202,7 @@ The `SPD` of the music track is 6 plus the Speed value.
 
 Note: All three of these values are signed integers.
 
+# Music Position
 ```
 .-----------------.
 |    MUSIC POS    |
