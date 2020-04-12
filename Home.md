@@ -167,6 +167,8 @@ You can download a quick function reference sheet suitable for viewing or printi
 * [tri](tri) - Draw filled triangle
 * [textri](textri) - Draw triangle filled with texture
 * [exit](exit) - Interrupt program and return to console
+* [fget](fget) - Returns sprite flag (0.80)
+* [fset](fset) - Set sprite flag (0.80)
 
 ### Using external code editors
 
