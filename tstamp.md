@@ -1,5 +1,5 @@
-## timestamp
-timetamp    -> The current unix timestamp in seconds. (0.80)
+## tstamp
+tstamp    -> The current unix timestamp in seconds. (0.80)
 
 ## Output:
 * **seconds** : the number of _seconds_ that have passed since January 1st, 1970. 
@@ -20,7 +20,7 @@ function TIC()
   cls(15)
 
   -- Display the current time stamp
-  current = timestamp()
+  current = tstamp()
   print('Timestamp: ' .. current, 10, 10, 1)
 
   -- Calculate how long ago they last played
