@@ -5,12 +5,11 @@ cls[**color**]
 * **color** : the index (0 to 15) of the color in the current [palette](palette).
 
 ## Description:
-When called this function clears the entire screen using the **color** passed as argument.  
-If no parameter is passed first color (index 0) is used.  
+This function clears the entire screen using the **color** argument. If no parameter is passed, index 0 of the palette is used.  
 
-This is usually called inside the TIC() function, but it's not mandatory. You can make some interesting effects by not calling it or using it to "flash" the screen when some special event occurs. If you are drawing to the entire screen (for example with sprites, the map or primitive shapes), there is no need to clear the screen with cls() beforehand.
+The function is usually called inside TIC(), but isn't mandatory.  If you're drawing to the entire screen, for example with sprites, the map or primitive shapes, there's no need to clear the screen with cls() beforehand. 
 
-_Tip: Use a color over 15 to see some interesting fill patterns!_
+_Tip: You can create some interesting effects by not calling cls() or calling it repeatedly it to "flash" the screen when some special event occurs. You can also supply a color index above 15 to see some interesting fill patterns!
 
 ## Example:
 
