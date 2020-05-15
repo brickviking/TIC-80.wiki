@@ -23,7 +23,6 @@ See also
 -- flags 4 and 6 of sprite #1 
 -- between true/false
 
-
 function TIC()
   cls(14)
   if btnp(4) then fset(1,4,not fget(1,4)) end
