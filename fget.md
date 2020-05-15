@@ -7,3 +7,7 @@ fget index flag -> bool
 
 ## Output:
 * **bool** : returns true if the sprite flag is on
+
+## Description:
+See fset for more details
+* [fset](fset) (0.80)
