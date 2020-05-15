@@ -2,12 +2,9 @@
 fget index flag -> bool
 
 ## Parameters:
-* **index** : sprite index to check flag
+* **index** : sprite index
 * **flag** : flag index (0-7) to check
 
-## Output:
-* **bool** : returns true if the sprite flag is on
-
 ## Description:
-See fset for more details
+Returns true if the specified flag of the sprite is set. See fset for more details:
 * [fset](fset) (0.80)
