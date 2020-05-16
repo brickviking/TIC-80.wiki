@@ -14,7 +14,7 @@
 * [Display](display)
 * [RAM](RAM)
 * [Palette](palette)
-* [*.tic File Format](TIC-80-File-Format)
+* [*.tic File Format](TIC-File-Format)
 
 ***
 
