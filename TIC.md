@@ -1,4 +1,4 @@
-**TIC** is the 'main' function which must be present in every program. It takes no parameters and is called sixty times per second (60fps).  
+**TIC** is the 'main' function and must be present in every program. It takes no parameters and is called sixty times per second (60fps).  
 
 
 
