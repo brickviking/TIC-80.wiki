@@ -1,7 +1,6 @@
-**TIC** is the main function. It's called at 60 fps (60 times every second).   
-It has no parameters and is the core where all the magic happens.  
+**TIC** is the 'main' function which must be present in every program. It takes no parameters and is called sixty times per second (60fps).  
 
-It's the only function that _must_ be present in the code:
+
 
 ``` lua
 -- script: lua
