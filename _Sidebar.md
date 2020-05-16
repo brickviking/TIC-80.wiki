@@ -11,7 +11,7 @@
 
 ***
 
-* [Display](coordinate)
+* [Display](display)
 * [RAM](RAM)
 * [Palette](palette)
 * [*.tic File Format](tic-File-Format)
