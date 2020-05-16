@@ -37,7 +37,7 @@ function TIC()
 	if t%30==0 then sfx(0,14,20) end
 	-- play D in octave 4 every second
 	-- with a duration of 20 ticks
-	-- use channel 1 and volume 12
+	-- use channel 1 and volume 10
 	if t%60==0 then sfx(0,'D-4',20,1,10) end
 	-- every 2 seconds
 	-- play D quietly in octave 5
