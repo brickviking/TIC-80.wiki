@@ -293,6 +293,9 @@ Native versions of TIC support some arguments when called from the command line 
     tic80 -fullscreen                        start in fullscreen mode
     tic80 -skip                              skip startup animation (0.60.0)
 
+You can also run [console commands](Console) by passing them in from the command line as well. Commands of more than one word should be quoted:
+
+    tic80 path/to/cart.tic "export html"
 ## Supported Platforms
 
 TIC is developed with pure C language and with SDL and LUA libraries. It works on all popular platforms, including:
