@@ -11,4 +11,6 @@ peek4    addr4 -> val4
 This function allow to read the memory from TIC. Address are in hexadecimal format but values are decimal.
 
 ## Examples
-[Spritesheet editing example](code-examples-and-snippets#setget-spritesheet-pixel) in the examples page
+Refer to [[poke4|poke4]]
+
+See also: [Spritesheet editing example](code-examples-and-snippets#setget-spritesheet-pixel) in the examples page
