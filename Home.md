@@ -85,13 +85,13 @@ M 03FFB | MOUSE CURSOR      | 1     | index of mouse cursor in foreground tile s
 * `add` - Show file open dialog to add file to TIC
 * `del <file>` - Delete <file> from the filesystem
 * `get <file>` - Show file save dialog to download file
-* `export [html | native | sprites | cover | map]` - Export HTML, NATIVE build of game or sprites and cover as .gif
+* `export [html | native | sprites | cover | map]` - Export cart to HTML or as a native build, or export sprites or cover as .gif images
 * `import [sprites | cover | map]` - Import sprites or cover from .gif
 * `cls` - Clear screen
 * `demo` - Install demo carts
 * `version` - Show the current version (0.60.3)
 * `config [save | default]` - Show **config.tic** file editor, use **save** param to save current configuration, use **default** to edit default cart template
-* `keymap` - Configure keyboard buttons mapping ([got removed in later versions](https://twitter.com/tic_computer/status/1004349470396571648))
+* `keymap` - Configure keyboard button mapping ([removed in later versions](https://twitter.com/tic_computer/status/1004349470396571648))
 * `surf` - Open carts browser
 
 ## Code Editor
@@ -203,8 +203,8 @@ A number at top left shows the selected sprite index. On the far left is a brush
 
 * **Brush** draws on the selected tile.
 * **Color Picker** chooses the color based on the pixel clicked.
-* **Select** allows you to select any part of a sprite and move it around using the arrows near each edge of the drawing area
-* **Fill** is a basic paint bucket tool. It allows you to fill in a mono-colored area of the tile with the current color.
+* **Select** allows you to select any part of a sprite which can then be moved using the arrows near each edge of the drawing area.
+* **Fill** is a basic paint bucket tool. It allows you to fill a mono-colored area of the tile with the current color.
 * **Flip Horizontal** and **Flip Vertical** allow the tile to be flipped in either axis.
 * **Rotate** allows you to rotate a tile 90 degrees clockwise.
 * **Erase** clears the entire tile.
@@ -293,12 +293,12 @@ Native versions of TIC support some arguments when called from the command line 
     tic80 -fullscreen                        start in fullscreen mode
     tic80 -skip                              skip startup animation (0.60.0)
 
-You can also run [console commands](Console) by passing them in from the command line as well. Commands of more than one word should be quoted:
+You can also run [console commands](Console) by passing them in from the command line. Commands consisting of more than one word should be enclosed in quotes, for example:
 
     tic80 path/to/cart.tic "export html"
 ## Supported Platforms
 
-TIC is developed with pure C language and with SDL and LUA libraries. It works on all popular platforms, including:
+TIC is developed in pure C, with SDL and LUA libraries. It works on all popular platforms, including:
 
     HTML5               
     Windows             
