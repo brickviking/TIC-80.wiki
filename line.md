@@ -11,7 +11,7 @@ line x0 y0 x1 y1 color
 ## Description:
 Draws a straight line from point (x0,y0) to point (x1,y1) in the specified color.
 
-## Example using only lines (and very little math!):
+## Example:
 
 ![Example](https://imgur.com/xhdT0tb.gif)
 
