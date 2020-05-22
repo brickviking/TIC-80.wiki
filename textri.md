@@ -20,7 +20,7 @@ These can be thought of as the window inside image ram (sprite sheet), or map ra
 * **v3** : the V [coordinate](coordinate) of the third triangle corner 
 
 * **use_map** : if false (default), the triangle's texture is read from the image vram (sprite sheet). If true, the texture comes from the map ram.
-* **colorkey** : this is the color to ignore when drawing, transparent
+* **colorkey** : index (or array of indexes) of the color that will be used as transparent color.
 
 ## Description:
 It renders a triangle filled with texture from image ram or map ram
