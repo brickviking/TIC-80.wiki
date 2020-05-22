@@ -12,16 +12,32 @@ The address is specified in hexadecimal format, the value in decimal.
 
 ## Example memset
 ``` lua
--- title: memset demo
--- desc: demonstrate the use of memset
+-- title:  memset demo
+-- author: PaulR
+-- desc:   demonstrate the use of memset
 -- script: Lua
+
+local v=0
 
 function TIC()
   
   -- the screen occupies the first 16320 bytes of TIC's RAM
   -- (240x136 pixels, 4 bits per pixel)
-  -- clear the screen by writing zeroes to this block of memory
-  memset(0x0000, 0, 16320)
-
+  -- we can clear the screen by writing a value to this block of memory
+  memset(0x0000,v,16320)
+  
+  -- since we are writing two pixels with each byte we can
+  -- easily obtain a striped effect 
+  -- use button 'A' (keyboard 'z') to toggle the value
+  if btnp(4) then
+    if v==0 then 
+      -- prepare to write colors 1 and 6
+      v=(1<<4)+6
+    else 
+      -- use color 0
+      v=0
+    end
+  end
+			
 end
 ```
