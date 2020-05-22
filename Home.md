@@ -72,9 +72,9 @@ M 03FFB | MOUSE CURSOR      | 1     | index of mouse cursor in foreground tile s
 * `help` - Show available commands
 * `ram` - Show 80K [RAM](RAM) layout
 * `exit` - Exit the application
-* `edit` - Show editors
+* `edit` - Switches to the code editor
 * `new [lua | moon | js | wren | fennel]` - Create new _Hello World_ cartridge
-* `load <cart> [sprites | map | cover | code | sfx | music | palette]` - Load cartridge <cart> from the local filesystem (you can type cart name without .tic extension), also you can load only data section (sprites, map...) from other cart
+* `load <cart> [sprites | map | cover | code | sfx | music | palette]` - Load cartridge <cart> from the local filesystem (there's no need to type the .tic extension). You can also load just the data (sprites, map etc) from another cart
 * `save <cart>` - Save cartridge <cart> to the local filesystem, use `.lua / .js / .moon` cart extension to save it in text format **[PRO version]**
 * `run` - Run current project
 * `resume` - Resume last loaded project
@@ -94,6 +94,8 @@ M 03FFB | MOUSE CURSOR      | 1     | index of mouse cursor in foreground tile s
 * `keymap` - Configure keyboard button mapping ([removed in later versions](https://twitter.com/tic_computer/status/1004349470396571648))
 * `surf` - Open carts browser
 
+For those operating systems that support it, tab completion and command history is available in the console.
+
 ## Code Editor
 
 ![Code Editor Demo](https://raw.githubusercontent.com/wiki/nesbox/tic.computer/images/code.gif)
@@ -102,16 +104,16 @@ M 03FFB | MOUSE CURSOR      | 1     | index of mouse cursor in foreground tile s
 
 ``` lua
 dofile("example.lua")                     -- Can be used to load a Lua file from the TIC-80 executable's directory.                    
--- title:  game title                     -- Briefly shows the name of the cart.
--- author: game developer                 -- Briefly shows who made the cart.
--- desc:   short description              -- Optional description of game, isn't necessary.
--- script: lua (or moon/wren/js/fennel)   -- Selects language. The default and most-used in TIC-80 is Lua.
--- input:  gamepad (or mouse or keyboard) -- Selects either gamepad or mouse or keyboard input usage. All the input types enabled by default.
+-- title:  game title                     -- The name of the cart.
+-- author: game developer                 -- The name of the developer.
+-- desc:   short description              -- Optional description of the game.
+-- script: lua (or moon/wren/js/fennel)   -- Identifies the scripting language used; Lua is the default and most commonly used for TC-80 development.
+-- input:  gamepad (or mouse or keyboard) -- Selects gamepad, mouse or keyboard input source. All input types are enabled by default.
 -- saveid: MyAwesomeGame                  -- Allows save data to be shared within multiple games on a copy of TIC.
 ```
 NOTES:
 * The **title** and **author** tags and a **cover image** are **required** for uploading to the official website.
-* If your code is in an external file, **dofile** must be placed in the very first line, before the metadata. 
+* If your code is in an external file, **dofile** must be placed in the very first line, **before** the metadata. 
 
 It's good practice to declare all these tags at the top of your source code. You can use one of the other scripting languages that TIC-80 supports by adding one the following to the metadata:
 
