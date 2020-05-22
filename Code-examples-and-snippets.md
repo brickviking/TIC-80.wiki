@@ -19,6 +19,7 @@
 1. [Mute one channel of a music track](#mute-one-channel-of-a-music-track)
 1. [Sample RGB Color RAM Address](https://github.com/nesbox/TIC-80/wiki/Sample-RGB-Color-RAM-Address)
 1. [Text Only Game](#text-only-game)
+1. [Javascript palette functions](#js-palette-functions)
 
 ## Load string palette
 Useable with palette string defined in [palette page](https://github.com/nesbox/tic.computer/wiki/palette)
@@ -1418,4 +1419,47 @@ function TIC()
 	rectb(0, 0, 240, 100, 8)
 	rectb(0, 110, 240, 25, 8)
 end
+```
+
+## Javascript palette functions
+
+
+Some useful JavaScript 16-color palette functions for the console in your browser:
+```js
+function reverse(x){return typeof x==="string"?x.split("").reverse().join(""):x.reverse();}
+function chunkString(string,n){
+	var chunks=[];
+	for(var i=0;i<string.length;i+=n){
+		chunks.push(string.substring(i,i+n));
+	}
+	return chunks;
+}
+function hexChars(string){return string.replace(/[^0-9A-F]/gi,"");}
+function hexTo24RGB(string){
+	return chunkString(hexChars(string).substring(0,6),2).map(x=>parseInt(x,16));
+}
+function perceivedBrightness(R,G,B){ //Doesn't matter what range R, G and B is within.
+	return Math.sqrt((.299*(R**2))+(.587*(G**2))+(.114*(B**2)));
+}
+function sortPaletteByBrightness(array){ //From dark to bright.
+	array=array.map(x=>{
+		if(typeof x==="string"){return hexTo24RGB(x);}
+		return x;
+	});
+	return array.sort((x,y)=>perceivedBrightness(...x)-perceivedBrightness(...y));
+}
+function rgbArrayToHex(array){
+	return array.flat().map(x=>x.toString(16).padStart(2,"0")).join("");
+}
+function hexToRgbArray(string){
+	return chunkString(hexChars(string),6).map(x=>chunkString(x,2).map(y=>parseInt(y,16)));
+}
+function makeSortedPalette(string){
+	return rgbArrayToHex(sortPaletteByBrightness(string.split(/\s+/).filter(x=>x)));
+}
+function visualizePalette(string){ //Normal TIC-80 palette string as a parameter.
+	chunkString(string,6).forEach((x,i)=>{
+		console.log(`${String(i).padStart(2)}: %c${x}`,`background-color:#${x};color:#${perceivedBrightness(...hexTo24RGB(x))<100?"fff":"000"}`);
+	});
+}
 ```
