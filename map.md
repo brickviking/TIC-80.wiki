@@ -2,15 +2,15 @@
 map [x=0 y=0] [w=30 h=17] [sx=0 sy=0] [colorkey=-1] [scale=1] [remap=nil]
 
 ## Parameters:
-* x : The leftmost map cell to be drawn.
-* y : The uppermost map cell to be drawn.
-* w : The number of cells to draw horizontally.
-* h : The number of cells to draw vertically.
-* sx : The screen x coordinate where drawing of the map section will start.
-* sy : The screen y coordinate where drawing of the map section will start.
-* colorkey : The indexed color (0-15) to use for transparency. Not setting this parameter will make the map opaque.
-* scale : Map scaling.
-* remap: An optional function called before every tile is drawn. Using this callback function you can show or hide tiles, create tile animations or flip/rotate tiles during the map rendering stage: `callback [tile [x y] ] -> [tile [flip [rotate] ] ]`
+* **x** : The leftmost map cell to be drawn.
+* **y** : The uppermost map cell to be drawn.
+* **w** : The number of cells to draw horizontally.
+* **h** : The number of cells to draw vertically.
+* **sx** : The screen x coordinate where drawing of the map section will start.
+* **sy** : The screen y coordinate where drawing of the map section will start.
+* **colorkey** : index (or array of indexes 0.80.0) of the color that will be used as transparent color. Not setting this parameter will make the map opaque.
+* **scale** : Map scaling.
+* **remap**: An optional function called before every tile is drawn. Using this callback function you can show or hide tiles, create tile animations or flip/rotate tiles during the map rendering stage: `callback [tile [x y] ] -> [tile [flip [rotate] ] ]`
 
 ## Description:
 The map consists of cells of 8x8 pixels, each of which can be filled with a sprite using the map editor.
