@@ -12,11 +12,16 @@ The address is specified in hexadecimal format, the value in decimal.
 
 ## Example memset
 ``` lua
--- demo memset
-function TIC()
+-- title: memset demo
+-- desc: demonstrate the use of memset
+-- script: Lua
 
--- alternative way to clear the screen
-memset(0x0000, 0, 16320)
+function TIC()
+  
+  -- the screen occupies the first 16320 bytes of TIC's RAM
+  -- (240x136 pixels, 4 bits per pixel)
+  -- clear the screen by writing zeroes to this block of memory
+  memset(0x0000, 0, 16320)
 
 end
 ```
