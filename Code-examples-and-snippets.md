@@ -19,7 +19,7 @@
 1. [Mute one channel of a music track](#mute-one-channel-of-a-music-track)
 1. [Sample RGB Color RAM Address](https://github.com/nesbox/TIC-80/wiki/Sample-RGB-Color-RAM-Address)
 1. [Text Only Game](#text-only-game)
-1. [Javascript palette functions](#js-palette-functions)
+1. [Javascript palette functions](https://github.com/nesbox/TIC-80/wiki/code-examples-and-snippets#javascript-palette-functions)
 
 ## Load string palette
 Useable with palette string defined in [palette page](https://github.com/nesbox/tic.computer/wiki/palette)
