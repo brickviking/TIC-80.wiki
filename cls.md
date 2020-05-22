@@ -9,7 +9,7 @@ This function clears the entire screen using the **color** argument. If no param
 
 The function is usually called inside TIC(), but isn't mandatory.  If you're drawing to the entire screen, for example with sprites, the map or primitive shapes, there's no need to clear the screen with cls() beforehand. 
 
-_Tip: You can create some interesting effects by not calling cls() or calling it repeatedly it to "flash" the screen when some special event occurs. You can also supply a color index above 15 to see some interesting fill patterns!
+Tip: You can create some interesting effects by not calling cls() or calling it repeatedly it to "flash" the screen when some special event occurs. You can also supply a color index above 15 to see some interesting fill patterns!
 
 ## Example:
 
