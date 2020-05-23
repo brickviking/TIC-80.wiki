@@ -2,11 +2,11 @@ This is the file format specification for the `*.tic` format used by TIC-80.
 
 # Overview
 
-TIC-80 cartridge files consist of several chunks of data. These contain the various assets of a game, such as the code, sprites, map, audio, and cover image.
+TIC-80 cartridge files consist of several chunks of data which contain the various assets of a game ie the code, sprites, map, audio and cover image.
 
 # Chunk Format
 
-Each chunk consists of a 4-byte header, followed by the chunk data. After the chunk data, other chunks will follow afterwards.
+Each chunk consists of a 4-byte header, followed by the chunk data. This pattern is then repeated for each chunk.
 
 | Offset | Bits (7...0) | Description |
 | --- | --- | --- |
@@ -17,13 +17,11 @@ Each chunk consists of a 4-byte header, followed by the chunk data. After the ch
 
 The 16-bit size value is stored in [little-endian](https://en.wikipedia.org/wiki/Endianness#Little-endian) order. That is to say, offset 1 stores the eight **least-significant** bits, while offset 2 stores the eight **most-significant** bits.
 
-There is a bug; when saving a full 65536 characters (the **actual** maximum number for TIC-80 code), the 16-bit size number will wrap around. The code loaded into the editor becomes empty, and it interferes with other chunks.
-
-*Editor's Note: Perhaps offset 3 could be used to fix this wrap-around bug?*
+There is a bug; when saving a full 65536 characters (the **actual** maximum size for TIC-80 code), the 16-bit size number will wrap around. This causes the editor to empty and interferes with other chunks.
 
 # Chunk Types
 
-Certain chunk types are zero-extended (e.g. to fill remaining sprite pixel pairs with black, or to fill remaining map cells with 0), but others ignore the `B` bank bits as described previously.
+Certain chunk types are of fixed size, for example the sprite sheets and map, and these are zero-extended such that sprite pixels and map cells have a zero value). Other chunks ignore the `B` bank bits as described previously.
 
 The following numbers are based on the `ChunkType` enum in [tic.c](https://github.com/nesbox/TIC-80/blob/master/src/tic.c):
 
@@ -43,13 +41,13 @@ This represents the map data. This is copied to `0x8000`...`0xFF7F`.
 This represents the game code, in [ASCII](https://en.wikipedia.org/wiki/ASCII) text format. Banks other than 0 are discarded in 0.80.0-dev.
 
 ## 6 (`0x06`) - Flags (0.80.0-dev)
-This represents the sprite flags data, copied to `0x14400`...`0x145FF`. This is not used on versions prior to this.
+This represents the sprite flags data, copied to `0x14400`...`0x145FF`. This is not used in versions earlier than 0.80.
 
 ## 9 (`0x09`) - SFX
 This represents the sound effect data. This is copied to `0x100E4`...`0x11163`.
 
 ## 10 (`0x0A`) - Waveforms
-This represents the sound wavetable data. This is copied to `0x0FFE4`...`0x100E3`.
+This represents the sound wave-table data. This is copied to `0x0FFE4`...`0x100E3`.
 
 ## 12 (`0x0C`) - Palette
 This represents the palette data. This is copied to `0x3FC0`...`0x3FEF` on cart boot. Prior to 0.70.6, the bank bits were ignored and the palette was used across all graphics/map banks. In 0.70.6 and above, each bank gets its own palette.
