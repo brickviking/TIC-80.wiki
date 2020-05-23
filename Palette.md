@@ -23,6 +23,8 @@
 |Yellow     |14   |DAD45E|
 |White      |15   |DEEED6|
 
-You can customize the palette using [poke](poke) command or using [config.lua](config.lua).
+You can customize the palette at run time using the [poke](poke) command.
+
+Colors used in the code editor can be configured using [config.lua](https://github.com/nesbox/TIC-80/wiki#console).
 
 See also, this online [TIC-80 palette-editing tool](https://aaronsnoswell.github.io/blog/tic-80-color-palette-tool).
