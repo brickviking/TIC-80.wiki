@@ -25,6 +25,6 @@
 
 You can customize the palette at run time using the [poke](poke) command.
 
-Colors used in the code editor can be configured using [config.lua](https://github.com/nesbox/TIC-80/wiki#console).
+Colors used in the code editor can be configured using the console [config](https://github.com/nesbox/TIC-80/wiki#console) command.
 
 See also, this online [TIC-80 palette-editing tool](https://aaronsnoswell.github.io/blog/tic-80-color-palette-tool).
