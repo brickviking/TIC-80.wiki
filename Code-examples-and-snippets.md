@@ -1,4 +1,5 @@
 1. [Load string palette](#load-string-palette)
+1. [Clear map](#clear-map)
 1. [Inc and Dec](#inc-and-dec)
 1. [Glitch](#glitch)
 1. [Palette swapping](#palette-swapping)
@@ -43,6 +44,35 @@ function loadPalette(string){
 		poke(0x03FC0+(i*3)+2,parseInt(string.substr((i*6)+4,2),16));
 	}
 }
+```
+
+## Clear map
+Use `sync(4,0,true)` to save the editing of the map to cart.
+```js
+function clearEntireMap(){
+	for(var y=0;y<136;y++){
+		for(var x=0;x<240;x++){
+			mset(x,y,0);
+		}
+	}
+}
+function clearMap(mx,my){ //Since there are 8x8 maps.
+	mx=Math.floor(mx)*30;my=Math.floor(my)*17;
+	for(var y=0;y<17;y++){
+		for(var x=0;x<30;x++){
+			mset(mx+x,my+y,0);
+		}
+	}
+}
+```
+```lua
+function clearEntireMap()
+	for y=0,135 do
+		for x=0,239 do
+			mset(x,y,0)
+		end
+	end
+end
 ```
 
 ## Inc and Dec
@@ -1426,6 +1456,7 @@ end
 
 Some useful JavaScript 16-color palette functions for the console in your browser:
 ```js
+// author: Anastasia Dunbar
 function reverse(x){return typeof x==="string"?x.split("").reverse().join(""):x.reverse();}
 function chunkString(string,n){
 	var chunks=[];
