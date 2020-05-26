@@ -14,7 +14,7 @@ M 03FFB | MOUSE CURSOR      | 1     |
 |-------+-------------------+-------|
 | 04000 | BG SPRITES (TILES)| 8192  | 256 8x8 4bit bg sprites (tiles) - #0 to #255
 | 06000 | FG SPRITES        | 8192  | 256 8x8 4bit fg sprites - #256 to #511
-| 08000 | MAP               | 32640 | 8x8 240x136 map cells
+| 08000 | MAP               | 32640 | 240x136 map cells - holds index of tile/sprite
 | 0FF80 | GAMEPADS          | 4     | state for 4 gamepads
 | 0FF84 | MOUSE             | 4     | mouse state X / Y / buttons / scroll
 | 0FF88 | KEYBOARD          | 4     | keyboard state, codes for 4 pressed buttons
