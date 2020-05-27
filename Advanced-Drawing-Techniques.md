@@ -23,6 +23,7 @@ With sprite-drawing functions (`spr`, `map`, `textri`), this color swap is done 
 
 `colorkey` parameters are applied on source colors, swapping out color indices before remapping.
 
+---
 
 ## `0x03FFC` Blit Segment / Low BPP graphics (0.80)
 ### Usage
