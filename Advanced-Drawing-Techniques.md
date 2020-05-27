@@ -80,7 +80,7 @@ Also, because both indexing schemes should be usable for any value of `blit_segm
 
 #### Full blit_segment specification 
 ```
-val | bin  | target memory segment to read
+val | bin  | target memory segment
 -------------------------- 
 0   | 0000 | (reserved)
 1   | 0001 | (reserved)
