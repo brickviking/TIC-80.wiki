@@ -25,7 +25,7 @@ With sprite-drawing functions (`spr`, `map`, `textri`), this color swap is done 
 
 ---
 
-## `0x03FFC` Blit Segment / Low BPP graphics (0.80)
+## `0x03FFC` Blit Segment / Low BPP graphics ([BETA FEATURE, spec might change before release]0.80)
 ### Usage
 ```
 poke4(2*0x03FFC, blit_segment)
