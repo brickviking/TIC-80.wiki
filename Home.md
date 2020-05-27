@@ -354,3 +354,4 @@ There is a fork of TIC-80 that supports exercises within Lua (with multiple unit
 * Wade Brainerd - [GitHub @wadetb](https://github.com/wadetb)
 * Paul Robinson - [GitHub @paul59](https://github.com/paul59)
 * Stefan Devai - [GitHub @stefandevai](https://github.com/stefandevai) [Blog stefandevai.me](https://stefandevai.me)
+* Damien de Lemeny - [GitHub @ddelemeny](https://github.com/ddelemeny)
