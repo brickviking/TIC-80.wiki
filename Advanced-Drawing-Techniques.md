@@ -1,9 +1,9 @@
-## Remapping the palette
+## `0x03FF0` Palette Map / Swapping colors
 
 ### Usage
 ```
 poke4(2*0x03FF0 + color_index, mapped_color_index)
-memset(0x03FF0, mapped_palette, 8)
+memset(0x03FF0, palette_map, 8)
 ```
 ### Description
 
@@ -24,7 +24,7 @@ With sprite-drawing functions (`spr`, `map`, `textri`), this color swap is done 
 `colorkey` parameters are applied on source colors, swapping out color indices before remapping.
 
 
-## Low BPP graphics (0.80)
+## `0x03FFC` Blit Segment / Low BPP graphics (0.80)
 ### Usage
 ```
 poke4(2*0x03FFC, blit_segment)
@@ -51,25 +51,49 @@ val | bin  | target memory segment
 ##### Index Stretching
 ```
 4 bpp                            2 bpp                              1 bpp
- <---------16 cols--------->      <---------32 cols--------->        <---------64 cols--------->
-+------+------+------+------+    +------+------+------+------+      +------+------+------+------+
-| 0000 |             | 0015 |    | 0000 |             | 0031 |      | 0000 |             | 0063 |
-+------+--         --+------+    +------+--         --+------+      +------+--         --+------+
-|                           |    |                           |      |                           |
-:         TILES (BG)        :    :         TILES (BG)        :      :         TILES (BG)        :
-|                           |    |                           |      |                           |
-+    --+--         --+------+    +    --+--         --+------+      +    --+--         --+------+
-|                    | 0255 |    |                    | 0511 |      |                    | 1023 |
-+------+-- - - - - --+------+    +------+-- - - - - --+------+      +------+-- - - - - --+------+
-| 0256 |             | 0271 |    | 0512 |             | 0527 |      | 1024 |             | 1087 |
-+------+--         --+------+    +------+--         --+------+      +------+--         --+------+
-|                           |    |                           |      |                           |
-:        SPRITES (FG)       :    :        SPRITES (FG)       :      :        SPRITES (FG)       :
-|                           |    |                           |      |                           |
-+    --+--         --+------+    +    --+--         --+------+      +    --+--         --+------+
-|                    | 0511 |    |                    | 1023 |      |                    | 2047 |
-+------+------+------+------+    +------+------+------+------+      +------+------+------+------+
+ <---------16 cols--------->      <---------32 cols--------->      <---------64 cols--------->
++------+------+------+------+    +------+------+------+------+    +------+------+------+------+
+| 0000 |             | 0015 |    | 0000 |             | 0031 |    | 0000 |             | 0063 |
++------+--         --+------+    +------+--         --+------+    +------+--         --+------+
+|                           |    |                           |    |                           |
+:         TILES (BG)        :    :         TILES (BG)        :    :         TILES (BG)        :
+|                           |    |                           |    |                           |
++    --+--         --+------+    +    --+--         --+------+    +    --+--         --+------+
+|                    | 0255 |    |                    | 0511 |    |                    | 1023 |
++------+-- - - - - --+------+    +------+-- - - - - --+------+    +------+-- - - - - --+------+
+| 0256 |             | 0271 |    | 0512 |             | 0527 |    | 1024 |             | 1087 |
++------+--         --+------+    +------+--         --+------+    +------+--         --+------+
+|                           |    |                           |    |                           |
+:        SPRITES (FG)       :    :        SPRITES (FG)       :    :        SPRITES (FG)       :
+|                           |    |                           |    |                           |
++    --+--         --+------+    +    --+--         --+------+    +    --+--         --+------+
+|                    | 0511 |    |                    | 1023 |    |                    | 2047 |
++------+------+------+------+    +------+------+------+------+    +------+------+------+------+
+```
 
+#### Origin translation and local indexing window
+The `blit_segment` can be used to give functions using **local indexing** access to the full spritesheet using **origin translation**. `blit_segment` values define actually define both the way to read pixels and a virtual window in memory.
+Because local indexing considers a 16 columns grid, low bpp spritesheets are organized in **pages** of 16 columns, laid out horizontally. The blit segment defines which page will be read.
+Also, because both indexing schemes might be used for any value of `blit_segment`, this origin translation is also applicable to **total indexing**. The spritesheet wraps around on both vertical and horizontal axis, and the blit segment defines where the indexing starts.
 
-## Using Low BPP graphics (0.80)
-*Todo*
+#### Full blit_segment specification 
+```
+val | bin  | target memory segment to read
+-------------------------- 
+0   | 0000 | (reserved)
+1   | 0001 | (reserved)
+2   | 0010 | 4bpp page 0 BG  // default value
+3   | 0011 | 4bpp page 0 FG
+4   | 0100 | 2bpp page 0 BG
+5   | 0101 | 2bpp page 0 FG
+6   | 0110 | 2bpp page 1 BG
+7   | 0111 | 2bpp page 1 FG
+8   | 1000 | 1bpp page 0 BG
+9   | 1001 | 1bpp page 0 FG
+10  | 1010 | 1bpp page 1 BG
+11  | 1011 | 1bpp page 1 FG
+12  | 1100 | 1bpp page 2 BG
+13  | 1101 | 1bpp page 2 FG
+14  | 1110 | 1bpp page 3 BG
+15  | 1111 | 1bpp page 3 FG
+```
