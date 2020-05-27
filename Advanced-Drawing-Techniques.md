@@ -50,19 +50,19 @@ val | bin  | target memory segment
 
 ##### Index Stretching
 ```
-4 bpp                            2 bpp                              1 bpp
- <---------16 cols--------->      <---------32 cols--------->      <---------64 cols--------->
-+------+------+------+------+    +------+------+------+------+    +------+------+------+------+
-| 0000 |             | 0015 |    | 0000 |             | 0031 |    | 0000 |             | 0063 |
-+------+--         --+------+    +------+--         --+------+    +------+--         --+------+
-|                           |    |                           |    |                           |
-:         TILES (BG)        :    :         TILES (BG)        :    :         TILES (BG)        :
-|                           |    |                           |    |                           |
-+    --+--         --+------+    +    --+--         --+------+    +    --+--         --+------+
-|                    | 0255 |    |                    | 0511 |    |                    | 1023 |
-+------+-- - - - - --+------+    +------+-- - - - - --+------+    +------+-- - - - - --+------+
-| 0256 |             | 0271 |    | 0512 |             | 0527 |    | 1024 |             | 1087 |
-+------+--         --+------+    +------+--         --+------+    +------+--         --+------+
+4 bpp                          2 bpp                          1 bpp
+ <---------16 cols--------->    <---------32 cols--------->    <---------64 cols--------->
++------+------+------+------+  +------+------+------+------+  +------+------+------+------+
+| 0000 |             | 0015 |  | 0000 |             | 0031 |  | 0000 |             | 0063 |
++------+--         --+------+  +------+--         --+------+  +------+--         --+------+
+|                           |  |                           |  |                           |
+:         TILES (BG)        :  :         TILES (BG)        :  :         TILES (BG)        :
+|                           |  |                           |  |                           |
++    --+--         --+------+  +    --+--         --+------+  +    --+--         --+------+
+|                    | 0255 |  |                    | 0511 |  |                    | 1023 |
++------+-- - - - - --+------+  +------+-- - - - - --+------+  +------+-- - - - - --+------+
+| 0256 |             | 0271 |  | 0512 |             | 0527 |  | 1024 |             | 1087 |
++------+--         --+------+  +------+--         --+------+  +------+--         --+------+
 |                           |    |                           |    |                           |
 :        SPRITES (FG)       :    :        SPRITES (FG)       :    :        SPRITES (FG)       :
 |                           |    |                           |    |                           |
@@ -73,8 +73,10 @@ val | bin  | target memory segment
 
 #### Origin translation and local indexing window
 The `blit_segment` can be used to give functions using **local indexing** access to the full spritesheet using **origin translation**. `blit_segment` values define actually define both the way to read pixels and a virtual window in memory.
+
 Because local indexing considers a 16 columns grid, low bpp spritesheets are organized in **pages** of 16 columns, laid out horizontally. The blit segment defines which page will be read.
-Also, because both indexing schemes might be used for any value of `blit_segment`, this origin translation is also applicable to **total indexing**. The spritesheet wraps around on both vertical and horizontal axis, and the blit segment defines where the indexing starts.
+
+Also, because both indexing schemes should be usable for any value of `blit_segment`, origin translation is also applicable to **total indexing**. The spritesheet wraps around on both vertical and horizontal axis, and the blit segment defines where the indexing starts.
 
 #### Full blit_segment specification 
 ```
