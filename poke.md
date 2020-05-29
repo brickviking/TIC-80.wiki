@@ -2,12 +2,12 @@
  poke    addr val
 
 ## Parameters:
-* **addr** : the address in [RAM](RAM) to which to write
-* **val** : the value to write to the specified address
+* **addr** : the address in [RAM](RAM) 
+* **val** : the value to write 
 
 ## Description:
-This function allows you to write to the virtual [RAM](RAM) of TIC.  
-The address should be specified in hexadecimal format, and values should be given in decimal.
+This function allows you to write a single byte to any address in TIC's [RAM](RAM).
+The address should be specified in hexadecimal format, the value in decimal.
 
 ## Example of poke
 
