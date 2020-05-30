@@ -85,18 +85,18 @@ val | bin  | target memory segment
 -------------------------- 
 0   | 0000 | (reserved)
 1   | 0001 | (reserved)
-2   | 0010 | 4bpp page 0 BG  // default value
-3   | 0011 | 4bpp page 0 FG
-4   | 0100 | 2bpp page 0 BG
-5   | 0101 | 2bpp page 0 FG
-6   | 0110 | 2bpp page 1 BG
-7   | 0111 | 2bpp page 1 FG
-8   | 1000 | 1bpp page 0 BG
-9   | 1001 | 1bpp page 0 FG
-10  | 1010 | 1bpp page 1 BG
-11  | 1011 | 1bpp page 1 FG
-12  | 1100 | 1bpp page 2 BG
-13  | 1101 | 1bpp page 2 FG
-14  | 1110 | 1bpp page 3 BG
-15  | 1111 | 1bpp page 3 FG
+2   | 0010 | 4bpp BG page 0  // default value
+3   | 0011 |    " FG page 0
+4   | 0100 | 2bpp BG page 0
+5   | 0101 |    "  " page 1
+6   | 0110 |    " FG page 0
+7   | 0111 |    "  " page 1
+8   | 1000 | 1bpp BG page 0
+9   | 1001 |    "  " page 1
+10  | 1010 |    "  " page 2
+11  | 1011 |    "  " page 3
+12  | 1100 |    " FG page 0
+13  | 1101 |    "  " page 1
+14  | 1110 |    "  " page 2
+15  | 1111 |    "  " page 3
 ```
