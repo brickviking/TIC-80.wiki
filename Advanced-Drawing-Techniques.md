@@ -3,7 +3,6 @@
 ### Usage
 ```
 poke4(2*0x03FF0 + color_index, mapped_color_index)
-memset(0x03FF0, palette_map, 8)
 ```
 ### Description
 
