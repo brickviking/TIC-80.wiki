@@ -21,6 +21,7 @@
 1. [Sample RGB Color RAM Address](https://github.com/nesbox/TIC-80/wiki/Sample-RGB-Color-RAM-Address)
 1. [Text Only Game](#text-only-game)
 1. [Javascript palette functions](https://github.com/nesbox/TIC-80/wiki/code-examples-and-snippets#javascript-palette-functions)
+1. [Pre 0.80 mouse scroll](#mouse-scroll)
 
 ## Load string palette
 Useable with palette string defined in [palette page](https://github.com/nesbox/tic.computer/wiki/palette)
@@ -1494,3 +1495,12 @@ function visualizePalette(string){ //Normal TIC-80 palette string as a parameter
 	});
 }
 ```
+
+## Mouse scroll
+Returns mouse Y-scroll as an integer from -32 to +31
+``` lua
+function mscroll()
+ local scroll=(peek(0x0FF87)&0x7E)>>1
+ return -(scroll&32)+(scroll&31)
+end
+``` 
