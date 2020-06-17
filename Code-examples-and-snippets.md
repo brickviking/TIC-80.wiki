@@ -1500,7 +1500,7 @@ function visualizePalette(string){ //Normal TIC-80 palette string as a parameter
 Returns mouse Y-scroll as an integer from -32 to +31
 ``` lua
 function mscroll()
- local scroll=(peek(0x0FF87)&0x7E)>>1
- return -(scroll&32)+(scroll&31)
+	local scroll=(peek(0x0FF87)&0x7E)>>1
+	return -(scroll&32)+(scroll&31)
 end
 ``` 
