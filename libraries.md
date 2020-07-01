@@ -6,6 +6,7 @@
 1. [LZW Image Compression](#lzw-image-compression)
 1. [FC-RLE: RLE Image Compression](#fc-rle-rle-image-compression)
 1. [LZW compression(JavaScript)](#lzw-compression-js)
+1. [TIC-80-Lua-Libs](#TIC-80-Lua-Libs)
 
 ## PSLIB
 All kind of particles  
@@ -38,3 +39,6 @@ Compress an image and store it as a string in run-length encoding. Decompress it
 ## LZW compression js 
 Javascript implementation of LZW compress and decompress algorithm. Copyright (C) 2009 Mark Lomas
 [LZW compress](https://tic.computer/play?cart=135)
+
+## TIC-80-Lua-Libs
+A collection of a few small libraries, including a binding library, timers and more. [TIC-80-Lua-Libs](https://github.com/Kozova1/TIC80-Lua-Libs)
