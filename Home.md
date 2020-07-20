@@ -2,7 +2,7 @@
 
 
 # TIC-80 tiny computer
-### https://tic.computer
+### https://tic80.com
 
 **TIC-80** is a tiny computer which you can use to make, play, and share tiny games. Built-in development tools include code, sprite, map and sound editors which along with the command line tools, provide everything you need to create a mini retro game. Once your game is finished you can export it to a cartridge file, which can be stored and uploaded to the [TIC-80 website](https://tic.computer/). Alternatively, it can be packed into a stand-alone player that works on all popular platforms and can be distributed as you wish. To make a retro styled game, the whole process of creation takes place under some technical limitations: 240x136 pixels [display](coordinate), a 16 color [palette](palette), 256 8x8 color sprites, 4 channel sound, etc.
 
@@ -70,6 +70,7 @@ M 03FFB | MOUSE CURSOR      | 1     | index of mouse cursor in foreground tile s
 
 ### Available Commands
 * `help` - Show available commands
+* `vram` - Show 16K [VRAM](RAM) layout (0.80)
 * `ram` - Show 80K [RAM](RAM) layout
 * `exit` - Exit the application
 * `edit` - Switches to the code editor
@@ -91,8 +92,8 @@ M 03FFB | MOUSE CURSOR      | 1     | index of mouse cursor in foreground tile s
 * `demo` - Install demo carts
 * `version` - Show the current version (0.60.3)
 * `config [save | default]` - Show **config.tic** file editor, use **save** param to save current configuration, use **default** to edit default cart template
-* `keymap` - Configure keyboard button mapping ([removed in later versions](https://twitter.com/tic_computer/status/1004349470396571648))
 * `surf` - Open carts browser
+* `menu` - Show game menu where you can setup keyboard/gamepad buttons mapping (0.80)
 
 For those operating systems that support it, tab completion and command history is available in the console.
 
