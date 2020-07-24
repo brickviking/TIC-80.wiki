@@ -1532,7 +1532,7 @@ function cuberp(a,b,c,d,t)
 end
 ``` 
 ## Normal random number
-Return a random number in a normal distribution with m as the mid and d as delta (with a "quality" of q)
+Return a random number in a pseudo-normal distribution with a mean of m and d as standard deviation (with a "quality" of q)
 ```lua
 function randomnorm(m,d,q)
 	if m==nil then m=0 end
