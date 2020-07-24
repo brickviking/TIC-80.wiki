@@ -22,7 +22,7 @@
 1. [Text Only Game](#text-only-game)
 1. [Javascript palette functions](https://github.com/nesbox/TIC-80/wiki/code-examples-and-snippets#javascript-palette-functions)
 1. [Pre 0.80 mouse scroll](#mouse-scroll)
-1. [Interpolation functions](#interpolation)
+1. [Interpolation functions](#interpolation-functions)
 1. [Normally distributed random number generator](#normal-random-number)
 
 ## Load string palette
