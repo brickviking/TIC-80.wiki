@@ -22,6 +22,8 @@
 1. [Text Only Game](#text-only-game)
 1. [Javascript palette functions](https://github.com/nesbox/TIC-80/wiki/code-examples-and-snippets#javascript-palette-functions)
 1. [Pre 0.80 mouse scroll](#mouse-scroll)
+1. [Interpolation functions](#interpolation)
+1. [Normally distributed random number generator](#normal-random-number)
 
 ## Load string palette
 Useable with palette string defined in [palette page](https://github.com/nesbox/tic.computer/wiki/palette)
@@ -1504,3 +1506,45 @@ function mscroll()
 	return -(scroll&32)+(scroll&31)
 end
 ``` 
+## Interpolation functions
+Linear interpolation
+``` lua
+function lerp(a,b,mu)
+	return a*(1-mu)+b*mu
+end
+``` 
+Cosine interpolation
+``` lua
+function coserp(a,b,mu)
+	local T=(1-math.cos(mu*math.pi))/2
+	return a*(1-T)+b*T
+end
+``` 
+Cubic interpolation
+``` lua
+function cuberp(a,b,c,d,t)
+	local A=d-c-a+b
+	local B=a-b-A
+	local C=c-a
+	local D=b
+	local T=t*t
+	return A*t*T+B*T+C*t+D
+end
+``` 
+## Normal random number
+Return a random number in a normal distribution with m as the mid and d as delta (with a "quality" of q)
+```lua
+function randomnorm(m,d,q)
+	if m==nil then m=0 end
+	if d==nil then d=1 end
+	if q==nil then q=10 end
+	local sum=0
+	for i=1,q*2 do
+		sum=sum+(math.random())
+	end
+	val=(sum-q)*d+m
+	if val%1>0.5 then val=math.ceil(val) end
+	if val%1<0.5 then val=math.floor(val) end
+	return val
+end
+```
