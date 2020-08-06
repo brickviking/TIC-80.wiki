@@ -13,12 +13,12 @@ This function returns the mouse coordinates and a boolean value for the state of
 -- input:  mouse	
 
 function TIC()
-	local x,y,left,right,middle,scrollx,scrolly=mouse()
+	local x,y,left,middle,right,scrollx,scrolly=mouse()
 	cls(1)
         print('Position '..string.format('x=%03i y=%03i',x,y),10,10)
 	print('Left '..tostring(left),10,20)
-	print('Right '..tostring(right),10,30)
 	print('Middle '..tostring(middle),10,40)
+	print('Right '..tostring(right),10,30)
 	print('ScrollX '..tostring(scrollx),10,50)
 	print('ScrollY '..tostring(scrolly),10,60)
 	-- Note: ScrollX/ScrollY will be available in TIC-80 0.80.0+
