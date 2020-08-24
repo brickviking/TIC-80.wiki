@@ -9,7 +9,7 @@ line x0 y0 x1 y1 color
 * **color**: the index of the color in the current [palette](palette)  
 
 ## Description:
-Draws a straight line from point (x0,y0) to point (x1,y1) in the specified color.
+Draws a straight line from point (x0,y0) to point (x1,y1) of the specified color.
 
 ## Example:
 
