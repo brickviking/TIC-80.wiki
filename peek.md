@@ -8,7 +8,7 @@ peek    addr -> val (byte)
 * **val** : the value read from the **addr** parameter. Each address stores a byte, so the value will be an integer from 0 to 255.
 
 ## Description:
-This function allow to read the memory from TIC.  
+This function allows to read the memory from TIC.  
 It's useful to access resources created with the integrated tools like [sprite](sprite), maps, sounds, cartridges data?   Never dream to sound a sprite?  
 Address are in hexadecimal format but values are decimal.
 
