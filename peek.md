@@ -46,7 +46,7 @@ for i=0,31 do
 end
 -- print it to the console
 trace(msg)
-// add sprite to TIC cartridge
+-- add sprite to TIC cartridge
 sync(0,0,true)
 
 function TIC()
