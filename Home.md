@@ -103,8 +103,7 @@ For those operating systems that support it, tab completion and command history 
 
 ### Cartridge Metadata
 
-``` lua
-dofile("example.lua")                     -- Can be used to load a Lua file from the TIC-80 executable's directory.                    
+``` lua               
 -- title:  game title                     -- The name of the cart.
 -- author: game developer                 -- The name of the developer.
 -- desc:   short description              -- Optional description of the game.
