@@ -1,16 +1,32 @@
 # Build instructions
 
 ## Windows
-### with Visual Studio 2017
-- install `Visual Studio 2017`
-- install `git`
-- run following commands in `cmd`
-```
-git clone --recursive https://github.com/nesbox/TIC-80 && cd TIC-80/build
-cmake -G "Visual Studio 15 2017 Win64" ..
-```
-- open `TIC-80.sln` and build
-- enjoy :)
+### with Visual Studio 2019
+1. Install `git` - [Git for Windows](https://git-scm.com/download/win)
+2. Run the following command:
+* `git clone --recursive https://github.com/nesbox/TIC-80`
+3. Install `Visual Studio 2019` with the `Desktop Development C++` workload - [Community edition](https://visualstudio.microsoft.com/vs/community/) is free.
+4. Launch Visual Studio 2019
+5. Get Started > Open a Local Folder
+6. Select the `TIC-80` Git folder
+
+#### Without generating project and solution files
+7. Wait for CMake to finish its work
+8. Solution Explorer > Right-Click CMakeList.txt > Build
+
+Executables can be found in `TIC-80\out\build\x64-Debug (default)\bin`
+
+#### Alternatively, to generate project and solution files:
+7. Tools > Command Line > Developer Command Prompt
+8. Run the following commands to generate project and solution files:
+* * `cd build`
+* * `cmake -G "Visual Studio 16 2019" ..`
+9. Back in Visual Sutidio: File > Open > Project/Solution
+10. Select `TIC-80\build\TIC-80.sln`
+11. Build > Build Solution
+
+Executables can be found in `TIC-80\build\bin`
+
 
 ### with MinGW32
 follow the instructions in the tutorial https://matheuslessarodrigues.github.io/tic80-build-tutorial/
