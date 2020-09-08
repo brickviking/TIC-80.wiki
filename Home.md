@@ -19,7 +19,6 @@
 1. [Command Line Arguments](#command-line-arguments)
 1. [Supported Platforms](#supported-platforms)
 1. [Mods](#mods)
-1. [Credits](#credits)
 
 ## Specification
 
@@ -342,23 +341,3 @@ There is a fork of TIC-80 that supports exercises within Lua (with multiple unit
 * French translation (WIP)         : [GitHub @Red-Rapious](https://github.com/Red-Rapious/TIC-80/blob/master/README.md)
 * Chinese translation              : [GitHub @Ark2000](https://github.com/Ark2000/TIC-80/blob/master/README.md)
 * Brazilian Portuguese translation : [GitHub @h3nr1ke](https://github.com/h3nr1ke/TIC-80/blob/master/README.md)
-
-## Credits
-
-* Filippo Rivato - [Twitter @HomineLudens](https://twitter.com/HomineLudens)  
-* Fred Bednarski - [Twitter @FredBednarski](https://twitter.com/FredBednarski)  
-* Al Rado - [Twitter @alrado2](https://twitter.com/alrado2)  
-* Trevor Martin - [Twitter @trelemar](https://twitter.com/trelemar)  
-* MonstersGoBoom - [Twitter @MonstersGoBoom](https://twitter.com/MonstersGo)  
-* Matheus Lessa - [Twitter @matheuslrod](https://twitter.com/matheuslrod)  
-* CliffsDover - [Twitter @DancingBottle](https://twitter.com/DancingBottle)  
-* Frantisek Jahoda - [GitHub @jahodfra](https://github.com/jahodfra)  
-* Guilherme Medeiros - [GitHub @frenetic](https://github.com/frenetic)  
-* Andrei Rudenko - [GitHub @RudenkoArts](https://github.com/RudenkoArts)  
-* Phil Hagelberg - [@technomancy](https://technomancy.us/colophon)  
-* Rob Loach - [Twitter @RobLoach](https://twitter.com/RobLoach) [GitHub @RobLoach](https://github.com/RobLoach)
-* Wade Brainerd - [GitHub @wadetb](https://github.com/wadetb)
-* Paul Robinson - [GitHub @paul59](https://github.com/paul59)
-* Stefan Devai - [GitHub @stefandevai](https://github.com/stefandevai) [Blog stefandevai.me](https://stefandevai.me)
-* Damien de Lemeny - [GitHub @ddelemeny](https://github.com/ddelemeny)
-* Adrian Siekierka - [GitHub @asiekierka](https://github.com/asiekierka) [Website](https://asie.pl/)
