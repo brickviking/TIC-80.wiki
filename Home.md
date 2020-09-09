@@ -312,7 +312,7 @@ You can also run [console commands](Console) by passing them in from the command
     tic80 path/to/cart.tic "export html"
 ## Supported Platforms
 
-TIC is developed in pure C, with SDL and LUA libraries. It works on all popular platforms, including:
+TIC is developed in pure C, with SDL and Lua libraries. It works on all popular platforms, including:
 
     HTML5               
     Windows             
