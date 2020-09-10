@@ -10,22 +10,27 @@ V 03FF0 | PALETTE MAP       | 8     | 16 x 4bit color indexes (for palette swapp
 R 03FF8 | BORDER COLOR      | 1     | 4bit color value
 A 03FF9 | SCREEN OFFSET     | 2     | horz/vert screen offset [-128...+127]
 M 03FFB | MOUSE CURSOR      | 1     |
-| 03FFC | ...               | 4     |
+| 03FFC | BLIT SEGMENT      | 1     |
+| 03FFD | ...               | 3     |
 |-------+-------------------+-------|
-| 04000 | BG SPRITES (TILES)| 8192  | 256 8x8 4bit bg sprites (tiles) - #0 to #255
-| 06000 | FG SPRITES        | 8192  | 256 8x8 4bit fg sprites - #256 to #511
+| 04000 | TILES             | 8192  | 256 8x8 4bit bg sprites (tiles) - #0 to #255
+| 06000 | SPRITES           | 8192  | 256 8x8 4bit fg sprites - #256 to #511
 | 08000 | MAP               | 32640 | 240x136 map cells - holds index of tile/sprite
 | 0FF80 | GAMEPADS          | 4     | state for 4 gamepads
 | 0FF84 | MOUSE             | 4     | mouse state X / Y / buttons / scroll
 | 0FF88 | KEYBOARD          | 4     | keyboard state, codes for 4 pressed buttons
-| 0FF8C | ...               | 16    |
+| 0FF8C | SFX STATE         | 16    |
 | 0FF9C | SOUND REGISTERS   | 72    | ...
 | 0FFE4 | WAVEFORMS         | 256   | 16 waveforms, each 32 x 4bit values
 | 100E4 | SFX               | 4224  | ...
 | 11164 | MUSIC PATTERNS    | 11520 | ...
 | 13E64 | MUSIC TRACKS      | 408   | ...
-| 13FFC | MUSIC POS         | 4     | ...
-| 14000 | ...               | 0     |
+| 13FFC | SOUND STATE       | 4     | ...
+| 14000 | STEREO VOLUME     | 4     |
+| 14004 | PERSISTENT MEMORY | 1024  |
+| 14404 | SPRITE FLAGS      | 512   |
+| 14604 | FONT              | 2048  |
+| 14E04 | ...               | 12796 |
 '-----------------------------------'
 ```
 
@@ -33,7 +38,7 @@ M 03FFB | MOUSE CURSOR      | 1     |
 `MOUSE CURSOR` specifies which cursor to use:
 ```
 0 = Disabled
-1...127 = FG Sprite (#257 to #383)
+1...127 = Sprite (#257 to #383 in 4bpp mode)
 128 = ARROW
 129 = HAND
 130 = IBEAM
@@ -202,10 +207,10 @@ The `SPD` of the music track is 6 plus the Speed value.
 
 Note: All three of these values are signed integers.
 
-# Music Position
+# Sound State
 ```
 .-----------------.
-|    MUSIC POS    |
+|   SOUND STATE   |
 |-----------------|
 | track | 8bit    |
 | frame | 8bit    |
