@@ -43,3 +43,5 @@ function TIC()
   end
 end
 ```
+
+**Note : The gamepad states aren't updated in real time. They only update after each call to TIC().**
