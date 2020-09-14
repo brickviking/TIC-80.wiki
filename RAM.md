@@ -227,3 +227,9 @@ Note: All three of these values are signed integers.
 '-----------------'
 ```
 The Track value is 255 (-1) when no track is playing.
+
+# Persistent Memory
+
+Each cartridge has 1KB of it's own persistent memory - divided into 256 individual 32-bit slots. This is useful for saving high-scores, level advancement or achievements. The data is stored as unsigned 32-bit integers (from 0 to 4294967295).
+
+This memory can be retrieved and updating using the [pmem](https://github.com/nesbox/TIC-80/wiki/pmem) function.
