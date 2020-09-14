@@ -27,7 +27,7 @@ M 03FFB | MOUSE CURSOR      | 1     |
 | 13E64 | MUSIC TRACKS      | 408   | ...
 | 13FFC | SOUND STATE       | 4     | ...
 | 14000 | STEREO VOLUME     | 4     |
-| 14004 | PERSISTENT MEMORY | 1024  | persistent memory, per cartridge
+| 14004 | PERSISTENT MEMORY | 1024  | 256 32-bit values, unique per cartridge
 | 14404 | SPRITE FLAGS      | 512   |
 | 14604 | FONT              | 2048  |
 | 14E04 | ...               | 12796 |
