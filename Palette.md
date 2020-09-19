@@ -1,27 +1,27 @@
 # Palette
 
-**TIC** standard palette is DB16:
+**TIC** standard palette is SWEETIE-16:
 
-![DB16](https://raw.githubusercontent.com/geoffb/dawnbringer-palettes/master/DB16/db16.png)
+![SWEETIE-16](https://raw.githubusercontent.com/SorenSaket/Pixel-Colors/master/sweetie-16/sweetie-16.pyxel.png)
 
 |Color Name |Index|Hex   |
 |:---------:|:---:|:----:|
-|Black      |0    |140C1C|
-|Dark Red   |1    |442434|
-|Dark Blue  |2    |30346D|
-|Dark Gray  |3    |4E4A4F|
-|Brown      |4    |854C30|
-|Dark Green |5    |346524|
-|Red        |6    |D04648|
-|Light Gray |7    |757161|
-|Light Blue |8    |597DCE|
-|Orange     |9    |D27D2C|
-|Blue/Gray  |10   |8595A1|
-|Light Green|11   |6DAA2C|
-|Peach      |12   |D2AA99|
-|Cyan       |13   |6DC2CA|
-|Yellow     |14   |DAD45E|
-|White      |15   |DEEED6|
+|Black      |0    |1A1C2C|
+|Purple     |1    |5D275D|
+|Red        |2    |B13E53|
+|Orange     |3    |EF7D57|
+|Yellow     |4    |FFCD75|
+|Light Green|5    |A7F070|
+|Green      |6    |38B764|
+|Dark Green |7    |257179|
+|Dark Blue  |8    |29366F|
+|Blue       |9    |3B5DC9|
+|Light Blue |10   |41A6F6|
+|Cyan       |11   |73EFF7|
+|White      |12   |F4F4F4|
+|Light Grey |13   |94B0C2|
+|Grey       |14   |566C86|
+|Dark Grey  |15   |333C57|
 
 You can customize the palette at run time using the [poke](poke) command.
 
