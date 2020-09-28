@@ -24,7 +24,7 @@
 1. [Pre 0.80 mouse scroll](#mouse-scroll)
 1. [Interpolation functions](#interpolation-functions)
 1. [Normally distributed random number generator](#normal-random-number)
-
+1. [Sky gradient](https://github.com/nesbox/TIC-80/wiki/Sky-gradient)
 ## Load string palette
 Useable with palette string defined in [palette page](https://github.com/nesbox/tic.computer/wiki/palette)
 ``` lua
@@ -1546,5 +1546,35 @@ function randomnorm(m,d,q)
 	if val%1>0.5 then val=math.ceil(val) end
 	if val%1<0.5 then val=math.floor(val) end
 	return val
+end
+```
+
+## Sky gradient
+
+Sky gradient it works for using `SCN()` or `scanline()`
+
+```lua
+-- title:  Sky Gradient
+-- author: masternama
+-- script: lua
+
+--[[
+
+ TODO: I used SCN() or scanline(),
+	Color Gradient looks like e.g 
+	(sky, lava, water & shadow)
+	
+	Result will be smooth gradient...
+
+]]	
+
+function SCN(scn)
+ --poke(0x3fc0,scn) -- Unused Sky Color
+	poke(0x3fc1,scn)
+	poke(0x3fc2,scn+120)
+end
+
+function TIC()
+ cls()
 end
 ```
