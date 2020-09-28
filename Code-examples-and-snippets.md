@@ -1551,7 +1551,7 @@ end
 
 ## Sky gradient
 
-Sky gradient it works for using `SCN()` or `scanline()`
+Sky gradient it works for using `SCN()` or `scanline()` Page: [Sky gradient Page](https://github.com/nesbox/TIC-80/wiki/Sky-gradient)
 
 ```lua
 -- title:  Sky Gradient
