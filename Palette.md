@@ -2,7 +2,7 @@
 
 **TIC** standard palette is SWEETIE-16:
 
-![SWEETIE-16](https://raw.githubusercontent.com/SorenSaket/Pixel-Colors/master/sweetie-16/sweetie-16.pyxel.png)
+![SWEETIE-16](https://drive.google.com/uc?export=view&id=1Fq2tTIqP2aZCOmk5Wm-6zMx8ADd6zo5e)
 
 |Color Name |Index|Hex   |
 |:---------:|:---:|:----:|
