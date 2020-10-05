@@ -21,7 +21,7 @@ Executables can be found in `TIC-80\out\build\x64-Debug (default)\bin`
 8. Run the following commands to generate project and solution files:
 * * `cd build`
 * * `cmake -G "Visual Studio 16 2019" ..`
-9. Back in Visual Sutidio: File > Open > Project/Solution
+9. Back in Visual Studio: File > Open > Project/Solution
 10. Select `TIC-80\build\TIC-80.sln`
 11. Build > Build Solution
 
