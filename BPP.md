@@ -15,6 +15,7 @@ Can you draw a different BPP bit.
 ***
 * When selected different BPP bit cause like **stretched out sprites** using low BPP.
 * When selected different BPP bit editing the sprites cause like **Bit Corruption sprites** and **Invalid Bit Color**.
+* When selected different BPP bit copy and paste form original sprites cause like **stretched in/out sprites** 
 ### Address List
 ***
 Here, There's is found BPP address list.
