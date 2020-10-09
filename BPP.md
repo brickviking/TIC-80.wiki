@@ -45,4 +45,20 @@ Here, There's is found BPP address list.
 ```
 ### BPP View
 ***
+## 4 Bit:
+![image](https://user-images.githubusercontent.com/71924055/95568916-76ab7700-0a42-11eb-8b66-f265d7e765f9.png)
+
+![image](https://user-images.githubusercontent.com/71924055/95569236-ea4d8400-0a42-11eb-86db-e852b0cb7dab.png)
+
+## 2 Bit:
+![image](https://user-images.githubusercontent.com/71924055/95569027-9cd11700-0a42-11eb-9de6-d6467804d0de.png)
+
+![image](https://user-images.githubusercontent.com/71924055/95569315-09e4ac80-0a43-11eb-8c82-3f8579939d26.png)
+
+## 1 Bit:
+![image](https://user-images.githubusercontent.com/71924055/95569119-c25e2080-0a42-11eb-8ee3-08fe3ae01e5a.png)
+
+![image](https://user-images.githubusercontent.com/71924055/95569395-28e33e80-0a43-11eb-8284-210934cce7f7.png)
+
+
 
