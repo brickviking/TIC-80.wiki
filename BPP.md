@@ -68,5 +68,5 @@ Here there's is link: [Bit Per Pixel](https://www.tutorialspoint.com/dip/concept
 ***
 * 5 Bit Mode - _**(32 Palette Per Bit)**_
 
-**TIC-80 new features BPP will be soon.
-On the future release...**
+_**TIC-80 new features BPP will be soon.
+On the future release, On next version...**_
