@@ -61,4 +61,7 @@ Here, There's is found BPP address list.
 ![image](https://user-images.githubusercontent.com/71924055/95569395-28e33e80-0a43-11eb-8284-210934cce7f7.png)
 
 
+### Link
+***
+Here there's is link: [Bit Per Pixel](https://www.tutorialspoint.com/dip/concept_of_bits_per_pixel.htm)
 
