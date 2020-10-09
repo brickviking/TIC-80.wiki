@@ -10,3 +10,8 @@ Have a BPP Bits:
 * 4 Bit - **_(16 Palette Per Bit)_**
 
 Can you draw a different BPP bit.
+
+## NOTE
+***
+* When selected different BPP bit cause like **stretched out sprites** using low BPP.
+* When selected different BPP bit editing the sprites cause like **Bit Corruption sprites** and **Invalid Bit Color**.
