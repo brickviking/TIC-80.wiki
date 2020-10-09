@@ -15,6 +15,7 @@
 * [RAM](RAM)
 * [Palette](palette)
 * [*.tic File Format](TIC-File-Format)
+* [BPP](https://github.com/nesbox/TIC-80/wiki/BPP)
 
 ***
 
