@@ -12,6 +12,7 @@ map     = 1<<2 -- 4
 sfx     = 1<<3 -- 8
 music   = 1<<4 -- 16
 palette = 1<<5 -- 32
+flags   = 1<<6 -- 64
 ```
 `0` - will switch all the sections  
 `1 | 2 | 4` - will switch _tiles_, _sprites_ and _map_ sections, for example
