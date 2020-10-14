@@ -2,24 +2,21 @@
 ***
 ![bpp us](https://user-images.githubusercontent.com/71924055/95566559-562ded80-0a3f-11eb-9b48-90cdf260da95.gif)
 
-**TIC-80** has been available **BPP** tool on the Sprite Editor.
+**BPP** is a setting in the **TIC-80** Sprite Editor.
 
-Have a BPP Bits:
-* 1 Bit - **_(1 Palette Per Bit)_**
-* 2 Bit - **_(4 Palette Per Bit)_**
-* 4 Bit - **_(16 Palette Per Bit)_**
+BPP Values:
+* 1 Bit - **_(Palette of 2 colors, including transparency)_**
+* 2 Bit - **_(Palette of 4 colors, including transparency)_**
+* 4 Bit - **_(Palette of 16 colors, including transparency)_**
 
-Can you draw a different BPP bit.
 
 ### NOTE
 ***
-* When selected different BPP bit cause like **stretched out sprites** using low BPP.
-* When selected different BPP bit editing the sprites cause like **Bit Corruption sprites** and **Invalid Bit Color**.
-* When selected different BPP bit copy and paste form original sprites cause like **stretched in/out sprites**.
+* Changing to lower BPP values will result in **stretched out sprites**.
+* Changing to higher BPP values will result in **Corrupted sprites**.
+* When pasting a sprite created with a different BPP value, the same corruptions will occur for higher and lower values respectively
 ### Address List
 ***
-Here, There's is found BPP address list.
-* Required using `poke()` and `poke4()`
 
 **List:**
 ```
@@ -43,7 +40,7 @@ Here, There's is found BPP address list.
 1110 1bpp FG Page 2
 1111 1bpp FG Page 3
 ```
-### BPP View
+### BPP Examples
 ***
 ## 4 Bit:
 ![image](https://user-images.githubusercontent.com/71924055/95568916-76ab7700-0a42-11eb-8b66-f265d7e765f9.png)
@@ -61,12 +58,9 @@ Here, There's is found BPP address list.
 ![image](https://user-images.githubusercontent.com/71924055/95569395-28e33e80-0a43-11eb-8284-210934cce7f7.png)
 
 
-### Link
+### Links
 ***
-Here there's is link: [Bit Per Pixel](https://www.tutorialspoint.com/dip/concept_of_bits_per_pixel.htm)
+[More information on Bits Per Pixel](https://www.tutorialspoint.com/dip/concept_of_bits_per_pixel.htm)
 ### Upcoming Features
 ***
-* 5 Bit Mode - _**(32 Palette Per Bit)**_
-
-_**TIC-80 new features BPP will be soon.
-On the future release, On next version...**_
+* 5 Bit Mode - _**(Palette of 32 colors, including transparency)**_
