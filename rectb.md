@@ -1,5 +1,5 @@
 ## rectb
-rectb  x y w h color 
+rectb(x, y, w, h, color) 
 
 ## Parameters:
 * **x** : x [coordinate](coordinate) of the top left corner of the rectangle   
@@ -10,7 +10,7 @@ rectb  x y w h color
 
 ## Description:
 This function draws a one pixel thick rectangle border at the position requested.  
-If you need to fill the rectangle with a color see [rect](rect) instead.  
+If you need to fill the rectangle with a color, see [rect](rect) instead.  
 
 ## Example
 
