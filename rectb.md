@@ -1,5 +1,5 @@
 ## rectb
-rectb(x, y, w, h, color) 
+`rectb x y w h color`
 
 ## Parameters:
 * **x** : x [coordinate](coordinate) of the top left corner of the rectangle   
