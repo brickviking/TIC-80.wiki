@@ -61,6 +61,4 @@ BPP Values:
 ### Links
 ***
 [More information on Bits Per Pixel](https://www.tutorialspoint.com/dip/concept_of_bits_per_pixel.htm)
-### Upcoming Features
-***
-* 5 Bit Mode - _**(Palette of 32 colors, including transparency)**_
+
