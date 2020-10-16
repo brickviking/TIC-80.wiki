@@ -18,6 +18,8 @@ BPP Values:
 ### Address List
 ***
 
+Use this address VRAM: `0x3FFC` - _Blit Segment_
+
 **List:**
 ```
 0000 SYS GFX
