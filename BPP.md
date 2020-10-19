@@ -19,6 +19,7 @@ BPP Values:
 ***
 
 Use this address VRAM: `0x3FFC` - _Blit Segment_
+* Required using `poke()` and `poke4()`
 
 **List:**
 ```
