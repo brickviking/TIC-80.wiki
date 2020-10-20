@@ -7,6 +7,7 @@
 1. [FC-RLE: RLE Image Compression](#fc-rle-rle-image-compression)
 1. [LZW compression(JavaScript)](#lzw-compression-js)
 1. [TIC-80-Lua-Libs](#TIC-80-Lua-Libs)
+1. [tic-bundle](#tic-bundle)
 
 ## PSLIB
 All kind of particles  
@@ -42,3 +43,9 @@ Javascript implementation of LZW compress and decompress algorithm. Copyright (C
 
 ## TIC-80-Lua-Libs
 A collection of a few small libraries, including a binding library, timers and more. [TIC-80-Lua-Libs](https://github.com/Kozova1/TIC80-Lua-Libs)
+
+## tic-bundle
+Simple CLI tool for bundling ~~JavaScript~~ code for TIC-80. Initially written for JavaScript, but now supports any language! If you work with JavaScript, Babel can be used to transpile / transform your JavaScript code.
+
+[tic-bundle (GitHub)](https://github.com/chronoDave/tic-bundle) 
+[tic-bundle (NPM)](https://www.npmjs.com/package/tic-bundle)
