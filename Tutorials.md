@@ -6,6 +6,7 @@ If you have written a tutorial you'd like to share, please add it to the list be
 |:---:|:---:|:---:|:---:|
 | [Simple Platformer tutorial](Simple-Platformer-tutorial) | **Lua** | [@trelemar](https://github.com/trelemar) | <img src="https://tic.computer/cart/0b98f2675216612b9a8f896246058122/cover.gif" width="240"> |
 |[Snake Clone tutorial](Snake-Clone-tutorial) | **Lua** | [@trelemar](https://github.com/trelemar) | <img src="https://tic.computer/cart/cd19d38a92e66db6b4c7f15e1a4a746a/cover.gif" width="240"> |
+|[Snake Clone by @trelemar using Wren](https://github.com/NinjasCL/snake) | **Wren** | [@clsource](https://github.com/clsource) | <img src="https://raw.githubusercontent.com/NinjasCL/snake/main/game.gif" width="240"> |
 | [Camera tutorial](Camera-tutorial) | **Lua** | [@trelemar](https://github.com/trelemar) | <img src="http://tic.computer/cart/834a9971ec40277d592b8c800de3e4f4/cover.gif" width="240"> |
 | [Complete platformer tutorial](https://medium.com/@btco_code/writing-a-platformer-for-the-tic-80-virtual-console-6fa737abe476) | **Lua** | [@btco_code](https://twitter.com/btco_code) |<img src="https://cdn-images-1.medium.com/max/880/1*E5GyBuA-m2b4uB3S5CdX3A.png" width="240"> |
 | [A retro FPS tutorial](https://medium.com/@btco_code/writing-a-retro-3d-fps-engine-from-scratch-b2a9723e6b06) | **Lua** | [@btco_code](https://twitter.com/btco_code) |<img src="https://cdn-images-1.medium.com/max/1600/1*259xgpm0FTMi5tDRcp3OTw.png" width="240"> |
