@@ -86,7 +86,7 @@ M 03FFB | MOUSE CURSOR      | 1     | index of mouse cursor in foreground tile s
 * `add` - Show file open dialog to add file to TIC
 * `del <file>` - Delete <file> from the filesystem
 * `get <file>` - Show file save dialog to download file
-* `export [html | native | sprites | cover | map]` - Export cart to HTML or as a native build, or export sprites or cover as .gif images
+* `export [html | native | sprites | cover | map | sfx | music]` - Export cart to HTML or as a native build, export sprites or cover as .gif images, or export sfx and music to wav files (0.80)
 * `import [sprites | cover | map]` - Import sprites or cover from .gif
 * `cls` - Clear screen
 * `demo` - Install demo carts
