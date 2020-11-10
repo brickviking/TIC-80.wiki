@@ -28,12 +28,12 @@
     Sprites          256 8x8 foreground sprites and 256 8x8 background tiles
     Map              240x136 cells, 1920x1088 pixels (240*8 x 136*8)
     Sound            4 channels (with editable waveform envelopes)
-    Code             64KB (or 512KB in PRO bankswitching)
+    Code             64KB of compressed code
     Bankswitching    Up to 8 banks in cart (PRO version only)
 
 ```
 .-----------------------------------.
-|           80K RAM LAYOUT          |
+|           16K VRAM LAYOUT         |
 |-----------------------------------|
 | ADDR  | INFO              | SIZE  |
 |-------+-------------------+-------|
@@ -42,23 +42,34 @@
 V 03FF0 | PALETTE MAP       | 8     | 16 x 4bit color indexes (for palette swapping of individual sprites)
 R 03FF8 | BORDER COLOR      | 1     | 4bit color value
 A 03FF9 | SCREEN OFFSET     | 2     | horz/vert screen offset [-128...+127]
-M 03FFB | MOUSE CURSOR      | 1     | index of mouse cursor in foreground tile set (system cursor if 0)
-| 03FFC | ...               | 4     |
+M 03FFB | MOUSE CURSOR      | 1     |
+| 03FFC | BLIT SEGMENT      | 1     |
+| 03FFD | ...               | 3     |
+'-----------------------------------'
+
+.-----------------------------------.
+|           80K RAM LAYOUT          |
+|-----------------------------------|
+| ADDR  | INFO              | SIZE  |
 |-------+-------------------+-------|
-| 04000 | BG SPRITES        | 8192  | 256 8x8 4bit bg sprites - #0 to #255
-| 06000 | FG SPRITES (TILES)| 8192  | 256 8x8 4bit fg sprites (tiles) - #256 to #511
-| 08000 | MAP               | 32640 | 8x8 240x136 map cells
+| 04000 | TILES             | 8192  | 256 8x8 4bit bg sprites (tiles) - #0 to #255
+| 06000 | SPRITES           | 8192  | 256 8x8 4bit fg sprites - #256 to #511
+| 08000 | MAP               | 32640 | 240x136 map cells - holds index of tile/sprite
 | 0FF80 | GAMEPADS          | 4     | state for 4 gamepads
-| 0FF84 | MOUSE             | 4     | mouse state X / Y / buttons
+| 0FF84 | MOUSE             | 4     | mouse state X / Y / buttons / scroll
 | 0FF88 | KEYBOARD          | 4     | keyboard state, codes for 4 pressed buttons
-| 0FF8C | ...               | 16    |
-| 0FF9C | SOUND REGISTERS   | 72    | 18 bytes x 4 channels
+| 0FF8C | SFX STATE         | 16    |
+| 0FF9C | SOUND REGISTERS   | 72    | ...
 | 0FFE4 | WAVEFORMS         | 256   | 16 waveforms, each 32 x 4bit values
-| 100E4 | SFX               | 4224  | 64 sounds
-| 11164 | MUSIC PATTERNS    | 11520 | 64 rows x 60 patterns
-| 13E64 | MUSIC TRACKS      | 408   | 8 tracks
-| 13FFC | MUSIC POS         | 4     | state of music engine
-| 14000 | ...               | 0     |
+| 100E4 | SFX               | 4224  | ...
+| 11164 | MUSIC PATTERNS    | 11520 | ...
+| 13E64 | MUSIC TRACKS      | 408   | ...
+| 13FFC | SOUND STATE       | 4     | ...
+| 14000 | STEREO VOLUME     | 4     |
+| 14004 | PERSISTENT MEMORY | 1024  | 256 32-bit values, unique per cartridge
+| 14404 | SPRITE FLAGS      | 512   |
+| 14604 | FONT              | 2048  |
+| 14E04 | ...               | 12796 |
 '-----------------------------------'
 ```
 
