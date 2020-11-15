@@ -6,10 +6,10 @@ trace msg [color]
 * **color** : color for the _msg_ text
 
 ## Description:
-This is a service function, useful for debugging your [LUA](lua) code. It prints the message parameter to the console in the (optional) color specified. 
+This is a service function, useful for debugging your code. It prints the message parameter to the console in the (optional) color specified. 
 
 _tips:_   
-1. The [LUA](lua) concatenator for strings is **..** (two points)   
+1. The [Lua](lua) concatenator for strings is **..** (two points)   
 2. Use console [cls](cls) command to clear the output from trace
 
 ## Example
