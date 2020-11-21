@@ -8,6 +8,7 @@
 1. [LZW compression(JavaScript)](#lzw-compression-js)
 1. [TIC-80-Lua-Libs](#TIC-80-Lua-Libs)
 1. [tic-bundle](#tic-bundle)
+1. [TIC-Vectors](#TIC-Vectors)
 
 ## PSLIB
 All kind of particles  
@@ -49,3 +50,6 @@ Simple CLI tool for bundling ~~JavaScript~~ code for TIC-80. Initially written f
 
 [tic-bundle (GitHub)](https://github.com/chronoDave/tic-bundle) 
 [tic-bundle (NPM)](https://www.npmjs.com/package/tic-bundle)
+
+## TIC-Vectors
+Small vector math [library](https://github.com/ElNico56/TIC-Vectors)
