@@ -302,7 +302,7 @@ You can press `SPACE` to preview the note you're currently on and `ENTER` to pla
     F9                      start/stop GIF video recording
     SHIFT+ENTER             play pattern from cursor position in the music editor
 
-## Command Line Arguments (old)
+## Command Line Arguments
 
 Native versions of TIC support some arguments when called from the command line or other programs (such as an external editor). Absolute and relative file paths are supported.
 
