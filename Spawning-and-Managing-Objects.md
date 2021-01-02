@@ -1,4 +1,4 @@
-Most games require objects to be dynamically created. It might be enemies that appear periodicaaly, or coins that sprout out of boxes...either way you need a method for creating things, without having to manually place every one of them in a game. This tutorial deals with spawning and managing multiple objects.  
+Most games require objects to be dynamically created. It might be enemies that appear periodically, or coins that sprout out of boxes...either way you need a method for creating things, without having to manually place every one of them in a game. This tutorial deals with spawning and managing multiple objects.  
   
 We will write a game where sheep will spawn when the player presses A...each sheep will walk in their own direction. If they hit a wall they will change directions. If they fall in a hole, they will die and be removed from the game.  
 ![spawning objects](https://user-images.githubusercontent.com/32113404/31679667-6b5badd0-b337-11e7-915f-5ad172b9decb.gif)  
@@ -24,7 +24,7 @@ sheeps={}
 ```
   
 Now we can write some functions to handle building and updating the objects...  
-random numbers are used constantly throught game logic. so having them easy to get is a must...  
+random numbers are used constantly throughout game logic. so having them easy to get is a must...  
     
 ``` lua
     --before we do anything, I always make
