@@ -16,9 +16,6 @@
 |Dark Green |7    |257179|
 |Dark Blue  |8    |29366F|
 |Blue       |9    |3B5DC9|
-
-Or in a form that can be pasted into the palette editor:
-`1a1c2c5d275db13e53ef7d57ffcd75a7f07038b76425717929366f3b5dc941a6f673eff7f4f4f494b0c2566c86333c57`
 |Light Blue |10   |41A6F6|
 |Cyan       |11   |73EFF7|
 |White      |12   |F4F4F4|
@@ -26,6 +23,8 @@ Or in a form that can be pasted into the palette editor:
 |Grey       |14   |566C86|
 |Dark Grey  |15   |333C57|
 
+Or in a form that can be pasted into the palette editor:
+`1a1c2c5d275db13e53ef7d57ffcd75a7f07038b76425717929366f3b5dc941a6f673eff7f4f4f494b0c2566c86333c57`
 You can customize the palette at run time using the [poke](poke) command.
 
 Colors used in the code editor can be configured using the console [config](https://github.com/nesbox/TIC-80/wiki#console) command.
