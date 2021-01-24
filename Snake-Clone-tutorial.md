@@ -80,6 +80,7 @@ Because our snake is made up of a table, we’ll be working with specific table 
 
 ```lua
 head = snake[#snake]
+neck = snake[#snake-1]
 tail = snake[1]
 ```
 
