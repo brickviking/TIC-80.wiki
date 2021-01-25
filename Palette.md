@@ -1,10 +1,10 @@
 # Palette
 
-**TIC** standard palette is SWEETIE-16:
+The **TIC** standard palette is [SWEETIE-16](https://lospec.com/palette-list/sweetie-16):
 
 ![SWEETIE-16](https://i.ibb.co/QJYrBks/SWEETIE16.png)
 
-|Color Name |Index|Hex   |
+|Color      |Index|Hex   |
 |:---------:|:---:|:----:|
 |Black      |0    |1A1C2C|
 |Purple     |1    |5D275D|
