@@ -1,13 +1,13 @@
 ## memcpy
- memcpy    toaddr fromaddr len
+`memcpy to from length`
 
 ## Parameters:
-* **toaddr** : the address you want to write to
-* **fromaddr** : the address you want to copy from
-* **len** : the length of the memory block you want to copy
+* **to** : the address you want to write to
+* **from** : the address you want to copy from
+* **length** : the length of the memory block you want to copy (in bytes)
 
 ## Description:
-This function allows you to copy a continuous block of TIC's 64k [RAM](RAM) from one address to another.
+This function allows you to copy a continuous block of TIC's [RAM](RAM) from one address to another.
 Addresses are specified are in hexadecimal format, values are decimal.
 
 ## Example memcpy
