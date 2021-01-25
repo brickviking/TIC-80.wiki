@@ -14,6 +14,19 @@ function OVR()
 end
 ```
 
+### Sequencing:
+
+``` lua
+-- for EVERY frame
+TIC()
+SCN(0)
+-- SCN(1) ... SCN(134)
+SCN(135)
+OVR()
+```
+
+Since `OVR()` happens after all the scanline callbacks it can be used to draw sprites with a static palette (even if `SCN()` is otherwise changing the palette on each line). The example below shows this in action.
+
 ### Example:
 
 ``` lua
