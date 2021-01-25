@@ -1,15 +1,17 @@
 ## trace
-trace msg [color]
+`trace message [color]`
 
 ## Parameters:
-* **msg** : the message to print in the [console](console). Can be a 'string' or variable.
-* **color** : color for the _msg_ text
+* **message** : the message to print in the [console](console). Can be a 'string' or variable.
+* **color** : the index of the desired color in the current [palette](palette) (0..15)
 
 ## Description:
+
 This is a service function, useful for debugging your code. It prints the message parameter to the console in the (optional) color specified. 
 
-_tips:_   
-1. The [Lua](lua) concatenator for strings is **..** (two points)   
+_Tips:_   
+
+1. The [Lua](lua) concatenation operator is **..** (two periods)   
 2. Use console [cls](cls) command to clear the output from trace
 
 ## Example
