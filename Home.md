@@ -23,13 +23,16 @@
 
 ## Specification
 
-    Display          240x136 pixels, 16-color palette
-    Input            4 gamepads with 8 buttons / mouse / keyboard
-    Sprites          256 8x8 foreground sprites and 256 8x8 background tiles
-    Map              240x136 cells, 1920x1088 pixels (240*8 x 136*8)
-    Sound            4 channels (with editable waveform envelopes)
-    Code             64KB of compressed code
-    Bankswitching    Up to 8 banks in cart (PRO version only)
+|| Detail |
+| --- | --- |
+| Resolution | 240x136 pixels |
+| Colors | 16 color palette (from a 24-bit colorspace) |
+| Input | 4 gamepads with 8 buttons / mouse / keyboard |
+| Sprites | 256 8x8 foreground sprites and 256 8x8 background tiles |
+| Map | 240x136 cells (8x8), 1920x1088 pixels |
+| Sound | 4 channels (with editable waveform envelopes) |
+| Code | Up to 64KB of compressed code |
+| Bankswitching |    Up to 8 banks in cart (PRO version only) |
 
 ### RAM Layout
 
