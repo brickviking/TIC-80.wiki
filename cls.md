@@ -1,8 +1,8 @@
 ## cls
-cls[**color**]
+cls [color]
 
 ## Parameters:
-* **color** : the index (0 to 15) of the color in the current [palette](palette).
+* **color** : index (0 to 15) of the color in the current [palette](palette).
 
 ## Description:
 This function clears the entire screen using the **color** argument. If no parameter is passed, index 0 of the palette is used.  
