@@ -1,26 +1,27 @@
-## textri (0.46)
+## textri
 `textri x1 y1 x2 y2 x3 y3 u1 v1 u2 v2 u3 v3 [use_map=false] [colorkey=-1]`
 
+_This API was added in version 0.46._
+
 ## Parameters:
-* **x1** : the x [coordinate](coordinate) of the first triangle corner  
-* **y1** : the y [coordinate](coordinate) of the first triangle corner  
-* **x2** : the x [coordinate](coordinate) of the second triangle corner
-* **y2** : the y [coordinate](coordinate) of the second triangle corner  
-* **x3** : the x [coordinate](coordinate) of the third triangle corner
-* **y3** : the y [coordinate](coordinate) of the third triangle corner  
-
-## UV Coordinates
-These can be thought of as the window inside image ram (sprite sheet), or map ram. Note that the sprite sheet or map in this case is treated as a single large image, with U and V addressing its pixels directly, rather than by sprite ID. So for example the top left corner of sprite #2 would be located at u=16, v=0.
-
-* **u1** : the U [coordinate](coordinate) of the first triangle corner 
-* **v1** : the V [coordinate](coordinate) of the first triangle corner 
-* **u2** : the U [coordinate](coordinate) of the second triangle corner 
-* **v2** : the V [coordinate](coordinate) of the second triangle corner 
-* **u3** : the U [coordinate](coordinate) of the third triangle corner 
-* **v3** : the V [coordinate](coordinate) of the third triangle corner 
-
+* **x1** : the x [coordinate](coordinate) of the first corner  
+* **y1** : the y [coordinate](coordinate) of the first corner  
+* **x2** : the x [coordinate](coordinate) of the second corner
+* **y2** : the y [coordinate](coordinate) of the second corner  
+* **x3** : the x [coordinate](coordinate) of the third corner
+* **y3** : the y [coordinate](coordinate) of the third corner  
+* **u1** : the U [coordinate](coordinate) of the first corner 
+* **v1** : the V [coordinate](coordinate) of the first corner 
+* **u2** : the U [coordinate](coordinate) of the second corner 
+* **v2** : the V [coordinate](coordinate) of the second corner 
+* **u3** : the U [coordinate](coordinate) of the third corner 
+* **v3** : the V [coordinate](coordinate) of the third corner 
 * **use_map** : if false (default), the triangle's texture is read from the image vram (sprite sheet). If true, the texture comes from the map ram.
-* **colorkey** : index (or array of indexes 0.80.0) of the color that will be used as transparent color.
+* **colorkey** : index (or array of indexes 0.80) of the color(s) that will be used as transparent
+
+### A note on UV Coordinates
+These can be thought of as the window inside sprite RAM or map RAM. Note that the sprite sheet or map in this case is treated as a single large image, with U and V addressing its pixels directly, rather than by sprite ID. So for example the top left corner of sprite #2 would be located at `u=16` (horizontal), `v=0` (vertical).
+
 
 ## Description:
 It renders a triangle filled with texture from image ram or map ram
