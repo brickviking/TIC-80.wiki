@@ -84,7 +84,7 @@ The map is a grid of 240x136 tiles. Each byte represents a single tile of the ma
 | x position | 8bit |
 | y position | 8bit |
 | left       | 1bit | 
-| center     | 1bit | = 4 bytes
+| middle     | 1bit | = 4 bytes
 | right      | 1bit |
 | h scroll   | 6bit |
 | v scroll   | 6bit |
