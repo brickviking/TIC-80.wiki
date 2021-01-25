@@ -1,5 +1,5 @@
 ## poke
- poke    addr val
+`poke addr val`
 
 ## Parameters:
 * **addr** : the address in [RAM](RAM) 
