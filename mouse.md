@@ -1,8 +1,21 @@
 ## mouse
-mouse -> x y left middle right scrollx scrolly
+`mouse -> x y left middle right scrollx scrolly`
+
+## Output:
+* **x** : x [coordinate](coordinate) of the mouse pointer
+* **y** : y [coordinate](coordinate) of the mouse pointer
+* **left** : left button is down (true/false)
+* **middle** : middle button is down (true/false)
+* **right** : right button is down (true/false)
+* **scrollx** : x scroll delta since last frame (-127..128)
+* **scrolly** : y scroll delta since last frame (-127..128)
 
 ## Description:
 This function returns the mouse coordinates and a boolean value for the state of each mouse button, with true indicating that a button is pressed.
+
+## Reference:
+
+- [Mouse data in RAM](RAM#mouse)
 
 ## Example
 ```lua
