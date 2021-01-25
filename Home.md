@@ -47,6 +47,7 @@
 | ...                                 |
 | 0x14E04 | FREE RAM          | ~12KB |
 '-------------------------------------'
+```
 
 For more details see the [full memory layout specification](RAM).
 
