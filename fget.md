@@ -1,7 +1,7 @@
 ## fget
 `fget index flag -> bool`
 
-This API was added in version 0.80.
+_This API was added in version 0.80._
 
 ## Parameters:
 * **index** : sprite index
