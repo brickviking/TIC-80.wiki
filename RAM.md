@@ -83,17 +83,19 @@ The map is a grid of 240x136 tiles. Each byte represents a single tile of the ma
 |-------------------|
 | x position | 8bit |
 | y position | 8bit |
-| left       | 1bit | = 4 bytes
-| center     | 1bit |
+| left       | 1bit | 
+| center     | 1bit | = 4 bytes
 | right      | 1bit |
 | h scroll   | 6bit |
 | v scroll   | 6bit |
-| temp       | 1bit |
+| (reserved) | 1bit |
 '-------------------'
 ```
 The X and Y position values represent _where_ in the TIC-80 screen the mouse is pointing to, but they may exceed the 240x136 range of the screen.
 
-The H and V scroll values are used for the horizontal and vertical mouse wheel delta. These represent the amount of "steps" they had moved in the last frame. These are two's complement numbers, with their sign indicating which direction they're scrolling. These are undocumented registers and aren't provided through the API, however these have been added in 0.80.
+The H and V scroll values are used for the horizontal and vertical mouse wheel delta. These represent the amount of "steps" they had moved in the last frame. These are two's complement numbers, with their sign indicating which direction they're scrolling. 
+
+This data is most easily accessed using the [mouse](mouse) function.
 
 # Sound Registers
 ```
