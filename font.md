@@ -1,18 +1,18 @@
 ## font
-`font text, x, y, colorkey, char width, char height, fixed, scale -> width`
+`font text, x, y, transcolor, char width, char height, fixed=false, scale=1 -> text width`
 
 ## Parameters:
 * **text** : any string to be printed to the screen
 * **x** : x [coordinate](coordinate) where to print the text
 * **y** : y [coordinate](coordinate) where to print the text 
-* **colorkey** : the colorkey to use as transparency.
-* **char width** : Width of characters to use for spacing, in pixels
-* **char height** : Height of characters to use for multiple line spacing, in pixels.
+* **transcolor** : the [palette](palette) index to use as transparency
+* **char width** : width of characters to use for spacing, in pixels
+* **char height** : height of characters to use for multiple line spacing, in pixels.
 * **fixed** : a flag indicating whether to fix the width of the characters, by default is not fixed
 * **scale** : font scaling
 
 ## Output:
-* **text width** : returns the width of the text in pixels.
+* **text width** : returns the width of the rendered text in pixels
 
 ## Description:
 
