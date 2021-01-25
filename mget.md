@@ -1,9 +1,9 @@
 ## mget
-mget x y -> id
+`mget x y -> tile_id`
 
 ## Parameters:
 * **x** : x coordinate on the map
 * **y** : y coordinate on the map
 
 ## Output:
-* **id** : returns the sprite id at the given x and y map coordinate
+* **tile_id** : returns the tile id at the given x and y map coordinate
