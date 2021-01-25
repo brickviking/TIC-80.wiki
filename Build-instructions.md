@@ -1,6 +1,12 @@
 # Build instructions
 
+- [Windows](#windows)
+- [MacOS](#macos)
+- [Linux](#linux)
+- [iOS/tvOS](#ios--tvos)
+
 ## Windows
+
 ### with Visual Studio 2019
 1. Install `git` - [Git for Windows](https://git-scm.com/download/win)
 2. Run the following command:
@@ -43,7 +49,7 @@ cmake -G "MinGW Makefiles" ..
 mingw64-make -j4
 ```
 
-## MacOSX
+## MacOS
 
 Run the following commands from terminal:
 
