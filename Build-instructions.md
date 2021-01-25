@@ -1,5 +1,3 @@
-# Build instructions
-
 - [Windows](#windows)
 - [MacOS](#macos)
 - [Linux](#linux)
