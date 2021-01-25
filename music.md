@@ -1,5 +1,5 @@
 ## music
-music [track=-1] [frame=-1] [row=-1] [loop=true] [sustain=false]
+`music [track=-1] [frame=-1] [row=-1] [loop=true] [sustain=false]`
 
 ## Parameters:
 * **track** : the id of the track to play from (0..7)
