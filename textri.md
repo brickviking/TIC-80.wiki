@@ -20,11 +20,11 @@ _This API was added in version 0.46._
 * **colorkey** : index (or array of indexes 0.80) of the color(s) that will be used as transparent
 
 ### A note on UV Coordinates
-These can be thought of as the window inside sprite RAM or map RAM. Note that the sprite sheet or map in this case is treated as a single large image, with U and V addressing its pixels directly, rather than by sprite ID. So for example the top left corner of sprite #2 would be located at `u=16` (horizontal), `v=0` (vertical).
+These can be thought of as the window inside `SPRITE` or `MAP` RAM. Note that the sprite sheet or map in this case is treated as a single large image, with U and V addressing its pixels directly, rather than by sprite ID. So for example the top left corner of sprite #2 would be located at `u=16` (horizontal), `v=0` (vertical).
 
 
 ## Description:
-It renders a triangle filled with texture from image ram or map ram
+It renders a triangle filled with texture from `SPRITE` or `MAP` [RAM](ram).
 
 ## Use in 3D graphics
 This function does **not** perform perspective correction, so it is not generally suitable for 3D graphics (except in some constrained scenarios). In particular, if the vertices in the triangle have different 3D depth, you may see some distortion.
