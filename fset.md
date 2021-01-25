@@ -1,6 +1,8 @@
 ## fset
 `fset index flag bool`
 
+_This API was added in version 0.80._
+
 ## Parameters:
 * **index** : sprite index
 * **flag** : index of flag (0-7) to set
