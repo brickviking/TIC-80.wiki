@@ -36,7 +36,7 @@ M 03FFB | MOUSE CURSOR      | 1     | sprite to use for mouse pointer
 | 14004 | PERSISTENT MEMORY | 1024  | 256 32-bit values, unique per cartridge
 | 14404 | SPRITE FLAGS      | 512   |
 | 14604 | FONT              | 2048  | 256 8x8 1bit font (used by print)
-| 14E04 | ...               | 12796 |
+| 14E04 | ... (free)        | 12796 |
 '-----------------------------------'
 ```
 
