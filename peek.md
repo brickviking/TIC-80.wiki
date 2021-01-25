@@ -1,5 +1,5 @@
 ## peek
-peek    addr -> val (byte)
+`peek addr -> val (byte)`
 
 ## Parameters:
 * **addr** : any address of the 80k [RAM](RAM) byte you want to read
