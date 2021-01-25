@@ -1,1 +1,1 @@
-Please see [display](display).
+Please see [Display](display).
