@@ -1,10 +1,10 @@
 ## memset
- memset    addr val len
+`memset addr value length`
 
 ## Parameters:
-* **addr** : the address of the first byte of 64k [RAM](RAM) you want to write to
-* **val** : the value you want to write
-* **len** : the length of the memory block you want to set
+* **addr** : the address of the first byte of [RAM](RAM) you want to write to
+* **value** : the value you want to write (0..255)
+* **length** : the length of the memory block you want to set
 
 ## Description:
 This function allows you to set a continuous block of any part of TIC's [RAM](RAM) to the same value.
