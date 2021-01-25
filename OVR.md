@@ -1,8 +1,12 @@
-**OVR()** (added in 0.60.0) is called on every frame. It draws on a separate layer and can be used together with [SCN()](https://github.com/nesbox/TIC-80/wiki/SCN) to create separate background or foreground layers and other visual effects.
+## OVR
+
+**OVR()** is called on every frame. It draws on a separate layer and can be used together with [SCN()](https://github.com/nesbox/TIC-80/wiki/SCN) to create separate background or foreground layers and other visual effects.
 
 _Note:_ You cannot currently `poke` to VRAM during `OVR()`. Ref: https://github.com/nesbox/TIC-80/issues/1305
 
-Syntax:
+_This API was added in 0.60._
+
+### Usage:
 
 ``` lua
 function OVR()
@@ -10,7 +14,8 @@ function OVR()
 end
 ```
 
-Example:
+### Example:
+
 ``` lua
 -- title:  Overlap demo
 -- author: librorumque
