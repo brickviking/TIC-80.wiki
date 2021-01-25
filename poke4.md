@@ -1,5 +1,5 @@
 ## poke4
- poke4 addr4 val
+`poke4 addr4 val`
 
 ## Parameters:
 * **addr4** : the nibble (4 bits) address in [RAM](RAM) to which to write, 
