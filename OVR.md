@@ -4,7 +4,7 @@
 
 _Note:_ You cannot currently `poke` to VRAM during `OVR()`. Ref: https://github.com/nesbox/TIC-80/issues/1305
 
-_This API was added in 0.60._
+_This API was added in 0.60.0._
 
 ### Usage:
 
