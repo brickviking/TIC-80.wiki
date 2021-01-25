@@ -42,7 +42,7 @@ M 03FFB | MOUSE CURSOR      | 1     | sprite to use for mouse pointer
 
 # Blit Segment
 
-`BLIT SEGMENT` controls exactly how sprites are blitted to the screen. See [BPP](../BPP#address-list) for more information.
+`BLIT SEGMENT` controls exactly how sprites are blitted to the screen. See [BPP](./BPP#address-list) for more information.
 
 
 # Mouse Cursor
