@@ -1,17 +1,17 @@
 ## clip
-clip  [x y w h]
+`clip  [x y width height]`
 
 ## Parameters:
 * **x** : x [coordinate](coordinate) of the top left of the clipping region
 * **y** : y [coordinate](coordinate) of the top left of the clipping region
-* **w** : width of the drawing area in pixels
-* **h** : height of the drawing area in pixels
+* **width** : width of the drawing area in pixels
+* **height** : height of the drawing area in pixels
 
 ## Description:
-This function limits drawing to a clipping region or 'viewport' defined by x,y,w,h.
-Things drawn outside of this area will not be visible.
+This function limits drawing to a clipping region or 'viewport' defined by `x`,`y`, `width`, and `height`.
+Items drawn outside of this area will not be visible.
 
-Calling ```clip()``` with no parameters will reset the drawing area to the entire screen.
+Calling `clip()` with no parameters will reset the drawing area to the entire screen.
 
 ## Example:
 ``` lua
