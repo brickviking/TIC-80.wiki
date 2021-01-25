@@ -1,5 +1,5 @@
 ## map
-map [x=0 y=0] [w=30 h=17] [sx=0 sy=0] [colorkey=-1] [scale=1] [remap=nil]
+`map [x=0 y=0] [w=30 h=17] [sx=0 sy=0] [colorkey=-1] [scale=1] [remap=nil]`
 
 ## Parameters:
 * **x** : The leftmost map cell to be drawn.
