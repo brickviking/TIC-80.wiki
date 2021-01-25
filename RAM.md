@@ -1,23 +1,23 @@
 ```
 .-----------------------------------.
-|           16K VRAM LAYOUT         |
+|           16KB VRAM LAYOUT        |
 |-----------------------------------|
-| ADDR  | INFO              | SIZE  |
+| ADDR  | INFO              | BYTES |
 |-------+-------------------+-------|
 | 00000 | SCREEN            | 16320 | 240x136 = 32640 4bit pixels
 | 03FC0 | PALETTE           | 48    | 16 x 24bit RGB color values
 V 03FF0 | PALETTE MAP       | 8     | 16 x 4bit color indexes (for palette swapping of individual sprites)
 R 03FF8 | BORDER COLOR      | 1     | 4bit color value
 A 03FF9 | SCREEN OFFSET     | 2     | horz/vert screen offset [-128...+127]
-M 03FFB | MOUSE CURSOR      | 1     |
+M 03FFB | MOUSE CURSOR      | 1     | sprite to use for mouse pointer
 | 03FFC | BLIT SEGMENT      | 1     |
-| 03FFD | ...               | 3     |
+| 03FFD | ... (reserved)    | 3     |
 '-----------------------------------'
 
 .-----------------------------------.
-|           80K RAM LAYOUT          |
+|           80KB RAM LAYOUT         |
 |-----------------------------------|
-| ADDR  | INFO              | SIZE  |
+| ADDR  | INFO              | BYTES |
 |-------+-------------------+-------|
 | 04000 | TILES             | 8192  | 256 8x8 4bit bg sprites (tiles) - #0 to #255
 | 06000 | SPRITES           | 8192  | 256 8x8 4bit fg sprites - #256 to #511
