@@ -10,7 +10,7 @@ V 03FF0 | PALETTE MAP       | 8     | 16 x 4bit color indexes (for palette swapp
 R 03FF8 | BORDER COLOR      | 1     | 4bit color value
 A 03FF9 | SCREEN OFFSET     | 2     | horz/vert screen offset [-128...+127]
 M 03FFB | MOUSE CURSOR      | 1     | sprite to use for mouse pointer
-| 03FFC | BLIT SEGMENT      | 1     |
+| 03FFC | BLIT SEGMENT      | 1     | ...
 | 03FFD | ... (reserved)    | 3     |
 '-----------------------------------'
 
