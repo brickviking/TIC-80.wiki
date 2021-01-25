@@ -71,10 +71,12 @@ represents a pixel)
    01234567             0x10 0x32 0x54 0x76
    89abcdef             0x98 0xba 0xdc 0xfe
 ```
-Sprites 0 to 255 are "background sprites" that can be part of a map; 256 to 511 are "foreground sprites" that cannot be on the map (but can still be drawn by other means.) Background sprites are also called "tiles".
+
+Sprites 0 to 255 are "background sprites" that can be part of a map; 256 to 511 are "foreground sprites" that cannot be on the map (but can still be drawn by `spr` and other means.) Background sprites are also called "tiles".
 
 # Map
-The map is a grid of 240x136 tiles. Each byte represents a single tile of the map. Like the sprites, the map's tiles are laid out from left to right, top to bottom row.
+
+The `MAP` is a grid of 240x136 tiles. Each byte represents a single tile of the map. Like the sprites, the map's tiles are laid out from left to right, top to bottom row. Convenience functions [mset](mset) and [mget](mget) are provided for working with map data.
 
 # Mouse
 ```
