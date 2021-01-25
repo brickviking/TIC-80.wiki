@@ -1,20 +1,23 @@
 ## SCN
 
-SCN() allows you to execute code between the drawing of each scan line, for example, to manipulate the palette.
+SCN() allows you to execute code _between_ the drawing of each scan line; for example, to manipulate the [palette](palette).  This makes it theoretically possible to use a different palette for every scan line.
 
 ### Parameters:
 
 * **scanLine** The next scan line to be drawn (0..135)
 
-Syntax:
+### Usage:
+
 ``` lua
 function SCN(scanLine)
   -- your code here
 end
 ```
 
-Following example creates all 256 possible shades of gray on screen, this can be done with any color.
-Example:
+### Example:
+
+The following example displays all 256 possible shades of gray. This can be done with any color.
+
 ``` lua
 -- title:  256 shades of gray
 -- author: Marcuss2, fixed by nesbox
