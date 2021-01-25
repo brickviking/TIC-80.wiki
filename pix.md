@@ -1,5 +1,5 @@
 ## pix
-pix  x y [color] -> color 
+`pix x y [color] -> color`
 
 ## Parameters:
 * **x** : x [coordinate](coordinate) of the pixel to write  
