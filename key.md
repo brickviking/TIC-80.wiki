@@ -5,7 +5,7 @@
 * **code** : the key code we want to check (1..65)
 
 ## Output:
-* **pressed* : key is pressed (true/false)
+* **pressed** : key is currently pressed (true/false)
 
 ```
 *** KEYCODES ***
