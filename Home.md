@@ -31,10 +31,10 @@
     Code             64KB of compressed code
     Bankswitching    Up to 8 banks in cart (PRO version only)
 
+### RAM Layout
+
 ```
 .-------------------------------------.
-|              RAM LAYOUT             |
-|-------------------------------------|
 | ADDR    | INFO              | SIZE  |
 |---------+-------------------+-------|
 | 0x00000 | VRAM              | 16KB  | screen, palette, etc.
