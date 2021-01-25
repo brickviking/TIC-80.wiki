@@ -1,8 +1,11 @@
 ## key
-key [**code**: 1..65] -> pressed
+`key [code] -> pressed`
 
 ## Parameters:
-* **code** : the key code we want to check
+* **code** : the key code we want to check (1..65)
+
+## Output:
+* **pressed* : key is pressed (true/false)
 
 ```
 *** KEYCODES ***
