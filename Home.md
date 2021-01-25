@@ -32,48 +32,23 @@
     Bankswitching    Up to 8 banks in cart (PRO version only)
 
 ```
-.-----------------------------------.
-|           16K VRAM LAYOUT         |
-|-----------------------------------|
-| ADDR  | INFO              | SIZE  |
-|-------+-------------------+-------|
-| 00000 | SCREEN            | 16320 | 240x136 = 32640 4bit pixels
-| 03FC0 | PALETTE           | 48    | 16 x 24bit RGB color values
-V 03FF0 | PALETTE MAP       | 8     | 16 x 4bit color indexes (for palette swapping of individual sprites)
-R 03FF8 | BORDER COLOR      | 1     | 4bit color value
-A 03FF9 | SCREEN OFFSET     | 2     | horz/vert screen offset [-128...+127]
-M 03FFB | MOUSE CURSOR      | 1     |
-| 03FFC | BLIT SEGMENT      | 1     |
-| 03FFD | ...               | 3     |
-'-----------------------------------'
+.-------------------------------------.
+|              RAM LAYOUT             |
+|-------------------------------------|
+| ADDR    | INFO              | SIZE  |
+|---------+-------------------+-------|
+| 0x00000 | VRAM              | 16KB  | screen, palette, etc.
+| 0x04000 | TILES             | 8KB   | background tiles
+| 0x06000 | SPRITES           | 8KB   | foreground sprites
+| 0x08000 | MAP               | 32KB  | 240x136 map cells (indexed by tile)
+| ...                                 |
+| 0x0FF8C | SFX / MUSIC       | ~16KB |
+| 0x14004 | PERSISTENT MEMORY | 1KB   | persistent storage (unique per cartridge)
+| ...                                 |
+| 0x14E04 | FREE RAM          | ~12KB |
+'-------------------------------------'
 
-.-----------------------------------.
-|           80K RAM LAYOUT          |
-|-----------------------------------|
-| ADDR  | INFO              | SIZE  |
-|-------+-------------------+-------|
-| 04000 | TILES             | 8192  | 256 8x8 4bit bg sprites (tiles) - #0 to #255
-| 06000 | SPRITES           | 8192  | 256 8x8 4bit fg sprites - #256 to #511
-| 08000 | MAP               | 32640 | 240x136 map cells - holds index of tile/sprite
-| 0FF80 | GAMEPADS          | 4     | state for 4 gamepads
-| 0FF84 | MOUSE             | 4     | mouse state X / Y / buttons / scroll
-| 0FF88 | KEYBOARD          | 4     | keyboard state, codes for 4 pressed buttons
-| 0FF8C | SFX STATE         | 16    |
-| 0FF9C | SOUND REGISTERS   | 72    | ...
-| 0FFE4 | WAVEFORMS         | 256   | 16 waveforms, each 32 x 4bit values
-| 100E4 | SFX               | 4224  | ...
-| 11164 | MUSIC PATTERNS    | 11520 | ...
-| 13E64 | MUSIC TRACKS      | 408   | ...
-| 13FFC | SOUND STATE       | 4     | ...
-| 14000 | STEREO VOLUME     | 4     |
-| 14004 | PERSISTENT MEMORY | 1024  | 256 32-bit values, unique per cartridge
-| 14404 | SPRITE FLAGS      | 512   |
-| 14604 | FONT              | 2048  |
-| 14E04 | ...               | 12796 |
-'-----------------------------------'
-```
-
-[Full memory layout specification](RAM)
+For more details see the [full memory layout specification](RAM).
 
 ## Console
 
