@@ -2,9 +2,13 @@
 
 SCN() allows you to execute code between the drawing of each scan line, for example, to manipulate the palette.
 
+### Parameters:
+
+* **scanLine** The next scan line to be drawn (0..135)
+
 Syntax:
 ``` lua
-function SCN(line)
+function SCN(scanLine)
   -- your code here
 end
 ```
