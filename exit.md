@@ -8,7 +8,7 @@ Interrupts program execution and returns to the console when the TIC function en
 
 ![Example](https://imgur.com/67HwOmp.gif)
 
-```
+```lua
 -- title:  exit API Command Demo (Lua)
 -- author: StinkerB06
 
