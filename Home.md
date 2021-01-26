@@ -1,7 +1,5 @@
 ![Logo](https://user-images.githubusercontent.com/13716824/93653165-a3560b00-fa0f-11ea-880b-550c7184ecbc.png)
 
-
-
 # TIC-80 tiny computer
 ### https://tic80.com
 
@@ -14,14 +12,14 @@ To make a retro styled game, the whole process of creation takes place under som
 || Detail |
 | --- | --- |
 | Resolution | 240x136 pixel [display](coordinate) |
-| Color | 16 color [palette](palette) (chosen from a 24-bit colorspace) |
+| Color | 16 color [palette](palette) (chosen from 24-bit colorspace) |
 | Input | 4 gamepads with 8 buttons / mouse / keyboard |
-| Sprites | 256 8x8 foreground sprites and 256 8x8 background tiles |
-| Map | 240x136 cells (8x8 sprites) (ie, 1920x1088 pixels) |
+| Sprites | 256 foreground sprites and 256 background tiles (8x8 pixel) |
+| Map | 240x136 tiles (ie, 1920x1088 pixels) |
 | Sound | 4 channels (with editable waveform envelopes) |
 | Code | Up to 64KB of compressed code |
 | Memory | 80kb of [RAM](ram) / 16KB of [VRAM](ram) |
-| Bankswitching |  Up to 8 [banks](sync) in cart (PRO version only) |
+| Bankswitching |  Up to 8 [banks](sync) in cart ([PRO version](pro-version) only) |
 
 
 ## Contents
