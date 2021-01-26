@@ -10,7 +10,7 @@
 * `help` - Show available commands
 * `vram` - Show 16K [VRAM](RAM) layout (0.80)
 * `ram` - Show 80K [RAM](RAM) layout
-* `exit` - Exit the application
+* `exit` / `quit` - Exit the application
 * `edit` - Switches to the code editor
 * `new [lua | moon | js | wren | fennel]` - Create new _Hello World_ cartridge
 * `load <cart> [sprites | map | cover | code | sfx | music | palette]` - Load cartridge <cart> from the local filesystem (there's no need to type the .tic extension). You can also load just the data (sprites, map etc) from another cart
@@ -18,16 +18,16 @@
 * `run` - Run current project
 * `resume` - Resume last loaded project
 * `eval` / `=` - run code
-* `dir` - Show list of local files
+* `dir` / `ls` - Show list of local files
 * `cd` - Change directory
 * `mkdir` - Make directory
-* `folder` - Open working directory in OS (Windows, Linux, MacOSX)
+* `folder` - Open working directory in OS (Windows, Linux, Mac OS)
 * `add` - Show file open dialog to add file to TIC
 * `del <file>` - Delete <file> from the filesystem
 * `get <file>` - Show file save dialog to download file
 * `export [html | native | sprites | cover | map | sfx | music]` - Export cart to HTML or as a native build, export sprites or cover as .gif images, or export sfx and music to wav files (0.80)
 * `import [sprites | cover | map]` - Import sprites or cover from .gif
-* `cls` - Clear screen
+* `cls` / `clear` - Clear screen
 * `demo` - Install demo carts
 * `version` - Show the current version (0.60.3)
 * `config [save | default]` - Show **config.tic** file editor, use **save** param to save current configuration, use **default** to edit default cart template
