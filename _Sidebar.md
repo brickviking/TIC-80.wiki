@@ -6,7 +6,7 @@
 * [Code Editor](Home#code-editor)
 * [Sprite Editor](Home#Sprite-editor)
 * [Map Editor](Home#map-editor)
-* [SFX Editor](Home#sfx-editor)
+* [SFX Editor](SFX-editor)
 * [Music Editor](Music-editor)
 
 ***
