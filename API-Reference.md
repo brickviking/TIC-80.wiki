@@ -2,9 +2,11 @@ You can download a quick API reference sheet suitable for viewing or printing he
 
 ### Callbacks
 
-* [TIC](tic) - **Required.** Main function. Called at 60 FPS.
-* [SCN](SCN) - Called before each scanline is rendered.
-* [OVR](OVR) - Called on every frame. You can draw things like a HUD on a separate layer (with a separate palette)
+Callbacks are functions that your game defines and that TIC-80 calls automatically.  Every game at a minimum must define a `TIC` function.
+
+* [TIC](tic) - The main update/draw callback. Called 60 times per second (60 FPS). **Required.**
+* [SCN](SCN) - Called before each scanline is rendered (allowing for things like palette swaps, etc). _Optional._
+* [OVR](OVR) - Called on every frame. You can draw things like a HUD on a separate layer (with a separate palette) _Optional._
 
 ### Functions
 
