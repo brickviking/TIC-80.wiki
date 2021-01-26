@@ -1,4 +1,8 @@
-## TIC coordinate system
+- [Coordinate system](#Coordinate-system)
+- [Border color](#border-color)
+
+
+## Coordinate system
 
 TIC-80 has a native screen resolution of 240 pixels wide by 136 pixels tall, giving an aspect ratio of 30:17. This resolution is maintained when resizing, so any reference in code is considered to be at this "virtual" resolution, regardless of window size or monitor resolution.
 
@@ -36,3 +40,11 @@ end
 ```
 
 
+## Border Color
+
+When the actual window size is not a perfect match to the aspect ratio a border will be drawn around the outside.  This border color can be modified by writing directly to `BORDER COLOR` in [RAM](ram):
+
+```lua
+-- set the border color to palette index 12
+poke(0x03FF8, 12)
+```
