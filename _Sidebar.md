@@ -24,7 +24,7 @@
 * [Hotkeys](Hotkeys)
 * [Console](Console)
 * [Code Editor](Home#code-editor)
-* [Sprite Editor](Home#Sprite-editor)
+* [Sprite Editor](Sprite-editor)
 * [Map Editor](Home#map-editor)
 * [SFX Editor](SFX-editor)
 * [Music Editor](Music-editor)
