@@ -2,7 +2,7 @@ All TIC-80 games use a palette of 16 colors drawn from 24-bit colorspace (16 mil
 
 ### Editing the Palette at Runtime
 
-You can customize the palette at run time using the [poke](poke) command and poking into the `PALETTE` area of [RAM](ram).
+You can customize the palette at run time using the [poke](poke) command and poking into the `PALETTE` area of [RAM](ram).  For more temporary swaps (within a palette) when rendering sprites you can [poke](poke) the `PALETTE MAP`.
 
 ### Displaying more than 16 Colors
 
