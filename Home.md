@@ -9,7 +9,7 @@ Built-in development tools include code, sprite, map, sound and music editors. A
 
 To make a retro styled game, the whole process of creation takes place under some technical limitations: 
 
-|| Detail |
+|| Specifications |
 | --- | --- |
 | Resolution | 240x136 pixel [display](coordinate) |
 | Color | 16 color [palette](palette) (chosen from 24-bit colorspace) |
