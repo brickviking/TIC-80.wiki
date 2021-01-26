@@ -2,7 +2,7 @@
 
 ***
 
-* [Console](Home#console)
+* [Console](Console)
 * [Code Editor](Home#code-editor)
 * [Sprite Editor](Home#Sprite-editor)
 * [Map Editor](Home#map-editor)
