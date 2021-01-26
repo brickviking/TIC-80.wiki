@@ -1,4 +1,4 @@
-All TIC-80 games uses a palette of 16 colors drawn from a 24-bit colorspace (up to 16 million possible colors).  The TIC-80 default palette for all new cartridges is [SWEETIE-16](https://lospec.com/palette-list/sweetie-16).  You can edit the game's starting palette using the [Sprite Editor](sprite-editor).  
+All TIC-80 games use a palette of 16 colors drawn from 24-bit colorspace (16 million possible colors).  The TIC-80 default palette for all new cartridges is [SWEETIE-16](https://lospec.com/palette-list/sweetie-16).  The game's starting palette can be modified using the [Sprite Editor](sprite-editor).  
 
 ### Editing the Palette at Runtime
 
