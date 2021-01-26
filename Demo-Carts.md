@@ -1,4 +1,9 @@
-## Lua Demo Cart
+- [Lua](#lua)
+- [Wren](#wren)
+- [Fennell](#fennel)
+
+
+## Lua
 ```lua
 
 -- title:  game title
@@ -25,7 +30,7 @@ end
 
 ```
 
-## Wren Demo Cart
+## Wren 
 
 ```js
 
@@ -65,7 +70,7 @@ class Game is TIC{
 }
 ```
 
-## Fennel Demo Cart
+## Fennel 
 
 
 ```fennel
