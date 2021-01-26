@@ -1,9 +1,9 @@
-![Logo](https://user-images.githubusercontent.com/13716824/93653165-a3560b00-fa0f-11ea-880b-550c7184ecbc.png)
+<!-- to resize -->
+# <img alt="Logo" src="https://user-images.githubusercontent.com/13716824/93653165-a3560b00-fa0f-11ea-880b-550c7184ecbc.png" width="100" valign="middle"> TIC-80 tiny computer
 
-# TIC-80 tiny computer
-### https://tic80.com
+### 
 
-**TIC-80 is a fantasy computer which you can use to make, play, and share tiny games.**
+**TIC-80 is a fantasy computer which you can use to make, play, and share tiny games. [https://tic80.com](https://tic80.com)**
 
 Built-in development tools include code, sprite, map, sound and music editors. Along with the command line tools this provides everything you need to create a mini retro game. Once your game is finished you can export it to a cartridge file, which can be stored and uploaded to the [TIC-80 website](https://tic80.com/). Alternatively, it can be packed into a stand-alone player that works on all popular platforms and can be distributed as you wish. 
 
@@ -22,7 +22,7 @@ To make a retro styled game, the whole process of creation takes place under som
 | Bankswitching |  Up to 8 [banks](sync) in cart ([PRO version](pro-version) only) |
 
 
-## Contents
+### Table of Contents
 
 1. [Console](#console)
 1. [Code Editor](#code-editor)
