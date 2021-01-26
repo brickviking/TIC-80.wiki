@@ -1,7 +1,7 @@
 [Home](Home)<br>
 [Website &rarr;](https://tic80.com)
 
-**Using TIC-80**
+**Tools**
 
 * [Console](Console)
 * [Code Editor](Home#code-editor)
@@ -14,7 +14,7 @@
 
 ---
 
-**Reference**
+**Platform**
 
 * [Display](display)
 * [RAM & VRAM](RAM)
@@ -34,7 +34,7 @@
 
 ---
 
-**[API Reference](API-Reference)**
+**[API Documentation](API-Reference)**
 
 * [Callbacks](API-Reference#callbacks)
 * [Drawing](API-Reference#drawing)
@@ -46,7 +46,7 @@
 
 ---
 
-**Every API function**
+**All API functions**
 
 * [TIC](tic)
 * [SCN](SCN)
