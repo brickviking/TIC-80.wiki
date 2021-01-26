@@ -20,7 +20,7 @@ To make a retro styled game, the whole process of creation takes place under som
 | Sound | 4 channels (with editable waveform envelopes) |
 | Code | Up to 64KB of compressed code |
 | Memory | 80kb of [RAM](ram) / 16KB of [VRAM](ram) |
-| Bankswitching |  Up to 8 [banks](sync) in cart ([PRO version](pro-version) only) |
+| Bankswitching |  Up to 8 [banks](Bankswitching) in cart ([PRO version](pro-version) only) |
 
 
 ### Table of Contents
