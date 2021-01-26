@@ -6,7 +6,7 @@ You can alter the palette at runtime using the [poke](poke) command and poking i
 
 ### Displaying more than 16 Colors
 
-By combining [poke](poke) and [SCN](SCN) creatively you can potentially display up to 2,176 colors simultaneously (16 colors x 136 scanlines).  Each scanline is still restricted to 16 colors though.
+By combining [poke](poke) and [SCN](SCN) creatively you can potentially display up to 2,176 colors on screen simultaneously (16 colors x 136 scanlines).  As always, each scanline is still restricted to 16 colors.
 
 ### Changing Colors in the Code Editor
 
