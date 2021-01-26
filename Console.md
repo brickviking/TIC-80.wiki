@@ -1,8 +1,12 @@
 ## Console
 
+- [Available Commands](#available-commands)
+- [Evaluating Code](#evaluating-code)
+
 ![Console Demo](https://raw.githubusercontent.com/wiki/nesbox/tic.computer/images/console.gif)
 
 ### Available Commands
+
 * `help` - Show available commands
 * `vram` - Show 16K [VRAM](RAM) layout (0.80)
 * `ram` - Show 80K [RAM](RAM) layout
@@ -13,6 +17,7 @@
 * `save <cart>` - Save cartridge <cart> to the local filesystem, use `.lua / .js / .moon` cart extension to save it in text format **[PRO version]**
 * `run` - Run current project
 * `resume` - Resume last loaded project
+* `eval` / `=` - run code
 * `dir` - Show list of local files
 * `cd` - Change directory
 * `mkdir` - Make directory
@@ -30,3 +35,14 @@
 * `menu` - Show game menu where you can setup keyboard/gamepad buttons mapping (0.80)
 
 For those operating systems that support it, tab completion and command history is available in the console.
+
+### Evaluating Code
+
+You can also evaluate code from the console using [eval](eval). To log the results use [trace](trace).  
+
+```
+> eval trace("Hello World")
+Hello World
+> eval trace(2+2)
+4
+```
