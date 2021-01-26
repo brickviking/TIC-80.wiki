@@ -21,6 +21,10 @@ poke4(PALETTE_MAP * 2 + blue, blue) -- swap them back
 
 By combining [poke](poke) and [SCN](SCN) creatively you can potentially display up to 2,176 colors on screen simultaneously (16 colors x 136 scanlines).  As always, each scanline is still restricted to 16 colors.
 
+Example:
+
+- [Sky gradient](Sky-gradient)
+
 ### Changing Colors in the Code Editor
 
 Colors used in the code editor can be configured using the console [config](console) command.
