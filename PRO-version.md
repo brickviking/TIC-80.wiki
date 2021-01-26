@@ -4,5 +4,5 @@ For users who can't spend the money, we made it easy to build the PRO version fr
 
 To learn more:
 
-- https://github.com/nesbox/TIC-80#pro-version
+- [What features does PRO include?](https://github.com/nesbox/TIC-80#pro-version)
 - [Download from itch.io](https://nesbox.itch.io/tic80)
