@@ -3,7 +3,8 @@
 
 ### 
 
-**TIC-80 is a fantasy computer which you can use to make, play, and share tiny games. [https://tic80.com](https://tic80.com)**
+TIC-80 is a **FREE** and **OPEN SOURCE** fantasy computer for making, playing and sharing tiny games.
+**[https://tic80.com](https://tic80.com)**
 
 Built-in development tools include code, sprite, map, sound and music editors. Along with the command line tools this provides everything you need to create a mini retro game. Once your game is finished you can export it to a cartridge file, which can be stored and uploaded to the [TIC-80 website](https://tic80.com/). Alternatively, it can be packed into a stand-alone player that works on all popular platforms and can be distributed as you wish. 
 
