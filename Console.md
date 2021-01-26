@@ -1,7 +1,7 @@
-## Console
-
 - [Available Commands](#available-commands)
 - [Evaluating Code](#evaluating-code)
+
+---
 
 ![Console Demo](https://raw.githubusercontent.com/wiki/nesbox/tic.computer/images/console.gif)
 
