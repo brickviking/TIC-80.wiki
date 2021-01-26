@@ -93,51 +93,9 @@ To enable [mouse input](mouse-input) only (and disable gamepad/keyboard input) a
 
 Using a unique saveid for your game will keep pmem instead of relying on MD5 hash.
 
-You can download a quick function reference sheet suitable for viewing or printing here: [PDF](https://cdn.discordapp.com/attachments/290475506875367424/504321039732310031/tic80_reference.pdf) or [PNG](https://wow.thanos.church/i/9hx9.png)
-### Special Functions
-* [TIC](tic) - Main function called at 60 fps
-* [SCN](SCN) - Called on every line render, has one parameter
-* [OVR](OVR) - Called on every frame. You can draw things like a HUD on a separate layer (with own palette)
+Please see [API Reference](API-Reference) for a full list of built-in functions or to download
+a quick function reference cheat sheet.
 
-### Functions
-* [print](print) - Print string with system font
-* [font](font) - Print string with font defined in foreground sprites
-* [clip](clip) - Set screen clipping region
-* [cls](cls) - Clear the screen
-* [pix](pix) - Set/Get pixel color on the screen
-* [line](line) - Draw line
-* [rect](rect) - Draw filled rectangle
-* [rectb](rectb) - Draw rectangle border
-* [circ](circ) - Draw filled circle
-* [circb](circb) - Draw circle border
-* [spr](spr) - Draw sprite by ID, can be rotated or flipped
-* [btn](btn) - Get gamepad button state in current frame
-* [btnp](btnp) - Get gamepad button state according to previous frame
-* [sfx](sfx) - Play SFX by ID on specific channel
-* [key](key) - Get keyboard button state in current frame
-* [keyp](keyp) - Get keyboard button state relative to previous frame
-* [map](map) - Draw map region on the screen
-* [mget](mget) - Get map tile index
-* [mset](mset) - Set map tile index
-* [music](music) - Play music track by ID
-* [peek](peek) - Read a byte value from RAM
-* [poke](poke) - Write a byte value to RAM
-* [peek4](peek4) - Read a half byte value from RAM
-* [poke4](poke4) - Write a half byte value to RAM
-* [reset](reset) - Reset game to initial state (0.60)
-* [memcpy](memcpy) - Copy bytes in RAM
-* [memset](memset) - Set byte values in RAM
-* [pmem](pmem) - Save integer value to persistent memory
-* [trace](trace) - Trace string to the Console
-* [time](time) - Returns how many milliseconds have passed since game started
-* [tstamp](tstamp) - Returns the current Unix timestamp in seconds (0.80)
-* [mouse](mouse) - Get XY and press state of mouse/touch
-* [sync](sync) - Copy modified sprites/map to the cartridge
-* [tri](tri) - Draw filled triangle
-* [textri](textri) - Draw triangle filled with texture
-* [exit](exit) - Interrupt program and return to console
-* [fget](fget) - Returns sprite flag (0.80)
-* [fset](fset) - Set sprite flag (0.80)
 
 ### Using external code editors
 
