@@ -2,7 +2,20 @@ All TIC-80 games use a palette of 16 colors drawn from 24-bit colorspace (16 mil
 
 ### Altering the Palette at Runtime
 
-You can alter the palette at runtime using the [poke](poke) command and poking into the `PALETTE` and `PALETTE MAP` areas of [VRAM](ram).  For more temporary swaps (within a palette) while rendering sprites `PALETTE MAP` is your friend.
+You can alter the palette at runtime using the [poke](poke) command and poking into the `PALETTE` area of [VRAM](ram).  You can replace the whole palette this way, or just a single color.
+
+### Swapping Palette Colors when Rendering Sprites
+
+For more temporary swaps (within a palette) `PALETTE MAP` [RAM](ram) is what you need.  Let's say we have a sprite that's largely blue but now we'd like a variant that's red (replacing all the blue pixels with red). We don't need a second sprite for this - we can just update the palette map.
+
+```lua
+PALETTE_MAP = 0x3FF0
+blue = 9
+red = 2 
+poke4(PALETTE_MAP * 2 + blue, red) -- swap the colors
+-- draw the sprite
+poke4(PALETTE_MAP * 2 + blue, blue) -- swap them back
+```
 
 ### Displaying more than 16 Colors
 
