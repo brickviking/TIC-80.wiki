@@ -611,7 +611,9 @@ export TIC=->
 ```
 
 ## <a name="peek4-and-poke4"></a>`peek4` and `poke4`
-Also see [this](https://github.com/nesbox/TIC-80/blob/fd3f316b1df7de867ed87a9f058ce921acee52e8/src/tools.h#L27).
+
+**Update:** [peek4](peek4) and [poke4](poke4) are now built-in API functions.
+
 ```js
 // script: js
 function peek4(address){
