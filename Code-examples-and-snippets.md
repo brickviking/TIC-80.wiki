@@ -254,6 +254,9 @@ function TIC() end
 ```
 
 ## Simple Sprite Flags
+
+**Update:** [fset](fset) and [fget](fget) are now built-in API functions and the Sprite Editor also supports setting flags during editing.
+
 ``` lua
 FLAGS={}
 function fset(i,f,v)
