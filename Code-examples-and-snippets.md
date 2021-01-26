@@ -7,12 +7,10 @@
 1. [Pal function](#pal-function)
 1. [Shake screen](#shake-screen)
 1. [Trace all global variables](#trace-all-global-variables-by-al-rado)
-1. [Simple Sprite Flags](#simple-sprite-flags)
 1. [Set/Get spritesheet pixel](#setget-spritesheet-pixel)
 1. [Draw circle function](#draw-circle-function)
 1. [Draw ellipse function on Moonscript](#draw-ellipse-function-on-moonscript)
 1. [Draw Bézier curves on Moonscript](#draw-bézier-curves-on-moonscript)
-1. [peek4 and poke4](#peek4-and-poke4)
 1. [BrainF**k on Moonscript](#brainfk-on-moonscript)
 1. [Some code snippets made by Raidez (contains useful class for: collision (rectangle and circle), sprite, menu)](https://itch.io/t/63610/some-code-snippets)
 1. [Perlin Noise](https://gist.github.com/AnastasiaDunbar/d1ec3f0f678a00ddc5947b1a3fdd10ea)
@@ -21,10 +19,19 @@
 1. [Sample RGB Color RAM Address](https://github.com/nesbox/TIC-80/wiki/Sample-RGB-Color-RAM-Address)
 1. [Text Only Game](#text-only-game)
 1. [Javascript palette functions](https://github.com/nesbox/TIC-80/wiki/code-examples-and-snippets#javascript-palette-functions)
-1. [Pre 0.80 mouse scroll](#mouse-scroll)
 1. [Interpolation functions](#interpolation-functions)
 1. [Normally distributed random number generator](#normal-random-number)
 1. [Sky gradient](https://github.com/nesbox/TIC-80/wiki/Sky-gradient)
+
+### For older versions of TIC-80
+
+The latest version of TIC-80 supports all of these things with built-in API functions.
+
+1. [Pre 0.80 mouse scroll](#mouse-scroll)
+1. [peek4 and poke4](#peek4-and-poke4)
+1. [Simple Sprite Flags](#simple-sprite-flags)
+
+
 ## Load string palette
 Useable with palette string defined in [palette page](https://github.com/nesbox/tic.computer/wiki/palette)
 ``` lua
