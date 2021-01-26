@@ -24,7 +24,6 @@ To make a retro styled game, the whole process of creation takes place under som
 
 ## Contents
 
-1. [RAM layout](#ram-layout)
 1. [Console](#console)
 1. [Code Editor](#code-editor)
 1. [Sprite Editor](#sprite-editor)
@@ -37,25 +36,7 @@ To make a retro styled game, the whole process of creation takes place under som
 1. [Mods](#mods)
 
 
-### RAM Layout
 
-```
-.-------------------------------------.
-| ADDR    | INFO              | SIZE  |
-|---------+-------------------+-------|
-| 0x00000 | VRAM              | 16KB  | screen, palette, etc.
-| 0x04000 | TILES             | 8KB   | background tiles
-| 0x06000 | SPRITES           | 8KB   | foreground sprites
-| 0x08000 | MAP               | 32KB  | 240x136 map cells (indexed by tile)
-| ...                                 |
-| 0x0FF8C | SFX / MUSIC       | ~16KB |
-| 0x14004 | PERSISTENT MEMORY | 1KB   | persistent storage (unique per cartridge)
-| ...                                 |
-| 0x14E04 | FREE RAM          | ~12KB |
-'-------------------------------------'
-```
-
-For more details see the [full memory layout specification](RAM).
 
 ## Console
 
