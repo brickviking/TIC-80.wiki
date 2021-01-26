@@ -1,6 +1,6 @@
-* [Home](Home)
+[Home](Home)
 
-***
+**Using TIC-80**
 
 * [Console](Console)
 * [Code Editor](Home#code-editor)
@@ -9,13 +9,15 @@
 * [SFX Editor](SFX-editor)
 * [Music Editor](Music-editor)
 
-***
+---
+
+**Reference**
 
 * [Display](display)
-* [RAM](RAM)
+* [RAM & VRAM](RAM)
 * [Palette](palette)
 * [.TIC File Format](TIC-File-Format)
-* [BPP](https://github.com/nesbox/TIC-80/wiki/BPP)
+* [Bits per Pixel (BPP)](BPP)
 
 ---
 
