@@ -1,5 +1,4 @@
 [Home](Home)<br>
-[Website &rarr;](https://tic80.com)
 
 **TIC-80 Platform**
 
@@ -12,12 +11,12 @@
 
 **API Documentation**
 
-* [Core Callbacks](API-Reference#callbacks)
-* [Drawing](API-Reference#drawing)
-* [Input](API-Reference#input)
-* [Sound](API-Reference#sound)
-* [Memory](API-Reference#memory)
-* [Utils](API-Reference#utilities) & [System](API-Reference#system) 
+> [Callbacks](API-Reference#callbacks) |
+ [Drawing](API-Reference#drawing)  |
+ [Input](API-Reference#input)  |
+ [Sound](API-Reference#sound)  |
+ [Memory](API-Reference#memory)  |
+ [Utility](API-Reference#utilities) | [System](API-Reference#system) 
 
 
 **Built-in Tools**
