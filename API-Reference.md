@@ -2,7 +2,7 @@ You can download a quick API reference sheet suitable for viewing or printing he
 
 ### Callbacks
 
-* [TIC](tic) - Main function. Called at 60 FPS.
+* [TIC](tic) - **Required.** Main function. Called at 60 FPS.
 * [SCN](SCN) - Called before each scanline is rendered.
 * [OVR](OVR) - Called on every frame. You can draw things like a HUD on a separate layer (with a separate palette)
 
