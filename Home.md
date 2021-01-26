@@ -35,15 +35,15 @@ To make a retro styled game, the whole process of creation takes place under som
 1. [Mods](#mods)
 
 
-
-
 ## Console
 
 ![Console Demo](https://raw.githubusercontent.com/wiki/nesbox/tic.computer/images/console.gif)
 
-The Console provides a command line interface to many common commands such as changing folders, creating and saving cartridges, etc. It's similar to Mac OS Terminal or Windows Command Prompt, but specifically suited for doing TIC-80 related development.  For those operating systems that support it, tab completion and command history is available in the console.  Type `help` to get started or review the [full list of commands](Console#available-commands).
+The Console provides a command line interface to many common commands such as changing folders, creating and saving cartridges, etc. It's similar to Mac OS Terminal or Windows Command Prompt, but specifically suited for doing TIC-80 related development.    Type `help` to get started or review the [full list of commands](Console#available-commands).
 
-[Learn more about Console](Console).
+- For those operating systems that support it, tab completion and command history is available.
+
+[Learn more about the Console](Console).
 
 
 
