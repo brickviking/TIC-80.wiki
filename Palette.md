@@ -1,11 +1,14 @@
-The TIC-80 default palette for new cartridges is [SWEETIE-16](https://lospec.com/palette-list/sweetie-16).  You can edit the game palette using the [Sprite Editor](sprite-editor).  
+All TIC-80 games uses a palette of 16 colors drawn from a 24-bit colorspace (up to 16 million possible colors).  The TIC-80 default palette for all new cartridges is [SWEETIE-16](https://lospec.com/palette-list/sweetie-16).  You can edit the game palette using the [Sprite Editor](sprite-editor).  
 
-### Editing the palette at runtime
+### Editing the Palette at Runtime
 
 You can customize the palette at run time using the [poke](poke) command and poking into the `PALETTE` area of [RAM](ram).
 
+### Displaying more than 16 Colors
 
-### Changing colors in the Code Editor
+By combining [poke](poke) and [SCN](SCN) creatively you can potentially display up to 2,176 colors simultaneously (16 colors x 136 scanlines).  Each scanline is still restricted to 16 colors though.
+
+### Changing Colors in the Code Editor
 
 Colors used in the code editor can be configured using the console [config](console) command.
 
