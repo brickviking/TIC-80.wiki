@@ -23,7 +23,7 @@ The 16-bit size value is stored in [little-endian](https://en.wikipedia.org/wiki
 
 Certain chunk types are of fixed size, for example the sprite sheets and map, and these are zero-extended such that sprite pixels and map cells have a zero value. 
 
-The following chunk types may have up to 8 [banks](bank switching):
+The following chunk types may have up to 8 [banks](bankswitching):
 
 - Tiles
 - Sprites
