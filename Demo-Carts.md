@@ -1,7 +1,7 @@
 - [Lua](#lua)
 - [Wren](#wren)
 - [Fennell](#fennel)
-- [Javascript](#javascript)
+- [JavaScript](#javascript)
 
 ## Lua
 ```lua
@@ -98,7 +98,7 @@ class Game is TIC{
 
 ## JavaScript
 
-```
+```js
 // title:  game title
 // author: game developer
 // desc:   short description
