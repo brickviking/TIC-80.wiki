@@ -30,7 +30,6 @@ To make a retro styled game, the whole process of creation takes place under som
 1. [Map Editor](#map-editor)
 1. [SFX Editor](#sfx-editor)
 1. [Music Editor](#music-editor)
-1. [Hotkeys](#hotkeys)
 1. [Supported Platforms](#supported-platforms)
 1. [Mods](#mods)
 
@@ -125,31 +124,7 @@ TIC-80 allows up to 8 **tracks** that act like separate pieces of music. The mus
 
 [Learn more about the music editor](Music-editor).
 
-## Hotkeys
 
-    ESC                     switch console/editor
-    ALT+~                   show console
-    ALT+1/F1                show code editor
-    ALT+2/F2                show sprite editor
-    ALT+3/F3                show map editor
-    ALT+4/F4                show sfx editor
-    ALT+5/F5                show music editor
-    CTRL+PGUP/PGDOWN        switch to previous/next editor mode (0.70.0)
-    F11/ALT+ENTER           fullscreen/window mode
-    CTRL+R/ENTER            run current project
-    CTRL+X/C/V              cut/copy/paste in the editors
-    CTRL+S                  save cart
-    ARROWS                  navigate in sprite editor, move map in map editor, navigate music tracker
-    SHIFT                   show spritesheet in map editor
-    CTRL+Z/Y                undo/redo changes
-    CTRL+F                  find in code editor
-    CTRL+G                  go to line in code editor
-    CTRL+O                  show code outline
-    F6                      toggle CRT filter
-    F7                      assign cover image
-    F8                      take a screenshot
-    F9                      start/stop GIF video recording
-    SHIFT+ENTER             play pattern from cursor position in the music editor
 
 ## Supported Platforms
 
