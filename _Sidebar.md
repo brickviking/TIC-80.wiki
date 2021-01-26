@@ -1,7 +1,7 @@
 [Home](Home)<br>
 [Website &rarr;](https://tic80.com)
 
-**Tools**
+**Built-in Tools**
 
 * [Console](Console)
 * [Code Editor](Home#code-editor)
