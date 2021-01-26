@@ -1,5 +1,7 @@
 ## tstamp
-tstamp    -> The current unix timestamp in seconds. (0.80)
+`tstamp    -> The current unix timestamp in seconds.`
+
+_This API was added in version 0.80._
 
 ## Output:
 * **seconds** : the number of _seconds_ that have passed since January 1st, 1970. 
