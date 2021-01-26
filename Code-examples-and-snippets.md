@@ -26,10 +26,10 @@
 
 The latest version of TIC-80 supports all of these things with built-in API functions.
 
-1. [Pre 0.80 mouse scroll](#mouse-scroll)
+1. [Mouse Scroll](#mouse-scroll)
 1. [Peek and Poke Nibbles](#peek4-and-poke4) `peek4` and `poke4`
-1. [Simple Sprite Flags](#simple-sprite-flags) `fset` and `fget`
-1. [Draw circle function](#draw-circle-function)
+1. [Sprite Flags](#simple-sprite-flags) `fset` and `fget`
+1. [Draw circles](#draw-circle-function) `circ` and `circb`
 
 
 ## Load string palette
