@@ -197,6 +197,8 @@ Below the tool set is a color selector with 16 colors. Starting the system or a 
 
 ![Map Editor Demo](https://github.com/Redstoners/random/blob/master/tic-80/map_editor_demo.gif?raw=true)
 
+[Learn more about the Map Editor](Map-Editor).
+
 ## SFX Editor
 
 ![SFX Editor Screen Capture](http://i.imgur.com/DBkl0C0.gif)
