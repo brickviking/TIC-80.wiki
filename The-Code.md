@@ -27,12 +27,13 @@ The full list of metadata tag:
 -- saveid: MyAwesomeGame                  -- Allows save data to be shared within multiple games on a copy of TIC.
 ```
 
-NOTES:
-
 #### `title` and `author` tags
 
 The `title` and `author` tags (as well as a cover image) are **required** for uploading to the official website.
 
+#### `desc` tags
+
+Should include a short description of your game.
 
 #### `script` tag
 
