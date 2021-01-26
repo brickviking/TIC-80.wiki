@@ -6,7 +6,7 @@ You can alter the palette at runtime using the [poke](poke) command and poking i
 
 ### Swapping Palette Colors when Rendering Sprites
 
-For more temporary swaps (within a palette) `PALETTE MAP` [RAM](ram) is what you need.  Let's say we have a sprite that's largely blue but now we'd like a variant that's red (replacing all the blue pixels with red). We don't need a second sprite for this - we can just update the palette map.
+For more temporary swaps (within a palette) `PALETTE MAP` [VRAM](ram) is what you need.  Let's say we have a sprite that's largely blue but now we'd like a variant that's red (replacing all the blue pixels with red). We don't need a second sprite for this - we can just update the palette map.
 
 ```lua
 PALETTE_MAP = 0x3FF0
