@@ -27,6 +27,7 @@
 * [Build instructions](build-instructions)
 * [Changelog &rarr;](https://github.com/nesbox/tic.computer/releases)
 
+---
 
 **[API Reference](API-Reference)**
 
@@ -40,7 +41,7 @@
 
 ---
 
-**All API functions**
+**Every API function**
 
 * [TIC](tic)
 * [SCN](SCN)
