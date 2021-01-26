@@ -85,6 +85,8 @@ A number at top left shows the selected sprite index. On the far left is a brush
 
 Below the tool set is a color selector with 16 colors. Starting the system or a new cart initializes the palette to the default **DB16**. On the right is an RGB editor button for the palette colors.
 
+[Learn more about the Sprite Editor](sprite-editor).
+
 ## Map Editor
 
 ![Map Editor Demo](https://github.com/Redstoners/random/blob/master/tic-80/map_editor_demo.gif?raw=true)
