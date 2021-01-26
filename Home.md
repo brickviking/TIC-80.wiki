@@ -50,16 +50,16 @@ The Console provides a command line interface to many common commands such as ch
 
 ![Code Editor Demo](https://raw.githubusercontent.com/wiki/nesbox/tic.computer/images/code.gif)
 
-TIC-80 includes a powerful built-in code editor and supports using [several different languages](the-code#languages) for game development.  It's also easy to use an [external editor](external-editor) of your choice, such as VS Code, Atom, etc.
+TIC-80 includes a powerful built-in code editor to assist with game development.   It's entirely possible to design, code, and maintain a game without ever leaving the TIC-80 environment.
 
-- Supported languages: [Lua](https://www.lua.org),
+- Multiple supported languages: [Lua](https://www.lua.org),
   [Moonscript](https://moonscript.org),
   [Javascript](https://developer.mozilla.org/en-US/docs/Web/JavaScript),
   [Wren](http://wren.io/), [Fennel](https://fennel-lang.org), and
   [Squirrel](http://www.squirrel-lang.org).
+- It's also easy to use an [external editor](external-editor) such as VS Code, Atom, etc. if that is your preference.
 
 Before getting started you may want to [learn a bit more about the code](the-code) or review our detailed [API Reference](API-Reference).
-
 
 
 ## Sprite Editor
