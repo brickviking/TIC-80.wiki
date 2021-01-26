@@ -1,7 +1,18 @@
 - [Lua](#lua)
 - [Wren](#wren)
-- [Fennell](#fennel)
+- [Fennel](#fennel)
 - [JavaScript](#javascript)
+
+---
+
+### Starting with a New Cartridge
+
+You don't need to copy and paste any of these - every new cartridge starts with the demo program. For example use the [Console](console) and just type:
+
+- `new lua`
+- `new fennel`
+- `new js`
+- `new wren`
 
 ## Lua
 ```lua
