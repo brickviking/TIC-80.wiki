@@ -54,8 +54,11 @@ This represents the code, in [ASCII](https://en.wikipedia.org/wiki/ASCII) text f
 
 Note: 0.80 removed support for code banks. As a workaround, it loads each individual bank with a newline separated between them, starting at bank 7 (which appears at the top) and working backwards to bank 0. The bank number is otherwise considered deprecated with this chunk type.
 
-## Flags (0x06) (added 0.80)
+## Flags (0x06) 
+
 This represents the sprite flags data. This is copied to RAM at `0x14404`...`0x14603`.
+
+_This chunk type was added with version 0.80._
 
 ## SFX (0x09)
 This represents the sound effect data. This is copied to RAM at`0x100E4`...`0x11163`.
@@ -78,10 +81,19 @@ In 0.80, it is automatically converted to a new format used by type 15 (`0x0F`).
 ## Music Tracks (0x0E)
 This represents the music track data. This is copied to RAM at `0x13E64`...`0x13FFB`.
 
-## Music Patterns (0x0F) (added 0.80)
+## Music Patterns (0x0F) 
+
 This represents the music pattern data. This is copied to RAM at `0x11164`...`0x13E63`. This is a new variation with support for effect commands.
 
-## Code (Compressed)  (0x10) (added 0.80)
+_This chunk type was added with version 0.80._
+
+
+## Code (Compressed)  (0x10)
+
 This represents the code, but compressed with ZLIB. If the code editor goes beyond the 64K chunk limit, TIC-80 will compress the code so long as the compressed result never goes above 64K. The bank bits are ignored.
 
-Any chunk type not described above is reserved for future use.
+_This chunk type was added with version 0.80._
+
+### All other chunk types
+
+Any chunk type not listed above is reserved for future use.
