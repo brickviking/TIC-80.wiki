@@ -4,8 +4,8 @@
 **TIC-80 Platform**
 
 * [Display](display)
-* [RAM & VRAM](RAM)
-* [Palette](palette)
+* [RAM & VRAM layout](RAM)
+* [Palettes](palette)
 * [.TIC File Format](TIC-File-Format)
 * [Bits per Pixel (BPP)](BPP)
 
@@ -17,8 +17,7 @@
 * [Input](API-Reference#input)
 * [Sound](API-Reference#sound)
 * [Memory](API-Reference#memory)
-* [Utilities](API-Reference#utilities)
-* [System](API-Reference#system)
+* [Utils](API-Reference#utilities) & [System](API-Reference#system) 
 
 
 **Built-in Tools**
