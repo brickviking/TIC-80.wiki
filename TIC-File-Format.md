@@ -23,6 +23,16 @@ The 16-bit size value is stored in [little-endian](https://en.wikipedia.org/wiki
 
 Certain chunk types are of fixed size, for example the sprite sheets and map, and these are zero-extended such that sprite pixels and map cells have a zero value. Other chunks ignore the `B` bank bits as described previously.
 
+The following chunk types may have up to 8 banks:
+
+- Tiles
+- Sprites
+- Map
+- SFX
+- Music
+- Palette
+- Flags
+
 The following numbers are based on the `ChunkType` enum in [cart.c](https://github.com/nesbox/TIC-80/blob/21b84d1f714966422228cbbb492e26dce250d26e/src/cart.c#L28):
 
 ## Tiles (0x01)
