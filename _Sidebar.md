@@ -14,10 +14,19 @@
 * [Display](display)
 * [RAM](RAM)
 * [Palette](palette)
-* [*.tic File Format](TIC-File-Format)
+* [.TIC File Format](TIC-File-Format)
 * [BPP](https://github.com/nesbox/TIC-80/wiki/BPP)
 
-***
+---
+
+* [Tutorials](tutorials)
+* [Code examples and snippets](code-examples-and-snippets)
+* [Libraries](libraries)
+* [Tools](tools)
+* [Demo Carts](Demo-Carts)
+* [Build instructions](build-instructions)
+* [Changelog &rarr;](https://github.com/nesbox/tic.computer/releases)
+
 
 **[API Reference](API-Reference)**
 
@@ -30,6 +39,8 @@
 * [System](API-Reference#system)
 
 ---
+
+**All API functions**
 
 * [TIC](tic)
 * [SCN](SCN)
@@ -71,12 +82,3 @@
 * [tri](tri)
 * [textri](textri) (0.46)
 
----
-
-* [Tutorials](tutorials)
-* [Code examples and snippets](code-examples-and-snippets)
-* [Libraries](libraries)
-* [Tools](tools)
-* [Changelog](https://github.com/nesbox/tic.computer/releases)
-* [Build instructions](build-instructions)
-* [Demo Carts](Demo-Carts)
