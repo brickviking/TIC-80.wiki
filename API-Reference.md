@@ -2,7 +2,7 @@ You can download a quick API reference sheet suitable for viewing or printing he
 
 ### Callbacks
 
-Callbacks are functions that your game defines and that TIC-80 calls automatically.  Every game at a minimum must define a `TIC` function.
+Callbacks are functions that your game defines and that TIC-80 calls automatically.  Every game at a minimum must define a `TIC()` function.
 
 * [TIC()](tic) - The main update/draw callback. Called 60 times per second (60 FPS). **Required.**
 * [SCN(line)](SCN) - Called before each scanline is painted (allowing for things like per line palette swaps, etc). _Optional._
