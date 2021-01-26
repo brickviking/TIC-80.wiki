@@ -8,6 +8,7 @@
 * [Map Editor](Home#map-editor)
 * [SFX Editor](SFX-editor)
 * [Music Editor](Music-editor)
+* [Command Line Arguments](Command-line-arguments)
 
 ---
 
