@@ -1504,6 +1504,9 @@ function visualizePalette(string){ //Normal TIC-80 palette string as a parameter
 ```
 
 ## Mouse scroll
+
+**Update:** Mouse scroll can now be retrieved easily via the [mouse](mouse) API function.
+
 Returns mouse Y-scroll as an integer from -32 to +31
 ``` lua
 function mscroll()
