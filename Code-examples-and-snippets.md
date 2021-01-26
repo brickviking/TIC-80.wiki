@@ -257,7 +257,9 @@ trace("---------------------")
 
 print("See all global variables in console!")
 
-function TIC() end
+function TIC() 
+  exit()
+end
 ```
 
 ## Simple Sprite Flags
