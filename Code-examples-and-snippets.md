@@ -8,7 +8,6 @@
 1. [Shake screen](#shake-screen)
 1. [Trace all global variables](#trace-all-global-variables-by-al-rado)
 1. [Set/Get spritesheet pixel](#setget-spritesheet-pixel)
-1. [Draw circle function](#draw-circle-function)
 1. [Draw ellipse function on Moonscript](#draw-ellipse-function-on-moonscript)
 1. [Draw Bézier curves on Moonscript](#draw-bézier-curves-on-moonscript)
 1. [BrainF**k on Moonscript](#brainfk-on-moonscript)
@@ -30,6 +29,7 @@ The latest version of TIC-80 supports all of these things with built-in API func
 1. [Pre 0.80 mouse scroll](#mouse-scroll)
 1. [Peek and Poke Nibbles](#peek4-and-poke4) `peek4` and `poke4`
 1. [Simple Sprite Flags](#simple-sprite-flags) `fset` and `fget`
+1. [Draw circle function](#draw-circle-function)
 
 
 ## Load string palette
