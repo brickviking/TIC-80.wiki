@@ -1,5 +1,18 @@
 ### Cartridge Metadata
 
+Metadata is simply a small section of comments (typically at the top of your code) that provides additional information to TIC-80.
+
+Example:
+
+```lua
+-- title:  Worm
+-- author: Bob Brown
+-- desc:   A Clone of the classic Snake
+-- script: lua
+```
+
+The full list of metadata attributes:
+
 ``` lua               
 -- title:  game title                     -- The name of the cart.
 -- author: game developer                 -- The name of the developer.
@@ -8,20 +21,34 @@
 -- input:  gamepad (or mouse or keyboard) -- Selects gamepad, mouse or keyboard input source. All input types are enabled by default.
 -- saveid: MyAwesomeGame                  -- Allows save data to be shared within multiple games on a copy of TIC.
 ```
+
 NOTES:
-* The **title** and **author** tags and a **cover image** are **required** for uploading to the official website.
-* If your code is in an external file, **dofile** must be placed in the very first line, **before** the metadata. 
 
-It's good practice to declare all these tags at the top of your source code. You can use one of the other scripting languages that TIC-80 supports by adding one the following to the metadata:
+* The `title` and `author` tags and a `cover image` are **required** for uploading to the official website.
+* If your code is in an external file, **dofile** must be placed in the very first line, **before** the metadata. (`dofile` is deprecated as of 0.80)
 
-* For [Moonscript](https://github.com/leafo/moonscript) support add `-- script: moon` tag  
-* For [Javascript (ES5)](javascript) support add `// script: js` tag  
-* For [Fennel](https://fennel-lang.org) support add `;; script: fennel` tag  
-* For [Wren](http://wren.io/) support add `// script: wren` tag  
+It's good practice to declare all these tags at the top of your source code. 
+
+#### script 
+
+You can use any of the other scripting languages that TIC-80 supports by adding one the following to the metadata:
+
+* For [Moonscript](https://github.com/leafo/moonscript) support `-- script: moon` tag  
+* For [Javascript (ES5)](javascript) support `// script: js` tag  
+* For [Fennel](https://fennel-lang.org) support `;; script: fennel` tag  
+* For [Wren](http://wren.io/) support `// script: wren` tag  
+
+#### input
 
 To enable [mouse input](mouse-input) only (and disable gamepad/keyboard input) add the `-- input: mouse` tag.
 
-Using a unique saveid for your game will keep pmem instead of relying on MD5 hash.
+#### saveid
+
+It's highly recommended if using [pmem](pmem) to use a unique `saveid`.  This will allow your cartridge's
+persistent memory to persist even if you are still continuing to edit the code.  Otherwise a `saveid`
+will be generated for you based on a MD5 hash of your code.
+
+### The TIC-80 API
 
 Please see [API Reference](API-Reference) for a full list of built-in functions or to download
 a quick function reference cheat sheet.
