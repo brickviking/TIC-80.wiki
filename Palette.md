@@ -1,4 +1,16 @@
-The TIC-80 standard palette is [SWEETIE-16](https://lospec.com/palette-list/sweetie-16):
+The TIC-80 default palette is [SWEETIE-16](https://lospec.com/palette-list/sweetie-16).  You can edit the game palette using the [Sprite Editor](sprite-editor).  You can customize the palette at run time using the [poke](poke) command and poking into the `PALETTE` area of [RAM](ram).
+
+
+**Note:** Some [very old cartridges](TIC-File-Format#palette-0x0c) may still use the DB16 palette for compatibility.
+
+
+Colors used in the code editor can be configured using the console [config](console) command.
+
+See also:
+
+- online [TIC-80 palette-editing tool](https://aaronsnoswell.github.io/blog/tic-80-color-palette-tool).
+
+## SWEETIE-16 palette
 
 ![SWEETIE-16](https://i.ibb.co/QJYrBks/SWEETIE16.png)
 
@@ -22,12 +34,8 @@ The TIC-80 standard palette is [SWEETIE-16](https://lospec.com/palette-list/swee
 |Dark Grey  |15   |333C57|
 
 
+
 Or in a form that can be pasted into the palette editor:
 `1a1c2c5d275db13e53ef7d57ffcd75a7f07038b76425717929366f3b5dc941a6f673eff7f4f4f494b0c2566c86333c57`
 
 
-You can customize the palette at run time using the [poke](poke) command.
-
-Colors used in the code editor can be configured using the console [config](https://github.com/nesbox/TIC-80/wiki#console) command.
-
-See also, this online [TIC-80 palette-editing tool](https://aaronsnoswell.github.io/blog/tic-80-color-palette-tool).
