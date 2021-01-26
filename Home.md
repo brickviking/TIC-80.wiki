@@ -67,7 +67,7 @@ Before getting started you may want to [learn a bit more about the code](the-cod
 
 ![Sprite Editor Demo](https://raw.githubusercontent.com/wiki/nesbox/tic.computer/images/sprite.gif)
 
-The Sprite Editor allows editing of two 128x128 pixel sprite sheets, one for the foreground and one for the background.  The terms 'sprite' and 'tile' are sometimes used interchangeably as they are essentially the same thing although 'tile' is usually used when referring to background sprites that make up the game map.
+The Sprite Editor allows editing of two 128x128 pixel sprite sheets, one for the foreground and one for the background.  The terms 'sprite' and 'tile' are sometimes used interchangeably, yet 'tile' usually refers to background sprites that make up a game's map.
 
 - 256 foreground sprites and 256 background tiles (each 8x8 pixels)
 - Includes brush, select, move, fill, flip, rotate and other tools
