@@ -1,20 +1,7 @@
 [Home](Home)<br>
 [Website &rarr;](https://tic80.com)
 
-**Built-in Tools**
-
-* [Console](Console)
-* [Code Editor](Home#code-editor)
-* [Sprite Editor](Home#Sprite-editor)
-* [Map Editor](Home#map-editor)
-* [SFX Editor](SFX-editor)
-* [Music Editor](Music-editor)
-* [Hotkeys](Hotkeys)
-* [Command Line Arguments](Command-line-arguments)
-
-
-
-**Platform**
+**TIC-80 Platform**
 
 * [Display](display)
 * [RAM & VRAM](RAM)
@@ -22,26 +9,41 @@
 * [.TIC File Format](TIC-File-Format)
 * [Bits per Pixel (BPP)](BPP)
 
-Other
 
-* [Tutorials](tutorials)
-* [Code examples and snippets](code-examples-and-snippets)
-* [Libraries](libraries)
-* [Tools](tools)
-* [Demo Carts](Demo-Carts)
-* [Build instructions](build-instructions)
-* [Changelog &rarr;](https://github.com/nesbox/tic.computer/releases)
+**API Documentation**
 
-
-**[API Documentation](API-Reference)**
-
-* [Callbacks](API-Reference#callbacks)
+* [Core Callbacks](API-Reference#callbacks)
 * [Drawing](API-Reference#drawing)
 * [Input](API-Reference#input)
 * [Sound](API-Reference#sound)
 * [Memory](API-Reference#memory)
 * [Utilities](API-Reference#utilities)
 * [System](API-Reference#system)
+
+
+**Built-in Tools**
+
+* [Hotkeys](Hotkeys)
+* [Console](Console)
+* [Code Editor](Home#code-editor)
+* [Sprite Editor](Home#Sprite-editor)
+* [Map Editor](Home#map-editor)
+* [SFX Editor](SFX-editor)
+* [Music Editor](Music-editor)
+* [Command Line Arguments](Command-line-arguments)
+
+
+Other
+
+* [Tutorials](tutorials)
+* [Code examples and snippets](code-examples-and-snippets)
+* [Libraries](libraries)
+* [External Tools](tools)
+* [Demo Carts](Demo-Carts)
+* [Build instructions](build-instructions)
+* [Changelog &rarr;](https://github.com/nesbox/tic.computer/releases)
+
+
 
 ---
 
