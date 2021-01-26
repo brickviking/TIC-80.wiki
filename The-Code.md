@@ -13,6 +13,9 @@ Example:
 -- rest of your program goes here
 ```
 
+_Note:_ If your code is in an external file, **dofile** must be placed in the very first line, **before** the metadata. (`dofile` is deprecated as of 0.80)
+
+
 The full list of metadata tag:
 
 ``` lua               
@@ -26,8 +29,9 @@ The full list of metadata tag:
 
 NOTES:
 
-* The `title` and `author` tags and a `cover image` are **required** for uploading to the official website.
-* If your code is in an external file, **dofile** must be placed in the very first line, **before** the metadata. (`dofile` is deprecated as of 0.80)
+#### `title` and `author` tags
+
+The `title` and `author` tags (as well as a cover image) are **required** for uploading to the official website.
 
 
 #### `script` tag
