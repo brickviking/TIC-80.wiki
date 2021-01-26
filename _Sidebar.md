@@ -12,7 +12,7 @@
 * [Hotkeys](Hotkeys)
 * [Command Line Arguments](Command-line-arguments)
 
----
+
 
 **Platform**
 
@@ -22,7 +22,7 @@
 * [.TIC File Format](TIC-File-Format)
 * [Bits per Pixel (BPP)](BPP)
 
----
+Other
 
 * [Tutorials](tutorials)
 * [Code examples and snippets](code-examples-and-snippets)
@@ -32,7 +32,6 @@
 * [Build instructions](build-instructions)
 * [Changelog &rarr;](https://github.com/nesbox/tic.computer/releases)
 
----
 
 **[API Documentation](API-Reference)**
 
