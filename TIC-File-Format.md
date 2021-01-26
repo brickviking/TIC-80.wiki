@@ -71,7 +71,7 @@ This represents the palette data. Prior to 0.70.6, the bank bits were ignored an
 
 This chunk type is 96 bytes long: 48 bytes for the `SCN` palette, followed by 48 bytes for the `OVR` palette. The `SCN` palette is copied to RAM at`0x3FC0`...`0x3FEF`.
 
-Note: If no palette chunk is specified for bank 0, then the bank will have the DB16 palette for `SCN`, and the `OVR` palette will be left blank. This preserves compatibility with ancient carts without a palette chunk defined.
+Note: If no palette chunk is specified for bank 0, then the bank will have the [DB16 palette](palette#db16) for `SCN`, and the `OVR` palette will be left blank. This preserves compatibility with ancient carts without a palette chunk defined.
 
 ## Music Patterns (0x0D) (pre-0.80)
 This represents the music pattern data. This is copied to RAM at `0x11164`...`0x13E63`. This is the old variation which is deprecated. 
