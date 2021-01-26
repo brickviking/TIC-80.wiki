@@ -78,7 +78,7 @@ Using a unique saveid for your game will keep pmem instead of relying on MD5 has
 Please see [API Reference](API-Reference) for a full list of built-in functions or to download
 a quick function reference cheat sheet.
 
-Also see [Using an external editor](using-an-external-editor).
+Also see [Using an external editor](external-editor).
 
 ## Sprite Editor
 
@@ -141,7 +141,7 @@ TIC is developed in pure C, with SDL and Lua libraries. It works on all popular 
 - iOS (courtesy of CliffsDover and Bruno Philipe)
 - libretro            
 
-Native versions of TIC support [command line arguments](command-line-arguments) when called from the command line or other programs (such as an external editor). 
+Native versions of TIC support [command line arguments](command-line-arguments) when called from the command line or other programs (such as an [external editor](external-editor)). 
 
 You can find the iOS/tvOS versions here:
 
