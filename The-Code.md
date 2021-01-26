@@ -1,6 +1,6 @@
 ### Cartridge Metadata
 
-Metadata is simply a small section of comments (typically at the top of your code) that provides additional information to TIC-80.
+Metadata is simply a small block of tagged comments that provides additional information to TIC-80.  It's good practice to declare metadata at the  very top of your source code. 
 
 Example:
 
@@ -9,9 +9,11 @@ Example:
 -- author: Bob Brown
 -- desc:   A Clone of the classic Snake
 -- script: lua
+
+-- rest of your program goes here
 ```
 
-The full list of metadata attributes:
+The full list of metadata tag:
 
 ``` lua               
 -- title:  game title                     -- The name of the cart.
@@ -27,9 +29,8 @@ NOTES:
 * The `title` and `author` tags and a `cover image` are **required** for uploading to the official website.
 * If your code is in an external file, **dofile** must be placed in the very first line, **before** the metadata. (`dofile` is deprecated as of 0.80)
 
-It's good practice to declare all these tags at the top of your source code. 
 
-#### script 
+#### `script` tag
 
 You can use any of the other scripting languages that TIC-80 supports by adding one the following to the metadata:
 
@@ -38,15 +39,16 @@ You can use any of the other scripting languages that TIC-80 supports by adding 
 * For [Fennel](https://fennel-lang.org) support `;; script: fennel` tag  
 * For [Wren](http://wren.io/) support `// script: wren` tag  
 
-#### input
+#### `input` tag
 
 To enable [mouse input](mouse-input) only (and disable gamepad/keyboard input) add the `-- input: mouse` tag.
 
-#### saveid
+#### `saveid` tag
 
 It's highly recommended if using [pmem](pmem) to use a unique `saveid`.  This will allow your cartridge's
 persistent memory to persist even if you are still continuing to edit the code.  Otherwise a `saveid`
 will be generated for you based on a MD5 hash of your code.
+
 
 ### The TIC-80 API
 
