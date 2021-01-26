@@ -7,7 +7,7 @@
 
 ### Starting with a New Cartridge
 
-You don't need to copy and paste any of these - every new cartridge starts with the demo program. For example use the [Console](console) and just type:
+You don't need to copy and paste any of these - every new cartridge starts preloaded with the demo. For example use the [Console](console) and the `new` command:
 
 - `new lua`
 - `new fennel`
