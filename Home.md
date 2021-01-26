@@ -265,22 +265,24 @@ TIC-80 startup options:
 You can also run [console commands](Console) by passing them in from the command line. Commands consisting of more than one word should be enclosed in quotes, for example:
 
     tic80 path/to/cart.tic "export html"
+
 ## Supported Platforms
 
 TIC is developed in pure C, with SDL and Lua libraries. It works on all popular platforms, including:
 
-    HTML5               
-    Windows             
-    Windows 10 UWP      
-    Linux 32/64bit      
-    Android             
-    Mac OS X            
-    Raspberry Pi        
-    Pocket CHIP         
-    iOS (courtesy of CliffsDover and Bruno Philipe)
-    libretro            
+- HTML5               
+- Windows             
+- Windows 10 UWP      
+- Linux 32/64bit      
+- Android             
+- Mac OS
+- Raspberry Pi        
+- Pocket CHIP         
+- iOS (courtesy of CliffsDover and Bruno Philipe)
+- libretro            
 
-You can find the iOS/tvOS version here 
+You can find the iOS/tvOS versions here:
+
 - 0.60.3: https://github.com/brunophilipe/TIC-80
 - 0.45.0: https://github.com/CliffsDover/TIC-80
 
