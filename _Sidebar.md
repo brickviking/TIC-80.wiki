@@ -67,7 +67,3 @@
 * [Changelog](https://github.com/nesbox/tic.computer/releases)
 * [Build instructions](build-instructions)
 * [Demo Carts](Demo-Carts)
-
-***
-
-* [Advertisement](https://github.com/nesbox/TIC-80/wiki/Advertisement)
