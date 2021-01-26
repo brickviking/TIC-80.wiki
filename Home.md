@@ -5,11 +5,28 @@
 # TIC-80 tiny computer
 ### https://tic80.com
 
-**TIC-80** is a tiny computer which you can use to make, play, and share tiny games. Built-in development tools include code, sprite, map and sound editors which along with the command line tools, provide everything you need to create a mini retro game. Once your game is finished you can export it to a cartridge file, which can be stored and uploaded to the [TIC-80 website](https://tic.computer/). Alternatively, it can be packed into a stand-alone player that works on all popular platforms and can be distributed as you wish. To make a retro styled game, the whole process of creation takes place under some technical limitations: 240x136 pixels [display](coordinate), a 16 color [palette](palette), 256 8x8 color sprites, 4 channel sound, etc.
+**TIC-80 is a fantasy computer which you can use to make, play, and share tiny games.**
 
-## Manual
+Built-in development tools include code, sprite, map, sound and music editors. Along with the command line tools this provides everything you need to create a mini retro game. Once your game is finished you can export it to a cartridge file, which can be stored and uploaded to the [TIC-80 website](https://tic.computer/). Alternatively, it can be packed into a stand-alone player that works on all popular platforms and can be distributed as you wish. 
 
-1. [Specification](#specification)
+To make a retro styled game, the whole process of creation takes place under some technical limitations: 
+
+|| Detail |
+| --- | --- |
+| Resolution | 240x136 pixel [display](coordinate) |
+| Color | 16 color [palette](palette) (chosen from a 24-bit colorspace) |
+| Input | 4 gamepads with 8 buttons / mouse / keyboard |
+| Sprites | 256 8x8 foreground sprites and 256 8x8 background tiles |
+| Map | 240x136 cells (8x8 sprites) (ie, 1920x1088 pixels) |
+| Sound | 4 channels (with editable waveform envelopes) |
+| Code | Up to 64KB of compressed code |
+| Memory | 80kb of [RAM](ram) / 16KB of [VRAM](ram) |
+| Bankswitching |  Up to 8 [banks](sync) in cart (PRO version only) |
+
+
+## Contents
+
+1. [RAM layout](#ram-layout)
 1. [Console](#console)
 1. [Code Editor](#code-editor)
 1. [Sprite Editor](#sprite-editor)
@@ -21,18 +38,6 @@
 1. [Supported Platforms](#supported-platforms)
 1. [Mods](#mods)
 
-## Specification
-
-|| Detail |
-| --- | --- |
-| Resolution | 240x136 pixels |
-| Colors | 16 color palette (from a 24-bit colorspace) |
-| Input | 4 gamepads with 8 buttons / mouse / keyboard |
-| Sprites | 256 8x8 foreground sprites and 256 8x8 background tiles |
-| Map | 240x136 cells (8x8), 1920x1088 pixels |
-| Sound | 4 channels (with editable waveform envelopes) |
-| Code | Up to 64KB of compressed code |
-| Bankswitching |    Up to 8 banks in cart (PRO version only) |
 
 ### RAM Layout
 
