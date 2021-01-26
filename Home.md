@@ -31,7 +31,6 @@ To make a retro styled game, the whole process of creation takes place under som
 1. [SFX Editor](#sfx-editor)
 1. [Music Editor](#music-editor)
 1. [Hotkeys](#hotkeys)
-1. [Command Line Arguments](#command-line-arguments)
 1. [Supported Platforms](#supported-platforms)
 1. [Mods](#mods)
 
