@@ -38,8 +38,8 @@ Callbacks are functions that your game defines and that TIC-80 calls automatical
 
 #### Sound
 
-* [music](music) - Play music track by ID
-* [sfx](sfx) - Play SFX by ID on specific channel
+* [music](music) - Play or stop playing music
+* [sfx](sfx) - Play or stop playing a given sound
 
 #### Memory
 
