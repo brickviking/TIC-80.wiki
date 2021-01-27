@@ -50,7 +50,7 @@ Callbacks are functions that your game defines and that TIC-80 calls automatical
 * [peek4](peek4) - Read a nibble (4bit) value from an address RAM
 * [poke](poke) - Write a byte value to an address in RAM
 * [poke4](poke4) - Write a nibble (4bit) value to an address in RAM
-* [sync](sync) - Copy modified sprites/map to the cartridge
+* [sync](sync) - Copy [banks](bankswitching) of RAM (sprites, map, etc) to and from the cartridge
 
 #### Utilities
 
