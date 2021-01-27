@@ -37,7 +37,6 @@ Other
 * [Code snippets](code-examples-and-snippets)
 * [Libraries](libraries)
 * [External Tools](tools)
-* [Demo Carts](Demo-Carts)
 * [Build Instructions](build-instructions)
 * [Changelog &rarr;](https://github.com/nesbox/tic.computer/releases)
 
