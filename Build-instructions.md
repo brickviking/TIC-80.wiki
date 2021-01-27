@@ -1,13 +1,8 @@
-Please see the README instead.
+# Please see the README instead.
 
-https://github.com/nesbox/TIC-80#build-instructions
+# https://github.com/nesbox/TIC-80#build-instructions
 
 
-
-- [Windows](#windows)
-- [MacOS](#macos)
-- [Linux](#linux)
-- [iOS/tvOS](#ios--tvos)
 
 ## Windows
 
@@ -135,5 +130,3 @@ Copy compiled libs into /TIC-80/lib/linux directory and build TIC:
 ```
 make linux
 ```
-## iOS / tvOS
-You can find iOS/tvOS version here https://github.com/CliffsDover/TIC-80
