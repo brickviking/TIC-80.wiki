@@ -1,16 +1,19 @@
-## memcpy
+# memcpy
+
 `memcpy to from length`
 
-## Parameters:
+## Parameters
+
 * **to** : the address you want to write to
 * **from** : the address you want to copy from
 * **length** : the length of the memory block you want to copy (in bytes)
 
-## Description:
-This function allows you to copy a continuous block of TIC's [RAM](RAM) from one address to another.
+## Description
+
+This function copies a continuous block of [RAM](RAM) from one address to another.
 Addresses are specified are in hexadecimal format, values are decimal.
 
-## Example memcpy
+## Example
 
 ![Example](https://imgur.com/azJq4Ak.png)
 
