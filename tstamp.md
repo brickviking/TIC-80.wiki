@@ -1,13 +1,16 @@
-## tstamp
-`tstamp    -> The current unix timestamp in seconds.`
+# tstamp
 
 _This API was added in version 0.80._
 
-## Output:
-* **seconds** : the number of _seconds_ that have passed since January 1st, 1970. 
+`tstamp -> timestamp`
 
-## Description:
-This function returns the number of _seconds_ elapsed since January 1st, 1970. Useful for creating persistent games which evolve over time between plays.
+## Returns
+
+* **timestamp** : the current Unix timestamp in _seconds_
+
+## Description
+
+This function returns the number of _seconds_ elapsed since January 1st, 1970.  This can be quite useful for creating persistent games which evolve over time between plays.
 
 ## Example
 
