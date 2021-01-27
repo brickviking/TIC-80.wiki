@@ -1,17 +1,19 @@
-## cls
-`cls [color]`
+# cls
+`cls [color=0]`
 
-## Parameters:
-* **color** : index (0..15) of the color in the current [palette](palette)
+## Parameters
 
-## Description:
-This function clears the entire screen using the **color** argument. If no parameter is passed, index 0 of the palette is used.  
+* **color** : index (0..15) of a color in the current [palette](palette) (defaults to 0)
 
-The function is usually called inside TIC(), but isn't mandatory.  If you're drawing to the entire screen, for example with sprites, the map or primitive shapes, there's no need to clear the screen with cls() beforehand. 
+## Description
 
-Tip: You can create some interesting effects by not calling cls() or calling it repeatedly it to "flash" the screen when some special event occurs. You can also supply a color index above 15 to see some interesting fill patterns!
+This function clears/fills the entire screen using **color**. If no parameter is passed, index 0 of the palette is used.  
 
-## Example:
+The function is often called inside TIC(), clearing the screen before each frame, but this is not mandatory.  If you're drawing to the entire screen each frame (for example with sprites, the map or primitive shapes) there is no need to clear the screen beforehand. 
+
+_Tip:_ You can create some interesting effects by not calling cls(), allowing frames to stack on top of each other - or using it repeatedly to "flash" the screen when some special event occurs. 
+
+## Example
 
 ![Example](https://imgur.com/IoKDAi0.gif)
 
