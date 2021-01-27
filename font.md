@@ -1,27 +1,31 @@
-## font
-`font text, x, y, transcolor, char width, char height, fixed=false, scale=1 -> text width`
+# font
 
-## Parameters:
+`font text, x, y, [transcolor], [char width], [char height], [fixed=false], [scale=1] -> text width`
+
+## Parameters
+
 * **text** : any string to be printed to the screen
 * **x** : x [coordinate](coordinate) where to print the text
 * **y** : y [coordinate](coordinate) where to print the text 
 * **transcolor** : the [palette](palette) index to use as transparency
 * **char width** : width of characters to use for spacing, in pixels
 * **char height** : height of characters to use for multiple line spacing, in pixels.
-* **fixed** : a flag indicating whether to fix the width of the characters, by default is not fixed
-* **scale** : font scaling
+* **fixed** : indicates whether the font is fixed width (default to false, variable width)
+* **scale** : font scaling (defaults to 1)
 
-## Output:
+## Returns
+
 * **text width** : returns the width of the rendered text in pixels
 
-## Description:
+## Description
 
-This function will draw text to the screen using sprites from the foreground sprite-sheet for the font. More specifically, sprite ID#256 is used for ASCII code 0, #257 for code 1 and so on. The character 'A' has the ASCII code 65 so will be drawn using the sprite with ID#321 (256+65). See the example below or check out the [In-Browser Demo](http://tic.computer/play?cart=20)
+This function will draw text to the screen using the foreground spritesheet as the font. Sprite #256 is used for ASCII code 0, #257 for code 1 and so on. The character 'A' has the ASCII code 65 so will be drawn using the sprite with sprite #321 (256+65). See the example below or check out the [In-Browser Demo](http://tic.computer/play?cart=20)
 
-* To simply print text to the screen using the default font, see [print](print).
-* To print to the console, refer to [trace](trace)
+* To simply print text to the screen using the [system font](ram#font), please see [print](print)
+* To print to the console, please see [trace](trace)
 
-## Example:
+
+## Example
 
 ![Example](https://i.imgur.com/2DVaG8J.png)
 
