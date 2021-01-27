@@ -1,9 +1,11 @@
-## textri
-`textri x1 y1 x2 y2 x3 y3 u1 v1 u2 v2 u3 v3 [use_map=false] [colorkey=-1]`
+# textri
 
 _This API was added in version 0.46._
 
-## Parameters:
+`textri x1 y1 x2 y2 x3 y3 u1 v1 u2 v2 u3 v3 [use_map=false] [trans=-1]`
+
+## Parameters
+
 * **x1** : the x [coordinate](coordinate) of the first corner  
 * **y1** : the y [coordinate](coordinate) of the first corner  
 * **x2** : the x [coordinate](coordinate) of the second corner
@@ -17,19 +19,23 @@ _This API was added in version 0.46._
 * **u3** : the U [coordinate](coordinate) of the third corner 
 * **v3** : the V [coordinate](coordinate) of the third corner 
 * **use_map** : if false (default), the triangle's texture is read from `SPRITES` RAM. If true, the texture comes from the `MAP` RAM.
-* **colorkey** : index (or array of indexes 0.80) of the color(s) that will be used as transparent
+* **trans** : index (or array of indexes 0.80) of the color(s) that will be used as transparent
 
 ### A note on UV Coordinates
+
 These can be thought of as the window inside `SPRITES` or `MAP` RAM. Note that the sprite sheet or map in this case is treated as a single large image, with U and V addressing its pixels directly, rather than by sprite ID. So for example the top left corner of sprite #2 would be located at `u=16` (horizontal), `v=0` (vertical).
 
 
-## Description:
-It renders a triangle filled with texture from `SPRITES` or `MAP` [RAM](ram).
+## Description
 
-## Use in 3D graphics
+This function draws a triangle filled with texture from either `SPRITES` or `MAP` [RAM](ram).
+
+### Use in 3D graphics
+
 This function does **not** perform perspective correction, so it is not generally suitable for 3D graphics (except in some constrained scenarios). In particular, if the vertices in the triangle have different 3D depth, you may see some distortion.
 
-## Example:
+## Example
+
 ``` lua
 -- title:  triangle demo
 -- author: MonstersGoBoom
