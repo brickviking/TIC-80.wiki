@@ -43,19 +43,19 @@ Callbacks are functions that your game defines and that TIC-80 calls automatical
 
 #### Memory
 
-* [memcpy](memcpy) - Copy bytes in RAM
-* [memset](memset) - Set byte values in RAM
-* [pmem](pmem) - Save integer value to persistent memory
-* [peek](peek) - Read a byte value from RAM
-* [peek4](peek4) - Read a half byte value from RAM
-* [poke](poke) - Write a byte value to RAM
-* [poke4](poke4) - Write a half byte value to RAM
+* [memcpy](memcpy) - Copy bytes from one location in RAM to another
+* [memset](memset) - Set sequential bytes in RAM to a given value
+* [pmem](pmem) - Access or update the persistent memory
+* [peek](peek) - Read a byte from an address in RAM
+* [peek4](peek4) - Read a nibble (4bit) value from an address RAM
+* [poke](poke) - Write a byte value to an address in RAM
+* [poke4](poke4) - Write a nibble (4bit) value to an address in RAM
 * [sync](sync) - Copy modified sprites/map to the cartridge
 
 #### Utilities
 
-* [fget](fget) - Returns sprite flag (0.80)
-* [fset](fset) - Set sprite flag (0.80)
+* [fget](fget) - Retrieve a sprite flag (0.80)
+* [fset](fset) - Update a sprite flag (0.80)
 * [mget](mget) - Retrieve a map tile at given coordinates
 * [mset](mset) - Update a map tile at given coordinates
 * [time](time) - Returns how many milliseconds have passed since game started
