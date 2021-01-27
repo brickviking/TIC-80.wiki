@@ -2,7 +2,7 @@
 
 You can download a quick API reference sheet suitable for viewing or printing here: [PDF](https://cdn.discordapp.com/attachments/290475506875367424/504321039732310031/tic80_reference.pdf) or [PNG](https://wow.thanos.church/i/9hx9.png)
 
-### Callbacks
+## Callbacks
 
 Callbacks are functions that your game defines and that TIC-80 calls automatically.  Every game at a minimum must define a `TIC` function.
 
@@ -10,7 +10,19 @@ Callbacks are functions that your game defines and that TIC-80 calls automatical
 * [SCN(line)](SCN) - Called before each scanline is painted (allowing for things like per line palette swaps, etc). _Optional._
 * [OVR()](OVR) - Called on every frame. You can draw things like a HUD on a separate layer (with a separate palette) _Optional._
 
-### Functions
+### Sequencing
+
+```
+-- FRAME BEGINS (60 FPS)
+
+   TIC()
+   SCN(0) SCN(1) ... SCN(134) SCN(135)
+   OVR()
+
+-- FRAME END
+```
+
+## Functions
 
 #### Drawing
 
