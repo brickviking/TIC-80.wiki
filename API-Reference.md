@@ -12,20 +12,20 @@ Callbacks are functions that your game defines and that TIC-80 calls automatical
 
 #### Drawing
 
-* [circ](circ) - Draw filled circle
-* [circb](circb) - Draw circle border
-* [clip](clip) - Set screen clipping region
+* [circ](circ) - Draw a filled circle
+* [circb](circb) - Draw a circle border
+* [clip](clip) - Set the screen clipping region
 * [cls](cls) - Clear the screen
-* [font](font) - Print string with font defined in foreground sprites
-* [line](line) - Draw line
-* [map](map) - Draw map region on the screen
-* [pix](pix) - Set/Get pixel color on the screen
-* [print](print) - Print string with system font
-* [rect](rect) - Draw filled rectangle
-* [rectb](rectb) - Draw rectangle border
-* [spr](spr) - Draw sprite by ID, can be rotated or flipped
-* [tri](tri) - Draw filled triangle
-* [textri](textri) - Draw triangle filled with texture
+* [font](font) - Print a string using font defined by foreground sprites
+* [line](line) - Draw a straight line
+* [map](map) - Draw a map region 
+* [pix](pix) - Get or set the color of a single pixel
+* [print](print) - Print a string using the [system font](ram#font)
+* [rect](rect) - Draw a filled rectangle
+* [rectb](rectb) - Draw a rectangle border
+* [spr](spr) - Draw a sprite or composite sprite 
+* [tri](tri) - Draw a filled triangle
+* [textri](textri) - Draw a triangle filled with texture
 
 
 #### Input
