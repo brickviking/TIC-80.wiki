@@ -2,7 +2,7 @@
 
 The **TIC** function is the 'main' update/draw callback and **must** be present in every program. It takes no parameters and is called sixty times per second (60fps).  
 
-## Examples
+## Usage
 
 ``` lua
 -- script: lua
