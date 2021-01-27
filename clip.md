@@ -1,19 +1,27 @@
-## clip
-`clip  [x y width height]`
+# clip
 
-## Parameters:
+`clip [x y width height]`
+
+...or to reset the clipping region (to the full screen):
+
+`clip()`
+
+## Parameters
+
 * **x** : x [coordinate](coordinate) of the top left of the clipping region
 * **y** : y [coordinate](coordinate) of the top left of the clipping region
-* **width** : width of the drawing area in pixels
-* **height** : height of the drawing area in pixels
+* **width** : width of the clipping region in pixels
+* **height** : height of the clipping region in pixels
 
-## Description:
+## Description
+
 This function limits drawing to a clipping region or 'viewport' defined by `x`,`y`, `width`, and `height`.
-Items drawn outside of this area will not be visible.
+Any pixels falling outside of this area will not drawn to the screen.
 
 Calling `clip()` with no parameters will reset the drawing area to the entire screen.
 
-## Example:
+## Example
+
 ``` lua
 -- clip example
 -- author: PaulR
