@@ -134,12 +134,12 @@ function pal(c0,c1)
 end
 ```
 ```js
-function pal(c0,c1){
-	if(c0===undefined&&c1===undefined){
-		for(var i=0;i<16;i++){poke4(32736+i,i);}
-	}else{
-		poke4(32736+c0,c1);
-	}
+function pal(c0,c1) {
+    if (c0 || c1)
+        poke4(0x3ff0*2+c0,c1);
+    else
+        for(var i=0;i<16;i++)
+            poke4(0x3ff0*2+i,i);
 }
 ```
 
