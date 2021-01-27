@@ -1,4 +1,4 @@
-# RAM
+# RAM & VRAM layout
 
 The TIC-80 has 96kb of addressable "hardware" memory.
 
