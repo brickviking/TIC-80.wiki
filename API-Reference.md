@@ -16,7 +16,7 @@ Callbacks are functions that your game defines and that TIC-80 calls automatical
 * [circb](circb) - Draw a circle border
 * [clip](clip) - Set the screen clipping region
 * [cls](cls) - Clear the screen
-* [font](font) - Print a string using font defined by foreground sprites
+* [font](font) - Print a string using foreground sprite data as the font
 * [line](line) - Draw a straight line
 * [map](map) - Draw a map region 
 * [pix](pix) - Get or set the color of a single pixel
