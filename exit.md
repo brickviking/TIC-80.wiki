@@ -4,7 +4,7 @@
 
 This function causes program execution to be interrupted _after the `TIC` function finishes_. Again, **the entire TIC function is always executed** - including potentially any code that follows `exit()`.  See the example below for a demo of this behavior. 
 
-When execution is interrupted you are returned to the [console](console).
+Once execution is interrupted you are returned to the [console](console).
 
 ## Example
 
