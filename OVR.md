@@ -14,20 +14,6 @@ end
 
 _Note:_ You cannot currently `poke` to VRAM during `OVR`. Ref: https://github.com/nesbox/TIC-80/issues/1305
 
-
-## Sequencing
-
-``` lua
--- for EVERY single frame
--- frame BEGINS
-TIC()
-SCN(0)
--- SCN(1) ... SCN(134)
-SCN(135)
-OVR()
--- frame ENDS
-```
-
 Since `OVR()` happens after all the scanline callbacks it can be used to draw sprites with a static palette (even if `SCN()` is otherwise changing the palette on each line). The example below shows this in action.
 
 ## Example
