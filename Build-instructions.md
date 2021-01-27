@@ -42,16 +42,6 @@ Executables can be found in `TIC-80\build\bin`
 
 ## Linux
 
-### Debian
-
-For Debian based systems (e.g. Ubuntu), run the following commands in your Terminal:
-```
-sudo apt-get install git 
-git clone --recursive https://github.com/nesbox/TIC-80
-cd TIC-80/build
-cmake ..
-make
-```
 
 ### Raspberry Pi (Retropie)
 Exit to shell by press F4 and upgrade the system:
