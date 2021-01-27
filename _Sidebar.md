@@ -1,15 +1,15 @@
 [Home](Home)<br>
 
-**TIC-80 Platform**
+**Platform**
 
-* [Display](display)
 * [RAM & VRAM layout](RAM)
+* [Display](display)
 * [Palettes](palette)
-* [.TIC File Format](TIC-File-Format)
 * [Bits per Pixel (BPP)](BPP)
+* [.TIC File Format](TIC-File-Format)
 
 
-**API Documentation**
+**API**
 
 > [Callbacks](API-Reference#callbacks)&nbsp;|
  [Drawing](API-Reference#drawing)&nbsp;|
