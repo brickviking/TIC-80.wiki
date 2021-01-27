@@ -1,3 +1,9 @@
+Please see the README instead.
+
+https://github.com/nesbox/TIC-80#build-instructions
+
+
+
 - [Windows](#windows)
 - [MacOS](#macos)
 - [Linux](#linux)
