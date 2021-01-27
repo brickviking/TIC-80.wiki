@@ -243,6 +243,17 @@ Note: All three of these values are signed integers.
 ```
 The Track value is 255 (-1) when no track is playing.
 
+# Sprite Flags
+
+Stores the sprite flags in RAM.  See [fset](fset) and [fget](fget).
+
+# Font
+
+Stores the default system font which is used by [print](print).  This font can be modified by simply updating this are of RAM.
+
+* 256 characters
+* 1 bit, 8x8 pixel font (ie, 8 bytes per character)
+
 # Persistent Memory
 
 Each cartridge has 1KB of it's own persistent memory - divided into 256 individual 32-bit slots. This is useful for saving high-scores, level advancement or achievements. The data is stored as unsigned 32-bit integers (from 0 to 4294967295).
