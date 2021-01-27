@@ -19,7 +19,7 @@ poke4(PALETTE_MAP * 2 + blue, red) -- swap the colors
 poke4(PALETTE_MAP * 2 + blue, blue) -- swap them back
 ```
 
-### Displaying more than 16 Colors
+### More than 16 Colors
 
 By combining [poke](poke) and [SCN](SCN) creatively you can potentially display up to 2,176 colors on screen simultaneously (16 colors x 136 scanlines).  As always, each scanline is still restricted to 16 colors.
 
