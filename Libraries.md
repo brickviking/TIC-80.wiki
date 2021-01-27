@@ -1,14 +1,16 @@
-1. [PSLIB](#pslib)
-1. [UI Library TICuare](#ui-library-ticuare)
-1. [Collision Detection](#collision-detection)
-1. [Make Gradient](#make-gradient)
-1. [Pico2Tic](#pico2tic)
-1. [LZW Image Compression](#lzw-image-compression)
-1. [FC-RLE: RLE Image Compression](#fc-rle-rle-image-compression)
-1. [LZW compression(JavaScript)](#lzw-compression-js)
-1. [TIC-80-Lua-Libs](#TIC-80-Lua-Libs)
-1. [tic-bundle](#tic-bundle)
-1. [TIC-Vectors](#TIC-Vectors)
+# Libraries
+
+- [PSLIB](#pslib)
+- [UI Library TICuare](#ui-library-ticuare)
+- [Collision Detection](#collision-detection)
+- [Make Gradient](#make-gradient)
+- [Pico2Tic](#pico2tic)
+- [LZW Image Compression](#lzw-image-compression)
+- [FC-RLE: RLE Image Compression](#fc-rle-rle-image-compression)
+- [LZW compression(JavaScript)](#lzw-compression-js)
+- [TIC-80-Lua-Libs](#TIC-80-Lua-Libs)
+- [tic-bundle](#tic-bundle)
+- [TIC-Vectors](#TIC-Vectors)
 
 ## PSLIB
 All kind of particles  
