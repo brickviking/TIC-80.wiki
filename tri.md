@@ -1,7 +1,9 @@
-## tri
-tri x1 y1 x2 y2 x3 y3 color
+# tri
 
-## Parameters:
+`tri x1 y1 x2 y2 x3 y3 color`
+
+## Parameters
+
 * **x1** : the x [coordinate](coordinate) of the first triangle corner  
 * **y1** : the y [coordinate](coordinate) of the first triangle corner  
 * **x2** : the x [coordinate](coordinate) of the second triangle corner
@@ -10,10 +12,11 @@ tri x1 y1 x2 y2 x3 y3 color
 * **y3** : the y [coordinate](coordinate) of the third triangle corner  
 * **color**: the index of the desired color in the current [palette](palette)  
 
-## Description:
+## Description
+
 This function draws a triangle filled with **color**, using the supplied vertices.
 
-## Example:
+## Example
 
 ![Example](https://imgur.com/McGVad3.gif)
 
