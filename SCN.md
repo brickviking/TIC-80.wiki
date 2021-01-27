@@ -1,20 +1,20 @@
-## SCN
+# SCN
 
-SCN() allows you to execute code _between_ the drawing of each scan line; for example, to manipulate the [palette](palette).  This makes it theoretically possible to use a different palette for every scan line.
-
-### Parameters:
-
-* **scanLine** The next scan line to be drawn (0..135)
+The **SCN** callback allows you to execute code _between_ the rendering of each scan line; for example, to manipulate the [palette](palette).  This makes it theoretically possible to use a different palette for every scan line.
 
 ### Usage:
 
 ``` lua
-function SCN(scanLine)
+function SCN(scanline)
   -- your code here
 end
 ```
 
-### Example:
+### Parameters
+
+* **scanline** The scan line about to be drawn (0..135)
+
+### Example
 
 The following example displays all 256 possible shades of gray. This can be done with any color.
 
