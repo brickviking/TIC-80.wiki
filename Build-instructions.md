@@ -38,10 +38,6 @@ Executables can be found in `TIC-80\out\build\x64-Debug (default)\bin`
 Executables can be found in `TIC-80\build\bin`
 
 
-### with MinGW32
-follow the instructions in the tutorial https://matheuslessarodrigues.github.io/tic80-build-tutorial/
-made by [@matheuslessarodrigues](https://github.com/matheuslessarodrigues)
-
 ### with MinGW64
 - install `mingw-w64` (http://mingw-w64.org) and add `.../mingw/bin` path to the *System Variables Path*
 - install `git`
