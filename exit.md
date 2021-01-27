@@ -2,7 +2,7 @@
 
 `exit`
 
-Interrupts program execution and returns to the console **after** the TIC function finishes. Again, to be clear, **the entire TIC function is still executed** - including potentially any code that follows `exit()`. 
+Interrupts program execution and returns to the console **after** the `TIC` function finishes. Again, to be clear, **the entire TIC function is still executed** - including potentially any code that follows `exit()`. 
 
 See the example below for an example of this behavior.
 
