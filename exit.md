@@ -2,11 +2,9 @@
 
 `exit`
 
-## Description
-
 Interrupts program execution and returns to the console **after** the TIC function runs to completion. Again, to be clear, **the entire TIC function is still executed** - including potentially any code that follows `exit()`.
 
-## Example
+### Example
 
 ![Example](https://imgur.com/67HwOmp.gif)
 
