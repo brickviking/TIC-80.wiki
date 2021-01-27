@@ -4,7 +4,7 @@ The **SCN** callback allows you to execute code _between_ the rendering of each 
 
 Also see [Palette: More than 16 Colors](Palette#more-than-16-colors).
 
-### Usage:
+### Usage
 
 ``` lua
 function SCN(scanline)
@@ -14,7 +14,7 @@ end
 
 ### Parameters
 
-* **scanline** The scan line about to be drawn (0..135)
+* **scanline** : The scan line about to be drawn (0..135)
 
 ### Example
 
