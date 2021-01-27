@@ -1,18 +1,12 @@
-- [Lua](#lua)
-- [Wren](#wren)
-- [Fennel](#fennel)
-- [JavaScript](#javascript)
+# Hello World 
 
----
-
-### Starting with a New Cartridge
-
-You don't need to copy and paste any of these - every new cartridge starts preloaded with the demo. For example use the [Console](console) and the `new` command:
+Below are reference copies of the Hello World cartridge that can be easily generated from the [Console](console) using the `new` command:
 
 - `new lua`
 - `new fennel`
 - `new js`
 - `new wren`
+- etc
 
 ## Lua
 ```lua
