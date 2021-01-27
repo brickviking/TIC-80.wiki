@@ -56,8 +56,8 @@ Callbacks are functions that your game defines and that TIC-80 calls automatical
 
 * [fget](fget) - Returns sprite flag (0.80)
 * [fset](fset) - Set sprite flag (0.80)
-* [mget](mget) - Get map tile index
-* [mset](mset) - Set map tile index
+* [mget](mget) - Retrieve a map tile at given coordinates
+* [mset](mset) - Update a map tile at given coordinates
 * [time](time) - Returns how many milliseconds have passed since game started
 * [tstamp](tstamp) - Returns the current Unix timestamp in seconds (0.80)
 
