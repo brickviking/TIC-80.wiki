@@ -1,6 +1,6 @@
 # Hello World 
 
-Below are reference copies of the Hello World cartridge that can be easily generated from the [Console](console) using the `new` command:
+Below are reference copies of the Hello World code that can be easily generated from the TIC-80 [Console](console) using the `new` command:
 
 - `new lua`
 - `new fennel`
