@@ -1,6 +1,8 @@
 # SCN
 
-The **SCN** callback allows you to execute code _between_ the rendering of each scan line; for example, to manipulate the [palette](palette).  This makes it possible to use a different palette for each scan line. See [Palette: More than 16 Colors](Palette#more-than-16-colors).
+The **SCN** callback allows you to execute code _between_ the rendering of each scan line; for example, to manipulate the [palette](palette).  This makes it possible to use a different palette for each scan line. 
+
+Also see [Palette: More than 16 Colors](Palette#more-than-16-colors).
 
 ### Usage:
 
