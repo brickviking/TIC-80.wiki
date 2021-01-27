@@ -1,3 +1,5 @@
+## VRAM Layout (16kb)
+
 ```
 .-----------------------------------.
 |           16KB VRAM LAYOUT        |
@@ -13,7 +15,11 @@ M 03FFB | MOUSE CURSOR      | 1     | sprite to use for mouse pointer
 | 03FFC | BLIT SEGMENT      | 1     | ...
 | 03FFD | ... (reserved)    | 3     |
 '-----------------------------------'
+```
 
+## RAM Layout (80kb)
+
+```
 .-----------------------------------.
 |           80KB RAM LAYOUT         |
 |-----------------------------------|
@@ -40,12 +46,12 @@ M 03FFB | MOUSE CURSOR      | 1     | sprite to use for mouse pointer
 '-----------------------------------'
 ```
 
-# Blit Segment
+## Blit Segment
 
 `BLIT SEGMENT` controls exactly how sprites are blitted to the screen. See [BPP](./BPP#address-list) for more information.
 
 
-# Mouse Cursor
+## Mouse Cursor
 `MOUSE CURSOR` specifies which cursor to use:
 ```
 0 = Disabled
@@ -56,7 +62,7 @@ M 03FFB | MOUSE CURSOR      | 1     | sprite to use for mouse pointer
 131...255 = Reserved
 ```
 
-# Tiles/Sprites
+## Tiles/Sprites
 SPRITES: Each sprite/tile is laid out sequentially in memory. Each sprite/tile is 32 bytes long, so sprite #i starts at `0x4000+(32*i)`. Each byte in the sprite represents a pair of pixels (since each pixel is 4 bits). The low 4 bits are the _left_ pixel, and the high 4 bits are the _right_ pixel. Pixels are laid out from left to right, top to bottom row.
 ```
 Example sprite          Representation
@@ -74,11 +80,11 @@ represents a pixel)
 
 Sprites 0 to 255 are "background sprites" that can be part of a map; 256 to 511 are "foreground sprites" that cannot be on the map (but can still be drawn by `spr` and other means.) Background sprites are also called "tiles".
 
-# Map
+## Map
 
 The `MAP` is a grid of 240x136 tiles. Each byte represents a single tile of the map. Like the sprites, the map's tiles are laid out from left to right, top to bottom row. Convenience functions [mset](mset) and [mget](mget) are provided for working with map data.
 
-# Mouse
+## Mouse
 ```
 .-------------------.
 |       MOUSE       |
@@ -99,7 +105,7 @@ The H and V scroll values are used for the horizontal and vertical mouse wheel d
 
 This data is most easily accessed using the [mouse](mouse) function.
 
-# Sound Registers
+## Sound Registers
 ```
 .-----------------------.
 |     SOUND REGISTER    |
@@ -120,7 +126,7 @@ frequency = (value&0x0fff)
 volume = (value&0xf000)>>12
 ```
 
-# SFX
+## SFX
 ```
 .--------------------------.
 |           SFX            |
@@ -162,7 +168,7 @@ Note numbers 0...11 are mapped to C...B. Note numbers 12...15 are mapped to C...
 There are four loop fields, each with a start index and loop size. The order of the fields is:
 Wave, Volume, Arpeggio, Pitch
 
-# Music Patterns
+## Music Patterns
 ```
 .------------------------.
 |      MUSIC PATTERN     |
@@ -193,7 +199,7 @@ The bit order of the SFX index value is `432105`, not `543210`. For example, SFX
 
 The octave value is one lower than described in the tracker. As such, values 0...7 correspond with octaves 1...8.
 
-# Music Tracks
+## Music Tracks
 ```
 .-----------------------------.
 |         MUSIC TRACK         |
@@ -222,7 +228,7 @@ The `SPD` of the music track is 6 plus the Speed value.
 
 Note: All three of these values are signed integers.
 
-# Sound State
+## Sound State
 ```
 .-----------------.
 |   SOUND STATE   |
@@ -243,11 +249,11 @@ Note: All three of these values are signed integers.
 ```
 The Track value is 255 (-1) when no track is playing.
 
-# Sprite Flags
+## Sprite Flags
 
 Stores the sprite flags in RAM.  See [fset](fset) and [fget](fget).
 
-# Font
+## Font
 
 Stores the default system font which is used by [print](print).  A game can modify this font by simply updating this area of RAM.
 
@@ -268,7 +274,7 @@ The letter 'A'.
 00000000       ........
 ```
 
-# Persistent Memory
+## Persistent Memory
 
 Each cartridge has 1KB of it's own persistent memory - divided into 256 individual 32-bit slots. This is useful for saving high-scores, level advancement or achievements. The data is stored as unsigned 32-bit integers (from 0 to 4294967295).
 
