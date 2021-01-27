@@ -1,4 +1,4 @@
-# OVR
+# OVR (Overlay)
 
 _This API was added in 0.60.0._
 
