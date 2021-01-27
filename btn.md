@@ -1,18 +1,21 @@
 ## btn
-btn [**id**: 0..31] -> pressed
+`btn [id] -> pressed`
 
 ## Parameters:
-* **id** : the id of the key we want to interrogate, see the [key map](key-map) for reference  
+* **id** : id (0..31) of the key we want to interrogate (see the [key map](key-map) for reference)
+
+## Output:
+* **pressed** : button is pressed (true/false)
 
 ## Description:
 This function allows you to read the status of one of the buttons attached to TIC.
-The function returns *true* if the key with the supplied **id** is currently in the pressed state. It remains *true* for as long as the key is held down. If you want to test if a key was _just_ pressed, use [btnp](btnp) instead,
+The function returns `true` if the key with the supplied **id** is currently in the pressed state. It remains `true` for as long as the key is held down. If you want to test if a key was _just_ pressed, use [btnp](btnp) instead,
 
 ## Old example courtesy of Rain_Effect:
 
 ![Example](https://imgur.com/jKeP1h4.gif)
 
-``` lua
+```lua
 --Key Test Project
 --By Rain_Effect
 local x=70
@@ -29,12 +32,14 @@ function TIC()
   for i=1,6 do
     print(btnLabel[i],x,y+(i+1)*10+5)
 
+    -- gamepad 1
     if btn(i-1) then
       print("On",x+50,y+(i+1)*10+5,11)
     else
       print("Off",x+47,y+(i+1)*10+5,6)
     end
 
+    -- gamepad 2
     if btn(i+7) then
       print("On",x+80,y+(i+1)*10+5,11)
     else
@@ -44,4 +49,4 @@ function TIC()
 end
 ```
 
-**Note : The gamepad states aren't updated in real time. They only update after each call to TIC().**
+The gamepad states (On/Off) are updated each frame as you press and release the buttons.**
