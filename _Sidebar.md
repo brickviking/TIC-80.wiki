@@ -11,12 +11,12 @@
 
 **API**
 
-> [Callbacks](API-Reference#callbacks)&nbsp;|
- [Drawing](API-Reference#drawing)&nbsp;|
- [Input](API-Reference#input)&nbsp;|
- [Sound](API-Reference#sound)&nbsp;|
- [Memory](API-Reference#memory)&nbsp;|
- [Utility](API-Reference#utilities)&nbsp;| [System](API-Reference#system) 
+> [Callbacks](API#callbacks)&nbsp;|
+ [Drawing](API#drawing)&nbsp;|
+ [Input](API#input)&nbsp;|
+ [Sound](API#sound)&nbsp;|
+ [Memory](API#memory)&nbsp;|
+ [Utility](API#utilities)&nbsp;| [System](API#system) 
 
 
 **Built-in Tools**
