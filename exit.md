@@ -2,9 +2,11 @@
 
 `exit`
 
-Interrupts program execution and returns to the console **after** the `TIC` function finishes. Again, to be clear, **the entire TIC function is still executed** - including potentially any code that follows `exit()`.  See the example below for a demo of this behavior.
+This function causes program execution to be interrupted _after the `TIC` function finishes_. Again, **the entire TIC function is always executed** - including potentially any code that follows `exit()`.  See the example below for a demo of this behavior. 
 
-### Example
+When execution is interrupted you are returned to the [console](console).
+
+## Example
 
 ![Example](https://imgur.com/67HwOmp.gif)
 
