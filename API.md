@@ -75,8 +75,8 @@ Callbacks are functions that your game defines and that TIC-80 calls automatical
 
 #### System
 
-* [reset](reset) - Reset game to initial state (0.60)
 * [exit](exit) - Interrupt program and return to console
+* [reset](reset) - Reset game to initial state (0.60)
 * [time](time) - Returns how many milliseconds have passed since game started
 * [tstamp](tstamp) - Returns the current Unix timestamp in seconds (0.80)
 * [trace](trace) - Print a string to the Console
