@@ -249,10 +249,24 @@ Stores the sprite flags in RAM.  See [fset](fset) and [fget](fget).
 
 # Font
 
-Stores the default system font which is used by [print](print).  This font can be modified by simply updating this are of RAM.
+Stores the default system font which is used by [print](print).  A game can modify this font by simply updating this area of RAM.
 
 * 256 characters
 * 1 bit, 8x8 pixel font (ie, 8 bytes per character)
+
+```
+The letter 'A'.
+
+ Binary        Lit Pixels
+00000100       .....*..
+00001010       ....*.*.
+00011111       ...*****
+00010001       ...*...*
+00010001       ...*...*
+00000000       ........
+00000000       ........
+00000000       ........
+```
 
 # Persistent Memory
 
