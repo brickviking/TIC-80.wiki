@@ -38,27 +38,7 @@ Executables can be found in `TIC-80\out\build\x64-Debug (default)\bin`
 Executables can be found in `TIC-80\build\bin`
 
 
-### with MinGW64
-- install `mingw-w64` (http://mingw-w64.org) and add `.../mingw/bin` path to the *System Variables Path*
-- install `git`
-- install `cmake` (https://cmake.org)
-- run following commands in `terminal`
-```
-git clone --recursive https://github.com/nesbox/TIC-80 && cd TIC-80/build
-cmake -G "MinGW Makefiles" ..
-mingw64-make -j4
-```
 
-## MacOS
-
-Run the following commands from terminal:
-
-```
-brew install git cmake
-git clone --recursive https://github.com/nesbox/TIC-80 && cd TIC-80/build
-cmake ..
-make -j4
-```
 
 ## Linux
 
