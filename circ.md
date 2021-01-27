@@ -1,13 +1,16 @@
-## circ
+# circ
+
 `circ x y radius color`
 
-## Parameters:
+## Parameters
+
 * **x** : the x [coordinate](coordinate) of the circle center  
 * **y** : the y [coordinate](coordinate) of the circle center  
 * **radius** : the radius of the circle in pixels
 * **color**: the index of the desired color in the current [palette](palette)  
 
-## Description:
+## Description
+
 This function draws a filled circle of the desired **radius** and **color** with its center at **x**, **y**. It uses the _Bresenham_ algorithm.
 
 ## Example
