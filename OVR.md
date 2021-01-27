@@ -12,7 +12,7 @@ function OVR()
 end
 ```
 
-_Note:_ You cannot currently `poke` to VRAM during `OVR()`. Ref: https://github.com/nesbox/TIC-80/issues/1305
+_Note:_ You cannot currently `poke` to VRAM during `OVR`. Ref: https://github.com/nesbox/TIC-80/issues/1305
 
 
 ## Sequencing
