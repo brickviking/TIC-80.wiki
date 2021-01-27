@@ -1,18 +1,26 @@
-## pix
-`pix x y [color] -> color`
+# pix
 
-## Parameters:
-* **x** : x [coordinate](coordinate) of the pixel to write  
-* **y** : y [coordinate](coordinate) of the pixel to write  
-* **color** : the index of the color in the [palette](palette) to apply at the desired [coordinates](coordinate)
+`pix x y color` Draw a pixel of color
 
-## Output:
-* **color** : returns the index (0-15) in the color [palette](palette) at the specified x and y [coordinates](coordinate).
+`pix x y -> color` Retrieve a pixel's color
 
-## Description:
-This function can read or write pixel color values. When called with a color parameter, the pixel at the specified [coordinates](coordinate) is set to that color. Calling the function _without_ a color parameter returns the **color** of the pixel at the specified position. 
+## Parameters
 
-## Example put a color
+* **x** : x [coordinate](coordinate) of the pixel 
+* **y** : y [coordinate](coordinate) of the pixel 
+* **color** : the index of the [palette](palette) color to draw at the desired [coordinates](coordinate)
+
+## Returns
+
+* **color** : the index (0-15) of the [palette](palette) color at the specified [coordinates](coordinate).
+
+## Description
+
+This function can read or write individual pixel color values. When called with **color** , the pixel at the specified [coordinates](coordinate) is set to that color. When called without **color* the color of the pixel at the specified position is returned. 
+
+## Examples 
+
+### Draw Pixels
 
 ![Example 1](https://imgur.com/ydW0Ttm.gif)
 
@@ -20,16 +28,17 @@ This function can read or write pixel color values. When called with a color par
 -- demo pix
 cls(0)
 function TIC()
-	for i=0,6000 do
-		x=math.random(240)
-		y=math.random(136)
-		--Put a math colored pixel at random place 
-		pix(x,y,(time()//1000*x*y)%60)
-	end
+  for i = 0,6000 do
+    x = math.random(240)
+    y = math.random(136)
+    --Put a math colored pixel at random place 
+    color = (time()//1000*x*y)%60
+    pix(x,y,color)
+  end
 end
 ```
 
-## Example read a color
+### Read a pixel's color
 
 ![Example 2](https://imgur.com/HpYZqSw.gif)
 
