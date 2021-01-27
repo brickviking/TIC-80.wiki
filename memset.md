@@ -1,16 +1,20 @@
-## memset
+# memset
+
 `memset addr value length`
 
-## Parameters:
+## Parameters
+
 * **addr** : the address of the first byte of [RAM](RAM) you want to write to
 * **value** : the value you want to write (0..255)
 * **length** : the length of the memory block you want to set
 
-## Description:
-This function allows you to set a continuous block of any part of TIC's [RAM](RAM) to the same value.
+## Description
+
+This function sets a continuous block of [RAM](RAM) to the same value.
 The address is specified in hexadecimal format, the value in decimal.
 
-## Example memset
+## Example
+
 ``` lua
 -- title:  memset demo
 -- author: PaulR
