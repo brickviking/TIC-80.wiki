@@ -8,7 +8,7 @@
 ### Available Commands
 
 * `help` - Show available commands
-* `vram` - Show 16K [VRAM](RAM) layout (0.80)
+* `vram` - Show 16K [VRAM](RAM#vram) layout (0.80)
 * `ram` - Show 80K [RAM](RAM) layout
 * `exit` / `quit` - Exit the application
 * `edit` - Switches to the code editor
