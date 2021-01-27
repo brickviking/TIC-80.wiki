@@ -1,18 +1,21 @@
-## fset
-`fset index flag bool`
+# fset
 
 _This API was added in version 0.80._
 
-## Parameters:
+`fset index flag bool`
+
+## Parameters
+
 * **index** : sprite index
 * **flag** : index of flag (0-7) to set
 * **bool** : What state to set the flag (true/false)
 
-## Description:
-Each sprite has eight flags which can be used to store information or signal different conditions. For example, flag 0 might be used to indicate that the sprite is invisible, flag 6 might indicate that the flag should be draw scaled etc.
+## Description
 
-See also 
-* [fget](fget) (0.80)
+Each sprite has eight flags which can be used to store information or signal different conditions. For example, flag 0 might be used to indicate that the sprite is invisible, flag 6 might indicate that the sprite should be draw scaled etc.
+
+To check these flags, see [fget](fget).
+
 
 ## Example:
 ``` lua
