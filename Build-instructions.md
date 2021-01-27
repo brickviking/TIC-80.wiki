@@ -1,5 +1,7 @@
 # Please see the README instead.
 
+This page is in the process of being removed in favor of the project's README.
+
 # https://github.com/nesbox/TIC-80#build-instructions
 
 
