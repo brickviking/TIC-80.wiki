@@ -23,13 +23,13 @@
 - [pal function](#pal-function)
 - [palette functions](#javascript-palette-functions) (JavaScript)
 - [Example: Edit the palette using poke](Sample-RGB-Color-RAM-Address)
+- [Rainbow color](#rainbow-color-function)
 
 ## Animation / Effects
 
 - [Glitch](#glitch)
 - [Shake screen](#shake-screen)
 - [Screen wave and sky gradient](#screen-wave-and-sky-gradient)
-- [Rainbow color](#rainbow-color-function)
 
 ## Sound / Music
 
