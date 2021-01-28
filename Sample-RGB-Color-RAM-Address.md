@@ -1,84 +1,54 @@
-Sample
+# Edit the palette with poke
 
-`0x3FC0` - Red
-`0x3FC1` - Green
-`0x3FC2` - Blue
+You can edit the [palette](palette) directly by poking into [RAM](ram).
 
-Change your color using **poke()**
+```
+-ADDR-     
+0x3FC0 - Index 0 - Red component
+0x3FC1 - Index 0 - Green component
+0x3FC2 - Index 0 - Blue component
+```
 
-#
-## Results ##
+To learn more please see [PALETTE](ram#palette).
 
-![](https://i.ibb.co/wrxLK00/red.gif)
+## Examples
 
-Red
-
-![](https://i.ibb.co/cty36Y6/green.gif)
-
-Green
-
-![](https://i.ibb.co/8PP1wPh/blue.gif)
-
-Blue
-
-
-## 
-
-
-
-
-![](https://i.ibb.co/S3ZGQgx/inside.gif)
-
-This **Black** color can be through changing color using **sync()**
-
-## 
-
-## Example ##
-
-![](https://i.ibb.co/gdYr7rx/color.gif)
-
-Code
+### Red
 
 ```lua
--- title:  RGB color animation test
--- author: masternama
--- script: lua
-
-sw=0 -- screen wait
-
 function TIC()
-  if sw>0 then
-  cls() -- black color
-  poke(0x3FC0,255) -- Red
-end
-
-if sw>10 then
-  cls() -- black color
-  poke(0x3FC1,255) -- Green
-end
-
-if sw>20 then
-  cls() -- black color
-  poke(0x3FC2,255) -- Blue
-end
-
-if sw>30 then
-  reset() -- Loop reset
-end
-
-print("HELLO WORLD!",88,70)
---sync(0,0,true)
-
-sw=sw+1
+  cls() 
+  -- make the first palette entry RED
+  poke(0x3FC0, 255) 
 end
 ```
 
-## 
+![](https://i.ibb.co/wrxLK00/red.gif)
 
-## Link ##
+### Green
 
-TIC-80 VRAM/RAM are available show Name, RAM Address & size.
+```lua
+function TIC()
+  cls()
+  -- make the first palette entry GREEN
+  poke(0x3FC1,255)
+end
+```
 
-Learn More
 
-https://github.com/nesbox/TIC-80/wiki/RAM
+![](https://i.ibb.co/cty36Y6/green.gif)
+
+### Blue
+
+```lua
+function TIC()
+  cls()
+  -- make the first palette entry BLUE
+  poke(0x3FC2,255)
+end
+```
+
+![](https://i.ibb.co/8PP1wPh/blue.gif)
+
+
+
