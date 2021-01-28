@@ -9,7 +9,7 @@ You can edit the [palette](palette) directly by poking into [RAM](ram).
 0x3FC2 - Index 0 - Blue component
 ```
 
-To learn more please see [PALETTE](ram#palette).
+To learn more please see [RAM: Palette](ram#palette).
 
 ## Examples
 
