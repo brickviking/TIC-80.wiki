@@ -21,6 +21,7 @@
 1. [Interpolation functions](#interpolation-functions)
 1. [Normally distributed random number generator](#normal-random-number)
 1. [Sky gradient](https://github.com/nesbox/TIC-80/wiki/Sky-gradient)
+1. [Rainbow color](#rainbow-color-function)
 
 ### For older versions of TIC-80
 
@@ -1594,4 +1595,51 @@ end
 function TIC()
  cls()
 end
+```
+## Rainbow color function
+
+```js
+function rainbowColor(slot) {
+	
+	if (cyRG == true) {
+		grn++
+	if (grn > 255) {
+			grn = 255
+			red--
+		}
+			if (red == 0) {
+				cyRG=false
+				cyGB=true
+			}
+		}
+	
+		if (cyGB == true) {
+		blu++
+		if (blu > 255) {
+			blu = 255
+			grn--
+			if (grn == 0) {
+				cyGB=false
+				cyBR=true
+			}
+		}
+	}
+	
+		if (cyBR == true) {
+		red++
+		if (red > 255) {
+			red = 255
+			blu--
+			if (blu == 0) {
+				cyBR=false
+				cyRG=true
+			}
+		}
+	}
+	if (red==255) {
+	} 
+		poke(0x3fc0+(slot*3)+2,blu)
+		poke(0x3fc0+(slot*3)+1,grn)
+		poke(0x3fc0+(slot*3),red)
+}
 ```
