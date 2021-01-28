@@ -37,7 +37,7 @@ Other
 * [Code snippets](code-examples-and-snippets)
 * [Libraries](libraries)
 * [External Tools](tools)
-* [Build Instructions](build-instructions)
+* [Build Instructions &rarr;](https://github.com/nesbox/TIC-80#build-instructions)
 * [Changelog &rarr;](https://github.com/nesbox/tic.computer/releases)
 
 
