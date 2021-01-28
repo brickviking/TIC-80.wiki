@@ -8,12 +8,16 @@
 - [Inc and Dec](#inc-and-dec)
 - [Trace all global variables](#trace-all-global-variables-by-al-rado)
 - [Write and read function from memory](#write-and-read-function-from-memory)
+- [Interpolation functions](#interpolation-functions)
+- [Normally distributed random number generator](#normal-random-number)
+
 
 ## Drawing
 
 - [Draw ellipse function on Moonscript](#draw-ellipse-function-on-moonscript)
 - [Draw Bézier curves on Moonscript](#draw-bézier-curves-on-moonscript)
 - [Set/Get spritesheet pixel](#setget-spritesheet-pixel)
+- [Sky gradient](Sky-gradient)
 - [Clear map](#clear-map)
 - [Palette swapping](#palette-swapping)
 - [pal function](#pal-function)
@@ -36,9 +40,6 @@
 1. [Perlin Noise](https://gist.github.com/AnastasiaDunbar/d1ec3f0f678a00ddc5947b1a3fdd10ea)
 1. [Sample RGB Color RAM Address](Sample-RGB-Color-RAM-Address)
 1. [Text Only Game](#text-only-game)
-1. [Interpolation functions](#interpolation-functions)
-1. [Normally distributed random number generator](#normal-random-number)
-1. [Sky gradient](Sky-gradient)
 1. [Rainbow color](#rainbow-color-function)
 
 ### For older versions of TIC-80
