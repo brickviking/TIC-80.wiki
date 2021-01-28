@@ -19,7 +19,7 @@ To make a retro styled game, the whole process of creation takes place under som
 | Map | 240x136 tiles (ie, 1920x1088 pixels) |
 | Sound | 4 channels (with editable waveform envelopes) |
 | Code | Up to 64KB of compressed code |
-| Memory | 80kb of [RAM](ram) / 16KB of [VRAM](ram) |
+| Memory | 96kb of [RAM](ram) (including 16KB of [VRAM](ram))
 | Bankswitching |  Up to 8 [banks](Bankswitching) in cart ([PRO version](pro-version) only) |
 
 
