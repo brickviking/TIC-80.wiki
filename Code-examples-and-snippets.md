@@ -76,7 +76,7 @@ end
 ``` 
 
 ```js
--- script: js
+// script: js
 function loadPalette(string){
 	for(var i=0;i<16;i++){
 		poke(0x03FC0+(i*3),parseInt(string.substr(i*6,2),16));
