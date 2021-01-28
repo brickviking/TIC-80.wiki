@@ -10,7 +10,7 @@
 - [Write and read function from memory](#write-and-read-function-from-memory)
 - [Interpolation functions](#interpolation-functions)
 - [Normally distributed random number generator](#normal-random-number)
-
+- [Perlin Noise](https://gist.github.com/AnastasiaDunbar/d1ec3f0f678a00ddc5947b1a3fdd10ea)
 
 ## Drawing
 
@@ -27,6 +27,7 @@
 
 - [Glitch](#glitch)
 - [Shake screen](#shake-screen)
+- [Screen wave and sky gradient](#screen-wave-and-sky-gradient)
 
 ## Sound / Music
 
@@ -39,9 +40,7 @@
 
 ## Uncategorized
 
-1. [Screen wave and sky gradient](#screen-wave-and-sky-gradient)
 1. [Some code snippets made by Raidez (contains useful class for: collision (rectangle and circle), sprite, menu)](https://itch.io/t/63610/some-code-snippets)
-1. [Perlin Noise](https://gist.github.com/AnastasiaDunbar/d1ec3f0f678a00ddc5947b1a3fdd10ea)
 1. [Sample RGB Color RAM Address](Sample-RGB-Color-RAM-Address)
 1. [Text Only Game](#text-only-game)
 1. [Rainbow color](#rainbow-color-function)
