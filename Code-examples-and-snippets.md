@@ -33,6 +33,11 @@
 
 - [Mute one channel of a music track](#mute-one-channel-of-a-music-track)
 
+## Input
+
+- [Text Only Game](#text-only-game)
+
+
 ## Other
 
 - [BrainF**k on Moonscript](#brainfk-on-moonscript)
@@ -40,10 +45,9 @@
 
 ## Uncategorized
 
-1. [Some code snippets made by Raidez (contains useful class for: collision (rectangle and circle), sprite, menu)](https://itch.io/t/63610/some-code-snippets)
-1. [Sample RGB Color RAM Address](Sample-RGB-Color-RAM-Address)
-1. [Text Only Game](#text-only-game)
-1. [Rainbow color](#rainbow-color-function)
+- [Some code snippets made by Raidez (contains useful class for: collision (rectangle and circle), sprite, menu)](https://itch.io/t/63610/some-code-snippets)
+- [Sample RGB Color RAM Address](Sample-RGB-Color-RAM-Address)
+- [Rainbow color](#rainbow-color-function)
 
 ### For older versions of TIC-80
 
