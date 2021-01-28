@@ -60,7 +60,7 @@ For an example see [Swapping Palette Colors](Palette#swapping-palette-colors).
 
 ## Blit Segment
 
-`BLIT SEGMENT` controls exactly how sprites are blitted to the screen. 
+`BLIT SEGMENT` controls how sprite drawing functions will read sprites in memory. It specifies the amount of [bits per pixel](app) and the position of the spritesheet.
 
 See [Blit Segment](blit-segment) and [BPP](BPP#address-list) for more information.
 
