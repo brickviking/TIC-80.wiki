@@ -32,10 +32,14 @@
 
 - [Mute one channel of a music track](#mute-one-channel-of-a-music-track)
 
+## Other
+
+- [BrainF**k on Moonscript](#brainfk-on-moonscript)
+
+
 ## Uncategorized
 
 1. [Screen wave and sky gradient](#screen-wave-and-sky-gradient)
-1. [BrainF**k on Moonscript](#brainfk-on-moonscript)
 1. [Some code snippets made by Raidez (contains useful class for: collision (rectangle and circle), sprite, menu)](https://itch.io/t/63610/some-code-snippets)
 1. [Perlin Noise](https://gist.github.com/AnastasiaDunbar/d1ec3f0f678a00ddc5947b1a3fdd10ea)
 1. [Sample RGB Color RAM Address](Sample-RGB-Color-RAM-Address)
@@ -51,6 +55,7 @@ The latest version of TIC-80 supports all of these things with built-in API func
 1. [Sprite Flags](#simple-sprite-flags) `fset` and `fget`
 1. [Draw circles](#draw-circle-function) `circ` and `circb`
 
+---
 
 ## Load string palette
 Useable with palette string defined in [palette page](https://github.com/nesbox/tic.computer/wiki/palette)
