@@ -1599,6 +1599,11 @@ end
 ## Rainbow color function
 
 ```js
+
+red=0
+grn=0
+blu=0
+
 function rainbowColor(slot) {
 	
 	if (cyRG == true) {
