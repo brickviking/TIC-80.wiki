@@ -56,21 +56,27 @@ The latest version of TIC-80 supports all of these things with built-in API func
 
 ---
 
-## Load string palette
-Useable with palette string defined in [palette page](https://github.com/nesbox/tic.computer/wiki/palette)
-``` lua
+## Load String Palette
+
+Useable with palette string defined in [palette page](https://github.com/nesbox/tic.computer/wiki/palette) or copied from the Sprite Editor.
+
+```lua
+-- script: lua
 --Load palette string
-PAL_ARNE16="0000001b2632005784493c2ba4642244891abe26332f484e31a2f2eb89319d9d9da3ce27e06f8bb2dceff7e26bffffff"
-for i=0,15 do
- r=tonumber(string.sub(PAL_ARNE16,i*6+1,i*6+2),16)
- g=tonumber(string.sub(PAL_ARNE16,i*6+3,i*6+4),16)
- b=tonumber(string.sub(PAL_ARNE16,i*6+5,i*6+6),16)
- poke(0x3FC0+(i*3)+0,r)
- poke(0x3FC0+(i*3)+1,g)
- poke(0x3FC0+(i*3)+2,b)
+function loadPalette(palette)
+  for i=0,15 do
+    r=tonumber(string.sub(palette,i*6+1,i*6+2),16)
+    g=tonumber(string.sub(palette,i*6+3,i*6+4),16)
+    b=tonumber(string.sub(palette,i*6+5,i*6+6),16)
+    poke(0x3FC0+(i*3)+0,r)
+    poke(0x3FC0+(i*3)+1,g)
+    poke(0x3FC0+(i*3)+2,b)
+  end
 end
 ``` 
+
 ```js
+-- script: js
 function loadPalette(string){
 	for(var i=0;i<16;i++){
 		poke(0x03FC0+(i*3),parseInt(string.substr(i*6,2),16));
