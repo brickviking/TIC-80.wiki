@@ -55,7 +55,7 @@ M 03FFB | MOUSE CURSOR      | 1     | sprite to use for mouse pointer
 
 `transparent` index parameters are applied on source colors, swapping out color indices before remapping. (?)
 
-```
+```lua
 -- swap blue in place of red
 red_index, blue_index = 2, 10
 poke4(2*0x03FF0 + blue_index, red_index)
