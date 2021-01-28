@@ -49,6 +49,22 @@ M 03FFB | MOUSE CURSOR      | 1     | sprite to use for mouse pointer
 '-----------------------------------'
 ```
 
+## Palette
+
+`PALETTE` stores the currently active [palette](palette).  Each entry in the palette includes a red, green, and blue component - allowing over 16 million colors (24-bit color).
+
+```
+.----------------------------------.
+|              PALETTE             |
+|----------------------------------|
+| .-------------------------.      |
+| | red component    | 8bit |      |
+| | green component  | 8bit | x 16 | = 48 bytes
+| | blue component   | 8bit |      |
+| '-------------------------'      |
+'----------------------------------'
+```
+
 ## Palette Map
 
 `PALETTE MAP` controls how [palette](palette) indexes are applied when writing to VRAM.  This can be used to easily swap palette colors.  The mapped color index (not the original) is written to the `SCREEN`.  With sprite-drawing functions (`spr`, `map`, `textri`), this color swap is done when reading the color from sprite memory.
