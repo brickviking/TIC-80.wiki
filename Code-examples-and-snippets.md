@@ -1,26 +1,44 @@
-1. [Load string palette](#load-string-palette)
-1. [Clear map](#clear-map)
-1. [Inc and Dec](#inc-and-dec)
-1. [Glitch](#glitch)
-1. [Palette swapping](#palette-swapping)
+# Code Snippets
+
+
+
+## Utilities
+
+- [Load string palette](#load-string-palette)
+- [Inc and Dec](#inc-and-dec)
+- [Trace all global variables](#trace-all-global-variables-by-al-rado)
+- [Write and read function from memory](#write-and-read-function-from-memory)
+
+## Drawing
+
+- [Draw ellipse function on Moonscript](#draw-ellipse-function-on-moonscript)
+- [Draw Bézier curves on Moonscript](#draw-bézier-curves-on-moonscript)
+- [Set/Get spritesheet pixel](#setget-spritesheet-pixel)
+- [Clear map](#clear-map)
+- [Palette swapping](#palette-swapping)
+- [pal function](#pal-function)
+- [palette functions](#javascript-palette-functions) (JavaScript)
+
+## Animation / Effects
+
+- [Glitch](#glitch)
+- [Shake screen](#shake-screen)
+
+## Sound / Music
+
+- [Mute one channel of a music track](#mute-one-channel-of-a-music-track)
+
+## Uncategorized
+
 1. [Screen wave and sky gradient](#screen-wave-and-sky-gradient)
-1. [Pal function](#pal-function)
-1. [Shake screen](#shake-screen)
-1. [Trace all global variables](#trace-all-global-variables-by-al-rado)
-1. [Set/Get spritesheet pixel](#setget-spritesheet-pixel)
-1. [Draw ellipse function on Moonscript](#draw-ellipse-function-on-moonscript)
-1. [Draw Bézier curves on Moonscript](#draw-bézier-curves-on-moonscript)
 1. [BrainF**k on Moonscript](#brainfk-on-moonscript)
 1. [Some code snippets made by Raidez (contains useful class for: collision (rectangle and circle), sprite, menu)](https://itch.io/t/63610/some-code-snippets)
 1. [Perlin Noise](https://gist.github.com/AnastasiaDunbar/d1ec3f0f678a00ddc5947b1a3fdd10ea)
-1. [Write and read function from memory](#write-and-read-function-from-memory)
-1. [Mute one channel of a music track](#mute-one-channel-of-a-music-track)
-1. [Sample RGB Color RAM Address](https://github.com/nesbox/TIC-80/wiki/Sample-RGB-Color-RAM-Address)
+1. [Sample RGB Color RAM Address](Sample-RGB-Color-RAM-Address)
 1. [Text Only Game](#text-only-game)
-1. [Javascript palette functions](https://github.com/nesbox/TIC-80/wiki/code-examples-and-snippets#javascript-palette-functions)
 1. [Interpolation functions](#interpolation-functions)
 1. [Normally distributed random number generator](#normal-random-number)
-1. [Sky gradient](https://github.com/nesbox/TIC-80/wiki/Sky-gradient)
+1. [Sky gradient](Sky-gradient)
 1. [Rainbow color](#rainbow-color-function)
 
 ### For older versions of TIC-80
