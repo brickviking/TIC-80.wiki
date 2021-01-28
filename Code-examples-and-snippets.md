@@ -29,6 +29,7 @@
 - [Glitch](#glitch)
 - [Shake screen](#shake-screen)
 - [Screen wave and sky gradient](#screen-wave-and-sky-gradient)
+- [Rainbow color](#rainbow-color-function)
 
 ## Sound / Music
 
@@ -47,7 +48,6 @@
 ## Uncategorized
 
 - [Some code snippets made by Raidez (contains useful class for: collision (rectangle and circle), sprite, menu)](https://itch.io/t/63610/some-code-snippets)
-- [Rainbow color](#rainbow-color-function)
 
 ### For older versions of TIC-80
 
