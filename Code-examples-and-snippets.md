@@ -1636,6 +1636,9 @@ end
 red=0
 grn=0
 blu=0
+cyRG=true
+cyGB=false
+cyBR=false
 
 function rainbowColor(slot) {
 	
