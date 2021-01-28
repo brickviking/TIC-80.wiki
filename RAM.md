@@ -60,7 +60,9 @@ For an example see [Swapping Palette Colors](Palette#swapping-palette-colors).
 
 ## Blit Segment
 
-`BLIT SEGMENT` controls exactly how sprites are blitted to the screen. See [BPP](./BPP#address-list) for more information.
+`BLIT SEGMENT` controls exactly how sprites are blitted to the screen. 
+
+See [Blit Segment](blit-segment) and [BPP](BPP#address-list) for more information.
 
 
 ## Mouse Cursor
