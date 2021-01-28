@@ -49,6 +49,22 @@ M 03FFB | MOUSE CURSOR      | 1     | sprite to use for mouse pointer
 '-----------------------------------'
 ```
 
+## Palette Map
+
+`PALETTE MAP` controls how [palette](palette) indexes are applied when drawing sprites to VRAM.  This can be used to easily swap palette colors.  The mapped color index (not the original) is written to the `SCREEN`.  With sprite-drawing functions (`spr`, `map`, `textri`), this color swap is done when reading the color from sprite memory.
+
+`transparent` index parameters are applied on source colors, swapping out color indices before remapping. (?)
+
+### Color Swapping
+
+To swap in blue in place of red:
+
+```
+red_index, blue_index = 2, 10
+poke4(2*0x03FF0 + blue_index, red_index)
+```
+
+
 ## Blit Segment
 
 `BLIT SEGMENT` controls exactly how sprites are blitted to the screen. See [BPP](./BPP#address-list) for more information.
