@@ -1,8 +1,9 @@
-## spr
+# spr
 `spr id x y [colorkey=-1] [scale=1] [flip=0] [rotate=0] [w=1 h=1]`
 
-## Parameters:
-* **id** : index of the [sprite](sprite)   
+## Parameters
+
+* **id** : index of the [sprite](sprite) (0..2047)
 * **x** : x [coordinate](coordinate) where the [sprite](sprite) will be drawn, starting from top left corner.    
 * **y** : y [coordinate](coordinate) where the [sprite](sprite) will be drawn, starting from top left corner.       
 * **colorkey** : index (or array of indexes) of the color in the [sprite](sprite) that will be used as transparent color.  Use -1 if you want an opaque sprite.
@@ -12,7 +13,8 @@
 * **w** : width of composite sprite
 * **h** : height of composite sprite
 
-## Description:
+## Description
+
 Draws the [sprite](sprite) number **index** at the **x** and **y** [coordinate](coordinate).  
 
 You can specify a **colorkey** in the [palette](palette) which will be used as the transparent color or use a value of -1 for an opaque sprite.  
