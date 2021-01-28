@@ -22,6 +22,7 @@
 - [Palette swapping](#palette-swapping)
 - [pal function](#pal-function)
 - [palette functions](#javascript-palette-functions) (JavaScript)
+- [Example: Edit the palette using poke](Sample-RGB-Color-RAM-Address)
 
 ## Animation / Effects
 
@@ -46,7 +47,6 @@
 ## Uncategorized
 
 - [Some code snippets made by Raidez (contains useful class for: collision (rectangle and circle), sprite, menu)](https://itch.io/t/63610/some-code-snippets)
-- [Sample RGB Color RAM Address](Sample-RGB-Color-RAM-Address)
 - [Rainbow color](#rainbow-color-function)
 
 ### For older versions of TIC-80
