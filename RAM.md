@@ -25,7 +25,7 @@ The TIC-80 has 96kb of addressable "hardware" memory.
 | 14000 | STEREO VOLUME     | 4     |
 | 14004 | PERSISTENT MEMORY | 1024  | 256 32-bit values, unique per cartridge
 | 14404 | SPRITE FLAGS      | 512   |
-| 14604 | FONT              | 2048  | 256 8x8 1bit font (used by print)
+| 14604 | SYSTEM FONT       | 2048  | 256 8x8 1bit font (used by print)
 | 14E04 | ... (free)        | 12796 |
 '-----------------------------------'
 ```
@@ -283,7 +283,8 @@ The Track value is 255 (-1) when no track is playing.
 
 Stores the sprite flags in RAM.  See [fset](fset) and [fget](fget).
 
-## Font
+<a id="#font"></a>
+## System Font
 
 Stores the default system font which is used by [print](print).  A game can modify this font by simply updating this area of RAM.
 
