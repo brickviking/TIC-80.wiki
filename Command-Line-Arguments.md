@@ -28,7 +28,7 @@ You can also run [console commands](Console) by passing them in from the command
 
 **The current dev version is the 0.90 series.** [Get it on GitHub](https://github.com/nesbox/TIC-80)
 
-``` bash
+```
 $ ./tic80 -h
 Usage: tic80 [cart] [options]
 
