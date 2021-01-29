@@ -1,7 +1,9 @@
 Native versions of TIC support some arguments when called from the command line or other programs (such as an external editor). Absolute and relative file paths are supported.
 
-- [0.80 Release](#stable-release) arguments
-- [0.90 Pre-release](#pre-release) arguments
+Which version:
+
+- [0.80 Release](#stable-release) 
+- [0.90 Pre-release](#pre-release)
 
 
 
