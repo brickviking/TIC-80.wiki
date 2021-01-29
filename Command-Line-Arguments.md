@@ -1,3 +1,5 @@
+# `tic80` Command Line Arguments
+
 Native versions of TIC support some arguments when called from the command line or other programs (such as an external editor). Absolute and relative file paths are supported.
 
 Which version:
@@ -6,7 +8,7 @@ Which version:
 - [Development Build](#development-build) (0.90)
 
 
-### Stable Release
+## Stable Release
 
 The current stable release is the 0.80 series.
 
@@ -24,7 +26,7 @@ You can also run [console commands](Console) by passing them in from the command
 
     tic80 path/to/cart.tic "export html"
 
-### Development Build
+## Development Build
 
 **The current dev version is the 0.90 series.** [Get it on GitHub](https://github.com/nesbox/TIC-80)
 
