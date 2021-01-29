@@ -1,6 +1,11 @@
 Native versions of TIC support some arguments when called from the command line or other programs (such as an external editor). Absolute and relative file paths are supported.
 
-### 0.90 (new command-line options)
+- [0.90 Pre-release](#pre-release) arguments
+- [0.80 Release](#stable-release) arguments
+
+### Pre-release
+
+**The current pre-release version is the 0.90 series.** [get it on GitHub](https://github.com/nesbox/TIC-80)
 
 ``` bash
 $ ./tic80 -h
@@ -18,6 +23,7 @@ TIC-80 startup options:
 ```
 
 #### Examples
+
     tic80 --skip --fs .                                           skip startup animation and use current directory as storage  
     tic80 --skip --cmd "load cart.tic"                            skip startup animation and load `cart.tic` cart  
     tic80 --cmd surf                                              start TIC-80 in SURF mode  
@@ -29,7 +35,10 @@ TIC-80 startup options:
     tic80 > log.txt                                               all trace output is redirected to the named file
     tic80 | Out-File log.txt                                      same as above for PowerShell users
 
-### Old commands (deprecated in 0.90)
+### Stable Release
+
+The current stable release is the 0.80 series.
+
     tic80 .                                  use current directory as storage
     tic80 -code game.lua                     load and run the code without startup animation
     tic80 -code-watch game.lua               same as -code but also reload it when TIC is focused
