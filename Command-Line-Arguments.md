@@ -2,9 +2,8 @@ Native versions of TIC support some arguments when called from the command line 
 
 Which version:
 
-- [0.80 Release](#stable-release) 
-- [0.90 Pre-release](#pre-release)
-
+- [Stable Release](#stable-release) (0.80)
+- [Development Build](#development-build) (0.90)
 
 
 ### Stable Release
@@ -25,9 +24,9 @@ You can also run [console commands](Console) by passing them in from the command
 
     tic80 path/to/cart.tic "export html"
 
-### Pre-release
+### Development Build
 
-**The current pre-release version is the 0.90 series.** [get it on GitHub](https://github.com/nesbox/TIC-80)
+**The current dev version is the 0.90 series.** [get it on GitHub](https://github.com/nesbox/TIC-80)
 
 ``` bash
 $ ./tic80 -h
