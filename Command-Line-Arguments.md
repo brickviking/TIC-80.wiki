@@ -26,7 +26,7 @@ You can also run [console commands](Console) by passing them in from the command
 
 ### Development Build
 
-**The current dev version is the 0.90 series.** [get it on GitHub](https://github.com/nesbox/TIC-80)
+**The current dev version is the 0.90 series.** [Get it on GitHub](https://github.com/nesbox/TIC-80)
 
 ``` bash
 $ ./tic80 -h
