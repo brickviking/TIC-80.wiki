@@ -37,7 +37,7 @@
 
 ## Input
 
-- [Text Only Game](#text-only-game)
+- [Text Only Game](example-text-only-game)
 
 
 ## Other
