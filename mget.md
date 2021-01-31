@@ -1,8 +1,5 @@
 ## mget
-`mget y x -> tile_id`
-
-_mget has a reverse param order_
-
+`mget x y -> tile_id`
 
 ## Parameters:
 * **x** : x coordinate on the map
