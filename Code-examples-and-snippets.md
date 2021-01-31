@@ -1230,7 +1230,7 @@ end
 
 ```js
 
-red=0
+red=255
 grn=0
 blu=0
 cyRG=true
