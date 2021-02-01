@@ -169,11 +169,11 @@ end
 ```
 ```js
 function pal(c0,c1) {
-    if (c0 || c1)
-        poke4(0x3ff0*2+c0,c1);
+    if (arguments.length==2)
+        poke4(0x3ff0*2+c0,c1)
     else
-        for(var i=0;i<16;i++)
-            poke4(0x3ff0*2+i,i);
+        for (var i=0;i<16;i++)
+            poke4(0x3ff0*2+i,i)
 }
 ```
 
