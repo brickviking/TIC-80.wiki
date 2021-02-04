@@ -60,7 +60,7 @@ TIC-80 includes a powerful built-in code editor to assist with game development.
   [Squirrel](http://www.squirrel-lang.org).
 - It's also easy to use an [external editor](external-editor) such as VS Code, Atom, etc. if that is your preference.
 
-Before getting started you may want to [learn a bit more about the code](the-code) or review our detailed [API Reference](API-Reference).
+Before getting started you may want to [learn a bit more about the code](the-code) or review our detailed [API Reference](API).
 
 
 ## Sprite Editor
