@@ -243,6 +243,9 @@ One should be careful when setting/reading `sfx` with simple bit shifts (as it c
 The `octave` value is one lower than described in the tracker. As such, values 0...7 correspond with octaves 1...8.
 
 ## Music Tracks
+
+The `MUSIC TRACKS` stores the track data.
+
 ```
 .-----------------------------.
 |         MUSIC TRACK         |
@@ -253,7 +256,7 @@ The `octave` value is one lower than described in the tracker. As such, values 0
 | | pattern ch1 | 6bit | x 16 |
 | | pattern ch2 | 6bit |      |
 | | pattern ch3 | 6bit |      |
-| '--------------------'      | x 8 = 408 bytes
+| '--------------------'      | x 8 tracks = 408 bytes
 |                             |
 | .--------------.            |
 | | tempo | 8bit |            |
@@ -263,13 +266,12 @@ The `octave` value is one lower than described in the tracker. As such, values 0
 |                             |
 '-----------------------------'
 ```
-The `TEMPO` of the music track is 150 plus the Tempo value.
+The `TEMPO` (32..255) of the music track is 150 plus the value of `tempo`.
 
-The number of `ROWS` in the music track is 64 minus the Rows value.
+The number of `ROWS` (1..64) in the music track is 64 minus the value of `rows`.
 
-The `SPD` of the music track is 6 plus the Speed value.
+The `SPD` (1..31) of the music track is 6 plus the value of `speed`. 
 
-Note: All three of these values are signed integers.
 
 ## Sound State
 ```
