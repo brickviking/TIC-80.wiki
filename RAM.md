@@ -200,7 +200,7 @@ Wave, Volume, Arpeggio, Pitch
 
 ## Music Patterns
 
-Please also see [tic_track_row](https://github.com/nesbox/TIC-80/blob/master/src/tic.h#L247);
+The `MUSIC PATTERNS` stores the tracker pattern data.
 
 ```
 .---------------------------.
@@ -220,6 +220,8 @@ Please also see [tic_track_row](https://github.com/nesbox/TIC-80/blob/master/src
 |                           |
 '---------------------------'
 ```
+
+Please also see the source for [tic_track_row](https://github.com/nesbox/TIC-80/blob/v0.80.1344/src/tic.h#L242).
 
 `note` describes which note to play.
 
