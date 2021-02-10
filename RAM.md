@@ -199,35 +199,46 @@ There are four loop fields, each with a start index and loop size. The order of 
 Wave, Volume, Arpeggio, Pitch
 
 ## Music Patterns
+
+Please also see [tic_track_row](https://github.com/nesbox/TIC-80/blob/master/src/tic.h#L247);
+
 ```
-.------------------------.
-|      MUSIC PATTERN     |
-|------------------------|
-|                        |
-| .---------------.      |
-| |  PATTERN ROW  |      |
-| |---------------|      |
-| | note   | 4bit |      |
-| | volume | 4bit | x 64 | x 60 = 11520 bytes
-| | unused | 7bit |      |
-| | sfx    | 6bit |      |
-| | octave | 3bit |      |
-| '---------------'      |
-|                        |
-'------------------------'
+.---------------------------.
+|        MUSIC PATTERN      |
+|---------------------------|
+|                           |
+| .------------------.      |
+| |    PATTERN ROW   |      |
+| |------------------|      |
+| | note      | 4bit |      |
+| | param1    | 4bit | x 64 | x 60 = 11520 bytes
+| | param2    | 4bit |      |
+| | command   | 3bit |      |
+| | sfx       | 6bit |      |
+| | octave    | 3bit |      |
+| '------------------'      |
+|                           |
+'---------------------------'
 ```
-Note Numbers:
+
+`note` describes which note to play.
+
 ```
 0 = No Action
 1 = Note Off
 2,3 = Reserved (same as 0)
 4...15 = Notes C...B
 ```
-Volume is inverted, so volumes F...0 in the tracker are treated as values 0...15 in these bits. This prevents breaking old music tracks (before the volume column was added).
 
-The bit order of the SFX index value is `432105`, not `543210`. For example, SFX indexes `05` and `33` in the tracker come back as 10 and 3 when read _incorrectly_.
+`command` is a SFX command (such as volume, slide, pitch, etc). [See the source](https://github.com/nesbox/TIC-80/blob/master/src/tic.h#L228).
 
-The octave value is one lower than described in the tracker. As such, values 0...7 correspond with octaves 1...8.
+`param1` and `param2` are parameters for the various SFX commands.
+
+`sfx` refers to the SFX id of the sound to use to play the given note.
+
+One should be careful when setting/reading `sfx` with simple bit shifts (as it crosses a byte boundary).  Bit offset 15 contains the high bit of `sfx` while bit offsets 16-20 contain the remaining bits. If done incorrectly you'll end up with the LSB in offset 15, instead of the MSB, which is incorrect.  For example, SFX indexes `05` and `33` in the tracker come back as 10 and 3 when read _incorrectly_.
+
+The `octave` value is one lower than described in the tracker. As such, values 0...7 correspond with octaves 1...8.
 
 ## Music Tracks
 ```
