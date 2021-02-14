@@ -168,6 +168,7 @@ function pal(c0,c1)
 end
 ```
 ```js
+// script: js
 function pal(c0,c1) {
     if (arguments.length==2)
         poke4(0x3ff0*2+c0,c1)
