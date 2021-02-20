@@ -43,10 +43,14 @@ You can draw a **composite** sprite (consisting of a rectangular region of sprit
 -- spr demo
 
 --Build sprite from text
-data="010000000160010015240160170170170170170175170166250255170170170175106170170170170170051051051051"
-for i=0,31 do
- poke(0x4000+32+i,
- tonumber(string.sub(data,i*3+1,i*3+3)))
+data = "D000000D" .. "D0C00C0D" ..
+  "DDDDDDDD" .. "DDCDDD2D" ..
+  "DCCCDDDD" .. "DDcdd2dd" ..
+  "DDDDDDDD" .. "EEEEEEEE" 
+for i=0,64 do
+ poke4(0x4000*2+64+i,
+  tonumber(string.sub(
+  data,i+1,i+1),16))
 end
 
 p={
