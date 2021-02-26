@@ -23,4 +23,4 @@
     F9                      start/stop GIF video recording
     SHIFT+ENTER             play pattern from cursor position in the music editor
 
-If you want to use these hotkeys on your Android devices, please refer to [this](Using-Hotkeys-on-Android) link.
+With some 3rd party software it's also possible to [use these same keys on Android](Hotkeys-Android).
