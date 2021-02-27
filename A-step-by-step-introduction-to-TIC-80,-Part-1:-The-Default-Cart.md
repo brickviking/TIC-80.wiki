@@ -10,7 +10,9 @@ When you boot TIC-80 up, it opens in the **command line** view. Think of TIC as 
 
 TIC-80 games are stored as **.tic files**, commonly referred to as **cartridges** or **carts**. Let's open the **default cart** by typing `new` and pressing enter to _execute the command_.
 
-     new cart is created
+```
+new cart is created
+```
 
 , responds TIC. Now the default cart is loaded! It's not empty, and we're going to need to type another command to actually _see_ what the cart actually contains. Let's execute the command `run`, which, well, _runs_ the loaded cart. Alternatively, you can just press **CTRL+R**.
 
@@ -26,28 +28,29 @@ At this point it would be nice to see _what made the cart act like it just did_.
 
 Execute the command `edit` to reveal the **code editor**. (We can also use the shortcut button on the top left.)
 
-   
-    -- title:  game title
-    -- author: game developer
-    -- desc:   short description
-    -- script: lua
+``` lua
+-- title:  game title
+-- author: game developer
+-- desc:   short description
+-- script: lua
 
-    t=0
-    x=96
-    y=24
+t=0
+x=96
+y=24
 
-    function TIC()
+function TIC()
 
-        if btn(0) then y=y-1 end
-        if btn(1) then y=y+1 end
-        if btn(2) then x=x-1 end
-        if btn(3) then x=x+1 end
+    if btn(0) then y=y-1 end
+    if btn(1) then y=y+1 end
+    if btn(2) then x=x-1 end
+    if btn(3) then x=x+1 end
 
-        cls(13)
-        spr(1+t%60//30*2,x,y,14,3,0,0,2,2)
-        print("HELLO WORLD!",84,84)
-        t=t+1
-    end 
+    cls(13)
+    spr(1+t%60//30*2,x,y,14,3,0,0,2,2)
+    print("HELLO WORLD!",84,84)
+    t=t+1
+end
+```
 
 The code is just 21 lines, so let's go through it step by step here.
 
@@ -57,23 +60,29 @@ The default cart is written in Lua, which is a programming language a bit like P
 
 In Lua, two dashes (--) mark the beginning of a _one-line comment_, marked grey. Normally, comments are _disregarded_ when executing the program. HOWEVER, the first four lines of the default cart are _special comments_, in which you can write down info about your game. The fourth line tells TIC which programming language the cart is written with, let's stick with Lua for now.
 
-    -- title:  Fantas.tic
-    -- author: Borb
-    -- desc:   An action-adventure game
-    -- script: lua
+``` lua
+-- title:  Fantas.tic
+-- author: Borb
+-- desc:   An action-adventure game
+-- script: lua
+```
 
 ## Variables and coordinates
 
 Then, we declare some variables and give them values. It's easy in lua:
 
-    t=0
-    x=96
-    y=24
+``` lua
+t=0
+x=96
+y=24
+```
 
 The purpose of these three fellows (or at least x and y) might become a bit clearer by changing their values. Let's change x and y to zeroes with
 
-    x=0
-    y=0
+``` lua
+x=0
+y=0
+```
 
 To see what this accomplishes, we can run the cart again.
 
@@ -85,18 +94,22 @@ The smiling sprite is now in the top-left corner! The top-left corner is indeed 
 
 Let's continue onwards! Now we get to the most important function, the **main loop** of the game, `TIC()`.
 
-    function TIC()
-        ...
-    end
+```
+function TIC()
+    ...
+end
+```
 
 `TIC()` is _called_ 60 times in a second. Here, we _declare_ it: every time it's called, TIC-80 _executes_ stuff inside. Inside it the game does its magic: we change values of some variables, draw all kinds of stuff on screen, etc. 
 
 All functions are declared the same way - starting with `function functionname()` and ending with `end`. For example, a sum function would be
 
-    function sum(a,b)
-        local sum = a + b
-        return sum
-    end
+``` lua
+function sum(a,b)
+    local sum = a + b
+    return sum
+end
+```
 
 We could then call it with, say, `sum(5,2)` and get a satisfying result of `7`.  
 
@@ -108,26 +121,31 @@ But what did we have inside `TIC()`, again?
 
 First, there were these four lines:
 
-    if btn(0) then y=y-1 end
-    if btn(1) then y=y+1 end
-    if btn(2) then x=x-1 end
-    if btn(3) then x=x+1 end
+``` lua
+if btn(0) then y=y-1 end
+if btn(1) then y=y+1 end
+if btn(2) then x=x-1 end
+if btn(3) then x=x+1 end
+```
 
 A basic _if statement_ in lua is of the form
 
-    if something then
-        dostuff()
-    end
-
+```
+if something then
+    dostuff()
+end
+```
 We could extend it with `else if` and `else`:
 
-    if something then
-        doStuff()
-    else if something_else then
-        doOtherStuff()
-    else
-        doCompletelyAnotherStuff()
-    end
+```
+if something then
+    doStuff()
+else if something_else then
+    doOtherStuff()
+else
+    doCompletelyAnotherStuff()
+end
+```
 
 But let's not get ahead of ourselves! Inside those four lines, we change the values of y and x only if a certain button is down, and the function btn(i) tests this. 
 
@@ -139,7 +157,9 @@ Buttons are indexed with numbers in TIC-80:
 
 After the button pressing lines we have this function call:
 
-    cls(13)
+``` lua
+cls(13)
+```
 
 It isn't inside any if statements, so it's called 60 times per second! What the function does is that it _clears the screen_. In other words it _paints the screen with a solid colour_. The colours, like buttons before, are indexed with numbers - we have 16 colours to use. The 13 which was seen here, corresponds to a light blue colour.
 
@@ -155,17 +175,22 @@ So it's possible to change the background colour by changing the _argument_ of t
 
 After `cls()` we have a rather nasty-looking statement. 
 
-    spr(1+t%60//30_2,x,y,14,3,0,0,2,2)
+``` lua
+spr(1+t%60//30_2,x,y,14,3,0,0,2,2)
+```
 
 Let's... not dive into it yet. It's easier to explain first the last two lines:
 
-    print("HELLO WORLD!",84,84)
-
+``` lua
+print("HELLO WORLD!",84,84)
+```
 This is the [print function](https://github.com/nesbox/TIC-80/wiki/print), it just draws the white text `HELLO WORLD` to coordinates 84, 84.
 
 And then we have 
 
-    t=t+1
+``` lua
+t=t+1
+```
 
 `TIC() `gets called 60 times per second, and every time t is increased by 1. So in one second, it gets increased by 60! It tells the passage of _time_, and its units are _frames_, not _seconds_. It will provide itself useful later! 
 
@@ -175,11 +200,15 @@ An important note: to be able to use the expression above, we have to have an _i
 
 But now the `TIC()` function has reached its end, so it's time to get back to this:
 
-    spr(1+t%60//30*2,x,y,14,3,0,0,2,2)
+``` lua
+spr(1+t%60//30*2,x,y,14,3,0,0,2,2)
+```
 
 The function is `spr()`, which draws a sprite from the sprite memory to the screen, right where we want it. Let's first go with a simpler example to understand the basics: change the line to
 
-    spr(1,x,y)
+``` lua
+spr(1,x,y)
+```
 
 Now we get...
 
@@ -189,15 +218,15 @@ So, it still draws... something? At least the sprite is still drawn in the coord
 
 Let's take a look at the [sprite function description](https://github.com/nesbox/TIC-80/wiki/spr). It says
 
-    spr id x y [colorkey=-1] [scale=1] [flip=0] [rotate=0] [w=1 h=1]
+`spr id x y [colorkey=-1] [scale=1] [flip=0] [rotate=0] [w=1 h=1]`
 
 This essentially means that the function is called like this:
 
-    spr( id, x, y, colorkey, scale, flip, rotate, w, h )
+`spr( id, x, y, colorkey, scale, flip, rotate, w, h )`
 
 Mind that the arguments in `[brackets]` are optional, having their _default values_ written out in description. That's why we can just call the function with
 
-    spr(1, x, y)
+`spr(1, x, y)`
 
 , like we just did! It's the same as `spr(1, x, y, -1, 1, 0, 0, 1, 1).`
 
@@ -215,35 +244,49 @@ But let's not get ahead of ourselves, let's go back to `spr()`!
 
 The function description tells that if we want to draw _multiple sprites_ with just one spr() call, we adjust the width and height arguments! If we change them both to 2 and call the function as
 
-    spr(1, x, y, -1, 1, 0, 0, 2, 2)
+``` lua
+spr(1, x, y, -1, 1, 0, 0, 2, 2)
+```
 
 Now we see the whole 16x16 character! We can make it bigger by changing the scale back to 3:
 
-    spr(1, x, y, -1, 3, 0, 0, 2, 2)
+``` lua
+spr(1, x, y, -1, 3, 0, 0, 2, 2)
+```
 
 And then we'd like to get rid of the yellow background. There isn't a **transparent colour** in TIC-80, so we have to deliberately _choose_ which colour will be transparent with `colorkey`. By default all colours are drawn (it's -1), so to make yellow transparent, we change it to
 
-    spr(1, x, y, 14, 3, 0, 0, 2, 2)
+``` lua
+spr(1, x, y, 14, 3, 0, 0, 2, 2)
+```
 
 Now everything looks like before - _almost_. The original sprite was blinking - or jumping between two animation frames. We can get the other frame of the animation by calling spr like this:
 
-    spr(3, x, y, 14, 3, 0, 0, 2, 2)
+``` lua
+spr(3, x, y, 14, 3, 0, 0, 2, 2)
+```
 
 ## Drawing a sprite 3: Animation
 
 The original sprite call used a clever trick to make the value jump between 1 and 3 every half seconds (or 30 frames). We can test it by printing its value in the print() function:
 
-    print(1+t%60//30*2,84,84)
+``` lua
+print(1+t%60//30*2,84,84)
+```
 
 Let's break the value down:
 
-    1+t%60//30*2
+``` lua
+1+t%60//30*2
+```
 
 % is the **modulo operator**, it tells us the _remainder_ when dividing a number with another:
 
 For example `150/60=2.something`, or in other words _2, remains 30_. Thus,
 
-    150%60=30
+``` lua
+150%60=30
+```
 
 And as we might remember from earlier, `t` tells _how many frames have passed_ since the beginning of the game. By using the modulo operator we _limit_ the values:
 
@@ -251,23 +294,31 @@ And as we might remember from earlier, `t` tells _how many frames have passed_ s
 
 The modulo expression can be utilised to only return values `1` and `3` with
 
-    1+t%2*2
+``` lua
+1+t%2*2
+```
 
 But numbers we get from this statement change _way too fast_ to make for a readable animation. To make it slower we use the **floor division operator**  `//`, which isn't part of regular Lua but is added to TIC-80. It's basically a _counterpart_ for the modulo operator, giving the result of division operation _without the remainder_, or in other terms _without any decimals_ that we would get from regular division:
 
-    150/60 = 2.5
+```
+150/60 = 2.5
 
-    150//60 = 2
+150//60 = 2
+```
 
 So with floor division we always get _integers_ as a result! It's indeed useful, as e.g. the _sprite ids_ are always integers.
 
 So. `t%60` gives always numbers from `0` to `59`, which are then operated with `//30`. Let's denote `t%60` with `n`. If number `n` is under `30`, `n%30=0`. If `n` is 30 or over, but under `60,` `n%30=1`. Thus, 
 
-    t%60//30 
+``` lua 
+t%60//30 
+```
 
 jumps between `0` and `1` every 30 frames! To get the desired values `1` and `3`, we multiply this whole thing by 2 and add 1:
 
-    1+t%60//30*2
+``` lua
+1+t%60//30*2
+```
 
 And that's it! The animation works just like before. And not only that - we've gone through the whole default cart. 
 
