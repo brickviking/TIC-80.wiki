@@ -56,3 +56,4 @@ function TIC()
 	-- scaled up by a factor of 3
 end
 ```
+For list of ASCII codes, please refer to [this link](https://simple.m.wikipedia.org/wiki/ASCII#Extended_ASCII)
