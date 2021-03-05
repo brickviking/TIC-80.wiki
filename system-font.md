@@ -16,16 +16,16 @@ function TIC()
   
   for x =0,15 do
     off = x*16
-      print(lpad(off.."",3," "), 
-      offx-20, 
-      x*8+offy+1,14,true,1, true)
-      for y =0,15 do
-        char = y*16+x
-          rect(x*11+offx,y*8+offy,8,7,15)
-          print(string.char(char),
-          x*11+offx,
-          y*8+offy)
-      end
+    print(lpad(off.."",3," "), 
+    offx-20, 
+    x*8+offy+1,14,true,1, true)
+    for y =0,15 do
+      char = y*16+x
+      rect(x*11+offx,y*8+offy,8,7,15)
+      print(string.char(char),
+      x*11+offx,
+      y*8+offy)
+    end
   end
 end
 ```
