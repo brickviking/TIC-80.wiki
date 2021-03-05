@@ -1,6 +1,6 @@
 # System Font Demo
 
-```
+```lua
 -- script: lua
 offy=4
 offx=65
