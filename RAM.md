@@ -320,7 +320,7 @@ The letter 'A'.
 00000000       ........
 ```
 
-See the [font demo](font_demo).
+See the [font demo](system-font).
 
 ## Persistent Memory
 
