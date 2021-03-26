@@ -27,25 +27,25 @@ The following are based on the `ChunkType` enum in [cart.c](https://github.com/n
 
 | Type | Chunk                              | Banks | Notes      |
 |------|------------------------------------|-------|------------|
-| 0    | CHUNK_DUMMY                        |       | reserved   |
 | 1    | [CHUNK_TILES](#tiles)              | 8     |            |
 | 2    | [CHUNK_SPRITES](#sprites)          | 8     |            |
-| 3    | [CHUNK_COVER_DEP](#cover-image)    |       | deprecated |
 | 4    | [CHUNK_MAP](#map)                  | 8     |            |
 | 5    | [CHUNK_CODE](#code)                |       |            |
 | 6    | [CHUNK_FLAGS](#flags)              | 8     |            |
-| 7    | CHUNK_TEMP2                        |       | reserved   |
-| 8    | CHUNK_TEMP3                        |       | reserved   |
 | 9    | [CHUNK_SAMPLES](#sfx)              | 8     |            |
 | 10   | [CHUNK_WAVEFORM](#waveforms)       |       |            |
-| 11   | CHUNK_TEMP4                        |       | reserved   |
 | 12   | [CHUNK_PALETTE](#palette)          |       |            |
-| 13   | CHUNK_PATTERNS_DEP                 | 8     | deprecated |
 | 14   | [CHUNK_MUSIC](#music-tracks)       | 8     |            |
 | 15   | [CHUNK_PATTERNS](#music-patterns)  | 8     |            |
 | 16   | [CHUNK_CODE_ZIP](#code-compressed) |       |            |
-| 17   | CHUNK_DEFAULT                      |       |            |
+| 17   | CHUNK_DEFAULT(#default)                      |       |            |
 | 18   | [CHUNK_SCREEN](#screen)            | 8     |            |
+| 3    | [CHUNK_COVER_DEP](#cover-image)    |       | deprecated |
+| 13   | CHUNK_PATTERNS_DEP                 | 8     | deprecated |
+| 7    | CHUNK_TEMP2                        |       | reserved   |
+| 8    | CHUNK_TEMP3                        |       | reserved   |
+| 11   | CHUNK_TEMP4                        |       | reserved   |
+
 
 ## Tiles
 
