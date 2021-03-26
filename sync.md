@@ -13,7 +13,7 @@ sfx     = 1<<3 -- 8
 music   = 1<<4 -- 16
 palette = 1<<5 -- 32
 flags   = 1<<6 -- 64
-screen  = 1<<7 -- 128
+screen  = 1<<7 -- 128 (as of 0.90)
 ```
 
 `0` - will switch all the sections  
