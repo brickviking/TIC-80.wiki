@@ -38,25 +38,29 @@ Other chunks ignore the `B` bank bits as described previously.
 
 The following are based on the `ChunkType` enum in [cart.c](https://github.com/nesbox/TIC-80/blob/master/src/cart.c#L33):
 
-- CHUNK_DUMMY,        // 0
-- [CHUNK_TILES](#tiles),        // 1
-- [CHUNK_SPRITES](#sprites),      // 2
-- [CHUNK_COVER_DEP](#cover-image),    // 3 - deprecated chunk
-- [CHUNK_MAP](#map),          // 4
-- [CHUNK_CODE](#code),         // 5
-- [CHUNK_FLAGS](#flags),        // 6
-- CHUNK_TEMP2,        // 7
-- CHUNK_TEMP3,        // 8
-- [CHUNK_SAMPLES](#sfx),      // 9
-- [CHUNK_WAVEFORM](#waveforms),     // 10
-- CHUNK_TEMP4,        // 11
-- [CHUNK_PALETTE](#palette),      // 12
-- CHUNK_PATTERNS_DEP, // 13 - deprecated chunk
-- [CHUNK_MUSIC](#music-tracks),        // 14
-- [CHUNK_PATTERNS](#music-patterns),     // 15
-- [CHUNK_CODE_ZIP](#code-compressed),     // 16
-- CHUNK_DEFAULT,      // 17
-- [CHUNK_SCREEN](#screen),       // 18
+
+
+| Type | Chunk                              | Banks | Notes      |
+|------|------------------------------------|-------|------------|
+| 0    | CHUNK_DUMMY                        |       | reserved   |
+| 1    | [CHUNK_TILES](#tiles)              | 8     |            |
+| 2    | [CHUNK_SPRITES](#sprites)          | 8     |            |
+| 3    | [CHUNK_COVER_DEP](#cover-image)    |       | deprecated |
+| 4    | [CHUNK_MAP](#map)                  | 8     |            |
+| 5    | [CHUNK_CODE](#code)                |       |            |
+| 6    | [CHUNK_FLAGS](#flags)              | 8     |            |
+| 7    | CHUNK_TEMP2                        |       | reserved   |
+| 8    | CHUNK_TEMP3                        |       | reserved   |
+| 9    | [CHUNK_SAMPLES](#sfx)              | 8     |            |
+| 10   | [CHUNK_WAVEFORM](#waveforms)       |       |            |
+| 11   | CHUNK_TEMP4                        |       | reserved   |
+| 12   | [CHUNK_PALETTE](#palette)          |       |            |
+| 13   | CHUNK_PATTERNS_DEP                 | 8     | deprecated |
+| 14   | [CHUNK_MUSIC](#music-tracks)       | 8     |            |
+| 15   | [CHUNK_PATTERNS](#music-patterns)  | 8     |            |
+| 16   | [CHUNK_CODE_ZIP](#code-compressed) |       |            |
+| 17   | CHUNK_DEFAULT                      |       |            |
+| 18   | [CHUNK_SCREEN](#screen)            | 8     |            |
 
 ## Tiles
 
