@@ -40,11 +40,10 @@ The following are based on the `ChunkType` enum in [cart.c](https://github.com/n
 | 16   | [CHUNK_CODE_ZIP](#code-compressed) |       |            |
 | 17   | CHUNK_DEFAULT(#default)                      |       |            |
 | 18   | [CHUNK_SCREEN](#screen)            | 8     |            |
-| 3    | [CHUNK_COVER_DEP](#cover-image)    |       | deprecated |
-| 13   | CHUNK_PATTERNS_DEP                 | 8     | deprecated |
-| 7    | CHUNK_TEMP2                        |       | reserved   |
-| 8    | CHUNK_TEMP3                        |       | reserved   |
-| 11   | CHUNK_TEMP4                        |       | reserved   |
+| 3    | [CHUNK_COVER_DEP](#cover-image)    |       | deprecated as of 0.90 |
+| 13   | CHUNK_PATTERNS_DEP                 | 8     | deprecated as of 0.80 |
+| 7, 8, 11   | (reserved) ...                        |       | |
+| 19..31   | (reserved) ...                        |       |  |
 
 
 ## Tiles
@@ -111,7 +110,7 @@ This chunk type is 96 bytes long: 48 bytes for the `SCN` palette, followed by 48
 
 Note: If no palette chunk is specified for bank 0, then the bank will have the [DB16 palette](palette#db16) for `SCN`, and the `OVR` palette will be left blank. This preserves compatibility with ancient carts without a palette chunk defined.
 
-## Music Patterns
+## Music Patterns (deprecated)
 
 - Chunk Type: 13
 
@@ -119,7 +118,7 @@ This represents the music pattern data. This is copied to RAM at `0x11164`...`0x
 
 _This chunk was deprecated with 0.80._
 
-In 0.80, it is automatically converted to a new format used by type 15 (`0x0F`).
+As of 0.80, it is automatically converted to a new format used by type 15.
 
 ## Music Tracks
 
