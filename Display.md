@@ -44,9 +44,11 @@ end
 
 ## Border Color
 
-When the actual window size is not a perfect match to the aspect ratio a border will be drawn around the outside.  This border color can be modified by writing directly to `BORDER COLOR` in [RAM](ram):
+When the actual window size is not a perfect match to the aspect ratio a border will be drawn around the outside.  This border color can be modified by poking  to `BORDER COLOR` in [RAM](ram):
 
 ```lua
--- set the border color to palette index 12
-poke(0x03FF8, 12)
+-- set the border color to palette index 10
+poke(0x03FF8, 10)
 ```
+
+![](images/border-color.png)
