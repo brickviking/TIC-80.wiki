@@ -97,4 +97,4 @@
 ```
 
 ## Description:
-The function returns *true* if the key denoted by *keycode* is pressed. 
+The function returns *true* if the key denoted by *keycode* is pressed.

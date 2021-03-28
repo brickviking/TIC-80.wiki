@@ -1,14 +1,14 @@
 # API
 
-You can download a quick API reference sheet suitable for viewing or printing here: [PDF](https://cdn.discordapp.com/attachments/290475506875367424/504321039732310031/tic80_reference.pdf) or [PNG](https://wow.thanos.church/i/9hx9.png)
+You can download a quick API reference sheet suitable for viewing or printing here: [PDF](https://cdn.discordapp.com/attachments/290475506875367424/504321039732310031/tic80_reference.pdf) or [PNG](https://wow.thanos.church/i/9hx9.png).  The Wiki also includes a [Cheatsheet](Cheatsheet) for fast reference.
 
 ## Callbacks
 
 Callbacks are functions that your game defines and that TIC-80 calls automatically.  Every game at a minimum must define a `TIC` function.
 
-* [TIC](tic) - Called 60 times per second (60 FPS); the main update/draw callback. **Required.** 
-* [SCN(n)](SCN) - Called prior to each scanline render (allowing for palette swaps, etc). 
-* [OVR](OVR) - Called last and draws to a separate layer (using a separate palette). 
+* [TIC](tic) - Called 60 times per second (60 FPS); the main update/draw callback. **Required.**
+* [SCN(n)](SCN) - Called prior to each scanline render (allowing for palette swaps, etc).
+* [OVR](OVR) - Called last and draws to a separate layer (using a separate palette).
 
 ### Sequencing
 
@@ -32,12 +32,12 @@ Callbacks are functions that your game defines and that TIC-80 calls automatical
 * [cls](cls) - Clear the screen
 * [font](font) - Print a string using foreground sprite data as the font
 * [line](line) - Draw a straight line
-* [map](map) - Draw a map region 
+* [map](map) - Draw a map region
 * [pix](pix) - Get or set the color of a single pixel
 * [print](print) - Print a string using the [system font](ram#font)
 * [rect](rect) - Draw a filled rectangle
 * [rectb](rectb) - Draw a rectangle border
-* [spr](spr) - Draw a sprite or composite sprite 
+* [spr](spr) - Draw a sprite or composite sprite
 * [tri](tri) - Draw a filled triangle
 * [textri](textri) - Draw a triangle filled with texture
 

@@ -1,8 +1,10 @@
+# API Cheatsheet
+
 Note: in js/Wren functions that return multiple values (`mouse`, optionally `remap` for `map`) return an Array/List.
 
-`btn id -> pressed` 
+`btn [id] -> pressed`
 
-`btnp id [hold period] -> pressed`
+`btnp [[id, [hold], [period] ] -> pressed`
 
 |Action |P1 ID |P2 ID |P3 ID |P4 ID |
 |:-----:|:----:|:----:|:----:|:----:|
@@ -17,7 +19,7 @@ Note: in js/Wren functions that return multiple values (`mouse`, optionally `rem
 
 `clip [x y w h]`
 
-`cls color`
+`cls [color=0]`
 
 `circ x y radius color`
 
@@ -25,11 +27,15 @@ Note: in js/Wren functions that return multiple values (`mouse`, optionally `rem
 
 `exit`
 
-`font text x y colorkey charwidth charheight fixed scale -> width`
+`fget sprite_id flag -> bool`
 
-`key code -> pressed`
+`fset sprite_id flag bool`
 
-`keyp code -> pressed`
+`font text, x, y, [transparent], [char width], [char height], [fixed=false], [scale=1] -> text width`
+
+`key [code] -> pressed`
+
+`keyp [code [hold period] ] -> pressed`
 
 01|02|03|04|05|06|07|08|09|10|11|12|13|14|15|16|17|18|19|20|21|22|23|24|25|26
 ---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---
@@ -59,7 +65,7 @@ capslock|ctrl|shift|alt
 
 `map [x=0 y=0] [w=30 h=17] [sx=0 sy=0] [colorkey=-1] [scale=1] [remap]`
 
-* `remap tile [x y] -> tile [flip] [rotate]`
+- **remap** is a callback:  `tile [x y] -> tile [flip] [rotate]`
 
 `memcpy toaddr fromaddr len`
 
@@ -67,9 +73,9 @@ capslock|ctrl|shift|alt
 
 `mget x y -> id`
 
-`mouse -> x y left middle right`
-
 `mset x y id`
+
+`mouse -> x y left middle right scrollx scrolly`
 
 `music [track=-1] [frame=-1] [row=-1] [loop=true]`
 
@@ -79,13 +85,13 @@ capslock|ctrl|shift|alt
 
 `pix x y [color] -> color`
 
-`pmem index val -> val`
+`pmem index [val] -> val`
 
 `poke addr val`
 
 `poke4 addr4 val4`
 
-`print text [x=0 y=0] [color=15] [fixed=false] [scale=1] -> width`
+`print text [x=0 y=0] [color=12] [fixed=false] [scale=1] [smallfont=false] -> text width`
 
 `rect x y w h color`
 
@@ -95,11 +101,14 @@ capslock|ctrl|shift|alt
 
 `sfx id [note] [duration=-1] [channel=0] [volume=15] [speed=0]`
 
-`spr id x y [colorkey=-1] [scale=1] [flip=0] [rotate=0] [w=1 h=1]`
+`spr id x y [transparent=-1] [scale=1] [flip=0] [rotate=0] [w=1 h=1]`
 
-* `flip=1,2,3` to flip horizontally,vertically,both; `rotate=1,2,3` to rotate 90, 180, 270 degrees clockwise
+* `flip=1,2,3` to flip horizontally,vertically,both;
+* `rotate=1,2,3` to rotate 90, 180, 270 degrees clockwise
 
-`sync [mask=0 bank=0 tocart=false]`, values for **mask**:
+`sync [mask=0 bank=0 tocart=false]`
+
+- values for **mask**:
 
 ``` lua
 tiles   = 1<<0 -- 1
@@ -108,7 +117,11 @@ map     = 1<<2 -- 4
 sfx     = 1<<3 -- 8
 music   = 1<<4 -- 16
 palette = 1<<5 -- 32
+flags   = 1<<6 -- 64
+screen  = 1<<7 -- 128 (as of 0.90)
 ```
+
+`textri x1 y1 x2 y2 x3 y3 u1 v1 u2 v2 u3 v3 [use_map=false] [transparent=-1]`
 
 `time -> milliseconds`
 
@@ -116,5 +129,7 @@ palette = 1<<5 -- 32
 
 `tri x1 y1 x2 y2 x3 y3 color`
 
-`textri x1 y1 x2 y2 x3 y3 u1 v1 u2 v2 u3 v3 [use_map=false] [colorkey=-1]`
+`tstamp -> timestamp`
+
+
 

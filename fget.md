@@ -2,12 +2,12 @@
 
 _This API was added in version 0.80._
 
-`fget sprite flag -> bool`
+`fget sprite_id flag -> bool`
 
 
 ## Parameters
 
-* **sprite** : sprite index (0..511)
+* **sprite_id** : sprite index (0..511)
 * **flag** : flag index to check (0..7)
 
 
@@ -18,7 +18,7 @@ _This API was added in version 0.80._
 
 ## Description
 
-Returns `true` if the specified flag of the sprite is set. 
+Returns `true` if the specified flag of the sprite is set.
 
 See also:
 

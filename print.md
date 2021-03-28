@@ -1,13 +1,13 @@
 ## print
-`print text [x=0 y=0] [color=15] [fixed=false] [scale=1] [smallfont=false] -> width`
+`print text [x=0 y=0] [color=12] [fixed=false] [scale=1] [smallfont=false] -> text width`
 
 ## Parameters:
 * **text** : any string to be printed to the screen
 * **x** : x [coordinate](coordinate) where to print the text
-* **y** : y [coordinate](coordinate) where to print the text 
-* **color** : the [color](Palette) to use to draw the text to the screen  
+* **y** : y [coordinate](coordinate) where to print the text
+* **color** : the [color](Palette) to use to draw the text to the screen
 * **fixed** : a flag indicating whether fixed width printing is required
-* **scale** : font scaling  
+* **scale** : font scaling
 * **smallfont** : use small font if true
 
 ## Output:
@@ -67,7 +67,7 @@ function TIC()
     line(i,8,i,16,9)
     line(i,32,i,40,8)
     line(i,40,i,48,9)
-  end		
+  end
 end
 ```
 
@@ -93,8 +93,8 @@ function TIC()
    c=(c+1)%#msg
    l=(c-math.floor(t))%#msg
    print(msg:sub(l,l),x*8,y*8,y%12)
-  end  
- end 
+  end
+ end
  t=t+0.15
 end
 ```
@@ -121,14 +121,14 @@ function TIC()
   poke(0x3FC0+of+2,32+32*math.sin(t/100))
  end
 
- cls()  
+ cls()
  for z=15,0,-1 do
   y=12*z*math.sin(z/5+t/50)
   w=print(txt,0,-100,z,false,z)
   print(txt,(240-w)/2,
        68+y/1.5,
        15-z,false,z)
- end 
+ end
  t=t+1
 end
 ```
