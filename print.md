@@ -1,7 +1,8 @@
-## print
+# print
+
 `print text [x=0 y=0] [color=12] [fixed=false] [scale=1] [smallfont=false] -> text width`
 
-## Parameters:
+## Parameters
 * **text** : any string to be printed to the screen
 * **x** : x [coordinate](coordinate) where to print the text
 * **y** : y [coordinate](coordinate) where to print the text
@@ -10,10 +11,10 @@
 * **scale** : font scaling
 * **smallfont** : use small font if true
 
-## Output:
+## Output
 * **text width** : returns the width of the text in pixels.
 
-## Description:
+## Description
 This will simply print text to the screen using the font defined in config. When set to true, the fixed width option ensures that each character will be printed in a 'box' of the same size, so the character 'i' will occupy the same width as the character 'w' for example. When fixed width is false, there will be a single space between each character. Refer to the example for an illustration.
 
 * To use a custom rastered font, check out [font](font).

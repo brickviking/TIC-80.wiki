@@ -1,6 +1,6 @@
 # Palettes
 
-All TIC-80 games use a palette of 16 colors drawn from 24-bit colorspace (16 million possible colors).  The TIC-80 default palette for all new cartridges is [SWEETIE-16](https://lospec.com/palette-list/sweetie-16).  The game's starting palette can be modified using the [Sprite Editor](sprite-editor).  
+All TIC-80 games use a palette of 16 colors drawn from 24-bit colorspace (16 million possible colors).  The TIC-80 default palette for all new cartridges is [SWEETIE-16](https://lospec.com/palette-list/sweetie-16).  The game's starting palette can be modified using the [Sprite Editor](sprite-editor).
 
 ### Altering the Palette at Runtime
 
@@ -13,7 +13,7 @@ For more temporary swaps (within a palette) `PALETTE MAP` [VRAM](ram) is what yo
 ```lua
 PALETTE_MAP = 0x3FF0
 blue = 9
-red = 2 
+red = 2
 poke4(PALETTE_MAP * 2 + blue, red) -- swap the colors
 -- draw the sprite
 poke4(PALETTE_MAP * 2 + blue, blue) -- swap them back
@@ -25,7 +25,7 @@ See also [PALETTE MAP](RAM#PALETTE-MAP).
 
 By combining [poke](poke) and [SCN](SCN) creatively you can potentially display up to 2,176 colors on screen simultaneously (16 colors x 136 scanlines).  As always, each scanline is still restricted to 16 colors.
 
-Example:
+Example
 
 - [Sky gradient](Sky-gradient)
 

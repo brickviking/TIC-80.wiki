@@ -3,7 +3,7 @@
 
 The PRO version of TIC-80 contains 8 memory banks. To switch between these banks, `sync` can be used to either load contents from a memory bank to runtime, or save contents from the active runtime to a bank. The function can only be called once per frame.
 
-## Parameters:
+## Parameters
 * **mask** : mask of sections you want to switch:
 ``` lua
 tiles   = 1<<0 -- 1
@@ -16,13 +16,13 @@ flags   = 1<<6 -- 64
 screen  = 1<<7 -- 128 (as of 0.90)
 ```
 
-`0` - will switch all the sections  
+`0` - will switch all the sections
 `1 | 2 | 4` - will switch only `TILES`, `SPRITES` and `MAP` sections, for example
 
 * **bank** : memory bank (0..7)
 * **toCart** : `true` - save memory from runtime to bank/cartridge, `false` - load data from bank/cartridge to runtime.
 
-## Description:
+## Description
 
 Use `sync()` to save data you modify during runtime and would like to persist, or to restore runtime data from the cartridge.  For example, if you have manipulated the runtime memory (e.g. by using [mset](mset)), you can reset the active state by calling `sync(0,0,false)`. This resets the whole of runtime memory to the contents of bank 0.
 
@@ -39,9 +39,9 @@ _Note:_ In older versions of TIC-80, calling `sync` was not required to save run
 
 ## Prior to 0.60
 
-### sync 
+### sync
 `sync [toCart=true]`
 
-### Parameters 
+### Parameters
 * **toCart** : `true` - save sprites/map/sound from runtime to cart, `false` - to restore data from cart (can be useful to reset all the data)
 

@@ -1,20 +1,18 @@
-## init
+# init
 
-TIC has only two core functions in it's design. The [tic](tic) function and the [scanline](scanline) function.  
+TIC's core API does not include any type of initialization function that is called a single time when your cartridge is first started.  Luckily, it's very easy to add this yourself:
 
-Anyway many user would like to have a **init** function, called only one time at the beginning of the code execution.
-Thanks to [LUA](LUA) flexibility, it's very easy to add it: 
 
-``` lua
+```lua
 function init()
    --init your stuff here
     t=0
 end
 
---call init, it will be executed only once
+-- executed only once
 init()
 
---tic will be instead called 60 times every second
+-- executed 60 times every second
 function TIC()
     cls(12)
     print("HELLO WORLD!",84,64)
@@ -22,4 +20,4 @@ function TIC()
 end
 ```
 
-Basically it's enough to define a function (with the name you prefer), and call it before tic definition.
+Basically it's enough to define a function (with the name you prefer), and call it outside your `TIC` function.

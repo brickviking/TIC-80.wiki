@@ -1,17 +1,19 @@
-## line
+# line
+
 `line x0 y0 x1 y1 color`
 
-## Parameters:
-* **x0** : the x [coordinate](coordinate) where the line starts  
-* **y0** : the y [coordinate](coordinate) where the line starts  
-* **x1** : the x [coordinate](coordinate) where the line ends  
-* **y1** : the y [coordinate](coordinate) where the line ends  
-* **color**: the index of the color in the current [palette](palette)  
+## Parameters
 
-## Description:
+* **x0** : the x [coordinate](coordinate) where the line starts
+* **y0** : the y [coordinate](coordinate) where the line starts
+* **x1** : the x [coordinate](coordinate) where the line ends
+* **y1** : the y [coordinate](coordinate) where the line ends
+* **color**: the index of the color in the current [palette](palette)
+
+## Description
 Draws a straight line from point (x0,y0) to point (x1,y1) in the specified color.
 
-## Example:
+## Example
 
 ![Example](https://imgur.com/xhdT0tb.gif)
 

@@ -1,7 +1,8 @@
-## mouse
+# mouse
+
 `mouse -> x y left middle right scrollx scrolly`
 
-## Output:
+## Output
 * **x** : x [coordinate](coordinate) of the mouse pointer
 * **y** : y [coordinate](coordinate) of the mouse pointer
 * **left** : left button is down (true/false)
@@ -10,20 +11,21 @@
 * **scrollx** : x scroll delta since last frame (-31..32)
 * **scrolly** : y scroll delta since last frame (-31..32)
 
-## Description:
+## Description
 This function returns the mouse coordinates and a boolean value for the state of each mouse button, with true indicating that a button is pressed.
 
-## Reference:
+## Reference
 
 - [Mouse data in RAM](RAM#mouse)
 
 ## Example
+
 ```lua
 
 -- title:  mouse position and buttons
 -- author: PaulR
 -- script: lua
--- input:  mouse	
+-- input:  mouse
 
 function TIC()
 	local x,y,left,middle,right,scrollx,scrolly=mouse()
@@ -55,7 +57,7 @@ y=24
 
 function TIC()
 	mx,my,md=mouse() --get x,y and pressed
-	
+
 	if md then
 		x=mx
 		y=my
@@ -81,10 +83,10 @@ end
 r=0
 function TIC()
  cls()
- 
+
  --get mouse info
  x,y,p=mouse()
- 
+
  --if pressed
  if p then r=r+2 end r=r-1
  r=math.max(0, math.min(32, r))
@@ -96,7 +98,7 @@ function TIC()
 
  --show coordinates
  c=string.format('(%03i,%03i)',x,y)
- print(c,0,0,15,1) 
+ print(c,0,0,15,1)
 end
 
 ```

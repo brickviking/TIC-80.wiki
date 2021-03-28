@@ -1,5 +1,6 @@
-### BPP **_(Bits Per Pixel)_**
-***
+# BPP **_(Bits Per Pixel)_**
+
+
 ![bpp us](https://user-images.githubusercontent.com/71924055/95566559-562ded80-0a3f-11eb-9b48-90cdf260da95.gif)
 
 **BPP** is a setting in the **TIC-80** Sprite Editor.
@@ -36,7 +37,7 @@ Use this address VRAM: `0x3FFC` - _Blit Segment_
 
 1000 1bpp BG Page 0
 1001 1bpp BG Page 1
-1010 1bpp BG Page 2 
+1010 1bpp BG Page 2
 1011 1bpp BG Page 3
 1100 1bpp FG Page 0
 1101 1bpp FG Page 1

@@ -1,3 +1,4 @@
+# Hotkeys
 
     ESC                     switch console/editor
     ALT+~                   show console

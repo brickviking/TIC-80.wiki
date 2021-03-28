@@ -2,16 +2,16 @@
 
 `circb x y radius color`
 
-## Parameters:
+## Parameters
 
-* **x** : the x [coordinate](coordinate) of the circle's center  
-* **y** : the y [coordinate](coordinate) of the circle's center  
+* **x** : the x [coordinate](coordinate) of the circle's center
+* **y** : the y [coordinate](coordinate) of the circle's center
 * **radius** : the radius of the circle in pixels
-* **color**: the index of the desired color in the current [palette](palette)  
+* **color**: the index of the desired color in the current [palette](palette)
 
 ## Description
 
-Draws the circumference of a circle with its center at **x**, **y** using the **radius** and **color** requested.  
+Draws the circumference of a circle with its center at **x**, **y** using the **radius** and **color** requested.
 It uses the _Bresenham_ algorithm.
 
 ## Example

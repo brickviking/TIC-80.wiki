@@ -1,16 +1,17 @@
-## rect
+# rect
+
 `rect  x y w h color`
 
-## Parameters:
-* **x** : x [coordinate](coordinate) of the top left corner of the rectangle   
-* **y** : y [coordinate](coordinate) of the top left corner of the rectangle   
-* **w** : the width the rectangle in pixels  
-* **h** : the height of the rectangle in pixels 
-* **color** : the index of the color in the [palette](palette) that will be used to fill the rectangle    
+## Parameters
+* **x** : x [coordinate](coordinate) of the top left corner of the rectangle
+* **y** : y [coordinate](coordinate) of the top left corner of the rectangle
+* **w** : the width the rectangle in pixels
+* **h** : the height of the rectangle in pixels
+* **color** : the index of the color in the [palette](palette) that will be used to fill the rectangle
 
-## Description:
+## Description
 This function draws a filled rectangle of the desired size and color at the specified position.
-If you only need to draw the the border or outline of a rectangle (ie not filled) see [rectb](rectb)  
+If you only need to draw the the border or outline of a rectangle (ie not filled) see [rectb](rectb)
 
 ## Example
 
@@ -25,7 +26,7 @@ dy=4
 col=1
 
 cls()
-function TIC() 
+function TIC()
 --Update x/y
  x=x+dx
  y=y+dy
@@ -39,6 +40,6 @@ function TIC()
   col=col%15+1
  end
  --Draw rectangle
- rect (x,y,6,6,col) 
+ rect (x,y,6,6,col)
 end
 ```

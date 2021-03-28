@@ -1,13 +1,14 @@
-## btn
+# btn
+
 `btn [id] -> pressed`
 
-## Parameters:
+## Parameters
 * **id** : id (0..31) of the key we want to interrogate (see the [key map](key-map) for reference)
 
 ## Output:
 * **pressed** : button is pressed (true/false)
 
-## Description:
+## Description
 This function allows you to read the status of one of the buttons attached to TIC.
 The function returns `true` if the key with the supplied **id** is currently in the pressed state. It remains `true` for as long as the key is held down. If you want to test if a key was _just_ pressed, use [btnp](btnp) instead,
 

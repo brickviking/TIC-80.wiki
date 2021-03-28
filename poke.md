@@ -1,15 +1,16 @@
-## poke
+# poke
+
 `poke addr val`
 
-## Parameters:
-* **addr** : the address in [RAM](RAM) 
-* **val** : the value to write 
+## Parameters
+* **addr** : the address in [RAM](RAM)
+* **val** : the value to write
 
-## Description:
+## Description
 This function allows you to write a single byte to any address in TIC's [RAM](RAM).
 The address should be specified in hexadecimal format, the value in decimal.
 
-## Example of poke
+## Example
 
 ![Example 1](https://imgur.com/AOUr7qX.gif)
 
@@ -76,7 +77,7 @@ w2=w2<120 and w2 or 112
 w2=w2>2 and w2 or 2
 
 --S1
-off1=l1*120 
+off1=l1*120
 m=0
 for i=60-w1/2,60+w1/2 do
 	m=m+peek(0x0000+off1+i)
@@ -94,7 +95,7 @@ for i=60-w1/2,60+w1/2 do
 end
 
 --S2
-off2=l2*120 
+off2=l2*120
 m=0
 for i=60-w2/2,60+w2/2 do
 	m=m+peek(0x0000+off2+i)

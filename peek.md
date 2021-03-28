@@ -1,20 +1,21 @@
-## peek
+# peek
+
 `peek addr -> val (byte)`
 
-## Parameters:
+## Parameters
 * **addr** : any address of the 80k [RAM](RAM) byte you want to read
 
-## Output:
+## Output
 * **val** : the value read from the **addr** parameter. Each address stores a byte, so the value will be an integer from 0 to 255.
 
-## Description:
-This function allows to read the memory from TIC.  
-It's useful to access resources created with the integrated tools like [sprite](sprite), maps, sounds, cartridges data?   Never dream to sound a sprite?  
+## Description
+This function allows to read the memory from TIC.
+It's useful to access resources created with the integrated tools like [sprite](sprite), maps, sounds, cartridges data?   Never dream to sound a sprite?
 Address are in hexadecimal format but values are decimal.
 
 To write to a memory address, use [poke](poke).
 
-## Example peek/poke
+## Example
 
 ![Example](https://imgur.com/TPRc4a7.png)
 
@@ -51,7 +52,7 @@ sync(0,0,true)
 
 function TIC()
  cls()
- print('Done.. have a look at the sprite editor.',0,10) 
+ print('Done.. have a look at the sprite editor.',0,10)
  print('And to the console also.',0,20)
 end
 
@@ -91,7 +92,7 @@ sync(0,0,true)
 
 function TIC(){
  cls()
- print('Done.. have a look at the sprite editor.',0,10) 
+ print('Done.. have a look at the sprite editor.',0,10)
  print('And to the console also.',0,20)
 }
 

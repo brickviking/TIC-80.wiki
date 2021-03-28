@@ -22,7 +22,7 @@
 - [Palette swapping](#palette-swapping)
 - [pal function](#pal-function)
 - [palette functions](#javascript-palette-functions) (JavaScript)
-- [Example: Edit the palette using poke](Sample-RGB-Color-RAM-Address)
+- [Example Edit the palette using poke](Sample-RGB-Color-RAM-Address)
 - [Rainbow color](#rainbow-color-function)
 
 ## Animation / Effects
@@ -77,7 +77,7 @@ function loadPalette(palette)
     poke(0x3FC0+(i*3)+2,b)
   end
 end
-``` 
+```
 
 ```js
 // script: js
@@ -120,7 +120,7 @@ end
 ```
 
 ## Inc and Dec
-These functions increment and decrement variables by 1. Works only for globals. 
+These functions increment and decrement variables by 1. Works only for globals.
 The use is for minifying the code when you have many somevar = somevar+1 calls
 which can waste many characters when names are very descriptive such as enemy_health,
 while still keeping the code readable.
@@ -145,7 +145,7 @@ function TIC()
 	if btnp()~=0 then shake=30 end
 	if shake>0 then
 		poke(0x3FF9+1,math.random(-d,d))
-		shake=shake-1		
+		shake=shake-1
 		if shake==0 then memset(0x3FF9,0,2) end
 	end
 	cls(12)
@@ -154,7 +154,7 @@ end
 
 function scanline(row)
 	if shake>0 then
-		poke(0x3FF9,math.random(-d,d))		
+		poke(0x3FF9,math.random(-d,d))
 	end
 end
 ```
@@ -247,7 +247,7 @@ function TIC()
 	if shake>0 then
 		poke(0x3FF9,math.random(-d,d))
 		poke(0x3FF9+1,math.random(-d,d))
-		shake=shake-1		
+		shake=shake-1
 		if shake==0 then memset(0x3FF9,0,2) end
 	end
 	cls(12)
@@ -292,7 +292,7 @@ trace("---------------------")
 
 print("See all global variables in console!")
 
-function TIC() 
+function TIC()
   exit()
 end
 ```
@@ -306,8 +306,8 @@ FLAGS={}
 function fset(i,f,v)
   local val=FLAGS[i] or 0
   local mask=1<<f
-  FLAGS[i]=v 
-    and val|mask 
+  FLAGS[i]=v
+    and val|mask
     or val&~mask
 end
 
@@ -380,9 +380,9 @@ function _bresenham(x,y,r,color)
  px=0
  py=r
  m=5-4*r
- 
+
  while(px<=py) do
-  pix((px+x),(py+y),color) 
+  pix((px+x),(py+y),color)
   pix((py+x),(px+y),color)
   pix((-px+x),(py+y),color)
   pix((-py+x),(px+y),color)
@@ -390,12 +390,12 @@ function _bresenham(x,y,r,color)
   pix((py+x),(-px+y),color)
   pix((-px+x),(-py+y),color)
   pix((-py+x),(-px+y),color)
- 
+
   if m>0 then
    py=py-1
    m=m-8*py
   end
- 
+
   px=px+1
   m=m+8*px+4
  end
@@ -405,12 +405,12 @@ end
 function _andres(x,y,r,color,fill)
  px=x
  py=y
- 
+
  d=r-1
  a=r
  --a=r-1
  b=0
- 
+
  while(a>=b) do
   if not fill then
    pix((px+b),(py+a),color)
@@ -427,7 +427,7 @@ function _andres(x,y,r,color,fill)
    line((px-b),(py-a),(px-b),(py+a),color)
    line((px-a),(py-b),(px-a),(py+b),color)
   end
- 
+
   if d>=2*b then
    d=d-2*b-1
    b=b+1
@@ -452,7 +452,7 @@ function _axis(cx,cy,r,color,fill)
     end
    end
   end
- 
+
   r=r-1
   for y=-r,r,1 do --unfill
    for x=-r,r,1 do
@@ -499,11 +499,11 @@ function circb(x,y,r,color,algo)
  elseif algo=="axis" then
   _axis(x,y,r,color,false)
  end
-end 
+end
 
 function TIC()
 	cls()
-	
+
 	circb(100,60,40,14,"bresenham")
 end
 ```
@@ -588,13 +588,13 @@ Bezier =
 
 
 class Linear
-	
+
 	new:(col,seg,x0,y0,x1,y1)=>
 		@col=col
 		@seg=seg
 		@p0 =Point x0,y0
 		@p1 =Point x1,y1
-		
+
 	draw:=>
 		t=0
 		pad=1/@seg
@@ -608,18 +608,18 @@ class Linear
 
 
 class Quadratic
-	
+
 	new:(col,seg,x0,y0,x1,y1,x2,y2)=>
 		@col=col
 		@seg=seg
 		@p0 =Point x0,y0
 		@p1 =Point x1,y1
 		@p2 =Point x2,y2
-		
+
 	draw:=>
 		t=0
 		pad=1/@seg
-		pp=@p0 
+		pp=@p0
 		for i=1,@seg
 			t+=pad
 			np=Bezier.quadratic t,@p0,@p1,@p2
@@ -629,7 +629,7 @@ class Quadratic
 
 
 class Cubic
-	
+
 	new:(col,seg,x0,y0,x1,y1,x2,y2,x3,y3)=>
 		@col=col
 		@seg=seg
@@ -637,11 +637,11 @@ class Cubic
 		@p1 =Point x1,y1
 		@p2 =Point x2,y2
 		@p3 =Point x3,y3
-		
+
 	draw:=>
 		t=0
 		pad=1/@seg
-		pp=@p0 
+		pp=@p0
 		for i=1,@seg
 			t+=pad
 			np=Bezier.cubic t,@p0,@p1,@p2,@p3
@@ -803,7 +803,7 @@ class Automaton
             elseif @program(i)==']'
                 return i    if #s.s<=0
                 s\pop!
-        return s\top! if #s.s> 0 
+        return s\top! if #s.s> 0
         return nil
 
     --get char from input
@@ -841,7 +841,7 @@ class Automaton
         if    (@t\out!)==0   then    @s\pop!
         elseif @s\top! ~=nil then @r=@s\top!
 
-    --automaton's' execution step 
+    --automaton's' execution step
     step:=>
         switch @program @r
             when '<' then @t\mvL!
@@ -954,7 +954,7 @@ TM=Automaton BF,IN,128,nil
 DP=Display TM,30,"decimal"
 
 
---execute the automaton and display it 
+--execute the automaton and display it
 export TIC=->
     DP\update!
 
@@ -987,18 +987,18 @@ function prints(msg,x,y,c)
 end
 
 -- write dump of target function to memory
-local funcBin = string.dump(prints, true) 
-for i=1,#funcBin do 
-  local code = funcBin:byte(i) 
-  poke(ADDR+i-1,code) 
-end 
+local funcBin = string.dump(prints, true)
+for i=1,#funcBin do
+  local code = funcBin:byte(i)
+  poke(ADDR+i-1,code)
+end
 sync(0,0,true)
 
 -- trace lenght of memory block
-trace("len: "..#funcBin) 
+trace("len: "..#funcBin)
 exit()
 
-function TIC() end 
+function TIC() end
 ```
 
 After the function is written to the cartridge memory, it can be read and run.
@@ -1019,16 +1019,16 @@ LEN = 211
 -- get dump of function from memory
 local funcStr=""
 for i=1,LEN do
-  local code = peek(ADDR+i-1)   
-  funcStr=funcStr..string.char(code) 
+  local code = peek(ADDR+i-1)
+  funcStr=funcStr..string.char(code)
 end
 
 -- load function from string
 local prints = assert(load(funcStr));
 
 -- call target function
-cls(3) 
-prints("HELLO WORLD!",84,84,15) 
+cls(3)
+prints("HELLO WORLD!",84,84,15)
 
 function TIC() end
 ```
@@ -1062,7 +1062,7 @@ end
 ## Sample RGB Color RAM Address
 Go to page here [RGB Address Page](https://github.com/nesbox/TIC-80/wiki/Sample-RGB-Color-RAM-Address)
 
-This RGB color **(Red Green Blue)** is mixed colors. Can make fade in with color. 
+This RGB color **(Red Green Blue)** is mixed colors. Can make fade in with color.
 Be simple code example. Easy to use animate colors.
 
 ```lua
@@ -1154,21 +1154,21 @@ function mscroll()
 	local scroll=(peek(0x0FF87)&0x7E)>>1
 	return -(scroll&32)+(scroll&31)
 end
-``` 
+```
 ## Interpolation functions
 Linear interpolation
 ``` lua
 function lerp(a,b,mu)
 	return a*(1-mu)+b*mu
 end
-``` 
+```
 Cosine interpolation
 ``` lua
 function coserp(a,b,mu)
 	local T=(1-math.cos(mu*math.pi))/2
 	return a*(1-T)+b*T
 end
-``` 
+```
 Cubic interpolation
 ``` lua
 function cuberp(a,b,c,d,t)
@@ -1179,7 +1179,7 @@ function cuberp(a,b,c,d,t)
 	local T=t*t
 	return A*t*T+B*T+C*t+D
 end
-``` 
+```
 ## Normal random number
 Return a random number in a pseudo-normal distribution with a mean of m and d as standard deviation (with a "quality" of q)
 ```lua
@@ -1210,12 +1210,12 @@ Sky gradient it works for using `SCN()` or `scanline()` Page: [Sky gradient Page
 --[[
 
  TODO: I used SCN() or scanline(),
-	Color Gradient looks like e.g 
+	Color Gradient looks like e.g
 	(sky, lava, water & shadow)
-	
+
 	Result will be smooth gradient...
 
-]]	
+]]
 
 function SCN(scn)
  --poke(0x3fc0,scn) -- Unused Sky Color
@@ -1239,7 +1239,7 @@ cyGB=false
 cyBR=false
 
 function rainbowColor(slot) {
-	
+
 	if (cyRG == true) {
 		grn++
 	if (grn > 255) {
@@ -1251,7 +1251,7 @@ function rainbowColor(slot) {
 				cyGB=true
 			}
 		}
-	
+
 		if (cyGB == true) {
 		blu++
 		if (blu > 255) {
@@ -1263,7 +1263,7 @@ function rainbowColor(slot) {
 			}
 		}
 	}
-	
+
 		if (cyBR == true) {
 		red++
 		if (red > 255) {
@@ -1276,7 +1276,7 @@ function rainbowColor(slot) {
 		}
 	}
 	if (red==255) {
-	} 
+	}
 		poke(0x3fc0+(slot*3)+2,blu)
 		poke(0x3fc0+(slot*3)+1,grn)
 		poke(0x3fc0+(slot*3),red)

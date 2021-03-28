@@ -1,7 +1,8 @@
-## map
+# map
+
 `map [x=0 y=0] [w=30 h=17] [sx=0 sy=0] [colorkey=-1] [scale=1] [remap=nil]`
 
-## Parameters:
+## Parameters
 * **x** : The leftmost map cell to be drawn.
 * **y** : The uppermost map cell to be drawn.
 * **w** : The number of cells to draw horizontally.
@@ -12,7 +13,8 @@
 * **scale** : Map scaling.
 * **remap**: An optional function called before every tile is drawn. Using this callback function you can show or hide tiles, create tile animations or flip/rotate tiles during the map rendering stage: `callback [tile [x y] ] -> [tile [flip [rotate] ] ]`
 
-## Description:
+## Description
+
 The map consists of cells of 8x8 pixels, each of which can be filled with a sprite using the map editor.
 The map can be up to 240 cells wide by 136 deep. This function will draw the desired area of the map to a specified screen position. For example, map(5,5,12,10,0,0) will draw a 12x10 section of the map, starting from map co-ordinates (5,5) to screen position (0,0).
 
@@ -20,7 +22,8 @@ The map function’s last parameter is a powerful callback function​ for chang
 
 The tilemap is laid out sequentially in RAM - writing 1 to 0x08000 will cause tile(sprite) #1 to appear at top left when map() is called. To set the tile immediately below this we need to write to 0x08000 + 240, ie 0x080F0
 
-## Examples:
+## Examples
+
 ``` lua
 -- title:  map() example
 -- author: Paul59

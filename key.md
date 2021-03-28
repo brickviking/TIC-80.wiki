@@ -1,7 +1,8 @@
-## key
+# key
+
 `key [code] -> pressed`
 
-## Parameters:
+## Parameters
 * **code** : the key code we want to check (1..65)
 
 ## Output:
@@ -96,5 +97,5 @@
 '-----------------------------------------------------------------------------------------'        '----------------------'
 ```
 
-## Description:
+## Description
 The function returns *true* if the key denoted by *keycode* is pressed.

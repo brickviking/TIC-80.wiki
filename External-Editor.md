@@ -1,4 +1,4 @@
-
+# External Editor
 
 There are two methods by which you can run code from an external Lua file:
 1. add `dofile('game.lua')` as the first line of the built-in editor and place `game.lua` in the correct location:
@@ -9,7 +9,7 @@ There are two methods by which you can run code from an external Lua file:
 
 **Note**: dofile() is deprecated in 0.80 development versions - you can save your game as a lua file directly if you wish to use an external editor, for example:
 
-`save mygame.lua` 
+`save mygame.lua`
 
 The saved file will include your code and, at the end, all resources saved within XML-style tags. Care should be taken to avoid manually editing this data unless this is what is required. TIC will automatically re-load any changes into its code editor.
 

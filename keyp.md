@@ -1,18 +1,21 @@
-## keyp
+# keyp
+
 `keyp [code [hold period] ] -> pressed`
 
-## Parameters:
+## Parameters
 * **code** : the key code we want to check (1..65) (see codes [here](https://github.com/nesbox/TIC-80/wiki/key#parameters))
 * **hold** : time in ticks before autorepeat
 * **period** : time in ticks for autorepeat interval
 
-## Output:
+## Output
+
 * **pressed** : key is pressed (true/false)
 
-## Description:
+## Description
+
 This function returns *true* if the given key is pressed but wasn't pressed in the previous frame. Refer to [btnp](btnp) for an explanation of the optional **hold** and **period** parameters
 
-## Example:
+## Example
 
 ``` lua
 -- title:  text input example
@@ -36,6 +39,6 @@ function TIC()
 	c=gets()
 	if c then input=input..c end
 	cls()
-	print(input)	
+	print(input)
 end
 ```

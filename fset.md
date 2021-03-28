@@ -17,7 +17,7 @@ Each sprite has eight flags which can be used to store information or signal dif
 To check these flags, see [fget](fget).
 
 
-## Example:
+## Example
 ``` lua
 -- title:  fset/fget example
 -- author: PaulR

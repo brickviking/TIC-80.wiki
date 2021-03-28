@@ -1,8 +1,8 @@
 ### Cartridge Metadata
 
-Metadata is simply a small block of tagged comments that provides additional information to TIC-80.  It's good practice to declare metadata at the  very top of your source code. 
+Metadata is simply a small block of tagged comments that provides additional information to TIC-80.  It's good practice to declare metadata at the  very top of your source code.
 
-Example:
+Example
 
 ```lua
 -- title:  Worm
@@ -18,7 +18,7 @@ _Note:_ If your code is in an external file, **dofile** must be placed in the ve
 
 The full list of metadata tag:
 
-``` lua               
+``` lua
 -- title:  game title                     -- The name of the cart.
 -- author: game developer                 -- The name of the developer.
 -- desc:   short description              -- Optional description of the game.
@@ -39,10 +39,10 @@ Should include a short description of your game.
 
 You can use any of the other scripting languages that TIC-80 supports by adding one the following to the metadata:
 
-* For [Moonscript](https://github.com/leafo/moonscript) support `-- script: moon` tag  
-* For [Javascript (ES5)](javascript) support `// script: js` tag  
-* For [Fennel](https://fennel-lang.org) support `;; script: fennel` tag  
-* For [Wren](http://wren.io/) support `// script: wren` tag  
+* For [Moonscript](https://github.com/leafo/moonscript) support `-- script: moon` tag
+* For [Javascript (ES5)](javascript) support `// script: js` tag
+* For [Fennel](https://fennel-lang.org) support `;; script: fennel` tag
+* For [Wren](http://wren.io/) support `// script: wren` tag
 
 #### `input` tag
 
