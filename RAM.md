@@ -121,7 +121,7 @@ The `MAP` is a grid of 240x136 tiles. Each byte represents a single tile of the 
 |-------------------|
 | x position | 8bit |
 | y position | 8bit |
-| left       | 1bit | 
+| left       | 1bit |
 | middle     | 1bit | = 4 bytes
 | right      | 1bit |
 | h scroll   | 6bit |
@@ -131,7 +131,7 @@ The `MAP` is a grid of 240x136 tiles. Each byte represents a single tile of the 
 ```
 The X and Y position values represent _where_ in the TIC-80 screen the mouse is pointing to, but they may exceed the 240x136 range of the screen.
 
-The H and V scroll values are used for the horizontal and vertical mouse wheel delta. These represent the amount of "steps" they had moved in the last frame. These are two's complement numbers, with their sign indicating which direction they're scrolling. 
+The H and V scroll values are used for the horizontal and vertical mouse wheel delta. These represent the amount of "steps" they had moved in the last frame. These are two's complement numbers, with their sign indicating which direction they're scrolling.
 
 This data is most easily accessed using the [mouse](mouse) function.
 
@@ -270,7 +270,7 @@ The `TEMPO` (32..255) of the music track is 150 plus the value of `tempo`.
 
 The number of `ROWS` (1..64) in the music track is 64 minus the value of `rows`.
 
-The `SPD` (1..31) of the music track is 6 plus the value of `speed`. 
+The `SPD` (1..31) of the music track is 6 plus the value of `speed`.
 
 
 ## Sound State
@@ -324,6 +324,8 @@ See the [font demo](system-font).
 
 ## Persistent Memory
 
-Each cartridge has 1KB of it's own persistent memory - divided into 256 individual 32-bit slots. This is useful for saving high-scores, level advancement or achievements. The data is stored as unsigned 32-bit integers (from 0 to 4294967295).
+Every cartridge has 1 KB of persistent memory.  This is useful for saving high-scores, level advancement or achievements.  This memory can be updated directly using [poke](poke) and  automatically persists across restarts of your cartridge.
 
-This memory can be retrieved and updating using the [pmem](https://github.com/nesbox/TIC-80/wiki/pmem) function.
+This memory can also be retrieved and updating using the [pmem](pmem) function.  The pmem function divides this RAM into 256 individual 32-bit slots storing unsigned integers (from 0 to 4294967295).
+
+
