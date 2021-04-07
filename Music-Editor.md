@@ -11,3 +11,9 @@ The first component is a letter from A to G which is the **note** (It can also h
 You can press `SPACE` to preview the note you're currently on and `ENTER` to play the current frame.
 
 ![Music Editor Hotkeys](https://i.imgur.com/nG6D9vK.png)
+
+## Crash course tracking music in TIC-80
+
+[https://www.youtube.com/watch?v=V9oAccwjeDA](https://www.youtube.com/watch?v=V9oAccwjeDA)
+
+[![Video](http://img.youtube.com/vi/V9oAccwjeDA/0.jpg)](https://www.youtube.com/watch?v=V9oAccwjeDA)
