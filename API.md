@@ -1,6 +1,6 @@
 # API
 
-You can download a quick API reference sheet suitable for viewing or printing here: [PDF](https://cdn.discordapp.com/attachments/290475506875367424/504321039732310031/tic80_reference.pdf) or [PNG](https://wow.thanos.church/i/9hx9.png).  The Wiki also includes a [Cheatsheet](Cheatsheet) for fast reference.
+You can download a quick API reference sheet suitable for viewing or printing here: [PDF](https://cdn.discordapp.com/attachments/290475506875367424/504321039732310031/tic80_reference.pdf) or [PNG](PNG).  The Wiki also includes a [Cheatsheet](Cheatsheet) for fast reference.
 
 ## Callbacks
 
