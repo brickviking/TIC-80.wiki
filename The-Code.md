@@ -57,7 +57,7 @@ will be generated for you based on a MD5 hash of your code.
 
 ### The TIC-80 API
 
-Please see [API Reference](API-Reference) for a full list of built-in functions or to download
+Please see [API Reference](https://github.com/nesbox/TIC-80/wiki/API) for a full list of built-in functions or to download
 a quick function reference cheat sheet.
 
 ### Using an External Editor
