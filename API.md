@@ -28,6 +28,8 @@ Callbacks are functions that your game defines and that TIC-80 calls automatical
 
 * [circ](circ) - Draw a filled circle
 * [circb](circb) - Draw a circle border
+* [elli](elli) - Draw a filled ellipse (0.90)
+* [ellib](ellib) - Draw an ellipse border (0.90)
 * [clip](clip) - Set the screen clipping region
 * [cls](cls) - Clear the screen
 * [font](font) - Print a string using foreground sprite data as the font
