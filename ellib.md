@@ -1,5 +1,7 @@
 # ellib
 
+_This API was added in version 0.90._
+
 `ellib x y a b color`
 
 ## Parameters
