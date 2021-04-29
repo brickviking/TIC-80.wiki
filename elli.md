@@ -1,5 +1,7 @@
 # elli
 
+_This API was added in version 0.90._
+
 `elli x y a b color`
 
 ## Parameters
