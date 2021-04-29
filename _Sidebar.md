@@ -53,6 +53,7 @@ Other
 * [clip](clip)
 * [cls](cls)
 * [circ](circ) & [circb](circb)
+* [elli](elli) & [ellib](ellib) (0.90)
 * [exit](exit)
 * [fget](fget) & [fset](fset) (0.80)
 * [font](font)
