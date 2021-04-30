@@ -77,6 +77,6 @@ Other
 * [time](time)
 * [tstamp](tstamp) (0.80)
 * [trace](trace)
-* [tri](tri)
+* [tri](tri) & [trib](trib) (0.90)
 * [textri](textri) (0.46)
 
