@@ -329,7 +329,7 @@ end
 
 ## Set/Get spritesheet pixel
 
-The spritesheet isn't a 128x256 image in the memory, it's 256 consecutive 8x8 4 bit sprites.
+The spritesheet isn't a 128x256 image in the memory, it's 512 consecutive 8x8 4 bit sprites.
 These functions map it to a 128x256 image.
 
 ``` lua
