@@ -117,7 +117,7 @@ In tic-80, the game loop is defined as "function TIC()" and it will be run autom
        end
       end
      elseif player.dead == true then
-      print("game over')
+      print("game over")
       print("score: ".. score)
        init() 
      end
