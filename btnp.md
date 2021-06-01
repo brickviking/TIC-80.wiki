@@ -5,7 +5,7 @@
 ## Parameters
 * **id** : the id (0..31) of the button we wish to interrogate - see the [key map](key-map) for reference
 * **hold** : the time (in ticks) the button must be pressed before re-checking
-* **period** : the the amount of time (in ticks) after **hold** before this function will return `true` again.
+* **period** : the amount of time (in ticks) after **hold** before this function will return `true` again.
 
 ## Output:
 * **pressed** : button is pressed now but not in previous frame (true/false)
