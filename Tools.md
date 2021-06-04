@@ -11,7 +11,7 @@ TIC-80 does not support loading external code files, so having multiple files an
 * [tic-bundle](https://github.com/chronoDave/tic-bundle#readme): Simple CLI tool for bundling TIC-80 cartridge code. Supports any language.
 * [Amalg](https://github.com/siffiejoe/lua-amalg): A tool that can package a Lua script and its modules into a single file.
 * [tic80-stitcher](https://github.com/jahodfra/tic80-stitcher): A tool for building the cartridge from multiple files. Useful when you generate part of the cartridge during the build.
-* [tic80-typescript]: write your games in TypeScript. Handles transpilation, bundling, and minification.
+* [tic80-typescript](https://github.com/scambier/tic80-typescript): write your games in TypeScript. Handles transpilation, bundling, and minification.
 
 ## Maps
 
