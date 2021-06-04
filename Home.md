@@ -12,7 +12,7 @@ To make a retro styled game, the whole process of creation takes place under som
 
 || Specifications |
 | --- | --- |
-| Resolution | 240x136 pixel [display](coordinate) |
+| Resolution | 240x136 pixel [display](display#coordinate-system) |
 | Color | 16 color [palette](palette) (chosen from 24-bit colorspace) |
 | Input | 4 gamepads with 8 buttons / mouse / keyboard |
 | Sprites | 256 foreground sprites and 256 background tiles (8x8 pixel) |
