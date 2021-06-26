@@ -46,6 +46,7 @@ Other
 
 **All API functions**
 
+* [PEU](peu)
 * [TIC](tic)
 * [SCN](SCN)
 * [OVR](OVR) (0.60.0)
