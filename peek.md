@@ -6,7 +6,7 @@
 * **addr** : the address of the 80k [RAM](RAM) byte you want to read
 
 ## Output
-* **val** : the value read from the **addr** parameter. Each address stores a byte, so the the return value will be an integer between 0 and 255.
+* **val** : the value read from the specified address. Each address stores a byte, so the the return value will be an integer between 0 and 255.
 
 ## Description
 This function allows you to read from TIC's RAM.
