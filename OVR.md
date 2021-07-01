@@ -1,8 +1,8 @@
 # OVR - Overlay
 
-_This API was added in 0.60.0._
+_This callback function was added to the API in 0.60.0._
 
-The **OVR** callback is called as the last step of rendering a frame. It draws on a separate layer and can be used together with [SCN](https://github.com/nesbox/TIC-80/wiki/SCN) to create separate background or foreground layers and other visual effects.
+The **OVR** callback is the final step in rendering a frame. It draws on a separate layer and can be used together with [SCN](https://github.com/nesbox/TIC-80/wiki/SCN) to create separate background or foreground layers and other visual effects.
 
 ## Usage
 
