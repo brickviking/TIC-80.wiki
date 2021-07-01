@@ -1,6 +1,6 @@
 # tstamp
 
-_This API was added in version 0.80._
+_This function was added to the API in version 0.80._
 
 `tstamp -> timestamp`
 
