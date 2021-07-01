@@ -11,7 +11,7 @@
 
 ## Description
 This function draws a filled rectangle of the desired size and color at the specified position.
-If you only need to draw the the border or outline of a rectangle (ie not filled) see [rectb](rectb)
+If you only need to draw the border or outline of a rectangle (ie not filled) see [rectb](rectb)
 
 ## Example
 
