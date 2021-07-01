@@ -10,7 +10,7 @@
 
 ## Description
 This function allows you to read from TIC's RAM.
-It can be used to access resources created with the integrated tools, like [sprite](sprite), maps and sounds as well as cartridge data. Addresses are specified in hexadecimal format.
+It can be used to access resources created with the integrated tools, such as the sprite, map and sounds editors, as well as cartridge data. The address is specified in hexadecimal format.
 
 To write to a memory address, use [poke](poke).
 
