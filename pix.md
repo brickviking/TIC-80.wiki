@@ -1,6 +1,6 @@
 # pix
 
-`pix x y color` Draw a pixel of color
+`pix x y color` Draw a pixel in the specified color
 
 `pix x y -> color` Retrieve a pixel's color
 
@@ -8,7 +8,7 @@
 
 * **x** : x [coordinate](coordinate) of the pixel 
 * **y** : y [coordinate](coordinate) of the pixel 
-* **color** : the index of the [palette](palette) color to draw at the desired [coordinates](coordinate)
+* **color** : the index of the [palette](palette) color to draw
 
 ## Returns
 
@@ -16,7 +16,7 @@
 
 ## Description
 
-This function can read or write individual pixel color values. When called with **color** , the pixel at the specified [coordinates](coordinate) is set to that color. When called without **color* the color of the pixel at the specified position is returned. 
+This function can read or write individual pixel color values. When called with **color** , the pixel at the specified [coordinates](coordinate) is set to that color. When called with only x and y values, the color of the pixel at the specified position is returned. 
 
 ## Examples 
 
