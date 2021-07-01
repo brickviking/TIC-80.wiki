@@ -16,7 +16,7 @@
 ## Description
 
 This function limits drawing to a clipping region or 'viewport' defined by `x`,`y`, `width`, and `height`.
-Any pixels falling outside of this area will not drawn to the screen.
+Any pixels falling outside of this area will not be drawn.
 
 Calling `clip()` with no parameters will reset the drawing area to the entire screen.
 
