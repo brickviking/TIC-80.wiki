@@ -4,13 +4,13 @@
 
 ## Parameters
 
-* **text** : any string to be printed to the screen
-* **x** : x [coordinate](coordinate) where to print the text
-* **y** : y [coordinate](coordinate) where to print the text 
-* **transcolor** : the [palette](palette) index to use as transparency
-* **char width** : width of characters to use for spacing, in pixels
-* **char height** : height of characters to use for multiple line spacing, in pixels.
-* **fixed** : indicates whether the font is fixed width (default to false, variable width)
+* **text** : the string to be printed
+* **x** : x [coordinate](coordinate) of print position
+* **y** : y [coordinate](coordinate) of print position 
+* **transcolor** : the [palette](palette) index to use for transparency
+* **char width** : distance between characters, in pixels
+* **char height** : vertical distance between characters, in pixels, when printing multi-line text.
+* **fixed** : indicates whether the font is fixed width (defaults to false ie variable width)
 * **scale** : font scaling (defaults to 1)
 
 ## Returns
