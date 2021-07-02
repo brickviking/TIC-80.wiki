@@ -1,7 +1,7 @@
-The default keymap allows 1 out of 4 players. The keymap can be changed in the **Game Menu** for all 4 players.
+TIC supports input from up to 4 players. The keymap can be changed in the **Game Menu** which can be accessed by issuing the 'menu' command in the console or pressing escape during play in an exported cart. From the Game Menu, select 'Gamepad Config' then choose the desired tab, #1 to #4, for the relevant player.
 
-[btn](btn)(id) function returns true if button is pressed in current frame.  
-[btnp](btnp)(id) if pressed in current and wasn't pressed in previous frame.
+[btn](btn)(id) returns true if button is pressed in the current frame.  
+[btnp](btnp)(id) returns true if pressed in the current but wasn't pressed in the previous frame.
 
 Here's a table that summarizes the ID's to interrogate:
 
