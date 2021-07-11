@@ -86,7 +86,8 @@ You'll usually render your sprites to the screen using the [spr](spr) and [map](
 
 ## SFX Editor
 
-![SFX Editor Screen Capture](http://i.imgur.com/DBkl0C0.gif)
+![SFX Editor Screen Capture](https://user-images.githubusercontent.com/13716824/125197918-9254df80-e257-11eb-8a20-645b4278d00f.png)
+
 
 TIC-80 allows up to 64 sound effects which may also can be used as instruments in the [Music Editor](Music-Editor).  The [sfx](sfx) API allows for playing individual sound effects.
 
@@ -94,7 +95,7 @@ TIC-80 allows up to 64 sound effects which may also can be used as instruments i
 
 ## Music Editor
 
-![Music Editor Screen Capture](http://i.imgur.com/Wr4vuRo.gif)
+![Music Editor Screen Capture](https://user-images.githubusercontent.com/13716824/125197909-8a953b00-e257-11eb-9f61-455d8f927285.png)
 
 TIC-80 allows up to 8 **tracks** that act like separate pieces of music. The music editor makes it easy to compose and editing your tracks.
 
