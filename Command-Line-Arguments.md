@@ -43,6 +43,7 @@ TIC-80 startup options:
     --fs=<str>        path to the file system folder
     --scale=<int>     main window scale
     --cmd=<str>       run commands in the console
+    --version         print program version
 ```
 
 #### Examples
