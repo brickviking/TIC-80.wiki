@@ -32,14 +32,14 @@ To make a retro styled game, the whole process of creation takes place under som
 1. [SFX Editor](#sfx-editor)
 1. [Music Editor](#music-editor)
 1. [Supported Platforms](#supported-platforms)
-1. [Mods](#mods)
+1. [Forks](#forks)
 
 
 ## Console
 
 ![Console Demo](https://raw.githubusercontent.com/wiki/nesbox/tic.computer/images/console.gif)
 
-The Console provides a command line interface to many common commands such as changing folders, creating and saving cartridges, etc. It's similar to Mac OS Terminal or Windows Command Prompt, but specifically suited for doing TIC-80 related development.    Type `help` to get started or review the [full list of commands](Console#available-commands).
+The Console provides a command line interface to many common commands such as changing folders, creating and saving cartridges, etc. It's similar to Mac OS Terminal or Windows Command Prompt, but specifically tailored to TIC-80 development.    Type `help` to get started or review the [full list of commands](Console#available-commands).
 
 - For those operating systems that support it, tab completion and command history is available.
 
@@ -51,14 +51,16 @@ The Console provides a command line interface to many common commands such as ch
 
 ![Code Editor Demo](https://raw.githubusercontent.com/wiki/nesbox/tic.computer/images/code.gif)
 
-TIC-80 includes a powerful built-in code editor to assist with game development.   It's entirely possible to design, code, and maintain a game without ever leaving the TIC-80 environment.
+TIC-80 includes a powerful built-in code editor to assist with game development. It's entirely possible to design, code, and maintain a game without ever leaving the TIC-80 environment.
 
-- Multiple supported languages: [Lua](https://www.lua.org),
-  [Moonscript](https://moonscript.org),
-  [Javascript](https://developer.mozilla.org/en-US/docs/Web/JavaScript),
-  [Wren](http://wren.io/), [Fennel](https://fennel-lang.org), and
-  [Squirrel](http://www.squirrel-lang.org).
-- It's also easy to use an [external editor](external-editor) such as VS Code, Atom, etc. if that is your preference.
+TIC-80 Supports multiple scripting languages, including:
+  * [Lua](https://www.lua.org),
+  * [Moonscript](https://moonscript.org),
+  * [Javascript](https://developer.mozilla.org/en-US/docs/Web/JavaScript),
+  * [Wren](http://wren.io/), [Fennel](https://fennel-lang.org), and
+  * [Squirrel](http://www.squirrel-lang.org).
+
+It's also easy to use an [external editor](external-editor) such as VS Code, Atom, etc. if that is your preference.
 
 Before getting started you may want to [learn a bit more about the code](the-code) or review our detailed [API Reference](API).
 
@@ -67,14 +69,14 @@ Before getting started you may want to [learn a bit more about the code](the-cod
 
 ![Sprite Editor Demo](https://raw.githubusercontent.com/wiki/nesbox/tic.computer/images/sprite.gif)
 
-The Sprite Editor allows editing of two 128x128 pixel sprite sheets, one for the foreground and one for the background.  The terms 'sprite' and 'tile' are sometimes used interchangeably, yet 'tile' usually refers to background sprites that make up a game's map.
+The Sprite Editor allows editing of two 128x128 pixel sprite sheets, one for the foreground and one for the background.  The terms 'sprite' and 'tile' are sometimes used interchangeably, although 'tile' usually refers to background sprites that make up a game's map.
 
 - 256 foreground sprites and 256 background tiles (each 8x8 pixels)
 - Includes brush, select, move, fill, flip, rotate and other tools
 - Edit a 8x8, 16x16, 32x32, or 64x64 segment at once
 - Edit your game's starting [palette](palette) colors
 
-You'll usually render your sprites to the screen using the [spr](spr) and [map](map) API functions.
+Sprite and tiles are usually rendered to the screen using the [spr](spr) and [map](map) API functions.
 
 [Learn more about the Sprite Editor](sprite-editor).
 
@@ -125,7 +127,7 @@ You can find the iOS/tvOS versions here:
 - 0.60.3: https://github.com/brunophilipe/TIC-80
 - 0.45.0: https://github.com/CliffsDover/TIC-80
 
-## Mods
+## Forks
 
 There is a fork of TIC-80 that supports game scripting with the Brainfuck language. See https://github.com/lolbot-iichan/TIC-80/wiki for details and samples.
 
