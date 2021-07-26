@@ -29,3 +29,7 @@ The saved file will include your code and, at the end, all resources saved withi
 * Atom
 
   * [TIC-80 package for Atom Editor](https://atom.io/packages/atom-tic80/) with tools to edit/run games, terminal that duplicates TIC's console output, some handy snippets and autocomplete feature for TIC's API. By [@ViChyavIn](https://github.com/ViChyavIn/)
+
+* Geany
+
+  * [Config files](https://github.com/paul59/TIC-80-Geany-Syntax-Highlighting) by [@paul59](https://github.com/paul59/) to enable syntax highlighting in the lightweight programmer's editor [Geany](https://www.geany.org/)
