@@ -26,7 +26,7 @@ At this point it would be nice to see _what made the cart act like it just did_.
 
 ## Source code
 
-Execute the command `edit` to reveal the **code editor**. (We can also use the shortcut button on the top left.)
+Press <kbd>Esc</kbd> to reveal the **code editor**. (We can also use the shortcut button on the top left.)
 
 ``` lua
 -- title:  game title
