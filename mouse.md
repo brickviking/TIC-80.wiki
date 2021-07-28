@@ -3,8 +3,7 @@
 `mouse -> x y left middle right scrollx scrolly`
 
 ## Output
-* **x** : x [coordinate](coordinate) of the mouse pointer
-* **y** : y [coordinate](coordinate) of the mouse pointer
+* **x y** : [coordinates](coordinate) of the mouse pointer
 * **left** : left button is down (true/false)
 * **middle** : middle button is down (true/false)
 * **right** : right button is down (true/false)
