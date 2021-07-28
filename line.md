@@ -4,10 +4,8 @@
 
 ## Parameters
 
-* **x0** : the x [coordinate](coordinate) where the line starts
-* **y0** : the y [coordinate](coordinate) where the line starts
-* **x1** : the x [coordinate](coordinate) where the line ends
-* **y1** : the y [coordinate](coordinate) where the line ends
+* **x0, y0** : the [coordinates](coordinate) of the start of the line
+* **x1, y1** : the [coordinates](coordinate) of the end of the line
 * **color**: the index of the color in the current [palette](palette)
 
 ## Description
