@@ -8,7 +8,7 @@
 
 ## Parameters
 
-* **x**, **y** : [coordinate](coordinates) of the top left of the clipping region
+* **x**, **y** : [coordinates](coordinate) of the top left of the clipping region
 * **width** : width of the clipping region in pixels
 * **height** : height of the clipping region in pixels
 
