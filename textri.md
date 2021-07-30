@@ -6,18 +6,12 @@ _This API was added in version 0.46._
 
 ## Parameters
 
-* **x1** : the x [coordinate](coordinate) of the first corner  
-* **y1** : the y [coordinate](coordinate) of the first corner  
-* **x2** : the x [coordinate](coordinate) of the second corner
-* **y2** : the y [coordinate](coordinate) of the second corner  
-* **x3** : the x [coordinate](coordinate) of the third corner
-* **y3** : the y [coordinate](coordinate) of the third corner  
-* **u1** : the U [coordinate](coordinate) of the first corner 
-* **v1** : the V [coordinate](coordinate) of the first corner 
-* **u2** : the U [coordinate](coordinate) of the second corner 
-* **v2** : the V [coordinate](coordinate) of the second corner 
-* **u3** : the U [coordinate](coordinate) of the third corner 
-* **v3** : the V [coordinate](coordinate) of the third corner 
+* **x1, y1** : the screen [coordinates](coordinate) of the first corner 
+* **x2, y2** : the screen coordinates of the second corner
+* **x3, y3** : the screen coordinates of the third corner
+* **u1, v1** : the UV coordinates of the first corner 
+* **u2, v2** : the UV coordinates of the second corner 
+* **u3, v3** : the UV coordinates of the third corner 
 * **use_map** : if false (default), the triangle's texture is read from `SPRITES` RAM. If true, the texture comes from the `MAP` RAM.
 * **trans** : index (or array of indexes 0.80) of the color(s) that will be used as transparent
 
