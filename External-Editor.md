@@ -28,7 +28,7 @@ The saved file will include your code and, at the end, all resources saved withi
 
 * Atom
 
-  * [TIC-80 package for Atom Editor](https://atom.io/packages/atom-tic80/) with tools to edit/run games, terminal that duplicates TIC's console output, some handy snippets and autocomplete feature for TIC's API. By [@ViChyavIn](https://github.com/ViChyavIn/)
+  * [TIC-80 package for Atom Editor](https://github.com/ViChyavIn/atom-tic80/) with tools to edit/run games, terminal that duplicates TIC's console output, some handy snippets, datatips and autocompletion feature for TIC's API. Also, includes some syntax highlighting. Made by [@ViChyavIn](https://github.com/ViChyavIn/)
 
 * Geany
 
