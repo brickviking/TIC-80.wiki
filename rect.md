@@ -3,8 +3,7 @@
 `rect  x y w h color`
 
 ## Parameters
-* **x** : x [coordinate](coordinate) of the top left corner of the rectangle
-* **y** : y [coordinate](coordinate) of the top left corner of the rectangle
+* **x, y** : [coordinates](coordinate) of the top left corner of the rectangle
 * **w** : the width the rectangle in pixels
 * **h** : the height of the rectangle in pixels
 * **color** : the index of the color in the [palette](palette) that will be used to fill the rectangle
