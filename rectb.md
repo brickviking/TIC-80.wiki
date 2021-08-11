@@ -2,8 +2,7 @@
 `rectb x y w h color`
 
 ## Parameters
-* **x** : x [coordinate](coordinate) of the top left corner of the rectangle
-* **y** : y [coordinate](coordinate) of the top left corner of the rectangle
+* **x, y** : [coordinates](coordinate) of the top left corner of the rectangle
 * **w** : the rectangle's width in pixels
 * **h** : the rectangle's height in pixels
 * **color** : the index of the color in the [palette](palette) that will be used to color the rectangle's border.
