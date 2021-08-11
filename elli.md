@@ -1,13 +1,12 @@
 # elli
 
-_This API was added in version 0.90._
+_This was added to the API in version 0.90._
 
 `elli x y a b color`
 
 ## Parameters
 
-* **x** : the x [coordinate](coordinate) of the ellipse center  
-* **y** : the y [coordinate](coordinate) of the ellipse center  
+* **x, y** : the [coordinates](coordinate) of the ellipse's center  
 * **a** : the horizontal radius of the ellipse in pixels
 * **b** : the vertical radius of the ellipse in pixels
 * **color**: the index of the desired color in the current [palette](palette)  
