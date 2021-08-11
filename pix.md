@@ -6,8 +6,7 @@
 
 ## Parameters
 
-* **x** : x [coordinate](coordinate) of the pixel 
-* **y** : y [coordinate](coordinate) of the pixel 
+* **x, y** : [coordinates](coordinate) of the pixel 
 * **color** : the index of the [palette](palette) color to draw
 
 ## Returns
