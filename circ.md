@@ -4,8 +4,7 @@
 
 ## Parameters
 
-* **x** : the x [coordinate](coordinate) of the circle center  
-* **y** : the y [coordinate](coordinate) of the circle center  
+* **x, y** : the [coordinates](coordinate) of the circle center  
 * **radius** : the radius of the circle in pixels
 * **color**: the index of the desired color in the current [palette](palette)  
 
