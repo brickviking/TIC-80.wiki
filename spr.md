@@ -4,8 +4,7 @@
 ## Parameters
 
 * **id** : index of the [sprite](sprite) (0..2047)
-* **x** : x [coordinate](coordinate) where the [sprite](sprite) will be drawn, starting from top left corner.
-* **y** : y [coordinate](coordinate) where the [sprite](sprite) will be drawn, starting from top left corner.
+* **x, y** : screen [coordinates](coordinate) of top left corner of sprite.
 * **colorkey** : index (or array of indexes) of the color in the [sprite](sprite) that will be used as transparent color.  Use -1 if you want an opaque sprite.
 * **scale** : scale factor applied  to [sprite](sprite).
 * **flip** : flip the [sprite](sprite) vertically or horizontally or both.
