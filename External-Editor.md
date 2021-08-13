@@ -1,4 +1,4 @@
-# External Editor
+# Using an External Editor
 
 ### Version 0.80 and later
 
