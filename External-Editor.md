@@ -2,17 +2,17 @@
 
 ### Version 0.80 and later
 
-As of version 0.80, you can save (and load) your game directly as a Lua file rather than a *.tic cart:
+As of version 0.80, you can save (and load) your game directly as a Lua (or other script) file rather than a *.tic cart, for example:
 
 `save mygame.lua`
 
-The saved file will include your code and at the end, all resources (sprites, sfx etc) within XML-style tags. Care should be taken to avoid manually editing this data (unless intentionally required). TIC will automatically re-load any changes in the Lua file.
+The saved file will include your code and at the end, all resources (sprites, sfx etc) within XML-style tags. Care should be taken to avoid manually editing this data (unless intentionally required). TIC will automatically re-load any changes in the script file.
 
 A typical workflow might be:
-* Create sprites, map, sfx and music in TIC's various resource editors and save in lua file format from the console eg `save mygame.lua`
+* Create sprites, map, sfx and music in TIC's various resource editors and save in lua format from the console eg `save mygame.lua`
 * Open mygame.lua in your editor of choice; the resources created in the previous step will appear within XML style tags at the end of the file. Add your code **at the top** of the file.
-* If TIC is open, it will detect changes to the file whenever it's saved and automatically reload it.
-* Use `load mygame.lua` to load your code/resources into TIC to further edit or run your game.
+* If TIC is open, it will detect changes to the file whenever it's saved and automatically reload it. Switch to TIC to run your game or edit resources.
+* If TIC is not open, start it and use `load mygame.lua` to load your code and resources to further edit or run your game.
 
 To avoid losing work, care should be taken to avoid making unsaved changes in an external editor and within TIC's resource editors at the same time!
 
