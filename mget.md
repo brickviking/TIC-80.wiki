@@ -4,8 +4,7 @@
 
 ## Parameters
 
-* **x** : x coordinate on the map
-* **y** : y coordinate on the map
+* **x, y** : map coordinates
 
 ## Output
 
@@ -13,7 +12,7 @@
 
 ## Description
 
-This function returns the tile at the specified MAP coordinates.
+This function returns the tile at the specified **map** coordinates, the top left cell of the map being (0, 0).
 
 ### Related
 
