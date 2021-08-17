@@ -8,7 +8,7 @@
 
 ## Output
 
-* **tile_id** : returns the tile id at the given x and y map coordinate
+* **tile_id** : returns the tile id at the given coordinates
 
 ## Description
 
