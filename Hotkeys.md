@@ -18,6 +18,8 @@
     CTRL+Z/Y                undo/redo changes
     CTRL+F                  find in code editor
     CTRL+G                  go to line in code editor
+    CTRL+TAB                indent line in code editor
+    CTRL+SHIFT+TAB          unindent line in code editor
     CTRL+O                  show code outline
     F6                      toggle CRT filter
     F7                      assign cover image
