@@ -14,6 +14,7 @@
     CTRL+S                  save cart
     ARROWS                  navigate in sprite editor, move map in map editor, navigate music tracker
     []                      choose previous/next palette color in the sprite editor
+    -/=                     change brush size in the sprite editor
     SHIFT                   show spritesheet in map editor
     CTRL+Z/Y                undo/redo changes
     CTRL+F                  find in code editor
