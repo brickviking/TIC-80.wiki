@@ -19,3 +19,15 @@
 ## Description
 
 This function starts playing a **track** created in the [Music Editor](Home#music-editor). 
+
+The music function needs to be called outside of the ``tic()`` function. 
+If you would like to call the music function inside of the tic function you can try the following.
+```lua
+music_started=false
+function TIC()
+    if not music_started then        
+        music(0)
+        music_started=true
+    end
+end
+```
