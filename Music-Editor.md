@@ -38,7 +38,7 @@ The note component is a letter from A to G indicating the actual note value. Sha
 
 The SFX component is an orange number in the range of `00` to `63`. This number is the index of the voice (or instrument) created in the [SFX Editor](SFX-Editor) that will be played.
 
-The command component is comprised of two parts: the command itself, and the X/Y parameters for the command. For more information, see the [Commands](#Commands) section of Piano Mode.
+The command component consists of two parts: the command itself, and the X/Y parameters for the command. For more information, see the [Commands](#Commands) section of Piano Mode.
 
 ## Keys
 Most keyboard shortcuts are usable in both modes in the Music Editor, as well as the [SFX Editor](SFX-Editor).
