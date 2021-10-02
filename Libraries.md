@@ -14,7 +14,7 @@
 
 ## PSLIB
 All kind of particles  
-[PSLIB](http://tic.computer/play?cart=85)
+[PSLIB](https://tic80.com/play?cart=85)
 
 ## UI Library TICuare  
 Build great user interfaces, based on Uare  
@@ -42,7 +42,7 @@ Compress an image and store it as a string in run-length encoding. Decompress it
 
 ## LZW compression js 
 Javascript implementation of LZW compress and decompress algorithm. Copyright (C) 2009 Mark Lomas
-[LZW compress](https://tic.computer/play?cart=135)
+[LZW compress](https://tic80.com/play?cart=135)
 
 ## TIC-80-Lua-Libs
 A collection of a few small libraries, including a binding library, timers and more. [TIC-80-Lua-Libs](https://github.com/Kozova1/TIC80-Lua-Libs)
