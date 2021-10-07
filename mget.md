@@ -12,7 +12,7 @@
 
 ## Description
 
-This function returns the tile at the specified **map** coordinates, the top left cell of the map being (0, 0).
+This function returns the tile at the specified [MAP](ram#map) coordinates, the top left cell of the map being (0, 0).
 
 ### Related
 

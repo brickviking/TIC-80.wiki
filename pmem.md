@@ -1,15 +1,15 @@
 # pmem
 
-`pmem index -> val`
+`pmem index -> val` Retrieve data from persistent memory
 
-`pmem index val -> val`
+`pmem index val -> val` Save data to persistent memory
 
 ## Parameters
 * **index** : an index (0..255) into the persistent memory of a cartridge.
-* **val** : the value you want to store. Omit this parameter if you want to read the memory.
+* **val** : the value you want to store. Omit this parameter to read vs write.
 
 ## Output
-* **val** : when the function is call with only an **index** parameter, it returns the value saved in that memory slot.
+* **val** : when the function is call with only an **index** parameter, it returns the current value saved in that memory slot.
 
 ## Description
 This function allows you to save and retrieve data in one of the 256 individual 32-bit slots available in the cartridge's persistent memory. This is useful for saving high-scores, level advancement or achievements. Data is stored as unsigned 32-bit integers (from 0 to 4294967295).

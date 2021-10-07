@@ -1,5 +1,8 @@
 # music
 
+_This function was enhanced in version 0.90._
+
+
 `music [track=-1] [frame=-1] [row=-1] [loop=true] [sustain=false] [tempo=-1] [speed=-1]`
 
 ...or to stop the music:
@@ -13,21 +16,27 @@
 * **row** : the index of the row to play from (0..63)
 * **loop** : loop music (true) or play it once (false)
 * **sustain** : sustain notes after the end of each frame or stop them (true/false)
-* **tempo** : play track with the provided tempo, _added in version 0.90_
-* **speed** : play track with the provided speed, _added in version 0.90_
+* **tempo** : play track with the provided tempo, _(added in version 0.90)_
+* **speed** : play track with the provided speed, _(added in version 0.90)_
 
 ## Description
 
-This function starts playing a **track** created in the [Music Editor](Home#music-editor). 
+This function starts playing a **track** created in the [Music Editor](Home#music-editor).
 
-The music function needs to be called outside of the ``tic()`` function. 
-If you would like to call the music function inside of the tic function you can try the following.
+### Caveats
+
+Remember, that `TIC` runs 6o times per second.  When you're changing the state of your music inside `TIC` you'll may need to keep track of the status manually.
+
+An example:
+
 ```lua
-music_started=false
+soundtrack = false
+
 function TIC()
-    if not music_started then        
+    -- check that we only start the music a single time
+    if not soundtrack then
         music(0)
-        music_started=true
+        soundtrack = "intro"
     end
 end
 ```

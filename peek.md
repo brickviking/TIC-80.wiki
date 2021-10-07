@@ -6,13 +6,13 @@
 * **addr** : the address of the 80k [RAM](RAM) byte you want to read
 
 ## Output
-* **val** : the value read from the specified address. Each address stores a byte, so the the return value will be an integer between 0 and 255.
+* **val** : the value read from RAM. Each address stores a byte, so `val` is an integer. (0 and 255)
 
 ## Description
-This function allows you to read from TIC's RAM.
-It can be used to access resources created with the integrated tools, such as the sprite, map and sound editors, as well as cartridge data. The address is specified in hexadecimal format.
+This function allows you to read directly from RAM.
+It can be used to access resources created with the integrated tools, such as the sprite, map and sound editors, as well as cartridge data. The address is typically specified in hexadecimal format.
 
-To write to a memory address, use [poke](poke).
+To write to a memory address, see [poke](poke).
 
 ## Example
 

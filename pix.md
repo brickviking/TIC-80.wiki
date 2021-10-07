@@ -6,7 +6,7 @@
 
 ## Parameters
 
-* **x, y** : [coordinates](coordinate) of the pixel 
+* **x, y** : [coordinates](coordinate) of the pixel
 * **color** : the index of the [palette](palette) color to draw
 
 ## Returns
@@ -15,9 +15,9 @@
 
 ## Description
 
-This function can read or write individual pixel color values. When called with **color** , the pixel at the specified [coordinates](coordinate) is set to that color. When called with only x and y values, the color of the pixel at the specified position is returned. 
+This function can read or write individual pixel color values. When called with a **color** argument , the pixel at the specified [coordinates](coordinate) is set to that color. When called with only **x y** arguments, the color of the pixel at the specified coordinates is returned.
 
-## Examples 
+## Examples
 
 ### Draw Pixels
 
@@ -30,7 +30,7 @@ function TIC()
   for i = 0,6000 do
     x = math.random(240)
     y = math.random(136)
-    --Put a math colored pixel at random place 
+    --Put a math colored pixel at random place
     color = (time()//1000*x*y)%60
     pix(x,y,color)
   end

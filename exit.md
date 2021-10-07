@@ -2,7 +2,9 @@
 
 `exit`
 
-This function causes program execution to be interrupted _after the current `TIC` function ends_. **All code in the TIC function for the current frame will be executed** - including any code that follows `exit()`.  See the example below for a demo of this behavior. 
+This function causes program execution to be interrupted after the current "tic" completes, meaning _after the `TIC` function finishes execution_. **The entire TIC function is still executed** - including code that follows `exit()`.  If you wish to return early you'd need to also use `return`.
+
+See the example below for a demo of this behavior.
 
 Once execution is interrupted you are returned to the [console](console).
 
@@ -17,9 +19,9 @@ Once execution is interrupted you are returned to the [console](console).
 function TIC()
   cls(0)
   print("Press Z to exit to console.",1,1)
-  if btn(4) then 
+  if btn(4) then
     exit()
-    trace("This code still runs!") 
+    trace("This code still runs!")
   end
 end
 ```

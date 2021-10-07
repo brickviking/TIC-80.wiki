@@ -6,10 +6,10 @@
 
 * **text** : the string to be printed
 * **x** : x [coordinate](coordinate) of print position
-* **y** : y [coordinate](coordinate) of print position 
+* **y** : y [coordinate](coordinate) of print position
 * **transcolor** : the [palette](palette) index to use for transparency
-* **char width** : distance between characters, in pixels
-* **char height** : vertical distance between characters, in pixels, when printing multi-line text.
+* **char width** : distance between start of each character, in pixels
+* **char height** : distance vertically between start of each character, in pixels, when printing multi-line text.
 * **fixed** : indicates whether the font is fixed width (defaults to false ie variable width)
 * **scale** : font scaling (defaults to 1)
 
@@ -41,18 +41,18 @@ function TIC()
 	-- The # character is ascii code 35
 	-- so the sprite with ID 256+35 (#291)
 	-- will be used to draw that character
-	
+
 	-- A and B have ascii codes 65 and 66.
 	-- Sprites 256+65 (#321) and 256+66
 	-- (#322) will be used to draw those
 	-- letters
-	
+
 	font('#AB',20,20,2,9,9,true,3)
-	
+
 	-- The above prints '#AB' at position
 	-- 20,20. The sprites use color 2 as
 	-- transparency colorkey, are drawn 9
-	-- pixels apart with fixed width and 
+	-- pixels apart with fixed width and
 	-- scaled up by a factor of 3
 end
 ```
