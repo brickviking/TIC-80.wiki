@@ -3,18 +3,31 @@
 `poke4 addr4 val`
 
 ## Parameters
-* **addr4** : the nibble (4 bits) address in [RAM](RAM) to which to write,
-* **val** : the 4-bit value (0-15) to write to the specified address
+* **addr4** : the nibble (4-bit) address of [RAM](RAM) you desire to write (0 to 0x30000)
+* **val** : the 4-bit integer value to write to RAM (0-15)
 
 ## Description
-This function allows you to write to the virtual [RAM](RAM) of TIC. It differs from [poke](poke) in that it divides memory in groups of 4 bits. Therefore, to address the high nibble of position 0x4000 you should pass 0x8000 as addr4, and to access the low nibble (rightmost 4 bits) you would pass 0x8001.
-The address should be specified in hexadecimal format, and values should be given in decimal.
+This function allows you to write directly to [RAM](RAM).  The address is often specified in hexadecimal format.
+
+For both `peek4` and `poke4` RAM is address in 4 bit segments (nibbles). Therefore, to access the the byte at address 0x4000 you would need to access both the 0x8000 and 0x8001 nibble addresses.
+
+Note: The memory is sequenced with least significant nibble first, which may be the opposite of what you are expecting if you are viewing the full bytes written out in hexadecimal.  A small example:
+
+```lua
+-- set byte address 0x4000 to the value 0xF1 (241)
+poke(0x4000, 0xF1)
+-- 0xF in the high nibble (most significant bits)
+-- 0x1 in the low nibble (least significant bits)
+peek4(0x8000) -- => 1  (0x01)
+peek4(0x8001) -- => 15 (0x0F)
+```
+
 
 ## Example
 ```lua
--- title:	poke4/peek4 example
--- author:	PaulR
--- script:	Lua
+-- title:   poke4/peek4 example
+-- author:  PaulR
+-- script:  Lua
 
 -- This example reads and writes into
 -- sprite memory so we can see the
@@ -25,11 +38,11 @@ The address should be specified in hexadecimal format, and values should be give
 -- addressed in 8 or 4 bit form so
 -- we can access sprite memory as follows:
 
--- 8 bit address | 4 bit address
--- 0x04000       | 0x08000 (high nibble)
---		 | 0x08001 (low nibble)
--- 0x04001       | 0x08002 (high...)
---               | 0x08003 (low...)
+-- byte address  |  nibble address
+--  0x04000      |  0x08000 (low nibble)
+--               |  0x08001 (high nibble)
+--  0x04001      |  0x08002 (low nibble)
+--               |  0x08003 (high nibble)
 
 
 -- write color 5 to first pixel of sprite 0

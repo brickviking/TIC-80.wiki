@@ -3,13 +3,16 @@
 `peek4 addr4 -> val4`
 
 ## Parameters
-* **addr4** : any address of the 96K [RAM](RAM) byte you want to read, divided in groups of 4 bits (nibbles). Therefore, to address the high nibble of position 0x2000 you should pass 0x4000 as addr4, and to access the low nibble (rightmost 4 bits) you would pass 0x4001.
+* **addr4** : the nibble (4-bit) address of [RAM](RAM) you desire to read (0 to 0x30000)
 
 ## Output
-* **val4** : the 4-bit value (0-15) read from the specified address.
+* **val4** : the 4-bit integer value (0-15) read from RAM.
 
 ## Description
-This function enables you to read values from TIC's RAM. The address should be specified in hexadecimal format.
+This function enables you to read values from TIC's RAM. The address is often specified in hexadecimal format.
+
+See [poke4](poke4) for detailed information (and examples) on how nibble addressing compares with byte addressing.
+
 
 **See also:**
 

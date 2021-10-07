@@ -3,12 +3,14 @@
 `poke addr val`
 
 ## Parameters
-* **addr** : the address in [RAM](RAM)
-* **val** : the value to write
+* **addr** : * **addr** : the address of [RAM](RAM) you desire to write (0 to 0x18000)
+* **val** : the 8-bit integer value write to RAM (0-255)
 
 ## Description
 This function allows you to write a single byte to any address in TIC's [RAM](RAM).
 The address should be specified in hexadecimal format, the value in decimal.
+
+To read from a memory address, see [peek](peek).
 
 ## Example
 

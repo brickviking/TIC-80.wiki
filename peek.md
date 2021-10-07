@@ -3,10 +3,10 @@
 `peek addr -> val (byte)`
 
 ## Parameters
-* **addr** : the address of the 80k [RAM](RAM) byte you want to read
+* **addr** : the address of [RAM](RAM) you desire to read (0 to 0x18000)
 
 ## Output
-* **val** : the value read from RAM. Each address stores a byte, so `val` is an integer. (0 and 255)
+* **val** : the 8-bit integer value read from RAM (0-255)
 
 ## Description
 This function allows you to read directly from RAM.
