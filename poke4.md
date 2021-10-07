@@ -9,16 +9,17 @@
 ## Description
 This function allows you to write directly to [RAM](RAM).  The address is often specified in hexadecimal format.
 
-For both `peek4` and `poke4` RAM is address in 4 bit segments (nibbles). Therefore, to access the the byte at address 0x4000 you would need to access both the 0x8000 and 0x8001 nibble addresses.
+For both `peek4` and `poke4` RAM is addressed in 4 bit segments (nibbles). Therefore, to access the the RAM at byte address 0x4000 you would need to access both the 0x8000 and 0x8001 nibble addresses.
 
-Note: The memory is sequenced with least significant nibble first, which may be the opposite of what you are expecting if you are viewing the full bytes written out in hexadecimal.  A small example:
+Note: Memory is sequenced with least significant nibbles first, which may be the opposite of what you expecting if you are reading the hexadecimal byte by byte.  A small example:
 
 ```lua
 -- set byte address 0x4000 to the value 0xF1 (241)
 poke(0x4000, 0xF1)
--- 0xF in the high nibble (most significant bits)
--- 0x1 in the low nibble (least significant bits)
+
+-- the low nibble (least significant bits)
 peek4(0x8000) -- => 1  (0x01)
+-- the high nibble (most significant bits)
 peek4(0x8001) -- => 15 (0x0F)
 ```
 
