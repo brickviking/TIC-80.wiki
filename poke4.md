@@ -23,6 +23,10 @@ peek4(0x8000) -- => 1  (0x01)
 peek4(0x8001) -- => 15 (0x0F)
 ```
 
+**See also:**
+
+- [peek4](peek4)
+
 
 ## Example
 ```lua
