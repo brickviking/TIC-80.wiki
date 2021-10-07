@@ -1,7 +1,7 @@
-On this page you will find various tutorial by the community for TIC-80.  
+On this page you will find various tutorial by the community for TIC-80.
 If you have written a tutorial you'd like to share, please add it to the list below.
 
-  
+
 | Tutorial | Language | Author | Screenshot |
 |:---:|:---:|:---:|:---:|
 | [Simple Platformer tutorial](Simple-Platformer-tutorial) | **Lua** | [@trelemar](https://github.com/trelemar) | <img src="https://tic.computer/cart/0b98f2675216612b9a8f896246058122/cover.gif" width="240"> |

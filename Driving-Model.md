@@ -26,11 +26,11 @@ function TIC()
  -- rotate our direction
  if btn(2) then car.a=angleAdd(car.a,-0.05) end
  if btn(3) then car.a=angleAdd(car.a,0.05) end
-  
+
  cls(0)
 
  drawCar(car)
-  
+
  if btn(4) then
   local ax,ay = vector(1,car.a)
   car.x=car.x+ax
@@ -70,21 +70,21 @@ function TIC()
  -- rotate our direction
  if btn(2) then car.a=angleAdd(car.a,-TURN_RADIUS) end
  if btn(3) then car.a=angleAdd(car.a,TURN_RADIUS) end
-  
+
  cls(0)
 
  drawCar(car)
-  
+
  if btn(4) then
   local ax,ay = vector(ACCEL_VALUE,car.a)
   car.vx=car.vx+ax -- change velocity this time
   car.vy=car.vy+ay
  end
- 
+
  -- add velocity to car
  car.x=car.x+car.vx
  car.y=car.y+car.vy
- 
+
 end
 ```
 
@@ -105,7 +105,7 @@ FRICTION = 0.98       -- how much the car decelerate on asphalt
   car.vx=car.vx+ax
   car.vy=car.vy+ay
  end
- 
+
  -- apply friction
  car.vx = car.vx * FRICTION
  car.vy = car.vy * FRICTION
@@ -113,7 +113,7 @@ FRICTION = 0.98       -- how much the car decelerate on asphalt
  -- add velocity to car
  car.x=car.x+car.vx
  car.y=car.y+car.vy
- 
+
 ```
 
 Notice that we're *multiplying* the speed with friction, while we're just *adding* to it with acceleration. This has the nice effect (beside being physically correct i think) that friction grows bigger and bigger as the speed increase. At a certain point, the amound of speed we're removing with friction will balance the amount we're adding with acceleration, and the car will reach a natural top speed and won't accelerate any further. We could still add an explicit, arbitrary top speed limit if we want to have smaller friction (ie we're simulating ice or oil) or smaller top speed. But for now it will do. Here's how it looks:
@@ -130,7 +130,7 @@ FRICTION = 0.98       -- how much the car decelerate on asphalt
 ......
 
  rect(120,0,120,136,5) -- draw some grass
-  
+
  -- apply friction
  local fr = car.x > 120 and DIRT_FRICTION or FRICTION
  car.vx = car.vx * fr
@@ -171,17 +171,17 @@ function TIC()
  -- rotate our direction
  if btn(2) then car.a=angleAdd(car.a,-TURN_RADIUS) end
  if btn(3) then car.a=angleAdd(car.a,TURN_RADIUS) end
-  
+
  cls(0)
  rect(120,0,120,136,5)
  drawCar(car)
-  
+
  if btn(4) then
   local ax,ay = vector(ACCEL_VALUE,car.a)
   car.vx=car.vx+ax -- change velocity this time
   car.vy=car.vy+ay
  end
- 
+
  -- apply friction
  local fr = car.x > 120 and DIRT_FRICTION or FRICTION
  car.vx = car.vx * fr
@@ -191,11 +191,11 @@ function TIC()
  local v = angle(car.vx, car.vy) -- v is the angle of the velocity
  local d = angleDir(v, car.a) -- direction to go to align (-1 or 1)
  car.vx, car.vy = rotate(car.vx, car.vy, ALIGNEMENT * d)
- 
+
  -- add velocity to car
  car.x=car.x+car.vx
  car.y=car.y+car.vy
- 
+
 end
 ```
 
@@ -225,7 +225,7 @@ So how do we turn a radian angle to a 16-based angle and select the right sprite
 
 ``` lua
 local idx = rou(car.a*16/pi2) % 16
-spr(256 + (idx % 4), flr(car.x)-4, flr(car.y)-4,3, 1,0, idx // 4) 
+spr(256 + (idx % 4), flr(car.x)-4, flr(car.y)-4,3, 1,0, idx // 4)
 
 function flr(a) return math.floor(a) end
 function rou(x) return x + 0.5 - (x + 0.5) % 1 end

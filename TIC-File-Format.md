@@ -52,13 +52,13 @@ The following are based on the `ChunkType` enum in [cart.c](https://github.com/n
 
 This represents the BG sprites (0...255). This is copied to RAM at`0x4000`...`0x5FFF`.
 
-## Sprites 
+## Sprites
 
 - Chunk Type: 2
 
 This represents the FG sprites (256...511). This is copied to RAM at`0x6000`...`0x7FFF`.
 
-## Cover Image 
+## Cover Image
 
 - Chunk Type: 3
 
@@ -80,7 +80,7 @@ This represents the code, in [ASCII](https://en.wikipedia.org/wiki/ASCII) text f
 
 Note: 0.80 removed support for code banks. As a workaround, it loads each individual bank with a newline separated between them, starting at bank 7 (which appears at the top) and working backwards to bank 0. The bank number is otherwise considered deprecated with this chunk type.
 
-## Flags 
+## Flags
 
 - Chunk Type: 6
 
@@ -88,19 +88,19 @@ This represents the sprite flags data. This is copied to RAM at `0x14404`...`0x1
 
 _This chunk type was added with version 0.80._
 
-## SFX 
+## SFX
 
 - Chunk Type: 9
 
 This represents the sound effect data. This is copied to RAM at`0x100E4`...`0x11163`.
 
-## Waveforms 
+## Waveforms
 
 - Chunk Type: 10
 
 This represents the sound wave-table data. This is copied to RAM at`0x0FFE4`...`0x100E3`.
 
-## Palette 
+## Palette
 
 - Chunk Type: 12
 
@@ -114,7 +114,7 @@ Note: If no palette chunk is specified for bank 0, then the bank will have the [
 
 - Chunk Type: 13
 
-This represents the music pattern data. This is copied to RAM at `0x11164`...`0x13E63`. This is the old variation which is deprecated. 
+This represents the music pattern data. This is copied to RAM at `0x11164`...`0x13E63`. This is the old variation which is deprecated.
 
 _This chunk was deprecated with 0.80._
 
@@ -126,7 +126,7 @@ As of 0.80, it is automatically converted to a new format used by type 15.
 
 This represents the music track data. This is copied to RAM at `0x13E64`...`0x13FFB`.
 
-## Music Patterns 
+## Music Patterns
 
 - Chunk Type: 15
 
@@ -135,7 +135,7 @@ This represents the music pattern data. This is copied to RAM at `0x11164`...`0x
 _This chunk type was added with version 0.80._
 
 
-## Code (Compressed)  
+## Code (Compressed)
 
 - Chunk Type: 16
 
@@ -149,7 +149,7 @@ _This chunk type was added with version 0.80._
 
 This chunk serves as a flag for whether the default palette and waveforms should be loaded or not.
 
-## Screen 
+## Screen
 
 - Chunk Type: 18
 

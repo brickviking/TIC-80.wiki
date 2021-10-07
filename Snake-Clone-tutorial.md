@@ -1,7 +1,7 @@
 You can play the completed project for this tutorial in browser here:
 
 # http://tic.computer/play?cart=152
-                   
+
 A snake clone is the first game that truly made me think outside the box. I needed a simple solution to what seemed like a difficult problem. In the classic snake game, every link of the snake follows the path of the snake’s head, moving at a constant rate, where the snake only changes direction when the player tells him to. When the snake finds a piece of food, he grows one link on his body. In this tutorial we'll attempt to mimic the original snake game mechanics as close as possible. If you're new to Lua and game programming in general, I suggest reading some beginner tutorials before following along. This is meant more as a mechanics tutorial than an introduction.
 Setting things up
 In our snake clone, we'll be using a table to store all of the different links of our snake. To start things out, we'll make a snake with 3 links; the head, neck, and tail. Well also create a second table for the food the snake will attempt to pick up.
@@ -40,7 +40,7 @@ When I first thought of how to implement snake movement, I thought of how I coul
 1. Check the direction to move the snake
 
 2. Place a new head link in front of our snake's current head, the original head now becomes the neck.
-   
+
 3. If the snake didn't find a piece of food, remove the tail link.
 
 This method is very simple to implement, and works very well. By shifting the indices of our snake every update, we're very easily able to recreate snake-like movement. A new problem we face is we don't want to move the snake every time the TIC function is called. Since the TIC function is called roughly 60 times per second, we can slow gameplay down to a certain rate by writing a simple update function for this:
@@ -167,7 +167,7 @@ function draw()
     for i,v in pairs(snake) do
         rect(v.x*8,v.y*8,8,8,15)
     end
-    
+
     rect(food.x*8,food.y*8,8,8,6)
 end
 
@@ -179,7 +179,7 @@ function TIC()
     neck = snake[#snake-1]
     tail = snake[1]
     if update() then
-    
+
         for i,v in pairs(snake) do
             if i~=#snake and v.x==head.x and v.y==head.y then
                 trace("Game OVER!")
@@ -187,7 +187,7 @@ function TIC()
                 exit()
             end
         end
-        
+
         table.insert(snake,#snake+1,{x=(head.x+dir.x)%30,y=(head.y+dir.y)%17})
         if not gotFood() then
             table.remove(snake,1)
@@ -195,21 +195,21 @@ function TIC()
             setFood()
             score=score+1
         end
-        
+
     end
-    
+
     local last_dir=dir
-    
+
     if btn(0) then dir=dirs[0]
         elseif btn(1) then dir=dirs[1]
         elseif btn(2) then dir=dirs[2]
         elseif btn(3) then dir=dirs[3]
     end
-    
+
     if head.x+dir.x==neck.x and head.y+dir.y==neck.y then
         dir=last_dir
     end
-    
+
     draw()
 end
 ```

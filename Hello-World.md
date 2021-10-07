@@ -1,4 +1,4 @@
-# Hello World 
+# Hello World
 
 Below are reference copies of the Hello World starter cartridge that can be easily generated from the TIC-80 [Console](console) using the `new` command:
 
@@ -35,7 +35,7 @@ end
 
 ```
 
-## Wren 
+## Wren
 
 ```js
 
@@ -51,7 +51,7 @@ class Game is TIC{
 		_x=96
 		_y=24
 	}
-	
+
 	TIC(){
 		if(TIC.btn(0)){
 			_y=_y-1
@@ -65,17 +65,17 @@ class Game is TIC{
 		if(TIC.btn(3)){
 			_x=_x+1
 		}
-		
+
 		TIC.cls(13)
 		TIC.spr(1+((_t%60)/30|0)*2,_x,_y,14,3,0,0,2,2)
 		TIC.print("HELLO WORLD!",84,84)
-		
+
 		_t=_t+1
 	}
 }
 ```
 
-## Fennel 
+## Fennel
 
 
 ```fennel

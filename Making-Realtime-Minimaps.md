@@ -1,25 +1,25 @@
 # PAGE UNDER CONSTRUCTION
-For one of my projects, (a dungeon crawler) I decided I wanted a minimap to help the player navigate the levels.  
-  
-Here's a screenshot of what I wanted:  
-![dungeon_minimap](https://user-images.githubusercontent.com/32113404/32416086-e2433f32-c208-11e7-8854-b4448905f326.gif)  
-  
-The levels are generated using the [Drunk Walk](https://github.com/nesbox/TIC-80/wiki/Level-Generation:-Drunk-Walk) algorithm so I wasn't going to be able to draw them beforehand.  
-I needed a way to read the map and draw a minimap based on the layout.  
-Immediately I thought of the ```pix()``` function.  
-  
-## HOW TO USE PIX()  
-this function is very straightforward.  
-It takes two or three arguments, based on the function you want:  
-```pix( x_coor, y_coor, color_index)```  
-This will take the pixel at the given (x,y) coordinates and make it the color you specified.  
-If you leave off the color_index, it will return the current color index of that pixel.  
+For one of my projects, (a dungeon crawler) I decided I wanted a minimap to help the player navigate the levels.
 
-## DRAWING THE MAP  
-The idea of drawing the map is very similar to the section **"Building Levels From Blueprints"** in my tutorial on [Using mset() and mget()](https://github.com/nesbox/TIC-80/wiki/Using-mset()-and-mget()-functions).  
-Again we will be using nested for loops to iterate over the entire map area.  
-From there we will read each cell and decide what color pixel to draw based on the cell sprite's property.  
-Here's the basic version:  
+Here's a screenshot of what I wanted:
+![dungeon_minimap](https://user-images.githubusercontent.com/32113404/32416086-e2433f32-c208-11e7-8854-b4448905f326.gif)
+
+The levels are generated using the [Drunk Walk](https://github.com/nesbox/TIC-80/wiki/Level-Generation:-Drunk-Walk) algorithm so I wasn't going to be able to draw them beforehand.
+I needed a way to read the map and draw a minimap based on the layout.
+Immediately I thought of the ```pix()``` function.
+
+## HOW TO USE PIX()
+this function is very straightforward.
+It takes two or three arguments, based on the function you want:
+```pix( x_coor, y_coor, color_index)```
+This will take the pixel at the given (x,y) coordinates and make it the color you specified.
+If you leave off the color_index, it will return the current color index of that pixel.
+
+## DRAWING THE MAP
+The idea of drawing the map is very similar to the section **"Building Levels From Blueprints"** in my tutorial on [Using mset() and mget()](https://github.com/nesbox/TIC-80/wiki/Using-mset()-and-mget()-functions).
+Again we will be using nested for loops to iterate over the entire map area.
+From there we will read each cell and decide what color pixel to draw based on the cell sprite's property.
+Here's the basic version:
 ``` lua
 --first some spite constants
 SPACE=0
@@ -50,18 +50,18 @@ function minimap_simple()
  end
 end
 ```
-  
-What's happening is we've checked if the cell is a *solid* or not (based on sprite placement)  
-and draws the color we've chosen to represent that on the map.  
-If you're confused by this then you really need to check out that tutorial on mset() and mget() [here](https://github.com/nesbox/TIC-80/wiki/Using-mset()-and-mget()-functions)  
-It goes into detail about setting "sprite properties".  
-  
-## DRAWING OBJECTS ON THE MAP  
-If you look at the minimap screenshot above, You'll notice it also has three colored dots:  
-RED GREEN and ORANGE.  
-These represent the:  
-PLAYER, EXIT, and ,KEY respectively.  
-The way we make this work is to add three lines to the bottom of our code:  
+
+What's happening is we've checked if the cell is a *solid* or not (based on sprite placement)
+and draws the color we've chosen to represent that on the map.
+If you're confused by this then you really need to check out that tutorial on mset() and mget() [here](https://github.com/nesbox/TIC-80/wiki/Using-mset()-and-mget()-functions)
+It goes into detail about setting "sprite properties".
+
+## DRAWING OBJECTS ON THE MAP
+If you look at the minimap screenshot above, You'll notice it also has three colored dots:
+RED GREEN and ORANGE.
+These represent the:
+PLAYER, EXIT, and ,KEY respectively.
+The way we make this work is to add three lines to the bottom of our code:
 ``` lua
   --if the current pixel is over the player then make it red
   if p.x==x and p.y==y then pix(x,y,6) end
@@ -72,18 +72,18 @@ The way we make this work is to add three lines to the bottom of our code:
   --if the current pixel is over the key then make it orange
   if mset(x,y)==KEY then pix(x,y,9) end
 ```
-This makes the little colored blips to help the player find all the stuff.   
-  
-## GOING FURTHER  
-This is just a simple version...  
-  
-Here's an example map, like you might find on a capture the flag game:  
-![color_minimap](https://user-images.githubusercontent.com/32113404/32418327-4e6a4240-c22d-11e7-87cd-9075adc13812.gif)  
-  
-There's a few things we'll be doing to make this work like you see here.  
-We'll add an offset to allow us to move the map to other areas on the screen.  
-We'll also add more code to make a full colored map.  
-  
+This makes the little colored blips to help the player find all the stuff.
+
+## GOING FURTHER
+This is just a simple version...
+
+Here's an example map, like you might find on a capture the flag game:
+![color_minimap](https://user-images.githubusercontent.com/32113404/32418327-4e6a4240-c22d-11e7-87cd-9075adc13812.gif)
+
+There's a few things we'll be doing to make this work like you see here.
+We'll add an offset to allow us to move the map to other areas on the screen.
+We'll also add more code to make a full colored map.
+
 ``` lua
 --sprite constants
 SPACE=0
@@ -108,17 +108,17 @@ function mini_map()
     pix(x+MOX,y+MOY,11)
 
    elseif mget(x,y)==TILE_BROWN then
-    pix(x+MOX,y+MOY,9)	
+    pix(x+MOX,y+MOY,9)
 
    elseif mget(x,y)==TILE_BLUE then
     pix(x+MOX,y+MOY,8)
-	
+
    elseif mget(x,y)==WALL_GREEN then
     pix(x+MOX,y+MOY,5)
 
    elseif mget(x,y)==WALL_BROWN then
     pix(x+MOX,y+MOY,4)
-	
+
    elseif mget(x,y)==WALL_BLUE then
     pix(x+MOX,y+MOY,2)
 
@@ -133,12 +133,12 @@ function mini_map()
  end
 end
 ```
-This will make a color map, but you'll have to manually assign colors to each sprite.  
-I am working towards making it read the average color of a sprite to use as the pixel color...  
-but this is a plan for some time in the future.  
-  
-Here's the code for the complete minimap above.  
-It should be fairly straightforward to modify for other purposes:  
+This will make a color map, but you'll have to manually assign colors to each sprite.
+I am working towards making it read the average color of a sprite to use as the pixel color...
+but this is a plan for some time in the future.
+
+Here's the code for the complete minimap above.
+It should be fairly straightforward to modify for other purposes:
 ``` lua
 -- title:  mini-map
 -- author: Bear Thorne
@@ -182,17 +182,17 @@ function mini_map()
     pix(x+MOX,y+MOY,11)
 
    elseif mget(x,y)==TILE_BROWN then
-    pix(x+MOX,y+MOY,9)	
+    pix(x+MOX,y+MOY,9)
 
    elseif mget(x,y)==TILE_BLUE then
     pix(x+MOX,y+MOY,8)
-	
+
    elseif mget(x,y)==WALL_GREEN then
     pix(x+MOX,y+MOY,5)
 
    elseif mget(x,y)==WALL_BROWN then
     pix(x+MOX,y+MOY,4)
-	
+
    elseif mget(x,y)==WALL_BLUE then
     pix(x+MOX,y+MOY,2)
 
@@ -243,11 +243,11 @@ function TIC()
  draw()
 end
 ```
-This is the basic idea for minimaps...  
-with a little work you could make it scroll to show a small portion of the map...  
-or you could make it toggle on and off...  
-or even use an item that could be found to show enemies or power-ups on the map.  
-  
-Please feel free to use any portion of this code in your own projects. Just leave me a small credit at the top of you're file and bob's your uncle! :)  
-  
-If you have questions or requests for future tutorials...email me at bearknucklesketching@gmail.com  
+This is the basic idea for minimaps...
+with a little work you could make it scroll to show a small portion of the map...
+or you could make it toggle on and off...
+or even use an item that could be found to show enemies or power-ups on the map.
+
+Please feel free to use any portion of this code in your own projects. Just leave me a small credit at the top of you're file and bob's your uncle! :)
+
+If you have questions or requests for future tutorials...email me at bearknucklesketching@gmail.com

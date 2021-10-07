@@ -37,7 +37,7 @@ function TIC()
 		-- region, with top left at 60,20
 		clip(60,20,100,100)
 		-- cls() is also affected by
-		-- the clipping region 
+		-- the clipping region
 		cls(BLUE)
 	else
 		-- reset to entire screen
@@ -46,7 +46,7 @@ function TIC()
 	print("Press 'Up' To Toggle",60,0)
 	print("Clipping",90,20)
 	if btnp(0) then c=not c end
-	
+
 end
 
 ```

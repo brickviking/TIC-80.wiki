@@ -1,6 +1,6 @@
 # SCN
 
-The **SCN** callback allows you to execute code _between_ the rendering of each scan line. The primary reason to do this is to manipulate the [palette](palette).  Doing so makes it possible to use a different palette for each scan line, and therefore [more than 16 colors at a time](Palette#more-than-16-colors). 
+The **SCN** callback allows you to execute code _between_ the rendering of each scan line. The primary reason to do this is to manipulate the [palette](palette).  Doing so makes it possible to use a different palette for each scan line, and therefore [more than 16 colors at a time](Palette#more-than-16-colors).
 
 ## Usage
 
@@ -34,7 +34,7 @@ function addLight()
    poke(ADDR+(i*3)+j, palette)
   end
   palette = palette + 1
- end	
+ end
 end
 
 function SCN(scnline)

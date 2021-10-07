@@ -33,12 +33,12 @@ function TIC()
  if btn(1) then p.y=p.y+1 end
  if btn(2) then p.x=p.x-1 end
  if btn(3) then p.x=p.x+1 end
- 
+
  spr(p.spr,p.x-cam.x,p.y-cam.y)
 
 end
 ```
- 
+
 The map is the only draw call that gets treated differently. We simply draw the map by *negative* camera coordinates.
 
 ```lua

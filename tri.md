@@ -4,10 +4,10 @@
 
 ## Parameters
 
-* **x1, y1** : the [coordinates](coordinate) of the first triangle corner  
+* **x1, y1** : the [coordinates](coordinate) of the first triangle corner
 * **x2, y2** : the coordinates of the second corner
 * **x3, y3** : the coordinates of the third corner
-* **color**: the index of the desired color in the current [palette](palette)  
+* **color**: the index of the desired color in the current [palette](palette)
 
 ## Description
 

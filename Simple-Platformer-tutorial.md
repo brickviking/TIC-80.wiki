@@ -14,7 +14,7 @@ For TIC-80 I use a similar approach to sprite flags by storing all of my solid s
 local solids={[1]=true,[3]=true}
 ```
 
-The list can be as long as you like, just try to keep it numeric order for easy reading. I like to declare my solids table near the top of my file, however some may prefer to define the table with a initialize function, or a function called at the start of the game: 
+The list can be as long as you like, just try to keep it numeric order for easy reading. I like to declare my solids table near the top of my file, however some may prefer to define the table with a initialize function, or a function called at the start of the game:
 
 ```lua
 function init()
@@ -59,12 +59,12 @@ function TIC()
         elseif btn(3) then p.vx=1
         else p.vx=0
     end
-    
+
     --we’ll deal with collisions in this area
 
     p.x=p.x+p.vx
     p.y=p.y+p.vy
-    
+
     cls()
     map()
     rect(p.x,p.y,8,8,15)
@@ -76,7 +76,7 @@ If you ran our little game at this point you'd have a white rectangle that moves
 Now that we have our base for horizontal movement, we can start with gravity and collisions.
 
 ## Collision Checking and Gravity
-Since our player is the same size of our map tiles, we only ever have to check collisions around the 4 corners of our player. We will attempt to never allow the player to be inside a solid tile, even by a single pixel. 
+Since our player is the same size of our map tiles, we only ever have to check collisions around the 4 corners of our player. We will attempt to never allow the player to be inside a solid tile, even by a single pixel.
 
 The TIC-80 `mget(x,y)` function returns the sprite index of the map at the given cell coordinates. Keep in mind these coordinates are in cells, not pixels.
 
@@ -150,30 +150,30 @@ function TIC()
         elseif btn(3) then p.vx=1
         else p.vx=0
     end
-    
+
     if solid(p.x+p.vx,p.y+p.vy) or solid(p.x+7+p.vx,p.y+p.vy) or solid(p.x+p.vx,p.y+7+p.vy) or solid(p.x+7+p.vx,p.y+7+p.vy) then
         p.vx=0
     end
-    
+
     if solid(p.x,p.y+8+p.vy) or solid(p.x+7,p.y+8+p.vy) then
         p.vy=0
     else
         p.vy=p.vy+0.2
     end
-    
+
     if p.vy==0 and btnp(4) then p.vy=-2.5 end
 
     if p.vy<0 and (solid(p.x+p.vx,p.y+p.vy) or solid(p.x+7+p.vx,p.y+p.vy)) then
         p.vy=0
-    end   
+    end
 
     p.x=p.x+p.vx
     p.y=p.y+p.vy
-    
+
     cls()
     map()
     rect(p.x,p.y,8,8,15)
 end
 ```
 
-Here is the completed code for our project. Feel free to use this code as a base for your first game with TIC-80. If you learned something from reading this of made a game with this tutorial I'd love to know! Now get back to making awesome games! 
+Here is the completed code for our project. Feel free to use this code as a base for your first game with TIC-80. If you learned something from reading this of made a game with this tutorial I'd love to know! Now get back to making awesome games!

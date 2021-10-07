@@ -18,7 +18,7 @@ The blit segment modifies how indexes are interpreted.
 ### Simplified spec for total indexing
 ```
 val | bin  | target memory segment
--------------------------- 
+--------------------------
 2  | 0010 | 4bpp  // default value
 4  | 0100 | 2bpp
 8  | 1000 | 1bpp
@@ -54,10 +54,10 @@ Because local indexing considers a 16 columns grid, low bpp spritesheets are org
 
 Also, because both indexing schemes should be usable for any value of `blit_segment`, origin translation is also applicable to **total indexing**. The spritesheet wraps around on both vertical and horizontal axis, and the blit segment defines where the indexing starts.
 
-### Full blit_segment specification 
+### Full blit_segment specification
 ```
 val | bin  | target memory segment
--------------------------- 
+--------------------------
 0   | 0000 | (reserved)
 1   | 0001 | (reserved)
 2   | 0010 | 4bpp BG page 0  // default value

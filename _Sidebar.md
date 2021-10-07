@@ -16,7 +16,7 @@
  [Input](API#input)&nbsp;|
  [Sound](API#sound)&nbsp;|
  [Memory](API#memory)&nbsp;|
- [Utility](API#utilities)&nbsp;| [System](API#system) 
+ [Utility](API#utilities)&nbsp;| [System](API#system)
 
 
 **Built-in Tools**
@@ -65,10 +65,10 @@ Other
 * [mouse](mouse)
 * [music](music)
 * [peek](peek) & [peek4](peek4)
-* [pix](pix)  
+* [pix](pix)
 * [pmem](pmem)
 * [poke](poke) & [poke4](poke4)
-* [print](print)  
+* [print](print)
 * [rect](rect) & [rectb](rectb)
 * [reset](reset) (0.60)
 * [sfx](sfx)

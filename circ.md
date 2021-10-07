@@ -4,9 +4,9 @@
 
 ## Parameters
 
-* **x, y** : the [coordinates](coordinate) of the circle's center  
+* **x, y** : the [coordinates](coordinate) of the circle's center
 * **radius** : the radius of the circle in pixels
-* **color**: the index of the desired color in the current [palette](palette)  
+* **color**: the index of the desired color in the current [palette](palette)
 
 ## Description
 
@@ -37,32 +37,32 @@ for i=0,50 do
  d=d*-1
 end
 
-function TIC() 
- cls() 
+function TIC()
+ cls()
  for k,b in pairs(balls) do
   --move the ball
   b.x=b.x+b.dx
-  b.y=b.y+b.dy  
+  b.y=b.y+b.dy
   --check right/left walls
   if b.x >= 240-b.r then
    b.x=240-b.r-1 --constraints inside the wall
    b.dx=-b.dx  --reverse direction
   elseif b.x < b.r then
-   b.x=b.r 
+   b.x=b.r
    b.dx=-b.dx
-  end  
+  end
  --check bottom/top walls
   if b.y >= 136-b.r then
-   b.y=136-b.r-1 
+   b.y=136-b.r-1
    b.dy=-b.dy
-  elseif b.y < b.r then 
+  elseif b.y < b.r then
    b.y=b.r
    b.dy=-b.dy
-  end   
+  end
   --draw balls
   circ(b.x,b.y,b.r,b.c)
   circ(b.x+b.r/4,b.y-b.r/4,b.r/4,b.c+7)
- end 
+ end
 end
 ```
 ## Example 2
@@ -70,7 +70,7 @@ end
 ![Example 2](https://imgur.com/LPwwrzM.png)
 
 ``` lua
--- title: circ example 
+-- title: circ example
 -- author: Al Rado
 -- desc: particular qualities 'circ'
 -- script: lua
@@ -89,7 +89,7 @@ for radius=1, 6 do
  --horizontal
  circ(radius*STEP,radius,radius,0)
  circ(radius*STEP,SCREEN_HEIGHT-radius-1,radius,0)-- minus one!
-end	
+end
 
 function TIC() end
 ```

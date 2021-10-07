@@ -1,7 +1,7 @@
 The following is a list of tools that can be used outside of TIC-80 to assist with the creation of carts.
 
-- [Bundling](#Bundling)
-- [Maps](#Maps)
+- [Bundling](#bundling)
+- [Maps](#maps)
 
 ## Bundling
 

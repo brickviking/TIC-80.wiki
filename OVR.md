@@ -21,7 +21,7 @@ Since `OVR()` happens after all the scanline callbacks it can be used to draw sp
 ``` lua
 -- title:  Overlap demo
 -- author: librorumque
--- desc:   OVR() example 
+-- desc:   OVR() example
 -- script: lua
 
 PALETTE_ADDR=0x03FC0

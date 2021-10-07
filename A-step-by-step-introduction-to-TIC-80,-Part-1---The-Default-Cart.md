@@ -88,7 +88,7 @@ To see what this accomplishes, we can run the cart again.
 
 ![xy](https://user-images.githubusercontent.com/19384640/46819001-436a7a80-cd8b-11e8-8c9e-fc3ebc82008a.gif)
 
-The smiling sprite is now in the top-left corner! The top-left corner is indeed the _origin_, and (unlike in maths and physics) the positive values of `y` go _down_ from the origin. The bottom-right corner has the coordinates `x=240, y=136`. The _resolution_ of TIC-80 is just that, 240 by 136 pixels. 
+The smiling sprite is now in the top-left corner! The top-left corner is indeed the _origin_, and (unlike in maths and physics) the positive values of `y` go _down_ from the origin. The bottom-right corner has the coordinates `x=240, y=136`. The _resolution_ of TIC-80 is just that, 240 by 136 pixels.
 
 ## The main loop and function declaration
 
@@ -100,7 +100,7 @@ function TIC()
 end
 ```
 
-`TIC()` is _called_ 60 times in a second. Here, we _declare_ it: every time it's called, TIC-80 _executes_ stuff inside. Inside it the game does its magic: we change values of some variables, draw all kinds of stuff on screen, etc. 
+`TIC()` is _called_ 60 times in a second. Here, we _declare_ it: every time it's called, TIC-80 _executes_ stuff inside. Inside it the game does its magic: we change values of some variables, draw all kinds of stuff on screen, etc.
 
 All functions are declared the same way - starting with `function functionname()` and ending with `end`. For example, a sum function would be
 
@@ -111,7 +111,7 @@ function sum(a,b)
 end
 ```
 
-We could then call it with, say, `sum(5,2)` and get a satisfying result of `7`.  
+We could then call it with, say, `sum(5,2)` and get a satisfying result of `7`.
 
 Unlike Python, Lua doesn't necessitate the use of _indentation_, but using it produces clearer code.
 
@@ -147,7 +147,7 @@ else
 end
 ```
 
-But let's not get ahead of ourselves! Inside those four lines, we change the values of y and x only if a certain button is down, and the function btn(i) tests this. 
+But let's not get ahead of ourselves! Inside those four lines, we change the values of y and x only if a certain button is down, and the function btn(i) tests this.
 
 Buttons are indexed with numbers in TIC-80:
 
@@ -173,7 +173,7 @@ So it's possible to change the background colour by changing the _argument_ of t
 
 ## "Hello world!" and incrementing values
 
-After `cls()` we have a rather nasty-looking statement. 
+After `cls()` we have a rather nasty-looking statement.
 
 ``` lua
 spr(1+t%60//30_2,x,y,14,3,0,0,2,2)
@@ -186,13 +186,13 @@ print("HELLO WORLD!",84,84)
 ```
 This is the [print function](https://github.com/nesbox/TIC-80/wiki/print), it just draws the white text `HELLO WORLD` to coordinates 84, 84.
 
-And then we have 
+And then we have
 
 ``` lua
 t=t+1
 ```
 
-`TIC() `gets called 60 times per second, and every time t is increased by 1. So in one second, it gets increased by 60! It tells the passage of _time_, and its units are _frames_, not _seconds_. It will provide itself useful later! 
+`TIC() `gets called 60 times per second, and every time t is increased by 1. So in one second, it gets increased by 60! It tells the passage of _time_, and its units are _frames_, not _seconds_. It will provide itself useful later!
 
 An important note: to be able to use the expression above, we have to have an _initial value_ for `t`, and at the beginning, we declared it to be `0`. In Python we could use a shorthand `t+=1`, but on Lua this isn't unfortunately possible!
 
@@ -230,7 +230,7 @@ Mind that the arguments in `[brackets]` are optional, having their _default valu
 
 , like we just did! It's the same as `spr(1, x, y, -1, 1, 0, 0, 1, 1).`
 
-NOTE: Mind that the _order_ of arguments can't change, so if you want to use the "rotate" argument, you have to include colorkey, scale and flip, too! 
+NOTE: Mind that the _order_ of arguments can't change, so if you want to use the "rotate" argument, you have to include colorkey, scale and flip, too!
 
 ![spriteeditor-still](https://user-images.githubusercontent.com/19384640/46818998-42394d80-cd8b-11e8-8193-2549f0e85773.gif)
 
@@ -308,10 +308,10 @@ But numbers we get from this statement change _way too fast_ to make for a reada
 
 So with floor division we always get _integers_ as a result! It's indeed useful, as e.g. the _sprite ids_ are always integers.
 
-So. `t%60` gives always numbers from `0` to `59`, which are then operated with `//30`. Let's denote `t%60` with `n`. If number `n` is under `30`, `n%30=0`. If `n` is 30 or over, but under `60,` `n%30=1`. Thus, 
+So. `t%60` gives always numbers from `0` to `59`, which are then operated with `//30`. Let's denote `t%60` with `n`. If number `n` is under `30`, `n%30=0`. If `n` is 30 or over, but under `60,` `n%30=1`. Thus,
 
-``` lua 
-t%60//30 
+``` lua
+t%60//30
 ```
 
 jumps between `0` and `1` every 30 frames! To get the desired values `1` and `3`, we multiply this whole thing by 2 and add 1:
@@ -320,7 +320,7 @@ jumps between `0` and `1` every 30 frames! To get the desired values `1` and `3`
 1+t%60//30*2
 ```
 
-And that's it! The animation works just like before. And not only that - we've gone through the whole default cart. 
+And that's it! The animation works just like before. And not only that - we've gone through the whole default cart.
 
 Hopefully you now understand better how things work in TIC-80. But that was (mostly) only about the `code` editor - in the next lesson we'll get acquainted with the other ones!
 

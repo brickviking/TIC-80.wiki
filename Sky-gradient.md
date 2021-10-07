@@ -12,12 +12,12 @@
 --[[
 
  TODO: I used SCN() or scanline(),
-	Color Gradient looks like e.g 
+	Color Gradient looks like e.g
 	(sky, lava, water & shadow)
-	
+
 	Result will be smooth gradient...
 
-]]	
+]]
 
 function SCN(scn)
  --poke(0x3fc0,scn) -- Unused Sky Color

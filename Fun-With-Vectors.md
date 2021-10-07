@@ -22,7 +22,7 @@ Let's implement it in lua:
 ``` lua
 
 function rotate(x,y,a)
- return 
+ return
   x*math.cos(a)-y*math.sin(a),
   x*math.sin(a)+y*math.cos(a)
 end
@@ -49,7 +49,7 @@ y=68
 a=0
 
 function rotate(x,y,a)
- return 
+ return
   x*math.cos(a)-y*math.sin(a),
   x*math.sin(a)+y*math.cos(a)
 end
@@ -58,20 +58,20 @@ function TIC()
 
  if btn(2) then a=a-0.05 end
  if btn(3) then a=a+0.05 end
-  
+
  cls(0)
 
  -- draw our "character"
  pix(x,y,15)
- 
- -- rotate an "up" vector by our angle 
+
+ -- rotate an "up" vector by our angle
  local x1,y1 = rotate(0,-20,a)
- 
+
  -- draw another point at the rotating vector
  local dotx = x + x1
  local doty = y + y1
- pix(dotx, doty, 14) 
- 
+ pix(dotx, doty, 14)
+
  print("angle: "..a,0,0, 15, true)
 end
 
@@ -107,7 +107,7 @@ y=68
 a=0
 
 function rotate(x,y,a)
- return 
+ return
   x*math.cos(a)-y*math.sin(a),
   x*math.sin(a)+y*math.cos(a)
 end
@@ -120,24 +120,24 @@ function TIC()
 
  if btn(2) then a=a-0.05 end
  if btn(3) then a=a+0.05 end
-  
+
  cls(0)
 
  -- draw our "character"
  pix(x,y,15)
- 
- -- rotate an "up" vector by our angle 
+
+ -- rotate an "up" vector by our angle
  local x1,y1 = rotate(0,-20,a)
- 
+
  -- draw another point at the rotating vector
  local dotx = x + x1
  local doty = y + y1
- pix(dotx, doty, 14) 
- 
+ pix(dotx, doty, 14)
+
  -- calculate back our angle to check if it's consistent with atan2
  local verifyAngle = angle(x1,y1)
  print("angle: "..a.."\natan2: "..verifyAngle,0,0, 15, true)
- 
+
 end
 
 ```
@@ -146,7 +146,7 @@ Let's try it and:
 
 ![wrong_atan2](https://user-images.githubusercontent.com/2278103/41181229-5486e9ce-6b71-11e8-99b7-7e5e57f2b543.gif)
 
-And it doesn't work! It does for some directions and goes wrong for others. The reason is that applying clean math formulas on gamedev always means receiving kicks on the teeth and wasting weeks to adjust and readjust our increasingly dirty formulas. In this case, the reason is simple: the math world usually agrees that, on a cartesian plane, the x coordinates grow on the right and the up coordinate grows on up, placing (0,0) at the bottom-left corner. Instead, the computer world decided that y grows down, so placed the (0,0) origin at the top-left, creating unnecessary confusion for generations of developers. 
+And it doesn't work! It does for some directions and goes wrong for others. The reason is that applying clean math formulas on gamedev always means receiving kicks on the teeth and wasting weeks to adjust and readjust our increasingly dirty formulas. In this case, the reason is simple: the math world usually agrees that, on a cartesian plane, the x coordinates grow on the right and the up coordinate grows on up, placing (0,0) at the bottom-left corner. Instead, the computer world decided that y grows down, so placed the (0,0) origin at the top-left, creating unnecessary confusion for generations of developers.
 In our case tho, the solution is simple: we keep our rotate() unchanged and adjust our angle(). We could simply use "-y" instead of "y", but instead we'll make it the following way becouse it has the added benefit of moving the range of the result to 0..pi2, so we don't have to:
 
 
@@ -164,9 +164,9 @@ Since we are there, let's introduce another function to keep angles in the same 
 function angleAdd(a, d)
  a=a+d
  -- ensure angle is in 0..2pi range
- if a<0 then 
+ if a<0 then
    a=a+pi2
- elseif a>=pi2 then 
+ elseif a>=pi2 then
    a=a-pi2
  end
  return a
@@ -202,7 +202,7 @@ function angle2(fromx,fromy, tox, toy)
 end
 ```
 
-Another things you probably want to do is interpolating angles. Like, you have a monster that points up on the top left corner, and you're on the bottom right. Now you know how to calculate the desired angle, but you don't want to assign that angle directly to the monster, as it'll turn instantly, while you probably want to rotate at a given pace. Given the desired angle and the current angle, you might be tempted to think that you could simply interpolate them, slowly increasing your current angle if it's smaller than the desired, or decreasing it otherwise. 
+Another things you probably want to do is interpolating angles. Like, you have a monster that points up on the top left corner, and you're on the bottom right. Now you know how to calculate the desired angle, but you don't want to assign that angle directly to the monster, as it'll turn instantly, while you probably want to rotate at a given pace. Given the desired angle and the current angle, you might be tempted to think that you could simply interpolate them, slowly increasing your current angle if it's smaller than the desired, or decreasing it otherwise.
 Unfortunately, it's not that easy. Suppose you're heading at 6.1 rads, so right at the end of the circle, and your target is at an angle of 0.1, so right at the beginning. Now, if you start decreasing 6.1 to reach 0.1, you're doing almost a full circle, while if you actually INCREASE it, getting away from 0.1, you actually wrap around 2pi and reach your target much quicker. So we need some way to determine which direction is better to go from an angle A to reach another angle B. Introducing, angleDir():
 
 ``` lua
@@ -213,11 +213,11 @@ Unfortunately, it's not that easy. Suppose you're heading at 6.1 rads, so right 
 function angleDir(from, to)
  local diff = to-from
  if math.abs(diff) < 0.00001 then return 0 end -- avoid rounding errors that will prevent settling
- if diff > math.pi then 
-   return -1 
+ if diff > math.pi then
+   return -1
  elseif diff < -math.pi then
-   return 1 
- else 
+   return 1
+ else
    return diff>0 and 1 or -1
  end
 end
@@ -228,14 +228,14 @@ This function returns -1 if you should decrease the angle "from" to reach the an
 ``` lua
 
  -- find the direction of the difference between follower and player angles
- local d = angleDir(follower, a) 
+ local d = angleDir(follower, a)
  -- add a small amount in that direction
  follower = angleAdd(follower, 0.01 * d)
- 
+
  -- print the dot at 10 pixel of distance
  local xf,yf = vector(10,follower)
  pix(x + xf, y + yf, 11)
- 
+
 ```
 
 Here's the result. The green dot is now following the yellow dot, but slowly. Notice that when i go right behind it and cross the 90° of difference, it switches direction and tries to catch up on the opposite side, just as we desired. Note: this function is the reason why we need to stay in the 0..2pi range, otherwise it wouldn't work (or better, it would need to be a little more complicated).

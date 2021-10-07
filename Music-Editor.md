@@ -32,7 +32,7 @@ A note break (or "stop") can be entered by pressing `A` or `SPACE`. Stops are in
 ### Notes
 A note on the track has three components: **note**, **SFX**, and **command**.
 
-![Note on a track](https://i.imgur.com/FR6uJnh.png) 
+![Note on a track](https://i.imgur.com/FR6uJnh.png)
 
 The note component is a letter from A to G indicating the actual note value. Sharp values are indicated by `#` after the letter. The number next to the note value is the octave that note belongs to.
 

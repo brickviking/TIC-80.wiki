@@ -7,7 +7,7 @@ In the previous part, we created a new default cart with the command `new`. It m
     save cartname.tic
 
 After the first save we can just save the cart with plain `save` or by pressing **CTRL+S**.
-And similarly, a cart is loaded with command 
+And similarly, a cart is loaded with command
 
     load cartname.tic
 
@@ -15,9 +15,9 @@ And similarly, a cart is loaded with command
 
 ## TIC's file system
 
-But where _are_ the carts? 
+But where _are_ the carts?
 
-They are inside the TIC's _data folder_, the only folder visible to TIC-80. For easy access, the folder can be revealed in Explorer with command `folder`. 
+They are inside the TIC's _data folder_, the only folder visible to TIC-80. For easy access, the folder can be revealed in Explorer with command `folder`.
 
 You can use file system commands akin to unix to navigate and manipulate the folders and files inside the data folder:
 
@@ -27,7 +27,7 @@ Move to a folder with command `cd foldername`. To go back to the _parent directo
 
 Additionally, you can use `mkdir foldername` to create a new, empty folder. Similarly, `del filename` can be used to delete files or folders. Be careful here, though!
 
-## Adding demo carts 
+## Adding demo carts
 
 If there isn't any carts to see, we see the prompt
 
@@ -44,14 +44,14 @@ If there isn't any carts to see, we see the prompt
 A good way to see the capabilities of any tool is to see what people have made with it. So where to start?
 
 
-Well, there are many carts hosted on the [TIC's website!](https://tic.computer/play) 
+Well, there are many carts hosted on the [TIC's website!](https://tic.computer/play)
 
 
 ## My example cart
 
 [an example file ](url)`buut.tic` which contains some basic collision checking and some ideas for code structuring.
 
-Download the file to your computer. *You can't open a*`.tic` *file by just clicking it* - you have to open it in TIC-80. And to get TIC-80 to see it, move the file to TIC-80's **data folder,** which is the *only folder TIC-80 can see in your computer*. It's easily accessed by executing the command 
+Download the file to your computer. *You can't open a*`.tic` *file by just clicking it* - you have to open it in TIC-80. And to get TIC-80 to see it, move the file to TIC-80's **data folder,** which is the *only folder TIC-80 can see in your computer*. It's easily accessed by executing the command
 
     folder
 
@@ -65,7 +65,7 @@ Move the file `buut.tic` to the data folder (not inside `.local`). You can see t
 
 Storing data in tables
 
-Three different kinds of for loops 
+Three different kinds of for loops
 
 Storing functions in tables….?
 
@@ -81,7 +81,7 @@ some commands you'll need
 
 **new** loads a new default cart. It contains a very barebones Hello World example.
 
-**save cartname.tic** saves the current cart as cartname.tic. 
+**save cartname.tic** saves the current cart as cartname.tic.
 
 **load cartname.tic** loads the cart named cartname.tic.
 

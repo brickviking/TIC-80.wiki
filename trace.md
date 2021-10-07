@@ -9,11 +9,11 @@
 
 ## Description
 
-This is a service function, useful for debugging your code. It prints the message parameter to the console in the (optional) color specified. 
+This is a service function, useful for debugging your code. It prints the message parameter to the console in the (optional) color specified.
 
-_Tips:_   
+_Tips:_
 
-1. The [Lua](lua) concatenation operator is `..` (two periods)   
+1. The [Lua](lua) concatenation operator is `..` (two periods)
 2. Use the console [cls](cls) command to clear the output from trace
 
 ## Example
@@ -25,6 +25,6 @@ _Tips:_
 cls()
 function TIC()
 	trace('Hello console:'..time())
-	trace('This text is blue',8)	
+	trace('This text is blue',8)
 end
 ```

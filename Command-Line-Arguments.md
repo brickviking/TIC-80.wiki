@@ -48,13 +48,13 @@ TIC-80 startup options:
 
 #### Examples
 
-    tic80 --skip --fs .                                           skip startup animation and use current directory as storage  
-    tic80 --skip --cmd "load cart.tic"                            skip startup animation and load `cart.tic` cart  
-    tic80 --cmd surf                                              start TIC-80 in SURF mode  
-    tic80 --cmd "load cart.tic & export html game.zip & exit"     load `cart.tic` cart, export html `game.zip` and exit  
-    tic80 --cmd "load cart.tic & save cart.lua & exit"            load `cart.tic`, save as a text cart and exit  
-    tic80 --cmd "load cart.tic & export sprites spr.gif & exit"   load `cart.tic`, export sprites to `spr.gif` and exit  
-    tic80 --cmd "load cart.tic & export track5 music.wav & exit"  load `cart.tic`, export 5th track to `music.wav` and exit  
+    tic80 --skip --fs .                                           skip startup animation and use current directory as storage
+    tic80 --skip --cmd "load cart.tic"                            skip startup animation and load `cart.tic` cart
+    tic80 --cmd surf                                              start TIC-80 in SURF mode
+    tic80 --cmd "load cart.tic & export html game.zip & exit"     load `cart.tic` cart, export html `game.zip` and exit
+    tic80 --cmd "load cart.tic & save cart.lua & exit"            load `cart.tic`, save as a text cart and exit
+    tic80 --cmd "load cart.tic & export sprites spr.gif & exit"   load `cart.tic`, export sprites to `spr.gif` and exit
+    tic80 --cmd "load cart.tic & export track5 music.wav & exit"  load `cart.tic`, export 5th track to `music.wav` and exit
     tic80 ../path/to/cart.tic --fs ../path/to                     use `../path/to/` as storage and load `cart.tic`
     tic80 > log.txt                                               all trace output is redirected to the named file
     tic80 | Out-File log.txt                                      same as above for PowerShell users
