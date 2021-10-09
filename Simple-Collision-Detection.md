@@ -7,7 +7,7 @@ as opposed to "free movement"
 
 It's a little simpler to handle, and I feel that grid movement has a more retro feel to it.
 
-## you can play the completed game here: https://tic.computer/play?cart=248
+## you can play the completed game here: https://tic80.com/play?cart=248
 
 If your more interested in free movement detection, then check out the
 [Simple Platformer Tutorial](https://github.com/nesbox/TIC-80/wiki/Simple-Platformer-tutorial) by Tremelar.
