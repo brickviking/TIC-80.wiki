@@ -16,7 +16,7 @@ This function allows you to save and retrieve data in one of the 256 individual 
 
 ### Tips
 * pmem depends on the cartridge hash (md5), so don't change your lua script if you want to keep the data.
-* Use *saveid:* with a personalized string in the header [metadata](https://github.com/nesbox/tic.computer/wiki#cartridge-metadata) to override the default MD5 calculation. This allows the user to update a cart without losing their saved data.
+* Use *saveid:* with a personalized string in the header [metadata](https://github.com/nesbox/TIC-80/wiki/the-code#cartridge-metadata) to override the default MD5 calculation. This allows the user to update a cart without losing their saved data.
 
 ## Example
 
