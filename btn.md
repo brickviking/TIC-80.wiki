@@ -12,41 +12,47 @@
 This function allows you to read the status of one of the buttons attached to TIC.
 The function returns `true` if the key with the supplied **id** is currently in the pressed state. It remains `true` for as long as the key is held down. If you want to test if a key was _just_ pressed, use [btnp](btnp) instead,
 
-## Old example courtesy of Rain_Effect:
+## Input Example
 
-![Example](https://imgur.com/jKeP1h4.gif)
+The following example displays the state of all controllers through checking `btnp`:
+
+![Example](https://i.imgur.com/uIeRJHR.gif)
 
 ```lua
 --Key Test Project
---By Rain_Effect
-local x=70
-local y=25
-local btnLabel={"Up","Down","Left","Right","Btn A","Btn B"}
+--By Rain_Effect,pixelbath
+local ox=70
+local oy=15
+local btnLabel={"Up","Down","Left","Right","Btn A","Btn B","Btn X","Btn Y"}
+
+function printBtnLabels(x, y, headingText)
+  print(headingText,x,y,8)
+  for i=1,8 do
+    print(btnLabel[i],x,y+i*10,12)
+  end
+end
+
+function printInputState(x, y, headingText, startIdx)
+  print(headingText,x,y,8)
+  for i=1,8 do
+    if btn(i-1+startIdx) then
+      print("On",x,y+i*10,6)
+    else
+      print("Off",x-3,y+i*10,1)
+    end
+  end
+end
+
 function TIC()
   cls(0)
 
-  print("Key Test Project",x,y)
-  print("Btn",x,y+15,2)
-  print("1P",x+50,y+15,2)
-  print("2P",x+80,y+15,2)
+  print("Key Test Project",ox,oy,12)
 
-  for i=1,6 do
-    print(btnLabel[i],x,y+(i+1)*10+5)
-
-    -- gamepad 1
-    if btn(i-1) then
-      print("On",x+50,y+(i+1)*10+5,11)
-    else
-      print("Off",x+47,y+(i+1)*10+5,6)
-    end
-
-    -- gamepad 2
-    if btn(i+7) then
-      print("On",x+80,y+(i+1)*10+5,11)
-    else
-      print("Off",x+77,y+(i+1)*10+5,6)
-    end
-  end
+  printBtnLabels(ox-30, oy+15, "Btn")
+  printInputState(ox+20, oy+15, "1P", 0)
+  printInputState(ox+50, oy+15, "2P", 8)
+  printInputState(ox+80, oy+15, "3P", 16)
+  printInputState(ox+110, oy+15, "4P", 24)
 end
 ```
 
