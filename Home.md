@@ -1,7 +1,17 @@
-<!-- to resize -->
-# <img alt="Logo" src="https://user-images.githubusercontent.com/13716824/93653165-a3560b00-fa0f-11ea-880b-550c7184ecbc.png" width="100" valign="middle"> TIC-80 tiny computer
+# Binary Downloads
+You can download compiled versions for the major operating systems directly from our [releases page](https://linkify.me/vZ2P69K).
+### Nightly builds
+Can be downloaded from [nightly builds](https://linkify.me/vCOGEWi) page or from the [Github Actions](https://github.com/nesbox/TIC-80/actions?query=branch%3Amaster) page.
 
-### 
+# Pro Version
+To help support TIC-80 development, we have a [PRO Version](https://linkify.me/smNXhTx).
+This version has a few additional features and binaries can only be downloaded on [our Itch.io page](https://nesbox.itch.io/tic80).
+
+For users who can't spend the money, we made it easy to build the pro version from the source code. (`cmake .. -DBUILD_PRO=On`)
+
+
+
+
 
 TIC-80 is a **FREE** and **OPEN SOURCE** fantasy computer for making, playing and sharing tiny games.
 **[https://tic80.com](https://tic80.com)**
