@@ -28,7 +28,13 @@ Use `sync()` to save data you modify during runtime and would like to persist, o
 
 Note that `sync` is never used to load _code_ from banks; this is done automatically.  All data is restored from cartridge on every startup.
 
+## Switching banks in the editors
 
+You can edit bank contents by pressing the "Switch bank" button on the top bar of the TIC-80 pro editor and then choosing bank 0-7.
+
+On the right side of bank numbers, there's a **pin button**. When the pin button is pressed (red), switching the bank will set all the editors (sprites, map, etc) to the chosen bank. When it's not pressed (gray), only the bank of the currently viewed editor will change. This will allow for e.g. editing multiple map banks with the tiles of just one sprite sheet bank.
+
+![pin button usage in the editor](https://user-images.githubusercontent.com/1101448/34250447-ebe1b32a-e64d-11e7-8e66-436e84ae433f.gif)
 
 
 
