@@ -5,8 +5,7 @@
 ## Parameters
 
 * **text** : the string to be printed
-* **x** : x [coordinate](coordinate) of print position
-* **y** : y [coordinate](coordinate) of print position
+* **x, y** : [coordinates](coordinate) of print position
 * **transcolor** : the [palette](palette) index to use for transparency
 * **char width** : distance between start of each character, in pixels
 * **char height** : distance vertically between start of each character, in pixels, when printing multi-line text.
