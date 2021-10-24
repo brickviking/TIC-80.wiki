@@ -1,19 +1,6 @@
-# Binary Downloads
-You can download compiled versions for the major operating systems directly from our [releases page](https://linkify.me/vZ2P69K).
-### Nightly builds
-Can be downloaded from [nightly builds](https://linkify.me/vCOGEWi) page or from the [Github Actions](https://github.com/nesbox/TIC-80/actions?query=branch%3Amaster) page.
+![Hello World](https://i.imgur.com/7KNuvsw.png)
 
-# Pro Version
-To help support TIC-80 development, we have a [PRO Version](https://linkify.me/smNXhTx).
-This version has a few additional features and binaries can only be downloaded on [our Itch.io page](https://nesbox.itch.io/tic80).
-
-For users who can't spend the money, we made it easy to build the pro version from the source code. (`cmake .. -DBUILD_PRO=On`)
-
-
-
-
-
-TIC-80 is a **FREE** and **OPEN SOURCE** fantasy computer for making, playing and sharing tiny games.
+**TIC-80** is a **FREE** and **OPEN SOURCE** fantasy computer for making, playing and sharing tiny games:
 **[https://tic80.com](https://tic80.com)**
 
 Built-in development tools include code, sprite, map, sound and music editors. Along with the command line tools this provides everything you need to create a mini retro game. Once your game is finished you can export it to a cartridge file, which can be stored and uploaded to the [TIC-80 website](https://tic80.com/). Alternatively, it can be packed into a stand-alone player that works on all popular platforms and can be distributed as you wish. 
@@ -136,6 +123,21 @@ You can find the iOS/tvOS versions here:
 
 - 0.60.3: https://github.com/brunophilipe/TIC-80
 - 0.45.0: https://github.com/CliffsDover/TIC-80
+
+
+## Binary Downloads
+You can download compiled versions for the major operating systems directly from our [releases page](https://linkify.me/vZ2P69K).
+
+## Nightly Builds
+These can be downloaded from our [nightly builds](https://linkify.me/vCOGEWi) page or the [Github Actions](https://github.com/nesbox/TIC-80/actions?query=branch%3Amaster) page.
+
+
+## Pro Version
+To help support TIC-80 development, we have a [PRO Version](https://linkify.me/smNXhTx).
+This version has a few additional features and can be purchased from [our Itch.io page](https://nesbox.itch.io/tic80).
+
+Users who can't afford to buy the PRO version can easily build it from the source code. (`cmake .. -DBUILD_PRO=On`)
+
 
 ## Forks
 
