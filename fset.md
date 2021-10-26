@@ -8,13 +8,13 @@ _This API was added in version 0.80._
 
 * **sprite_id** : sprite index (0..511)
 * **flag** : index of flag (0-7) to set
-* **bool** : What state to set the flag (true/false)
+* **bool** : state to set (true/false)
 
 ## Description
 
-Each sprite has eight flags which can be used to store information or signal different conditions. For example, flag 0 might be used to indicate that the sprite is invisible, flag 6 might indicate that the sprite should be draw scaled etc.
+Each sprite has eight flags which can be used to store information or signal different conditions. For example, flag 0 might be used to indicate that the sprite is invisible, flag 6 might indicate that the sprite should be drawn scaled etc.
 
-To check these flags, see [fget](fget).
+To read the value of sprite flags, see [fget](fget).
 
 
 ## Example
