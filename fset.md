@@ -20,7 +20,7 @@ To read the value of sprite flags, see [fget](fget).
 ## Example
 ``` lua
 -- title:  fset/fget example
--- author: PaulR
+-- author: paul59
 -- script: lua
 
 -- create a new cart
