@@ -113,26 +113,3 @@ function TIC()
 
 end
 ```
-
-## Example
-
-Sometimes you might want to copy sprite data to a table for manipulation, rather than display it on the screen directly. This example shows how to get pixel data for a given sprite by supplying its ID, width and height:
-
-```lua
--- Parameters sprite number, width and height of the sprite(s).
--- returns a table containing pixel data
-function gspr(num, w, h)
-  local addr=0x4000
-  local offset = w * num % 128
-  local hoffset= h * math.floor((w*num)/128)
-  local g = {}
-
-  for x=0,w-1 do
-    g[x] = {}
-    for y=0, h-1 do
-     g[x][y] = peek4((addr + (x//8+y//8*16)*32) *2+x%8+y%8*8)
-    end
-  end
-  return g
-end
-```
