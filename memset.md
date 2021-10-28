@@ -17,7 +17,7 @@ The address is specified in hexadecimal format, the value in decimal.
 
 ``` lua
 -- title:  memset demo
--- author: PaulR
+-- author: paul59
 -- desc:   demonstrate the use of memset
 -- script: Lua
 
