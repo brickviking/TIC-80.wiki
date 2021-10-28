@@ -22,7 +22,7 @@ This function returns the mouse coordinates and a boolean value for the state of
 ```lua
 
 -- title:  mouse position and buttons
--- author: PaulR
+-- author: paul59
 -- script: lua
 -- input:  mouse
 
