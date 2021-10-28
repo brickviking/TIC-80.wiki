@@ -30,7 +30,7 @@ This function will draw text to the screen using the foreground spritesheet as t
 
 ``` lua
 -- title:  Font Demo
--- author: PaulR
+-- author: paul59
 -- desc:   Shows the working of font()
 -- script: lua
 
