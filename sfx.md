@@ -34,7 +34,7 @@ The **channel** parameter indicates which of the four channels to use. Allowed v
 
 ``` lua
 -- title:  sfx example
--- author: PaulR
+-- author: paul59
 -- script: lua
 
 local t=0
