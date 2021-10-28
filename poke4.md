@@ -31,7 +31,7 @@ peek4(0x8001) -- => 15 (0x0F)
 ## Example
 ```lua
 -- title:   poke4/peek4 example
--- author:  PaulR
+-- author:  paul59
 -- script:  Lua
 
 -- This example reads and writes into
