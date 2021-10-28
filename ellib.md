@@ -14,3 +14,6 @@ _This was added to the API in version 0.90._
 ## Description
 
 This function draws an ellipse border with the desired radiuses **a** **b** and **color** with its center at **x**, **y**. It uses the _Bresenham_ algorithm.
+
+## Example
+See [elli()]( https://github.com/nesbox/TIC-80/wiki/elli) for an exmaple
