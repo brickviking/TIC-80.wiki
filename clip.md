@@ -23,7 +23,7 @@ Calling `clip()` with no parameters will reset the drawing area to the entire sc
 
 ``` lua
 -- clip example
--- author: PaulR
+-- author: paul59
 -- script: lua
 
 local BLACK=0
