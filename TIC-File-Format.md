@@ -1,4 +1,4 @@
-This is the file format specification for the `.TIC` format used by TIC-80 cartridges.
+This is the specification for the `.TIC` file format used by TIC-80 cartridges.
 
 # Overview
 
@@ -50,13 +50,13 @@ The following are based on the `ChunkType` enum in [cart.c](https://github.com/n
 
 - Chunk Type: 1
 
-This represents the BG sprites (0...255). This is copied to RAM at`0x4000`...`0x5FFF`.
+This represents the background sprites (or 'tiles') (0...255). This is copied to RAM at`0x4000`...`0x5FFF`.
 
 ## Sprites
 
 - Chunk Type: 2
 
-This represents the FG sprites (256...511). This is copied to RAM at`0x6000`...`0x7FFF`.
+This represents the foreground sprites (256...511). This is copied to RAM at`0x6000`...`0x7FFF`.
 
 ## Cover Image
 
@@ -139,7 +139,7 @@ _This chunk type was added with version 0.80._
 
 - Chunk Type: 16
 
-This represents the code, compressed with ZLIB. If the code editor goes beyond the 64K chunk limit, TIC-80 will compress the code so long as the compressed result never goes above 64K. The bank bits are ignored.
+This represents the code, compressed with ZLIB. If code in the editor goes beyond the 64K chunk limit, TIC-80 will compress it provided that the compressed result does not exceed 64K. The bank bits are ignored.
 
 _This chunk type was added with version 0.80._
 
