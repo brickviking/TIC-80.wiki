@@ -12,9 +12,9 @@
 This function allows you to read the status of one of the buttons attached to TIC.
 The function returns `true` if the key with the supplied **id** is currently in the pressed state. It remains `true` for as long as the key is held down. If you want to test if a key was _just_ pressed, use [btnp](btnp) instead,
 
-## Input Example
+## Example
 
-The following example displays the state of all controllers through checking `btnp`:
+The following example displays the state of all controllers through checking `btn`:
 
 ![Example](https://i.imgur.com/uIeRJHR.gif)
 
