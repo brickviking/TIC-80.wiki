@@ -45,6 +45,25 @@ Most keyboard shortcuts are usable in both modes in the Music Editor, as well as
 
 ![Music Editor Hotkeys](https://i.imgur.com/nG6D9vK.png)
 
+```
+Del | Delete selection / selected row
+Backspace | Delete the row above
+Insert | Insert rows below
+Ctrl+F1 | Decrease notes by Semitone
+Ctrl+F2 | Increase notes by Semitone
+Ctrl+F3 | Decrease octaves
+Ctrl+F4 | Increase octaves
+Space | Play current track
+Ctrl+Right | Jump forward one frame
+Ctrl+Left | Jump backward one frame
+Tab | Go to next channel
+Shift+Tab | Go to previous channel
++ | Next pattern
+- | Previous pattern
+Ctrl+Up | Next instrument
+Ctrl+Down | Previous instrument
+```
+
 ## Crash course tracking music in TIC-80
 
 [https://www.youtube.com/watch?v=V9oAccwjeDA](https://www.youtube.com/watch?v=V9oAccwjeDA)
