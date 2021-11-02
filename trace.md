@@ -1,6 +1,6 @@
 # trace
 
-`trace message [color]`
+`trace message [color=15]`
 
 ## Parameters
 
