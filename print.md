@@ -1,6 +1,6 @@
 # print
 
-`print text [x=0 y=0] [color=12] [fixed=false] [scale=1] [smallfont=false] -> text width`
+`print text [x=0 y=0] [color=15] [fixed=false] [scale=1] [smallfont=false] -> text width`
 
 ## Parameters
 * **text** : any string to be printed to the screen
