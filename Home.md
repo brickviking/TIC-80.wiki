@@ -1,5 +1,6 @@
 <!-- to resize -->
-# <img alt="Logo" src="https://user-images.githubusercontent.com/13716824/93653165-a3560b00-fa0f-11ea-880b-550c7184ecbc.png" width="100" valign="middle"> TIC-80 tiny computer
+![logo](https://user-images.githubusercontent.com/13716824/93653165-a3560b00-fa0f-11ea-880b-550c7184ecbc.png)
+# TIC-80 tiny computer
 
 **TIC-80** is a **FREE** and **OPEN SOURCE** fantasy computer for making, playing and sharing tiny games:
 **[https://tic80.com](https://tic80.com)**
