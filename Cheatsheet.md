@@ -27,6 +27,10 @@ Note: in js/Wren functions that return multiple values (`mouse`, optionally `rem
 
 `exit`
 
+`elli x y a b color`
+
+`ellib x y a b color`
+
 `fget sprite_id flag -> bool`
 
 `fset sprite_id flag bool`
@@ -79,7 +83,7 @@ capslock|ctrl|shift|alt
 
 `music [track=-1] [frame=-1] [row=-1] [loop=true]`
 
-`peek addr -> val`
+`peek addr [bits=8] -> val`
 
 `peek4 addr4 -> val4`
 
@@ -128,6 +132,8 @@ screen  = 1<<7 -- 128 (as of 0.90)
 `trace msg [color]`
 
 `tri x1 y1 x2 y2 x3 y3 color`
+
+`trib x1 y1 x2 y2 x3 y3 color`
 
 `tstamp -> timestamp`
 
