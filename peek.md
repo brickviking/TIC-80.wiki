@@ -27,7 +27,10 @@ This function allows you to read directly from RAM. It can be used to access res
 
 The requested number of bits is read from the address requested.  The address is typically specified in hexadecimal format.
 
-To write to a memory address, see [poke](poke).
+See also:
+
+- [poke](poke) - Write to a memory address
+
 
 #### Addressing
 

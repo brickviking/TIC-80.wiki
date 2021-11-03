@@ -1,16 +1,30 @@
 # poke
 
-`poke addr val`
+`poke addr val [bits=8]`
+
+Variations:
+
+- `poke addr val` (default)
+- `poke addr4 val4 bits=4` (equivalent of [poke4](poke4))
+- `poke addr2 val2 bits=2`
+- `poke bitaddr bitval bits=1`
 
 ## Parameters
-* **addr** : * **addr** : the address of [RAM](RAM) you desire to write (0 to 0x18000)
-* **val** : the 8-bit integer value write to RAM (0-255)
+
+* **addr** : the address of [RAM](RAM) you desire to write (segmented based on `bits`)
+* **val** : the integer value write to RAM (range varies based on `bits`)
+* **bits** : the number of bits to write (1, 2, 4, or 8; default: 8)
+
 
 ## Description
-This function allows you to write a single byte to any address in TIC's [RAM](RAM).
-The address should be specified in hexadecimal format, the value in decimal.
+This function allows you to write directly to [RAM](RAM).  The requested number of bits is written at the address requested.  The address is typically specified in hexadecimal format.
 
-To read from a memory address, see [peek](peek).
+For in-depth detail on how addressing works with various `bits` parameters, please see [peek](peek).
+
+See also:
+
+- [peek](peek) - Read from a memory address
+
 
 ## Example
 
