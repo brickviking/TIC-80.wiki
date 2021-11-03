@@ -8,8 +8,12 @@
 * **color** : the index of the color in the [palette](palette) that will be used to color the rectangle's border.
 
 ## Description
-This function draws a one pixel thick rectangle border at the position requested.
-If you need to fill the rectangle with a color, see [rect](rect) instead.
+
+This function draws a one pixel thick rectangle border.
+
+See also:
+
+- [rect](rect) - draws a filled rectangle
 
 ## Example
 

@@ -13,7 +13,11 @@ _This was added to the API in version 0.90._
 
 ## Description
 
-This function draws a filled ellipse of the desired radiuses **a** **b** and **color** with its center at **x**, **y**. It uses the _Bresenham_ algorithm.
+This function draws a filled ellipse of the radiuses **a** **b** and **color** with its center at **x**, **y**. It uses the _Bresenham_ algorithm.
+
+See also:
+
+- [ellib](ellib) - draw only the boundary of the ellipse
 
 ## Example
 
@@ -41,7 +45,7 @@ function TIC()
 	elli(CX,CY,hrad,vrad,RED)
 	--draw outline ellipse
 	--swap the horizontal and vertical radii
-	ellib(CX,CY,vrad,hrad,GREEN)	
+	ellib(CX,CY,vrad,hrad,GREEN)
 
 end
 ```

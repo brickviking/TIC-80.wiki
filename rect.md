@@ -9,8 +9,12 @@
 * **color** : the index of the color in the [palette](palette) that will be used to fill the rectangle
 
 ## Description
-This function draws a filled rectangle of the desired size and color at the specified position.
-If you only need to draw the border or outline of a rectangle (ie not filled) see [rectb](rectb)
+
+This function draws a filled rectangle at the specified position.
+
+See also:
+
+- [rectb](rectb) - draw only the border of the rectangle
 
 ## Example
 
