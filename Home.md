@@ -128,14 +128,14 @@ You can find the iOS/tvOS versions here:
 
 
 ## Binary Downloads
-You can download compiled versions for the major operating systems directly from our [releases page](https://linkify.me/vZ2P69K).
+You can download compiled versions for the major operating systems directly from our [releases page](https://github.com/nesbox/TIC-80/releases).
 
 ## Nightly Builds
-These can be downloaded from our [nightly builds](https://linkify.me/vCOGEWi) page or the [Github Actions](https://github.com/nesbox/TIC-80/actions?query=branch%3Amaster) page.
+These can be downloaded from our [nightly builds](https://nightly.link/nesbox/TIC-80/workflows/build/master) page or the [Github Actions](https://github.com/nesbox/TIC-80/actions?query=branch%3Amaster) page.
 
 
 ## Pro Version
-To help support TIC-80 development, we have a [PRO Version](https://linkify.me/smNXhTx).
+To help support TIC-80 development, we have a [PRO Version](https://nesbox.itch.io/tic80).
 This version has a few additional features and can be purchased from [our Itch.io page](https://nesbox.itch.io/tic80).
 
 Users who can't afford to buy the PRO version can easily build it from the source code. (`cmake .. -DBUILD_PRO=On`)
