@@ -5,7 +5,7 @@
 ## Parameters
 * **id** : id (0..31) of the key we want to interrogate (see the [key map](key-map) for reference)
 
-## Output:
+## Returns
 * **pressed** : button is pressed (true/false)
 
 ## Description

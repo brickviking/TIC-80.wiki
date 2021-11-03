@@ -13,9 +13,9 @@ Variations:
 * **addr** : the address of [RAM](RAM) you desire to read (segmented based on `bits`)
 * **bits** : the number of bits to read (1, 2, 4, or 8) from address (default: 8)
 
-## Output
+## Returns
 
-The range of value read from RAM depends on the `bits` parameter:
+The range of value returned depends on the `bits` parameter:
 
 - **byte** : a full byte (0..255) - `bits=8`
 - **val4** : a nibble (4 bits) (0..15) - `bits=4`

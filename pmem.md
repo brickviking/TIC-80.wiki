@@ -8,7 +8,7 @@
 * **index** : an index (0..255) into the persistent memory of a cartridge.
 * **val** : the value you want to store. Omit this parameter to read vs write.
 
-## Output
+## Returns
 * **val** : when the function is call with only an **index** parameter, it returns the current value saved in that memory slot.
 
 ## Description

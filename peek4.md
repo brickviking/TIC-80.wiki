@@ -5,7 +5,7 @@
 ## Parameters
 * **addr4** : the nibble (4-bit) address of [RAM](RAM) you desire to read (0 to 0x30000)
 
-## Output
+## Returns
 * **val4** : the 4-bit integer value (0-15) read from RAM.
 
 ## Description

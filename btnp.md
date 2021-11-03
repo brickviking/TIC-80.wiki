@@ -7,7 +7,7 @@
 * **hold** : the time (in ticks) the button must be pressed before re-checking
 * **period** : the amount of time (in ticks) after **hold** before this function will return `true` again.
 
-## Output:
+## Returns
 * **pressed** : button is pressed now but not in previous frame (true/false)
 
 ## Description

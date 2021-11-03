@@ -6,7 +6,7 @@
 
 * **x, y** : map coordinates
 
-## Output
+## Returns
 
 * **tile_id** : returns the tile id at the given coordinates
 

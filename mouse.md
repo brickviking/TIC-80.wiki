@@ -2,7 +2,7 @@
 
 `mouse -> x y left middle right scrollx scrolly`
 
-## Output
+## Returns
 * **x y** : [coordinates](coordinate) of the mouse pointer
 * **left** : left button is down (true/false)
 * **middle** : middle button is down (true/false)

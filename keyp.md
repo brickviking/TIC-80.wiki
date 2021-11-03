@@ -7,7 +7,7 @@
 * **hold** : time in ticks before autorepeat
 * **period** : time in ticks for autorepeat interval
 
-## Output
+## Returns
 
 * **pressed** : key is pressed (true/false)
 

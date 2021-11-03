@@ -10,7 +10,7 @@
 * **scale** : font scaling
 * **smallfont** : use small font if true
 
-## Output
+## Returns
 * **text width** : returns the width of the text in pixels.
 
 ## Description
