@@ -1,29 +1,84 @@
 # peek
 
-`peek addr [bits=8] -> val`
+- `peek addr [bits=8] -> value`
+
+Variations:
+
+- `peek addr -> byte` (default)
+- `peek addr4 bits=4 -> val4` (equivalent of [peek4](peek4))
+- `peek addr2 bits=2 -> val2`
+- `peek bitaddr bits=1 -> bitval`
 
 ## Parameters
-* **addr** : the address of [RAM](RAM) you desire to read (0 to 0x18000)
-* **bits** : the number of bits to read (1, 2, 4, or 8) from address
+* **addr** : the address of [RAM](RAM) you desire to read (segmented based on `bits`)
+* **bits** : the number of bits to read (1, 2, 4, or 8) from address (default: 8)
 
 ## Output
-* **val** : the value read from RAM (0-255, depending on `bits`)
+
+The range of value read from RAM depends on the `bits` parameter:
+
+- **byte** : a full byte (0..255) - `bits=8`
+- **val4** : a nibble (4 bits) (0..15) - `bits=4`
+- **val2** : two bits (0..3) - `bits=2`
+- **bitval** : a single bit (0..1) - `bits=1`
 
 ## Description
-This function allows you to read directly from RAM.
+This function allows you to read directly from RAM. It can be used to access resources created with the integrated tools, such as the sprite, map and sound editors, as well as cartridge data.
 
-It can be used to access resources created with the integrated tools, such as the sprite, map and sound editors, as well as cartridge data. The address is typically specified in hexadecimal format.
-
-Regarding **bits**, this essentially just retrieved a byte from the given address and then applies a bitmask to it.
-
-- `bits=1` applies a `0b00000001` (0x01) mask (least significant bit)
-- `bits=2` applies a `0b00000011` (0x03) mask (least significant 2 bits)
-- `bits=4` applies a `0b00001111` (0x0F) mask (least significant 4 bits)
-- `bits=8` default, the full byte is returned
+The requested number of bits is read from the address requested.  The address is typically specified in hexadecimal format.
 
 To write to a memory address, see [poke](poke).
 
-## Example
+#### Addressing
+
+Addressing is based on the `bits` parameter.
+
+- 8 - addresses RAM byte by byte (0 to 0x18000)
+  - e.g. `TILES` begins at address `0x4000`
+- 4 - addresses by nibble (just as with [peek4](peek4))
+  - e.g. `TILES` begins at address `0x8000`
+- 2 - addresses by pairs of bits
+  - e.g. `TILES` begins at address `0x10000`
+- 1 - addresses memory one bit at address a time
+  - e.g. `TILES` begins at address `0x20000`
+
+#### Nibbles - peek vs peek4 / `bits=4`
+
+Since the addressing varies with `bits`, these two calls retrieve the same exact data:
+
+```lua
+peek(0x2000,4)
+-- returns the same 4-bit value as
+peek4(0x2000)
+```
+
+See also:  [peek4](peek4)
+
+#### Bit Pairs /  `bits=2`
+
+Given the following contents of RAM:
+
+```
+ADDR  VALUE
+...   ...
+2     0b00000000
+3     0b01100000
+4     0b00000000
+```
+
+If you wanted to peek just the 2 set bits of address 3:
+
+```lua
+-- byte address 3
+-- address by bit pairs (* 4)
+-- starting with the 6th bit (+ 5)
+peek(3 * 4 + 5, 2)
+```
+
+
+
+
+## Full Example
 
 ![Example](https://imgur.com/TPRc4a7.png)
 
