@@ -1,16 +1,25 @@
 # peek
 
-`peek addr -> val (byte)`
+`peek addr [bits=8] -> val`
 
 ## Parameters
 * **addr** : the address of [RAM](RAM) you desire to read (0 to 0x18000)
+* **bits** : the number of bits to read (1, 2, 4, or 8) from address
 
 ## Output
-* **val** : the 8-bit integer value read from RAM (0-255)
+* **val** : the value read from RAM (0-255, depending on `bits`)
 
 ## Description
 This function allows you to read directly from RAM.
+
 It can be used to access resources created with the integrated tools, such as the sprite, map and sound editors, as well as cartridge data. The address is typically specified in hexadecimal format.
+
+Regarding **bits**, this essentially just retrieved a byte from the given address and then applies a bitmask to it.
+
+- `bits=1` applies a `0b00000001` (0x01) mask (least significant bit)
+- `bits=2` applies a `0b00000011` (0x03) mask (least significant 2 bits)
+- `bits=4` applies a `0b00001111` (0x0F) mask (least significant 4 bits)
+- `bits=8` default, the full byte is returned
 
 To write to a memory address, see [poke](poke).
 
