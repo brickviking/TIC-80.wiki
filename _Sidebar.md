@@ -68,7 +68,7 @@ Other
 * [peek1](peek), [peek2](peek) (1.0)
 * [pix](pix)
 * [pmem](pmem)
-* [poke](poke), [poke4](poke4)
+* [poke](poke), [poke4](poke)
 * [poke1](poke), [poke2](poke) (1.0)
 * [print](print)
 * [rect](rect) & [rectb](rectb)

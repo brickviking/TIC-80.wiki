@@ -1,9 +1,9 @@
 # peek*
 
-_This API was extended in version 1.0._
+_This API was extended in version 0.9 and 1.0._
 
-
-- `peek addr [bits=8] -> value`
+- `peek addr -> value`
+- `peek addr [bits=8] -> value` *added in 0.9*
 - `peek4 addr4 -> val4`
 - `peek2 addr2 -> val2` *added in 1.0*
 - `peek1 bitaddr -> bitval` *added in 1.0*
@@ -52,17 +52,31 @@ Addressing is based on the `bits` parameter.
 - 1 - addresses memory one bit at address a time
   - e.g. `TILES` begins at address `0x20000`
 
-#### Nibbles - peek vs peek4 / `bits=4`
+#### Nibbles / peek4 / `bits=4`
 
-Since the addressing varies with `bits`, these two calls retrieve the same exact data:
+With `peek4` and `poke4` (and `bits=4`) RAM is addressed in 4 bit segments (nibbles). To access the the RAM at byte address `0x4000` you would need to access **both** the `0x8000` and `0x8001` nibble addresses.
+
+*Note:* Memory is sequenced with least significant nibbles first, which may be the opposite of what you expecting if you are reading the hexadecimal byte by byte.  A small example:
+
+```lua
+-- set byte address 0x4000 to the value 0xF1 (241)
+poke(0x4000, 0xF1)
+
+-- the low nibble (least significant bits)
+peek4(0x8000) -- => 1  (0x01)
+-- the high nibble (most significant bits)
+peek4(0x8001) -- => 15 (0x0F)
+```
+
+
+Since the addressing varies with `bits`, these two calls function identically:
 
 ```lua
 peek(0x2000,4)
--- returns the same 4-bit value as
 peek4(0x2000)
 ```
 
-#### Bit Pairs /  `bits=2`
+#### Bit Pairs / peek2 /  `bits=2`
 
 Given the following contents of RAM:
 
@@ -81,14 +95,17 @@ If you wanted to peek just the 2 set bits of address 3:
 -- address by bit pairs (* 4)
 -- starting with the 6th bit (+ 5)
 peek(3 * 4 + 5, 2)
+-- or
+peek2(3 * 4 + 5)
 ```
 
 
 ## Examples
 
-- `peek4` - see the [spritesheet editing example](code-examples-and-snippets#setget-spritesheet-pixel) on the examples page
+- [peek/poke](#peek_poke)
+- [peek4/poke4](peek4_poke4)
 
-### Full Example
+### peek / poke
 
 ![Example](https://imgur.com/TPRc4a7.png)
 
@@ -170,3 +187,56 @@ function TIC(){
 }
 
 ```
+
+### peek4 / poke4
+
+```lua
+-- title:   poke4/peek4 example
+-- author:  paul59
+-- script:  Lua
+
+-- This example reads and writes into
+-- sprite memory so we can see the
+-- effect directly
+
+-- Sprites are stored from address
+-- 0x04000 onwards. Memory can be
+-- addressed in 8 or 4 bit form so
+-- we can access sprite memory as follows:
+
+-- byte address  |  nibble address
+--  0x04000      |  0x08000 (low nibble)
+--               |  0x08001 (high nibble)
+--  0x04001      |  0x08002 (low nibble)
+--               |  0x08003 (high nibble)
+
+
+-- write color 5 to first pixel of sprite 0
+poke4(0x08000,5)
+-- write color 10 to next pixel of sprite 0
+poke4(0x08001,10)
+
+function TIC()
+	cls(0)
+
+	-- display sprite 0
+	spr(0,0,0)
+        -- the two pixels set by our poke4
+        -- commands are visible
+
+        -- display the 8 bit value stored at 0x04000
+	print(peek(0x04000),30,30,4)
+	-- prints '165'
+	-- ie value of 10 shifted left by 4
+	-- into the high nibble (10<<4=160)
+	-- plus 5 in the low nibble
+
+	-- show our color values using
+	-- 4 bit addressing
+	print(peek4(0x08000),30,40,4)
+	print(peek4(0x08001),30,50,4)
+end
+
+```
+
+See also: [Spritesheet editing example](code-examples-and-snippets#setget-spritesheet-pixel) in the examples page
