@@ -11,7 +11,7 @@ _This API was extended in version 1.0._
 Or using `bits` argument:
 
 - `peek addr -> byte` (default)
-- `peek addr4 bits=4 -> val4` (equivalent of [peek4](peek4))
+- `peek addr4 bits=4 -> val4`
 - `peek addr2 bits=2 -> val2`
 - `peek bitaddr bits=1 -> bitval`
 
