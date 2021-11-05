@@ -102,8 +102,8 @@ peek2(3 * 4 + 5)
 
 ## Examples
 
-- [peek/poke](#peek_poke)
-- [peek4/poke4](peek4_poke4)
+- [peek/poke](#peek--poke)
+- [peek4/poke4](#peek4--poke4)
 
 ### peek / poke
 
