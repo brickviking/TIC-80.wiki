@@ -1,8 +1,14 @@
-# poke
+# poke*
 
-`poke addr val [bits=8]`
+_This API was extended in version 1.0._
 
-Variations:
+- `poke addr val [bits=8]`
+- `poke4 addr4 val4`
+- `poke2 addr2 val2` *added in 1.0*
+- `poke1 bitaddr bitval` *added in 1.0*
+
+
+Or using `bits` argument:
 
 - `poke addr val` (default)
 - `poke addr4 val4 bits=4` (equivalent of [poke4](poke4))

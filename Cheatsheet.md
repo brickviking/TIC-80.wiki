@@ -85,6 +85,10 @@ capslock|ctrl|shift|alt
 
 `peek addr [bits=8] -> val`
 
+`peek1 bitaddr -> bitval` (1.0)
+
+`peek2 addr2 -> val2` (1.0)
+
 `peek4 addr4 -> val4`
 
 `pix x y [color] -> color`
@@ -92,6 +96,10 @@ capslock|ctrl|shift|alt
 `pmem index [val] -> val`
 
 `poke addr val`
+
+`poke1 bitaddr bitval` (1.0)
+
+`poke2 addr2 val2` (1.0)
 
 `poke4 addr4 val4`
 

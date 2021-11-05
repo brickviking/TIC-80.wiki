@@ -1,13 +1,20 @@
-# peek
+# peek*
+
+_This API was extended in version 1.0._
+
 
 - `peek addr [bits=8] -> value`
+- `peek4 addr4 -> val4`
+- `peek2 addr2 -> val2` *added in 1.0*
+- `peek1 bitaddr -> bitval` *added in 1.0*
 
-Variations:
+Or using `bits` argument:
 
 - `peek addr -> byte` (default)
 - `peek addr4 bits=4 -> val4` (equivalent of [peek4](peek4))
 - `peek addr2 bits=2 -> val2`
 - `peek bitaddr bits=1 -> bitval`
+
 
 ## Parameters
 * **addr** : the address of [RAM](RAM) you desire to read (segmented based on `bits`)
