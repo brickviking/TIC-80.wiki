@@ -41,15 +41,23 @@ The TIC-80 has 96kb of addressable "hardware" memory.
 | 00000 | SCREEN            | 16320 | 240x136 = 32640 4bit pixels
 | 03FC0 | PALETTE           | 48    | 16 x 24bit RGB color values
 | 03FF0 | PALETTE MAP       | 8     | 16 x 4bit color indexes (for palette swapping of individual sprites)
-| 03FF8 | BORDER COLOR      | 4bit  | (nibble) 4bit color value
-| 03FF8 | BLIT SEGMENT      | 4bit  | (nibble) 4bit BLIT segment value
+| 03FF8 | BORDER COLOR      | 4bit  | (lo nibble) 4bit color value
+| 03FF8 | BLIT SEGMENT      | 4bit  | (hi nibble) 4bit BLIT segment value
 | 03FF9 | SCREEN OFFSET     | 2     | horz/vert screen offset [-128...+127]
 | 03FFB | MOUSE CURSOR      | 1     | sprite to use for mouse pointer
 | 03FFC | CLIP              | 4     | clipping values (left, top, right, bottom)
 '-----------------------------------'
 ```
 
-Prior to version 1.0 `BLIT SEGMENT` and `BORDER COLOR` had slightly different memory locations in VRAM.
+Example of reading the combined `BLIT/BORDER` register:
+
+```
+peek(0x03FF8) -- => 0x21
+-- 0x01 is the border color
+-- 0x02 is blit mode
+```
+
+Prior to version 1.0 `BLIT SEGMENT` and `BORDER COLOR` had different locations:
 
 ```
 .-----------------------------------.
