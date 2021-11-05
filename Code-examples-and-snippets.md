@@ -685,7 +685,7 @@ export TIC=->
 
 ## <a name="peek4-and-poke4"></a>`peek4` and `poke4`
 
-**Update:** [peek4](peek4) and [poke4](poke4) are now built-in API functions.
+**Update:** [peek4](peek) and [poke4](poke4) are now built-in API functions.
 
 ```js
 // script: js

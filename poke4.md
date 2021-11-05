@@ -25,7 +25,7 @@ peek4(0x8001) -- => 15 (0x0F)
 
 **See also:**
 
-- [peek4](peek4)
+- [peek4](peek)
 
 
 ## Example

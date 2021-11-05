@@ -66,7 +66,7 @@ Callbacks are functions that your game defines and that TIC-80 calls automatical
 * [peek](peek) - Read a byte from an address in RAM
 * [peek1](peek) - Read a single bit from an address in RAM (1.0)
 * [peek2](peek) - Read two bit value from an address in RAM (1.0)
-* [peek4](peek4) - Read a nibble (4bit) value from an address RAM
+* [peek4](peek) - Read a nibble (4bit) value from an address RAM
 * [poke](poke) - Write a byte value to an address in RAM
 * [poke1](poke1) - Write a single bit to an address in RAM (1.0)
 * [poke2](poke2) - Write a two bit value to an address in RAM (1.0)

@@ -62,8 +62,6 @@ peek(0x2000,4)
 peek4(0x2000)
 ```
 
-See also:  [peek4](peek4)
-
 #### Bit Pairs /  `bits=2`
 
 Given the following contents of RAM:
@@ -86,9 +84,11 @@ peek(3 * 4 + 5, 2)
 ```
 
 
+## Examples
 
+- `peek4` - see the [spritesheet editing example](code-examples-and-snippets#setget-spritesheet-pixel) on the examples page
 
-## Full Example
+### Full Example
 
 ![Example](https://imgur.com/TPRc4a7.png)
 

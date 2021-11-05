@@ -64,7 +64,7 @@ Other
 * [mget](mget) & [mset](mset)
 * [mouse](mouse)
 * [music](music)
-* [peek](peek), [peek4](peek4)
+* [peek](peek), [peek4](peek)
 * [peek1](peek), [peek2](peek) (1.0)
 * [pix](pix)
 * [pmem](pmem)
