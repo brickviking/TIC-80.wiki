@@ -34,3 +34,4 @@ If you have written a tutorial you'd like to share, please add it to the list be
 | [Accessing carts from multiple computers](https://github.com/nesbox/TIC-80/wiki/Accessing-carts-from-multiple-computers-with-symlink) | - | [Borb](https://www.twitter.com/oggborbis)
 | [A step by step introduction to TIC 80, Part 2: Workflow](https://github.com/nesbox/TIC-80/wiki/A-step-by-step-introduction-to-TIC-80,-Part-2---Workflow) | - | [Borb](https://www.twitter.com/oggborbis) |
 | [Free movement Top down game](https://github.com/nesbox/TIC-80/wiki/Free-movement-top-down-game!) | **JavaScript** | [@00Her0](https://tic80.com/dev?id=4996) | <img src="https://i.ibb.co/z4Yq3tB/free-Movement.gif" width="240"> |
+| [Raycast 3D FPS game](https://github.com/wojciech-graj/Wolf-80) | **Lua** | [@wojciech-graj](https://github.com/wojciech-graj) |<img src="https://github.com/wojciech-graj/Wolf-80/raw/master/screenshots/scr1.png" width="240"> |
