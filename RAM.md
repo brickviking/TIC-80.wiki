@@ -150,7 +150,7 @@ The `MAP` is a grid of 240x136 tiles. Each byte represents a single tile of the 
 ```
 The X and Y position values represent _where_ in the TIC-80 screen the mouse is pointing to, but they may exceed the 240x136 range of the screen.
 
-The H and V scroll values are used for the horizontal and vertical mouse wheel delta. These represent the amount of "steps" they had moved in the last frame. These are two's complement numbers, with their sign indicating which direction they're scrolling.
+The H and V scroll values are used for the horizontal and vertical mouse wheel deltas. These represent the amount of "steps" they had moved in the last frame. These are two's complement numbers, with their sign indicating which direction they're scrolling.
 
 This data is most easily accessed using the [mouse](mouse) function.
 
@@ -164,9 +164,11 @@ This data is most easily accessed using the [mouse](mouse) function.
 | waveform  | 32 x 4bit |
 '-----------------------'
 ```
-The frequency value is converted to a period value (clamped to 10...4096) suited for a virtual 1.8 MHz clock. This period value produces an update frequency that is close to `32*frequency` (for waveform envelopes) or `16*frequency` (for noise output). At the update frequency, the 32-step counter pointing to the current waveform step will increment, or the noise [LFSR](https://en.wikipedia.org/wiki/Linear-feedback_shift_register) will update.
+The frequency value is converted to a period value (clamped to 10...4096) suited for a virtual 2,088,960 Hz clock. This period value produces an update frequency that is close to `32*frequency` (for waveform envelopes) or `16*frequency` (for noise output). At the update frequency, the 32-step counter pointing to the current waveform step will increment, or the noise [LFSR](https://en.wikipedia.org/wiki/Linear-feedback_shift_register) will update.
 
-Noise output occurs when the waveform is empty (zero-filled). This produces a pseudo-random binary output sequence, with a length of 32767 samples. The noise sequence is the same as the NES.
+TIC-80 updates the volume value in correspondence with SFX volume envelopes only, independent of the `sfx()` volume parameter and `Mxy` commands in the tracker.
+
+Noise output occurs when the waveform is empty (zero-filled). This produces a pseudo-random binary output sequence, with a length of 32,767 samples. The noise sequence is the same as the NES/Famicom "white noise" mode.
 
 You can update the Sound Registers every tick (60 times per second) to generate sound independently from the built-in API functions. To read the frequency and volume, use the following code:
 ```lua
@@ -188,14 +190,16 @@ volume = (value&0xf000)>>12
 | | pitch    | 4bit |      |
 | '-----------------'      |
 |                          |
-| .-----------------.      |
-| | octave   | 3bit |      | x 64 = 4224 bytes
-| | pitch16x | 1bit |      |
-| | speed    | 3bit |      |
-| | reverse  | 1bit |      |
-| | note     | 4bit |      |
-| | temp     | 4bit |      |
-| '-----------------'      |
+| .---------------------.  |
+| | octave       | 3bit |  |
+| | pitch16x     | 1bit |  |
+| | speed        | 3bit |  | x 64 = 4224 bytes
+| | reverse      | 1bit |  |
+| | note         | 4bit |  |
+| | stereo_left  | 1bit |  |
+| | stereo_right | 1bit |  |
+| | temp         | 2bit |  |
+| '---------------------'  |
 |                          |
 | .--------------.         |
 | |     LOOP     |         |
@@ -212,7 +216,9 @@ The octave value is one lower than described in the editor. As such, values 0...
 
 The speed value and the pitch values are all two's complement numbers.
 
-Note numbers 0...11 are mapped to C...B. Note numbers 12...15 are mapped to C...D# on the next higher octave, which is an "undocumented" SFX feature.
+Note numbers 0...11 are mapped to C...B. Note numbers 12...15 are mapped to C...D# on the next higher octave, which is an "unintended" SFX feature.
+
+`stereo_left` and `stereo_right` force the left/right playback volume of the SFX to be 0 when set.
 
 There are four loop fields, each with a start index and loop size. The order of the fields is:
 Wave, Volume, Arpeggio, Pitch
@@ -253,11 +259,11 @@ Please also see the source for [tic_track_row](https://github.com/nesbox/TIC-80/
 
 `command` is a SFX command (such as volume, slide, pitch, etc). [See the source](https://github.com/nesbox/TIC-80/blob/master/src/tic.h#L228).
 
-`param1` and `param2` are parameters for the various SFX commands.
+`param1` and `param2` are the `X` and `Y` parameters for the various SFX commands.
 
 `sfx` refers to the SFX id of the sound to use to play the given note.
 
-One should be careful when setting/reading `sfx` with simple bit shifts (as it crosses a byte boundary).  Bit offset 15 contains the high bit of `sfx` while bit offsets 16-20 contain the remaining bits. If done incorrectly you'll end up with the LSB in offset 15, instead of the MSB, which is incorrect.  For example, SFX indexes `05` and `33` in the tracker come back as 10 and 3 when read _incorrectly_.
+One should be careful when setting/reading `sfx` with simple bit shifts (as it crosses a byte boundary).  Bit offset 15 contains the high bit of `sfx` while bit offsets 16-20 contain the remaining bits. If done incorrectly you'll end up with the LSB in offset 15, instead of the MSB, which is incorrect.  For example, SFX indexes `05` and `33` in the tracker come back as 10 and 3 when read incorrectly.
 
 The `octave` value is one lower than described in the tracker. As such, values 0...7 correspond with octaves 1...8.
 
@@ -294,24 +300,51 @@ The `SPD` (1..31) of the music track is 6 plus the value of `speed`.
 
 ## Sound State
 ```
-.-----------------.
-|   SOUND STATE   |
-|-----------------|
-| track | 8bit    |
-| frame | 8bit    |
-| row   | 8bit    |
-|-----------------|
-|                 | = 4 bytes
-| .-------------. |
-| |    FLAGS    | |
-| |-------------| |
-| | loop | 1bit | |
-| | ...  | 7bit | |
-| '-------------' |
-|                 |
-'-----------------'
+.--------------------.
+|    SOUND STATE     |
+|--------------------|
+| track | 8bit       |
+| frame | 8bit       |
+| row   | 8bit       |
+|--------------------|
+|                    |
+| .----------------. | = 4 bytes
+| |     FLAGS      | |
+| |----------------| |
+| | mode    | 3bit | |
+| | sustain | 1bit | |
+| | ...     | 4bit | |
+| '----------------' |
+|                    |
+'--------------------'
 ```
-The Track value is 255 (-1) when no track is playing.
+The track value is 255 (-1) when no track is playing.
+
+The mode value affects how music tracks are played and looped:
+```
+0,1 = Music stopped
+2 = Play single frame once
+3 = Loop single frame
+4 = Play track once
+5 = Loop track
+6,7 = Reserved (same as 3)
+```
+
+## Stereo Volume
+
+Stores the left and right volumes of each channel.
+```
+.-------------------------------.
+|         STEREO VOLUME         |
+|-------------------------------|
+|                               |
+| .--------------.              |
+| | left  | 4bit | x 4 channels | = 4 bytes
+| | right | 4bit |              |
+| '--------------'              |
+|                               |
+'-------------------------------'
+```
 
 ## Sprite Flags
 
