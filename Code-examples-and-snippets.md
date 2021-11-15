@@ -382,6 +382,7 @@ function sset(x,y,c){
 
 ```fennel
 ;parlortricks
+;script:fennel
 (fn sget [x y]
  "get sprite sheet pixel"
  (local addr (+ 0x4000 (* (+ (// x 8) (* (// y 8) 16)) 32)))
@@ -389,6 +390,7 @@ function sset(x,y,c){
 ```
 ```fennel
 ;parlortricks
+;script:fennel
 (fn sset [x y c]
  "set sprite sheet pixel"
  (local addr (+ 0x4000 (* (+ (// x 8) (* (// y 8) 16)) 32)))
