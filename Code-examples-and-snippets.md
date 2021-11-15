@@ -380,6 +380,21 @@ function sset(x,y,c){
 }
 ```
 
+```fennel
+;parlortricks
+(fn sget [x y]
+ "get sprite sheet pixel"
+ (local addr (+ 0x4000 (* (+ (// x 8) (* (// y 8) 16)) 32)))
+ (peek4 (+ (* addr 2) (% x 8) (* (% y 8) 8))))
+```
+```fennel
+;parlortricks
+(fn sset [x y c]
+ "set sprite sheet pixel"
+ (local addr (+ 0x4000 (* (+ (// x 8) (* (// y 8) 16)) 32)))
+ (poke4 (+ (* addr 2) (% x 8) (* (% y 8) 8)) c))
+```
+
 ## Draw circle function
 made by [Raidez](https://itch.io/profile/raidez)
 ``` lua
