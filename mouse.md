@@ -20,24 +20,38 @@ This function returns the mouse coordinates and a boolean value for the state of
 ## Example
 
 ```lua
-
 -- title:  mouse position and buttons
 -- author: paul59
 -- script: lua
 -- input:  mouse
 
+local GR,YE,WH=6,4,12
+local barx,bary=10,10
+
 function TIC()
 	local x,y,left,middle,right,scrollx,scrolly=mouse()
-	cls(1)
-        print('Position '..string.format('x=%03i y=%03i',x,y),10,10)
-	print('Left '..tostring(left),10,20)
-	print('Middle '..tostring(middle),10,40)
-	print('Right '..tostring(right),10,30)
-	print('ScrollX '..tostring(scrollx),10,50)
-	print('ScrollY '..tostring(scrolly),10,60)
-	-- Note: ScrollX/ScrollY will be available in TIC-80 0.80.0+
-end
+	
+	barx=barx+scrollx
+	bary=bary+scrolly
+	if barx<1 then barx=1 end
+	if bary<1 then bary=1 end	
 
+	cls(0)
+	print('Move Mouse:',10,10,YE)
+        print('Position '..string.format('x=%03i y=%03i',x,y),100,10,WH)
+
+	print('Press Buttons:',10,20,YE)
+	print('Left '..tostring(left),100,20,WH)
+	print('Middle '..tostring(middle),100,40,WH)
+	print('Right '..tostring(right),100,30,WH)
+
+	print('Scroll Wheel:',10,80,YE)
+	print('Scroll X',100,80,WH)
+	print('Scroll Y',160,80,WH)
+	rect(100,136/2-barx,8,barx,GR)
+	rect(160,136/2-bary,8,bary,GR)
+
+end
 ```
 
 ## Example
