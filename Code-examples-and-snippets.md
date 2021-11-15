@@ -12,6 +12,7 @@
 - [Interpolation functions](#interpolation-functions)
 - [Normally distributed random number generator](#normal-random-number)
 - [Perlin Noise](https://gist.github.com/AnastasiaDunbar/d1ec3f0f678a00ddc5947b1a3fdd10ea)
+- [Rescale RangeA to RangeB](#rescale-rangea-to-rangeb)
 
 ## Drawing
 
@@ -1324,4 +1325,23 @@ function rainbowColor(slot) {
 		poke(0x3fc0+(slot*3)+1,grn)
 		poke(0x3fc0+(slot*3),red)
 }
+```
+
+## Rescale RangeA to RangeB
+Sometimes you come across wanting to map/scale a number from one range to another. For example you have a numer from the range [0-10] and wants to scale it to [100-1000]. Using the rescale-linear function you could do the following:
+
+```fennel
+(fn _G.TIC []
+ (cls)
+ (print (rescale-linear 9 0 10 100 1000)))
+```
+The value 9 would end up being 910.0
+
+### Rescales number linearly
+```fennel
+;parlortricks
+;script:fennel
+(fn rescale-linear [value start1 stop1 start2 stop2]
+ "remap rangeA to rangeB for a given value"
+ (+ start2 (* (- stop2 start2) (/ (- value start1) (- stop1 start1)))))
 ```
