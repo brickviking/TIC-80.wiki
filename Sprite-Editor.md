@@ -16,4 +16,4 @@ A number at top left shows the selected sprite index. On the far left is a brush
 * **Rotate** allows you to rotate a tile 90 degrees clockwise.
 * **Erase** clears the entire tile.
 
-Below the tool set is a color selector with 16 colors. Starting the system or a new cart initializes the palette to the default [palette](Palette). On the right is an RGB editor button for the palette colors.
+Below the tool set is a color selector with 16 colors. Starting the system or a new cart initializes the palette to the default [palette](Palette). You can access advanced mode by clicking on the top left button in the window. This advanced mode will display new options, such as a RGB editor button on the right of the palette colors, a color depth selector at the bottom and the set flags triggers.
