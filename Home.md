@@ -100,7 +100,7 @@ TIC-80 allows up to 64 sound effects which may also can be used as instruments i
 
 TIC-80 allows up to 8 **tracks** that act like separate pieces of music. The music editor makes it easy to compose and editing your tracks.
 
-[Learn more about the music editor](Music-Editor).
+[Learn more about the Music Editor](Music-Editor).
 
 
 
