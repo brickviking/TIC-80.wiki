@@ -6,7 +6,7 @@
 * [Display](display)
 * [Palettes](palette)
 * [Bits per Pixel (BPP)](BPP)
-* [.TIC File Format](TIC-File-Format)
+* [.tic File Format](.tic-File-Format)
 
 
 **API**
