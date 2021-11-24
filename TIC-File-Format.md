@@ -1,4 +1,4 @@
-This is the specification for the `.TIC` file format used by TIC-80 cartridges.
+This is the specification for the `.tic` file format used by TIC-80 cartridges.
 
 # Overview
 
