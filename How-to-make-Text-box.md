@@ -1,4 +1,4 @@
-Hello how are you?  Hope you are ok, call me ATS and I came here today to teach you how to make a text box using LUA!!!
+Hello how are you?  Hope you are ok, let's teach you how to make a text box using Lua!
 
 We'll make a Textbox like this one made in a game I made (still in development):
 
@@ -10,8 +10,8 @@ Before I start I want to credit this text box wonder to 「petet」 (game develo
 
 Let's start by writing our desktop, it will look like this:
 ```lua
--- title:  How to make a Text box in lua
--- author: @ATS_xp
+-- title:  How to Make a Text Box in Lua
+-- author: (you)
 -- desc:   Tutorial
 -- script: lua
 
@@ -23,7 +23,7 @@ function TIC()
 	t=t+1
 end
 ```
-## Putting your hands dirty
+## Adding variables
 
 Let's create three variables: `dialogue` a table responsible for storing the texts, `layer` as its name says it will take care of the table layers and `text_pos` which will be the position of the letters from beginning to end.
 ```lua
@@ -69,7 +69,7 @@ if dialogues ~= nil and dialogues[layer] ~= nil then
 	end
 end
 ```
-In this code I am saying "if you press the A/Z button and the letter position is greater than or equal to 2 then enter the second instruction", "if `text_pos` is less than its length then complete the dialog otherwise reset the position and skip to the next text". In a moment we will see the result of this code.
+In this code we are saying "if you press the A/Z button and the letter position is greater than or equal to 2 then enter the second instruction", "if `text_pos` is less than its length then complete the dialog otherwise reset the position and skip to the next text". In a moment we will see the result of this code.
 
 For a text box to be a text box what does it need?  From a box of course!  So let's draw our box.
 
@@ -90,7 +90,7 @@ end
 ```
 if you did everything right and run the cartridge you will see that there is nothing drawn on the screen as this is all a lie and there is no textbox tutorial, goodbye 'v'.
 
-Joke!  Did not leave the page!  The answer to this is because we didn't add any dialog, to add a dialog we need to call the `addDialogues` function like this:
+It did not leave the screen! The answer to this is because we didn't add any dialog, to add a dialog we need to call the `addDialogues` function like this:
 ```lua
 addDialogues( { "Hello World!" } )
 ```
@@ -109,7 +109,7 @@ if layer <= #dialogues then
 			
 end
 ```
-Now try... you saw how we managed to turn off the box, but seriously, you didn't think I created a global variable just to turn off a text box did you?  Now comes the fun idea!  Let's use the `string.sub()` function, as far as I know it replaces words from the desired string, so let's do the following in the `print` function:
+Now try... you saw how we managed to turn off the box, but seriously, you didn't think we created a global variable just to turn off a text box did you?  Now comes the fun idea!  Let's use the `string.sub()` function, as far as we know it replaces words from the desired string, so let's do the following in the `print` function:
 ```lua
 print(string.sub( string , 1, text_pos),5,68/2+5,13)
 ```
@@ -119,7 +119,7 @@ if text_pos < lenght and t % 4 == 0 then
 		text_pos = text_pos + 1
 end
 ```
-so if you want to write some text on the next layer just add a `,` in the table and write another string:
+So, if you want to write some text on the next layer just add a `,` in the table and write another string:
 ```lua
 addDialogues( { "Hello World!" , "Good Night!", "Good Morning"} )
 ```
@@ -177,6 +177,4 @@ function TIC()
 end
 ```
 
-And we come to the end of the tutorial, hope you have learned, I don't speak English very well so I used Google Translate to make this tutorial. 
-
-To the next!
+Bye!
