@@ -1,7 +1,5 @@
 Hello how are you?  Hope you are ok, let's teach you how to make a text box using Lua!
 
-We'll make a Textbox like this one made in a game I made (still in development):
-
 ![Textbox_working_in_game](https://raw.githubusercontent.com/ATSxp/My_games_in_TIC-80/main/ImagesWiki/video3.gif)
 
 Before I start I want to credit this text box wonder to 「petet」 (game developer like "BALMUNG", also made on the TIC-80), if I hadn't taken a look at the BALMUNG source code I would never have learned how to do that.  Well, looks like we can get started.
