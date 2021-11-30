@@ -42,7 +42,7 @@ local string = dialogues[layer]
 local lenght = string.len(string)
 -- error
 ```
-But since Lua won't allow us to have a variable with the length of a string that doesn't exist (since 'dialogues' is empty) let's put them inside an `if`:
+But since Lua won't allow us to have a variable with the length of a string that doesn't exist (since `dialogues` is empty) let's put them inside an `if`:
 ```lua
 if dialogues ~= nil and dialogues[layer] ~= nil then
 	local string = dialogues[layer]
