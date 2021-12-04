@@ -8,7 +8,7 @@ The TIC-80 has 96kb of addressable "hardware" memory.
 |-----------------------------------|
 | ADDR  | INFO              | BYTES |
 |-------+-------------------+-------|
-| 00000 | <VRAM>            | 16384 | Video RAM (see table below)
+| 00000 | <VRAM0 / VRAM1>   | 16384 | Video RAM (banked, see below)
 | 04000 | TILES             | 8192  | 256 8x8 4bit bg sprites (tiles) - #0 to #255
 | 06000 | SPRITES           | 8192  | 256 8x8 4bit fg sprites - #256 to #511
 | 08000 | MAP               | 32640 | 240x136 map cells - holds index of tile/sprite
@@ -32,13 +32,17 @@ The TIC-80 has 96kb of addressable "hardware" memory.
 
 ## VRAM
 
+VRAM is double-banked, see [vbank](vbank) for additional details.
+
+### Bank 0
+
 ```
 .-----------------------------------.
 |           16KB VRAM LAYOUT        |
 |-----------------------------------|
 | ADDR  | INFO              | BYTES |
 |-------+-------------------+-------|
-| 00000 | SCREEN            | 16320 | 240x136 = 32640 4bit pixels
+| 00000 | SCREEN            | 16320 | 240x136 = 32,640 4bit pixels
 | 03FC0 | PALETTE           | 48    | 16 x 24bit RGB color values
 | 03FF0 | PALETTE MAP       | 8     | 16 x 4bit color indexes (for palette swapping of individual sprites)
 | 03FF8 | BORDER COLOR      | 8     | 4bit color value
@@ -50,13 +54,24 @@ The TIC-80 has 96kb of addressable "hardware" memory.
 '-----------------------------------'
 ```
 
-Example of reading the `BORDER` register:
+### Bank 1 ("overlay")
+
+The bank 1 layout is identical to bank 0 with the exception of `0x3FF8`.
 
 ```
-peek(0x03FF8) -- => 0x21
--- 0x01 is the border color
--- 0x02 is reserved value
+.-----------------------------------.
+|           16KB VRAM LAYOUT        |
+|-----------------------------------|
+| ADDR  | INFO              | BYTES |
+|-------+-------------------+-------|
+| 00000 | SCREEN            | 16320 | 240x136 = 32,640 4bit pixels
+| ..... | ...               | ..... |
+| 03FF8 | OVR TRANSPARENCY  | 8     | 4bit color value
+| ..... | ...               | ..... |
+'-----------------------------------'
 ```
+
+See also: [vbank](vbank)
 
 ## Palette
 
