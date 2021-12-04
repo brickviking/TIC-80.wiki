@@ -24,20 +24,25 @@ The banks are rendered to the screen simultaneously with any opaque portions of 
 Currently this behavior cannot be modified.
 ### OVR vs VRAM bank 1
 
-Previously there was no way to access bank 1 VRAM, one had to rely on the magic of the [OVR](ovr) callback - whose graphics calls magically wrote only to bank 1.  Now one can implement OVR using only `vbank`.
+Previously there was no way to access bank 1 VRAM, one had to rely on the magic of the [OVR](ovr) callback - whose graphics calls magically wrote only to bank 1.  Now anyone can implement this functionality using `vbank`.
 
 ```lua
-function overlay()
+function draw_overlay()
     -- switch to vram bank 1
     vbank(1)
-    -- draw your custom overlay here
+    -- set palette entry 15 to transparent
+    poke(0x03FF8, 15)
+    -- clear the overlay layer (fully transparent, all index 2)
+    cls(15)
+    -- draw your custom overlay graphics here
 end
 
 function TIC()
-    -- switch to vram bank 0
+    -- switch back to vram bank 0
     vbank(0)
     -- draw normal stuff here
-    overlay()
+
+    draw_overlay()
 end
 ```
 
