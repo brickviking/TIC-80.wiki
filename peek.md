@@ -1,4 +1,4 @@
-# peek
+# peek*
 
 _This API was extended in version 0.9 and 1.0._
 
