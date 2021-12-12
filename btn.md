@@ -9,12 +9,11 @@
 * **pressed** : button is pressed (true/false)
 
 ## Description
-This function allows you to read the status of one of the buttons attached to TIC.
-The function returns `true` if the key with the supplied **id** is currently in the pressed state. It remains `true` for as long as the key is held down. If you want to test if a key was _just_ pressed, use [btnp](btnp) instead,
+This function allows you to read the status of TIC's controller buttons. It returns `true` if the button with the supplied **id** is currently in the pressed state and remains `true` for as long as the button is held down. To see if a button was _just_ pressed, use [btnp](btnp) instead,
 
 ## Example
 
-The following example displays the state of all controllers through checking `btn`:
+The following example displays the state of all buttons during each frame:
 
 ![Example](https://i.imgur.com/uIeRJHR.gif)
 
@@ -55,5 +54,3 @@ function TIC()
   printInputState(ox+110, oy+15, "4P", 24)
 end
 ```
-
-The gamepad states (On/Off) are updated each frame as you press and release the buttons.**
