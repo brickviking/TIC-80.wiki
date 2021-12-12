@@ -20,7 +20,7 @@ screen  = 1<<7 -- 128 (as of 0.90)
 `1 | 2 | 4` - will switch only `TILES`, `SPRITES` and `MAP` sections, for example
 
 * **bank** : memory bank (0..7)
-* **toCart** : `true` - save memory from runtime to bank/cartridge, `false` - load data from bank/cartridge to runtime.
+* **tocart** : `true` - save memory from runtime to bank/cartridge, `false` - load data from bank/cartridge to runtime.
 
 ## Description
 
@@ -36,8 +36,8 @@ _Note:_ In older versions of TIC-80, calling `sync` was not required to save run
 ## Prior to 0.60
 
 ### sync
-`sync [toCart=true]`
+`sync [tocart=true]`
 
 ### Parameters
-* **toCart** : `true` - save sprites/map/sound from runtime to cart, `false` - to restore data from cart (can be useful to reset all the data)
+* **tocart** : `true` - save sprites/map/sound from runtime to cart, `false` - to restore data from cart (can be useful to reset all the data)
 
