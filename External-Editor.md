@@ -20,7 +20,7 @@ To avoid losing work, care should be taken to avoid making unsaved changes in an
 
 There are two methods by which you can run code from an external Lua file:
 1. add `dofile('game.lua')` as the first line of the built-in editor and place `game.lua` in the correct location:
-  * For Windows, the file should be in the same folder as your your executable.
+  * For Windows, the file should be in the same folder as your executable.
   * For Unix/Linux it should be in the directory from which you started the `tic` binary.
   * For Android you need to specify the full path to your Lua file. For example, `dofile('/sdcard/game.lua')`.
 2.  use `tic cart.tic -code game.lua` [command line parameters](#command-line-arguments) to inject your code to the cartridge
