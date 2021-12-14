@@ -56,8 +56,10 @@ TIC-80 Supports multiple scripting languages, including:
   * [Lua](https://www.lua.org),
   * [Moonscript](https://moonscript.org),
   * [Javascript](https://developer.mozilla.org/en-US/docs/Web/JavaScript),
-  * [Wren](http://wren.io/), [Fennel](https://fennel-lang.org), and
-  * [Squirrel](http://www.squirrel-lang.org).
+  * [Wren](http://wren.io/),
+  * [Fennel](https://fennel-lang.org),
+  * [Squirrel](http://www.squirrel-lang.org),
+  * [Ruby](https://www.ruby-lang.org/en/)
 
 It's also easy to use an [external editor](external-editor) such as VS Code, Atom, etc. if that is your preference.
 
