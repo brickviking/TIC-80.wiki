@@ -40,7 +40,7 @@ TIC-80 startup options:
 
 ## Old Build
 
-The current stable release is the 0.80 series.
+0.80 series:
 
     tic80 .                                  use current directory as storage
     tic80 -code game.lua                     load and run the code without startup animation
