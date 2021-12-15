@@ -9,10 +9,10 @@
 * **val** : the value you want to store. Omit this parameter to read vs write.
 
 ## Returns
-* **val** : when the function is call with only an **index** parameter, it returns the current value saved in that memory slot.
+* **val** : when the function is called with only an **index** parameter, it returns the current value saved in that memory slot.
 
 ## Description
-This function allows you to save and retrieve data in one of the 256 individual 32-bit slots available in the cartridge's persistent memory. This is useful for saving high-scores, level advancement or achievements. Data is stored as unsigned 32-bit integers (from 0 to 4294967295).
+This function allows you to save and retrieve data in one of the 256 individual 32-bit slots available in the cartridge's persistent memory. This is useful for saving high-scores, level advancement or achievements. Data is stored as unsigned 32-bit integer (from 0 to 4294967295).
 
 ### Tips
 * pmem depends on the cartridge hash (md5), so don't change your lua script if you want to keep the data.
