@@ -5,7 +5,7 @@
 * [RAM & VRAM layout](RAM)
 * [Display](display)
 * [Palettes](palette)
-* [Bits per Pixel (BPP)](Bits Per Pixel)
+* [Bits per Pixel (BPP)](Bits-Per-Pixel)
 * [.tic File Format](.tic-File-Format)
 
 
