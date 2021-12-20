@@ -133,7 +133,7 @@ You can find the iOS/tvOS versions here:
 You can download compiled versions for the major operating systems directly from our [releases page](https://github.com/nesbox/TIC-80/releases).
 
 ## Nightly Builds
-These can be downloaded from our [nightly builds](https://nightly.link/nesbox/TIC-80/workflows/build/master) page or the [Github Actions](https://github.com/nesbox/TIC-80/actions?query=branch%3Amaster) page.
+These can be downloaded from our [nightly builds](https://nightly.link/nesbox/TIC-80/workflows/build/master) page or the [Github Actions](https://github.com/nesbox/TIC-80/actions/build.yml?query=branch%3Amaster) page.
 
 
 ## Pro Version
