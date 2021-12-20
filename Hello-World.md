@@ -3,7 +3,7 @@ The Hello World cartridge is the default cart.
 ## Code
 ### Lua
 ```lua
-unction TIC()
+function TIC()
 
 	if btn(0) then y=y-1 end
 	if btn(1) then y=y+1 end
