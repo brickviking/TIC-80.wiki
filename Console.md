@@ -15,7 +15,7 @@
 * `ram` - Show 80K [RAM](RAM) layout
 * `exit` / `quit` - Exit the application
 * `edit` - Switches to the code editor
-* `new [lua | moon | js | wren | fennel]` - Creates a new [Hello World cartridge](hello-world)
+* `new [lua | moon | js | wren | fennel | ruby]` - Creates a new [Hello World cartridge](hello-world)
 * `load <cart> [sprites | map | cover | code | sfx | music | palette]` - Load cartridge <cart> from the local filesystem (there's no need to type the .tic extension). You can also load just the data (sprites, map etc) from another cart
 * `save <cart>` - Save cartridge <cart> to the local filesystem, use `.lua / .js / .moon` cart extension to save it in text format **[PRO version]**
 * `run` - Run current project
