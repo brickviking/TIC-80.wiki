@@ -133,7 +133,7 @@ You can find the iOS/tvOS versions here:
 You can download compiled versions for the major operating systems directly from our [releases page](https://github.com/nesbox/TIC-80/releases).
 
 ## Nightly Builds
-These can be downloaded from our [nightly builds](https://nightly.link/nesbox/TIC-80/workflows/build/master) page or the [Github Actions](https://github.com/nesbox/TIC-80/actions/build.yml?query=branch%3Amaster) page.
+These can be downloaded from our [nightly builds](https://nightly.link/nesbox/TIC-80/workflows/build/master) page or the [Github Actions](https://github.com/nesbox/TIC-80/actions?query=branch%3Amaster) page.
 
 
 ## Pro Version
@@ -148,10 +148,6 @@ Users who can't afford to buy the PRO version can easily build it from the sourc
 There is a fork of TIC-80 that supports game scripting with the Brainfuck language. See https://github.com/lolbot-iichan/TIC-80/wiki for details and samples.
 
 There is a fork of TIC-80 that supports exercises within Lua (with multiple unit tests, progress save, and other features) to help with teaching programming and game development. This university project was renamed 'FEUP-8' and can be found here [afonsojramos/feup-8](https://github.com/afonsojramos/feup-8/).
-
-There is a fork of TIC-80 that enforces the PRO Version, at https://github.com/moddedGG/TIC-80-modded. However, you need to get it through GitHub Actions.
-
-For all forks, see https://github.com/nesbox/TIC-80/network/members.
 
 
 ## Translators
