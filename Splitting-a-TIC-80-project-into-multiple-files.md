@@ -43,10 +43,10 @@ Then, install Luacc in luarocks with
 
 `luarocks install luacc`
 
-Then, you can run luacc with command `luacc`. My go-to luacc script is as follows: 
+Then, you can run luacc with command `luacc`. Let's continue with the previous example files, and see how they are combined with luacc back into one file:
 
-`luacc -o game.lua -p 6 -i ./ main "data/file1 "data/file2" "objs/file3"`
+`luacc -o game.lua -p 6 -i ./ main "libraries/math" "libraries/table"`
 
-Here, `-i ./ main` means I'm using main.lua as the base file, and `-o game.lua` denotes the output file. `-p 6` means the combined code will be inserted after the sixth line in main.lua (which is two lines after the four mandatory commented lines in a TIC cartridge).
+Here, `-i ./ main` means I'm using main.lua as the base file, and `-o game.lua` denotes the output file. `-p 6` means the combined code will be inserted after the sixth line in main.lua (which is two lines after the four mandatory commented lines in a TIC cartridge). If you have more required files, you have to include them all in the script call above! This is why I like to keep all the requires in the main.lua file, so it's easier to keep track of the files.
 
 After running this, you can export the cartridge `game.lua` normally.
