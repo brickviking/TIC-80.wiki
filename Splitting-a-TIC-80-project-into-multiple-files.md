@@ -19,7 +19,7 @@ NOTE: With some configurations, TIC-80's Lua hasn't found the files from my proj
 
 `package.path = package.path..";C:/code/myproject/?.lua"`
 
-# Extra: Accessing cartridges outside TIC-80's 
+# Extra: Accessing cartridges outside TIC-80's own folder
 
 By default, TIC-80 can only access cartridges inside its own folder. I like to have bigger TIC-80 projects in a git repository, so I have them inside my `C:\code` folder, which has to be accessed in a special way.
 
