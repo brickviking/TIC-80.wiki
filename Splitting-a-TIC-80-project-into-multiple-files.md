@@ -2,7 +2,7 @@ In TIC-80, it's possible to split the code into multiple files for better projec
 
 # Using `require`
 
-In a nutshell, you will have a single lua TIC-80 cartridge where you include the external files with `require "relative/path/to/file"`. You can also require files in required files, but I like to keep all requires in the main cartridge. 
+In a nutshell, you will have a single .lua TIC-80 cartridge where you include the external files with `require "relative/path/to/file"`. You can also require files in required files, but I like to keep all requires in the main cartridge.
 
 For example, you could have `main.lua` as your main cartridge, and in the same folder, a `libraries` folder with files `math.lua` and `table.lua` inside.
 
@@ -15,7 +15,7 @@ require "libraries/table"
 
 And that's it! After the required lines, every global variable and function in those libraries is at your disposal.
 
-NOTE: With some configurations, TIC-80's Lua hasn't found the files from my project path automatically. Fix this by adding the line (with the right path) before the requires:
+NOTE: With some configurations, TIC-80's Lua hasn't found the required files from the project path automatically. Fix this by adding the following line (with the right path) to `main.lua` before the requires:
 
 `package.path = package.path..";C:/code/myproject/?.lua"`
 
@@ -33,9 +33,9 @@ NOTE: Add TIC-80 to your system path so you can call it like above. Otherwise, y
 
 # Combining files back to one
 
-Using multiple files works fine during development, but before building, you have to combine files back into one `.lua` file - this can be automated with a script. There are multiple ways of doing this; I've used [Luacc](https://github.com/mihacooper/luacc).
+Using multiple files works fine during development, but before exporting, you have to combine files back into one `.lua` file - this could be tedious, but it can be automated with a script. There are multiple ways to do this; I've used [Luacc](https://github.com/mihacooper/luacc).
 
-First, you have to install Luarocks, the Lua package manager. (I strongly recommend using WSL if you're on Windows.) Installation on WSL and Ubuntu is done with
+First, you have to install Luarocks, the Lua package manager. (I strongly recommend using WSL if you're on Windows.) Installation on WSL and Ubuntu happens with the command
 
 `sudo apt-get install -y luarocks`.
 
@@ -43,10 +43,12 @@ Then, install Luacc in luarocks with
 
 `luarocks install luacc`
 
-Then, you can run luacc with command `luacc`. Let's continue with the previous example files, and see how they are combined with luacc back into one file:
+Then, you can run luacc with command `luacc`. Let's continue with the previous example files, and see how they are combined back into one file:
 
 `luacc -o game.lua -p 6 -i ./ main "libraries/math" "libraries/table"`
 
 Here, `-i ./ main` means I'm using main.lua as the base file, and `-o game.lua` denotes the output file. `-p 6` means the combined code will be inserted after the sixth line in main.lua (which is two lines after the four mandatory commented lines in a TIC cartridge). If you have more required files, you have to include them all in the script call above! This is why I like to keep all the requires in the main.lua file, so it's easier to keep track of the files.
 
 After running this, you can export the cartridge `game.lua` normally.
+
+Happy gamedevving! -Borb
