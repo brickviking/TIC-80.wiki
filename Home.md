@@ -92,7 +92,7 @@ Sprite and tiles are usually rendered to the screen using the [spr](spr) and [ma
 ![SFX Editor Screen Capture](https://user-images.githubusercontent.com/13716824/125197918-9254df80-e257-11eb-8a20-645b4278d00f.png)
 
 
-TIC-80 allows up to 64 sound effects which may also can be used as instruments in the [Music Editor](Music-Editor).  The [sfx](sfx) API allows for playing individual sound effects.
+TIC-80 allows up to 64 sound effects which can also be used as instruments in the [Music Editor](Music-Editor). The [sfx](sfx) API allows for playing individual sound effects.
 
 [Learn more about the SFX Editor](SFX-Editor).
 
@@ -100,7 +100,7 @@ TIC-80 allows up to 64 sound effects which may also can be used as instruments i
 
 ![Music Editor Screen Capture](https://user-images.githubusercontent.com/13716824/125197909-8a953b00-e257-11eb-9f61-455d8f927285.png)
 
-TIC-80 allows up to 8 **tracks** that act like separate pieces of music. The music editor makes it easy to compose and editing your tracks.
+The built-in editor makes it easy to compose and edit a soundtrack for your game, with the ability to store up to 8 separate pieces of music.
 
 [Learn more about the Music Editor](Music-Editor).
 
