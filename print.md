@@ -52,7 +52,7 @@ end
 
 ```lua
 -- title:  Fixed width demo
--- author: PaulR
+-- author: paul59
 -- desc:   Show effect of fixed width flag
 -- script: Lua
 
