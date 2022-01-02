@@ -1,4 +1,4 @@
-Here's the second tutorial on how to make a racing game! This time, less math and more fun (and more physics too). If you missed part one, you can find it here [[Fun-With-Vectors]]. Also check the companion demo/tool [here](https://tic.computer/play?cart=569)!
+Here's the second tutorial on how to make a racing game! This time, less math and more fun (and more physics too). If you missed part one, you can find it here [[Fun-With-Vectors]]. Also check the companion demo/tool [here](https://tic80.com/play?cart=569)!
 
 In this article we'll use our vector skills to create a driving model, that is, a mathematical model of how our cars will react to acceleration, steering, etc. It will be a VERY simple model, suitable to an arcade racing game with no velleity of realism whatsoever.
 
