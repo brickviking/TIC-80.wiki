@@ -1,7 +1,7 @@
 So, here's the first part of a tutorial serie that should hopefully cover all about making the racing game Warm Wheels.
 So to make a racing game, however arcade, you need some kind of physics engine (a simple one obviously), and to make a physics engine, you'll need some math, in particular vector math. So i'll introduce some utility functions over which it will be easy to build our wonky physics. I'd like to say "don't worry there will be no formulas and little math on this article" but no, it's all about math and formulas. But at least we won't be talking about matrices.
 
-If you have an hard time understanding some of the stuff, please go to the demo and experiment a bit, try poking around in the code of the [Fun With Vectors](https://tic.computer/play?cart=558) cart, and get a feel of how stuff work.
+If you have an hard time understanding some of the stuff, please go to the demo and experiment a bit, try poking around in the code of the [Fun With Vectors](https://tic80.com/play?cart=558) cart, and get a feel of how stuff work.
 
 First, a vector is, informally, a couple of X and Y coordinates forming a line from the origin, and thus denoting a position on the screen:
 
