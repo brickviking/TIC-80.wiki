@@ -51,3 +51,9 @@ function TIC() {
   // Put your stuff here
 }
 ```
+
+``` ruby
+# script: ruby
+def TIC
+  # Put your stuff here
+end
