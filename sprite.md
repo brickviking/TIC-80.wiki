@@ -1,6 +1,6 @@
 # Sprite
 
-A "sprite" in TIC-80 is an 8 pixel wide and 8 pixel tall image. Each pixel is drawn using one of the 16 available colors from the [palette](palette). Lower [BPP](bpp) blitting modes are also available - allowing 2 or 4 color sprites.
+A "sprite" in TIC-80 is an 8 pixel wide and 8 pixel tall image. Each pixel is drawn using one of the 16 available colors from the [palette](palette). Lower [BPP](Bits-Per-Pixel) blitting modes are also available - allowing 2 or 4 color sprites.
 
 Sprites can be divided into foreground sprites and background sprites (which are called tiles). The `TILES` section of [RAM](ram) stores background sprites while the `SPRITES` section stores foreground sprites.
 

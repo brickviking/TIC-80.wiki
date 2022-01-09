@@ -97,7 +97,7 @@ For an example see [Swapping Palette Colors](Palette#swapping-palette-colors).
 
 ## Blit Segment
 
-`BLIT SEGMENT` controls how sprite drawing functions will read sprites in memory. It specifies the amount of [bits per pixel](bpp) and the position of the spritesheet.
+`BLIT SEGMENT` controls how sprite drawing functions will read sprites in memory. It specifies the amount of [bits per pixel](Bits-Per-Pixel) and the position of the spritesheet.
 
 See [Blit Segment](blit-segment) and [BPP](BPP#address-list) for more information.
 
