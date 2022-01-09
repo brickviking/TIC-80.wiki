@@ -16,6 +16,7 @@ our [WASM cartridge](wasm) support such as:
 
 - [C](https://en.wikipedia.org/wiki/C_(programming_language))/[C++](https://isocpp.org)
 - [Zig](https://ziglang.org)
+- and many others
 
 ### Making new scripting project
 
