@@ -1,14 +1,18 @@
 # reset
 
+_This was added to the API in version 0.60._
+
 `reset`
 
-Resets and immediately restarts the cartridge. 
+Resets the TIC virtual "hardware" and immediately restarts the cartridge.
 
 To simply return to the console, please use [exit](https://github.com/nesbox/TIC-80/wiki/exit).
 
-_This API was added in version 0.60._
+See also:
 
-### Example
+- [exit](exit)
+
+## Example
 
 ```lua
 -- title:  reset API Command Demo (Lua)

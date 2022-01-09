@@ -1,74 +1,71 @@
 # RAM & VRAM layout
 
-The TIC-80 has 96kb of addressable "hardware" memory.
+The TIC-80 has 112kB of total "hardware" memory.  This RAM is accessed via a contiguous 96kB of address space.  The "missing" 16kb is the second bank of VRAM which can be mapped in and out of address range `0x0000` to `0x3fff` using the new [vbank](vbank) API.
 
 ```
-.-----------------------------------.
-|           96KB RAM LAYOUT         |
-|-----------------------------------|
-| ADDR  | INFO              | BYTES |
-|-------+-------------------+-------|
-| 00000 | <VRAM0 / VRAM1>   | 16384 | Video RAM (banked, see below)
-| 04000 | TILES             | 8192  | 256 8x8 4bit bg sprites (tiles) - #0 to #255
-| 06000 | SPRITES           | 8192  | 256 8x8 4bit fg sprites - #256 to #511
-| 08000 | MAP               | 32640 | 240x136 map cells - holds index of tile/sprite
-| 0FF80 | GAMEPADS          | 4     | state for 4 gamepads
-| 0FF84 | MOUSE             | 4     | mouse state X / Y / buttons / scroll
-| 0FF88 | KEYBOARD          | 4     | keyboard state, codes for 4 pressed buttons
-| 0FF8C | SFX STATE         | 16    |
-| 0FF9C | SOUND REGISTERS   | 72    | ...
-| 0FFE4 | WAVEFORMS         | 256   | 16 waveforms, each 32 x 4bit values
-| 100E4 | SFX               | 4224  | ...
-| 11164 | MUSIC PATTERNS    | 11520 | ...
-| 13E64 | MUSIC TRACKS      | 408   | ...
-| 13FFC | SOUND STATE       | 4     | ...
-| 14000 | STEREO VOLUME     | 4     |
-| 14004 | PERSISTENT MEMORY | 1024  | 256 32-bit values, unique per cartridge
-| 14404 | SPRITE FLAGS      | 512   |
-| 14604 | SYSTEM FONT       | 2048  | 256 8x8 1bit font (used by print)
-| 14E04 | ** RESERVED **    | 12796 |
-'-----------------------------------'
+.--------------------------------------.
+|          96KB ADDRESS SPACE          |
+|--------------------------------------|
+| ADDR    | INFO              | BYTES  |
+|---------+-------------------+--------|
+| 0x00000 | <VRAM bank 0>     | 16,384 | 32kB Video RAM (see below)
+|         |    ...or <bank 1> |        |
+| 0x04000 | TILES             | 8,192  | 256 8x8 4-bit bg tiles - #0 to #255
+| 0x06000 | SPRITES           | 8,192  | 256 8x8 4-bit fg sprites - #256 to #511
+| 0x08000 | MAP               | 32,640 | 240x136 map - indexed by tile/sprite
+| 0x0FF80 | GAMEPADS          | 4      | button state for 4 gamepads
+| 0x0FF84 | MOUSE             | 4      | mouse state X / Y / buttons / scroll
+| 0x0FF88 | KEYBOARD          | 4      | keyboard state, up to 4 pressed buttons
+| 0x0FF8C | SFX STATE         | 16     |
+| 0x0FF9C | SOUND REGISTERS   | 72     | ...
+| 0x0FFE4 | WAVEFORMS         | 256    | 16 waveforms, each 32 x 4-bit values
+| 0x100E4 | SFX               | 4,224  | ...
+| 0x11164 | MUSIC PATTERNS    | 11,520 | ...
+| 0x13E64 | MUSIC TRACKS      | 408    | ...
+| 0x13FFC | SOUND STATE       | 4      | ...
+| 0x14000 | STEREO VOLUME     | 4      |
+| 0x14004 | PERSISTENT MEMORY | 1,024  | persistent RAM, per cartridge
+| 0x14404 | SPRITE FLAGS      | 512    |
+| 0x14604 | SYSTEM FONT       | 2,048  | 256 8x8 1-bit font (used by print)
+| 0x14E04 | ** RESERVED **    | 12,796 |
+'--------------------------------------'
 ```
 
 ## VRAM
 
-VRAM is double-banked, see [vbank](vbank) for additional details.
+VRAM is double-banked, see [vbank](vbank) for additional details.  Since only a single bank is accessible at once the memory addresses of bank 0 and bank 1 are
+the same.
 
-### Bank 0
+### VRAM Bank 0
 
 ```
-.-----------------------------------.
-|           16KB VRAM LAYOUT        |
-|-----------------------------------|
-| ADDR  | INFO              | BYTES |
-|-------+-------------------+-------|
-| 00000 | SCREEN            | 16320 | 240x136 = 32,640 4bit pixels
-| 03FC0 | PALETTE           | 48    | 16 x 24bit RGB color values
-| 03FF0 | PALETTE MAP       | 8     | 16 x 4bit color indexes (for palette swapping of individual sprites)
-| 03FF8 | BORDER COLOR      | 1     | 4bit color value
-| 03FF9 | SCREEN OFFSET     | 2     | horz/vert screen offset [-128...+127]
-| 03FFB | MOUSE CURSOR      | 1     | sprite to use for mouse pointer
-| 03FFC | BLIT SEGMENT      | 1     | (lo nibble) 4bit BLIT segment value
-| 03FFC | RESERVED          | 1     | (hi nibble) 4bit reserved for the future use
-| 03FFD | RESERVED          | 3     | reserved for the future use
-'-----------------------------------'
+.------------------------------------.
+|  ADDR  | INFO              | BYTES |
+|--------+-------------------+-------|
+| 0x0000 | SCREEN            | 16320 | 240x136 = 32,640 4-bit pixels
+| 0x3FC0 | PALETTE           | 48    | 16 x 24bit RGB color values
+| 0x3FF0 | PALETTE MAP       | 8     | 16 x 4-bit color indexes (palette swaps)
+| 0x3FF8 | BORDER COLOR      | 1     | 4-bit color value
+| 0x3FF9 | SCREEN OFFSET     | 2     | horz/vert screen offset [-128...+127]
+| 0x3FFB | MOUSE CURSOR      | 1     | sprite to use for mouse pointer
+| 0x3FFC | BLIT SEGMENT      | 1     | (lo nibble) 4-bit BLIT segment value
+| 0x3FFC | RESERVED          | 1     | (hi nibble) 4-bit reserved for future
+| 0x3FFD | RESERVED          | 3     | reserved for the future
+'------------------------------------'
 ```
 
-### Bank 1 ("overlay")
+### VRAM Bank 1 ("overlay")
 
 The bank 1 layout is identical to bank 0 with the exception of `0x3FF8`.
 
 ```
-.-----------------------------------.
-|           16KB VRAM LAYOUT        |
-|-----------------------------------|
-| ADDR  | INFO              | BYTES |
-|-------+-------------------+-------|
-| 00000 | SCREEN            | 16320 | 240x136 = 32,640 4bit pixels
-| ..... | ...               | ..... |
-| 03FF8 | OVR TRANSPARENCY  | 1     | 4bit color value
-| ..... | ...               | ..... |
-'-----------------------------------'
+.------------------------------------.
+|  ADDR  | INFO              | BYTES |
+|--------+-------------------+-------|
+| ...... | ...               | ..... |
+| 0x3FF8 | OVR TRANSPARENCY  | 1     | 4-bit color value
+| ...... | ...               | ..... |
+'------------------------------------'
 ```
 
 See also: [vbank](vbank)

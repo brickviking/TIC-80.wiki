@@ -1,12 +1,10 @@
 # clip
 
-`clip [x y width height]`
+`clip` Unsets the clipping region (draws to the full screen)
 
-...or to reset the clipping region (to the full screen):
+`clip x y width height` Sets the clipping region
 
-`clip()`
-
-## Parameters
+**Parameters**
 
 * **x**, **y** : [coordinates](coordinate) of the top left of the clipping region
 * **width** : width of the clipping region in pixels
