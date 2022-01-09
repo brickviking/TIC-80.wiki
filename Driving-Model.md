@@ -211,7 +211,7 @@ So our final "car driving model" steps are:
 * correct the velocity to match the car angle
 * add velocity to position
 
-All the "constants" can be played with to give more or less drift, speed, etc. If you feel like, you can experiment with them on [the companion cartridge](https://tic.computer/play?cart=569).
+All the "constants" can be played with to give more or less drift, speed, etc. If you feel like, you can experiment with them on [the companion cartridge](https://tic80.com/play?cart=569).
 
 Well that's our driving model, in the next installment we'll add other cars and we'll bounce them together. Yes, it's collision and bouncing time!
 

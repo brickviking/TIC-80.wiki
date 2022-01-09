@@ -263,7 +263,7 @@ y = y + displacement.y
 
 Ok, that's it, we developed a complete toolbox of vector math that let us manipulate entities based on their orientation. In the next article we'll see how to apply this stuff to create a car driving model, perhaps not nearly physically correct, but good enought for our arcade needs.
 
-You can find a cart, [Fun With Vectors](https://tic.computer/play?cart=558), on the store with all the demos we discussed here. Please write any feedback to this article there.
+You can find a cart, [Fun With Vectors](https://tic80.com/play?cart=558), on the store with all the demos we discussed here. Please write any feedback to this article there.
 
 ![vectors](https://user-images.githubusercontent.com/2278103/41181568-7cc2b08e-6b72-11e8-92cc-3184fb834871.gif)
 

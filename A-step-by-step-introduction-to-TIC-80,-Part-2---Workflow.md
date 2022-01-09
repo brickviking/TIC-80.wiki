@@ -44,7 +44,7 @@ If there isn't any carts to see, we see the prompt
 A good way to see the capabilities of any tool is to see what people have made with it. So where to start?
 
 
-Well, there are many carts hosted on the [TIC's website!](https://tic.computer/play)
+Well, there are many carts hosted on the [TIC's website!](https://tic80.com/play)
 
 
 ## My example cart

@@ -2,7 +2,7 @@ Lately I've been interested (<--read "obsessed") with procedural level generatio
 A method of creating levels where instead of spending time building game levels yourself, you spend time teaching the software to build them for you.
 
 It actually started when I had an idea for a puzzle runner that needed unlimited, random levels.
-sort of like a bigger, badder version of [Push-em](https://tic.computer/play?cart=251)
+sort of like a bigger, badder version of [Push-em](https://tic80.com/play?cart=251)
 
 well pretty soon the game became a side project, and writing level generators took precedence!
 Here's my first, and simplest generator.

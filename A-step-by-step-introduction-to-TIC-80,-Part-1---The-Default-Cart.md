@@ -1,4 +1,4 @@
-Download TIC-80 [here](https://tic.computer/create). For additional help, the TIC-80 [wiki start page](https://github.com/nesbox/TIC-80/wiki) is a good place to start from!
+Download TIC-80 [here](https://tic80.com/create). For additional help, the TIC-80 [wiki start page](https://github.com/nesbox/TIC-80/wiki) is a good place to start from!
 
 
 

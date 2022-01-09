@@ -6,12 +6,12 @@ _This API was added in version 0.46._
 
 ## Parameters
 
-* **x1, y1** : the screen [coordinates](coordinate) of the first corner 
+* **x1, y1** : the screen [coordinates](coordinate) of the first corner
 * **x2, y2** : the screen coordinates of the second corner
 * **x3, y3** : the screen coordinates of the third corner
-* **u1, v1** : the UV coordinates of the first corner 
-* **u2, v2** : the UV coordinates of the second corner 
-* **u3, v3** : the UV coordinates of the third corner 
+* **u1, v1** : the UV coordinates of the first corner
+* **u2, v2** : the UV coordinates of the second corner
+* **u3, v3** : the UV coordinates of the third corner
 * **use_map** : if false (default), the triangle's texture is read from `SPRITES` RAM. If true, the texture comes from the `MAP` RAM.
 * **trans** : index (or array of indexes 0.80) of the color(s) that will be used as transparent
 
@@ -46,11 +46,11 @@ function TIC()
   if btn(2) then vsize=vsize-1 end
   if btn(3) then vsize=vsize+1 end
 
--- draw a scaling view into the map ram 
+-- draw a scaling view into the map ram
 
   textri(0,0,
          64,0,
-         0,64,    
+         0,64,
          0,0,
          usize,0,
          0,vsize,
@@ -58,7 +58,7 @@ function TIC()
          14)
   textri(64,0,
          0,64,
-         64,64,    
+         64,64,
          usize,0,
          0,vsize,
          usize,vsize,
@@ -66,4 +66,4 @@ function TIC()
          14)
 end
 ```
-[UV show](https://tic.computer/play?cart=554)
+[UV show](https://tic80.com/play?cart=554)

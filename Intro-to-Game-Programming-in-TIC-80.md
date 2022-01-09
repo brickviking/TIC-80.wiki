@@ -1,7 +1,7 @@
 In this tutorial I will cover the basics of game programming using tic-80. It won't teach any programming, and assumes you already know some lua. 
 
 
-## You can play the completed game here: https://tic.computer/play?cart=247
+## You can play the completed game here: https://tic80.com/play?cart=247
 
 Game programming follows a basic structure:.
 

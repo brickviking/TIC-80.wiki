@@ -6,7 +6,7 @@ YOU ARE NOT ALONE!
 This is the kind of graphic we'll end up with:
 ![push-em-menu](https://user-images.githubusercontent.com/32113404/31718764-a5a3d3f6-b3d6-11e7-8549-0d16ff9fd5ca.png)
 
-## You can play push-em here: https://tic.computer/play?cart=251
+## You can play push-em here: https://tic80.com/play?cart=251
 
 For this tutorial (I'm using android) you'll need:
 8-bit Photo Lap (free app)
