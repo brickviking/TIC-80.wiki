@@ -6,8 +6,17 @@
 * [Display](display)
 * [Palettes](palette)
 * [Bits per Pixel (BPP)](Bits-Per-Pixel)
-* [.tic File Format](.tic-File-Format)
+* [.TIC File Format](.tic-File-Format)
 
+**Supported Languages**
+
+> [Fennel](https://fennel-lang.org)&nbsp;|
+ [Moonscript](https://moonscript.org)&nbsp;|
+ [Javascript](https://developer.mozilla.org/en-US/docs/Web/JavaScript)&nbsp;|
+ [Lua](https://www.lua.org)&nbsp;|
+ [Ruby](https://www.ruby-lang.org/en/)&nbsp;|
+ [Squirrel](http://www.squirrel-lang.org)&nbsp;|
+ [Wren](http://wren.io/)
 
 **API**
 
@@ -21,13 +30,14 @@
 
 **Built-in Tools**
 
+> [Console](Console)&nbsp;|
+[Code Editor](Home#code-editor)&nbsp;|
+[Sprite Editor](Sprite-editor)&nbsp;|
+[Map Editor](Home#map-editor)&nbsp;|
+[SFX Editor](SFX-editor)&nbsp;|
+[Music Editor](Music-editor)&nbsp;|
+
 * [Hotkeys](Hotkeys)
-* [Console](Console)
-* [Code Editor](Home#code-editor)
-* [Sprite Editor](Sprite-editor)
-* [Map Editor](Home#map-editor)
-* [SFX Editor](SFX-editor)
-* [Music Editor](Music-editor)
 * [Command Line Arguments](Command-line-arguments)
 
 
@@ -82,4 +92,3 @@ Other
 * [tri](tri) & [trib](trib) (0.90)
 * [textri](textri) (0.46)
 * [vbank](vbank) (1.0)
-
