@@ -81,4 +81,5 @@ Other
 * [trace](trace)
 * [tri](tri) & [trib](trib) (0.90)
 * [textri](textri) (0.46)
+* [vbank](vbank) (1.0)
 

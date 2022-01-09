@@ -145,5 +145,5 @@ screen  = 1<<7 -- 128 (as of 0.90)
 
 `tstamp -> timestamp`
 
-
+`vbank bank` (bank is `0` or `1`)
 
