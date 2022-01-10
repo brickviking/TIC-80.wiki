@@ -5,9 +5,9 @@
 **TIC-80** is a **FREE** and **OPEN SOURCE** fantasy computer for making, playing and sharing tiny games:
 **[https://tic80.com](https://tic80.com)**
 
-Built-in development tools include code, sprite, map, sound and music editors. Along with the command line tools this provides everything you need to create a mini retro game. Once your game is finished you can export it to a cartridge file, which can be stored and uploaded to the [TIC-80 website](https://tic80.com/). Alternatively, it can be packed into a stand-alone player that works on all popular platforms and can be distributed as you wish. 
+Built-in development tools include code, sprite, map, sound and music editors. Along with the command line tools this provides everything you need to create a mini retro game. Once your game is finished you can export it to a cartridge file, which can be stored and uploaded to the [TIC-80 website](https://tic80.com/). Alternatively, it can be packed into a stand-alone player that works on all popular platforms and can be distributed as you wish.
 
-To make a retro styled game, the whole process of creation takes place under some technical limitations: 
+To make a retro styled game, the whole process of creation takes place under some technical limitations:
 
 || Specifications |
 | --- | --- |
@@ -18,7 +18,7 @@ To make a retro styled game, the whole process of creation takes place under som
 | Map | 240x136 tiles (ie, 1920x1088 pixels) |
 | Sound | 4 channels (with editable waveform envelopes) |
 | Code | Up to 64KB of compressed code |
-| Memory | 96kb of [RAM](ram) (including 16KB of [VRAM](ram))
+| Memory | 112kb of [RAM](ram) (including 32KB of [VRAM](ram))
 | Bankswitching |  Up to 8 [banks](Bankswitching) in cart ([PRO version](pro-version) only) |
 
 
@@ -110,18 +110,18 @@ The built-in editor makes it easy to compose and edit a soundtrack for your game
 
 TIC is developed in pure C, with SDL and Lua libraries. It works on all popular platforms, including:
 
-- HTML5               
-- Windows             
-- Windows 10 UWP      
-- Linux 32/64bit      
-- Android             
+- HTML5
+- Windows
+- Windows 10 UWP
+- Linux 32/64bit
+- Android
 - Mac OS
-- Raspberry Pi        
-- Pocket CHIP         
+- Raspberry Pi
+- Pocket CHIP
 - iOS (courtesy of CliffsDover and Bruno Philipe)
-- libretro            
+- libretro
 
-Native versions of TIC support [command line arguments](command-line-arguments) when called from the command line or other programs (such as an [external editor](external-editor)). 
+Native versions of TIC support [command line arguments](command-line-arguments) when called from the command line or other programs (such as an [external editor](external-editor)).
 
 You can find the iOS/tvOS versions here:
 
