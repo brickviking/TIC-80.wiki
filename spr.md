@@ -3,7 +3,7 @@
 
 ## Parameters
 
-* **id** : index of the [sprite](sprite) (0..2047)
+* **id** : index of the [sprite](sprite) (0..511)
 * **x, y** : screen [coordinates](coordinate) of top left corner of sprite.
 * **colorkey** : index (or array of indexes) of the color in the [sprite](sprite) that will be used as transparent color.  Use -1 if you want an opaque sprite.
 * **scale** : scale factor applied  to [sprite](sprite).
