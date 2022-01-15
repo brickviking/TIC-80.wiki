@@ -250,6 +250,26 @@ function pal(i,r,g,b)
 	end
 end
 ```
+```moonscript
+pal = (i=0, r, g, b) ->
+	mx = math.max
+	mn = math.min
+	fl = math.floor
+
+	i = fl(mx(0, mn(15, i)))
+	
+	if r==nil and g==nil and b==nil
+		return peek(0x3fc0+(i*3)), peek(0x3fc0+(i*3)+1), peek(0x3fc0+(i*3)+2)
+	
+	r = fl(mx(0, mn(255, r or 0)))
+	g = fl(mx(0, mn(255, g or 0)))
+	b = fl(mx(0, mn(255, b or 0)))
+	
+	poke(0x3fc0+(i*3),   r)
+	poke(0x3fc0+(i*3)+1, g)
+	poke(0x3fc0+(i*3)+2, b)
+```
+
 ```js
 function pal(i,r,g,b){
 	i=(i|0)*3;
