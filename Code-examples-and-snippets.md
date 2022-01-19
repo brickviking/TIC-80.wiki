@@ -13,6 +13,7 @@
 - [Normally distributed random number generator](#normal-random-number)
 - [Perlin Noise](https://gist.github.com/AnastasiaDunbar/d1ec3f0f678a00ddc5947b1a3fdd10ea)
 - [Rescale RangeA to RangeB](#rescale-rangea-to-rangeb)
+- [Lapse of time spent at function](#lapse-of-time)
 
 ## Drawing
 
@@ -1364,4 +1365,57 @@ The value 9 would end up being 910.0
 (fn rescale-linear [value start1 stop1 start2 stop2]
  "remap rangeA to rangeB for a given value"
  (+ start2 (* (- stop2 start2) (/ (- value start1) (- stop1 start1)))))
+```
+
+### Lapse of time 
+```moon
+-- script: moon
+-- author: darltrash
+
+lapse = (fn, ...) ->
+	t = time()
+	fn(...)
+	time() - t
+
+export TIC=->
+	cls 6
+
+	spent = lapse ->
+		for x=0, 240/8
+			for y=0, 136/8
+				cx = math.sin(x*4+time()/300)*5
+				cy = math.cos(y*4+time()/300)*5
+				
+				circ cx+x*8, cy+y*8, 3, 7
+				
+	print "Took: #{spent}ms", 10, 10, 12
+```
+```lua
+-- script: lua
+-- author: darltrash
+
+local function lapse(fn, ...)
+	local t = time()
+	fn(...)
+	return time() - t
+end
+
+function TIC()
+	cls(6)
+
+	local spent = lapse(function()
+		for x=0, 240/8 do
+			for y=0, 136/8 do
+				local cx, cy
+				
+				cx = math.sin(x*4+time()/300)*5
+				cy = math.cos(y*4+time()/300)*5
+				
+				circ(cx+x*8, cy+y*8, 3, 7)
+			end
+		end
+	end)
+				
+	print("Took: " ..spent.. "ms", 10, 10, 12)
+end
 ```
