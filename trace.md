@@ -4,12 +4,12 @@
 
 ## Parameters
 
-* **message** : the message to print in the [console](console). Can be a 'string' or variable.
+* **message** : the message to print in the [console](console).
 * **color** : the index of a color in the current [palette](palette) (0..15)
 
 ## Description
 
-This is a service function, useful for debugging your code. It prints the message parameter to the console in the (optional) color specified.
+This is a service function, useful for debugging your code. It prints the supplied string or variable to the console in the (optional) color specified.
 
 _Tips:_
 
