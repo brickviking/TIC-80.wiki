@@ -1,7 +1,7 @@
 # Simple Platformer Tutorial
 
 Note: The completed project for this tutorial can be played in browser here:
- http://tic.computer/play?cart=101
+ http://tic80.com/play?cart=101
 
 In this tutorial we'll be learning the basics of map collisions with TIC-80 to create a simple platformer game. There are multiple ways to approach this, but I find the method used here to be straightforward and easy to follow. This guide was written for a reader who already has a decent understanding of the Lua language, but shouldn't​ be too hard to follow for beginners.
 
