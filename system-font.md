@@ -15,7 +15,7 @@ end
 
 function TIC()
   cls()
-  print("SYSTEM\nFONT",0,5)
+  print("SYSTEM\nFONT",0,5,12)
   print("0x14604",0,21,10,true,1,true)
 
   for x =0,15 do
@@ -28,7 +28,7 @@ function TIC()
       rect(x*11+offx,y*8+offy,8,7,15)
       print(string.char(char),
       x*11+offx,
-      y*8+offy)
+      y*8+offy,12)
     end
   end
 end
