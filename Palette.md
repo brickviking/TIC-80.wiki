@@ -36,6 +36,7 @@ Colors used in the code editor can be configured using the console [config](cons
 See also:
 
 - online [TIC-80 palette-editing tool](https://aaronsnoswell.github.io/blog/tic-80-color-palette-tool).
+- Another [TIC-80 palette editor](https://childishgiant.github.io/tic-80-palette-editor/)
 
 ## Palettes
 
