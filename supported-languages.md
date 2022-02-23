@@ -2,23 +2,23 @@
 
 TIC-80 Supports multiple scripting languages, including:
 
-  * [Lua](https://www.lua.org)
-  * [Moonscript](https://moonscript.org)
-  * [ES5 Javascript](https://developer.mozilla.org/en-US/docs/Web/JavaScript)
-  * [Wren](http://wren.io/)
-  * [Fennel](https://fennel-lang.org)
-  * [Squirrel](http://www.squirrel-lang.org)
-  * [Ruby](https://www.ruby-lang.org/en/)
+* [Fennel](https://fennel-lang.org)
+* [Javascript (ES5)](https://developer.mozilla.org/en-US/docs/Web/JavaScript)
+* [Lua](https://www.lua.org)
+* [Moonscript](https://moonscript.org)
+* [Ruby](https://www.ruby-lang.org/en/)
+* [Squirrel](http://www.squirrel-lang.org)
+* [Wren](http://wren.io/)
 
 
-Soon TIC-80 will also support many compiled languages as well via
-our [WASM cartridge](wasm) support such as:
+TIC-80 also supports compiled languages via
+our [WASM support](wasm).  If your compiled language of choice can compile to Web Assembly there is a good chance you could use it to develop for TIC-80.
 
-- [C](https://en.wikipedia.org/wiki/C_(programming_language))/[C++](https://isocpp.org)
-- [Zig](https://ziglang.org)
-- and many others
+### Starting a new compiled from source project
 
-### Making new scripting project
+- See [WASM Support](wasm).
+
+### Starting new scripting project
 
 To see a demo or start a new project in your scripting language of choice just start up TIC-80 and from the console type `new [lang]`, for example for a Wren project just type:
 
