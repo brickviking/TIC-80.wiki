@@ -51,6 +51,8 @@ end
 When the actual window size is not a perfect match to the aspect ratio a border will be drawn around the outside.  This border color can be modified by poking  to `BORDER COLOR` in [RAM](ram):
 
 ```lua
+-- border register is in VRAM 0
+vbank(0)
 -- set the border color to palette index 10
 poke(0x03FF8, 10)
 ```
