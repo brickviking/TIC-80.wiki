@@ -13,6 +13,14 @@ languages support compiling to WASM:
 - Rust
 - Zig
 
+### Unique WASM "hardware" limitations
+
+- 256kb `BINARY` chunk size (maximum compiled `.wasm` size)
+- 256kb addressable memory
+  - 112KB base RAM for memory mapped I/O, audio, VRAM, etc.
+  - 160kb RAM free for cartridge use
+
+
 ### Starting a new compiled from source project
 
 This will vary slighting depending on the compiler and toolchain being used.  Copying one of the built-in project templates we provide (that include core TIC-80 library bindings) is the best way to get started.

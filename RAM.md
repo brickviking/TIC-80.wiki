@@ -2,6 +2,8 @@
 
 The TIC-80 has 112kB of total "hardware" memory.  This RAM is accessed via a contiguous 96kB of address space.  The "missing" 16kb is the second bank of VRAM which can be mapped in and out of address range `0x0000` to `0x3fff` using the new [vbank](vbank) API.
 
+When running [WASM cartridges](wasm) the "hardware" memory is increased to 272kb, of which 256kb is directly addressable and 160kb is free for cartridge use.  This difference accounts for the fact that there is no separate "runtime" vs "hardware" memory available with WASM... only a single large address space.
+
 ```
 .--------------------------------------.
 |          96KB ADDRESS SPACE          |

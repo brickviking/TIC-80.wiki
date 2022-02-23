@@ -17,21 +17,25 @@ To make a retro styled game, the whole process of creation takes place under som
 | Sprites | 256 foreground sprites and 256 background tiles (8x8 pixel) |
 | Map | 240x136 tiles (ie, 1920x1088 pixels) |
 | Sound | 4 channels (with editable waveform envelopes) |
-| Code | Up to 64KB of compressed code |
-| Memory | 112kb of [RAM](ram) (including 32KB of [VRAM](ram))
+| Code | 512KB of source or 256KB [compiled](wasm) `BINARY` size |
+| Memory | Up to 272kb of [RAM](ram) (including 32KB of [VRAM](ram)) |
 | Bankswitching |  Up to 8 [banks](Bankswitching) in cart ([PRO version](pro-version) only) |
 
 
 ### Table of Contents
 
-1. [Console](#console)
-1. [Code Editor](#code-editor)
-1. [Sprite Editor](#sprite-editor)
-1. [Map Editor](#map-editor)
-1. [SFX Editor](#sfx-editor)
-1. [Music Editor](#music-editor)
-1. [Supported Platforms](#supported-platforms)
-1. [Forks](#forks)
+- [Console](#console)
+- [Code Editor](#code-editor)
+- [Sprite Editor](#sprite-editor)
+- [Map Editor](#map-editor)
+- [SFX Editor](#sfx-editor)
+- [Music Editor](#music-editor)
+- [Supported Platforms](#supported-platforms)
+- [Binary Downloads](#binary-downloads)
+- [Nightly Builds](#nightly-builds)
+- [Pro Version](#pro-version)
+- [Forks](#forks)
+- [Translators](#translators)
 
 
 ## Console
