@@ -4,15 +4,16 @@
 
 `pmem index val32 -> prior_val32` Save new value to persistent memory, retrieve prior value.
 
-**Parameters**
+## Parameters
 
-* `index` : an index (0..255) into the persistent memory of a cartridge.
-* `val32` : the 32-bit integer value you want to store. Omit this parameter to read vs write.
+* **index** : an index (0..255) into the persistent memory of a cartridge.
+* **val32** : the 32-bit integer value you want to store. Omit this parameter to read vs write.
 
-**Returns**
+## Returns
 
-* `val32` : the current/prior value saved to the specified memory slot.
+* **val32** : the current/prior value saved to the specified memory slot.
 
+## Description
 This function allows you to save and retrieve data in one of the 256 individual 32-bit slots available in the cartridge's persistent memory. This is useful for saving high-scores, level advancement or achievements. Data is stored as unsigned 32-bit integer (from 0 to 4294967295).
 
 When writing a new value the previous value is returned.
