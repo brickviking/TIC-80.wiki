@@ -116,7 +116,7 @@ For an example see [Swapping Palette Colors](Palette#swapping-palette-colors).
 
 `BLIT SEGMENT` controls how sprite drawing functions will read sprites in memory. It specifies the amount of [bits per pixel](Bits-Per-Pixel) and the position of the spritesheet.
 
-See [Blit Segment](blit-segment) and [BPP](BPP#address-list) for more information.
+See [Blit Segment](blit-segment) and [BPP](https://github.com/nesbox/TIC-80/wiki/Bits-Per-Pixel#bpp-bits-per-pixel) for more information.
 
 
 ## Mouse Cursor
