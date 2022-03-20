@@ -37,4 +37,5 @@ If you have written a tutorial you'd like to share, please add it to the list be
 | [Raycast 3D FPS game](https://github.com/wojciech-graj/Wolf-80) | **Lua** | [@wojciech-graj](https://github.com/wojciech-graj) |<img src="https://github.com/wojciech-graj/Wolf-80/raw/master/screenshots/scr1.png" width="240"> |
 | [How to make Text Box](https://github.com/nesbox/TIC-80/wiki/How-to-make-Text-box) | **Lua** | [@ATS_xp](https://mobile.twitter.com/ATS_xp) | <img src="https://raw.githubusercontent.com/ATSxp/My_games_in_TIC-80/main/ImagesWiki/video3.gif" width="300"> |
 | [Splitting a TIC 80 project into multiple files](https://github.com/nesbox/TIC-80/wiki/Splitting-a-TIC-80-project-into-multiple-files) | - | [Borb](https://www.twitter.com/borbware) |
+| [How to make Scene Manager](https://github.com/ATSxp/My_games_in_TIC-80/wiki/Managing-Scenes)| **Lua** | [@ATS_xp](https://mobile.twitter.com/ATS_xp) |<img src = "https://user-images.githubusercontent.com/92697714/159183836-b9154a91-cc22-4408-b510-9c79f8d72c0d.gif" width = "300">|
 
