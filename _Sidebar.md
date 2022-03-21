@@ -47,8 +47,8 @@ Other
 
 **All API functions**
 
-* [BDR](BDR) 
-* [BOOT](BOOT) 
+* [BDR](BDR) (0.90)
+* [BOOT](BOOT) (1.0)
 * [TIC](TIC)
 * [OVR](OVR) 
 * [btn](btn) & [btnp](btnp)
