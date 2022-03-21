@@ -1,5 +1,7 @@
 # BOOT
 
+_This was added to the API in version 1.00._
+
 The **BOOT** function is called a single time when your cartridge is booted. It should be used for startup/initialization code.  For scripting languages that allow code in the global scope (Lua, etc.) using `BOOT` is preferred rather than including source code in the global scope. 
 
 ``` lua
