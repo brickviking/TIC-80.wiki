@@ -1265,7 +1265,7 @@ end
 
 ## Sky gradient
 
-Sky gradient it works for using `SCN()` or `scanline()` Page: [Sky gradient Page](https://github.com/nesbox/TIC-80/wiki/Sky-gradient)
+Sky gradient it works by using `SCN()`. Page: [Sky gradient Page](https://github.com/nesbox/TIC-80/wiki/Sky-gradient)
 
 ```lua
 -- title:  Sky Gradient
@@ -1274,7 +1274,6 @@ Sky gradient it works for using `SCN()` or `scanline()` Page: [Sky gradient Page
 
 --[[
 
- TODO: I used SCN() or scanline(),
 	Color Gradient looks like e.g
 	(sky, lava, water & shadow)
 

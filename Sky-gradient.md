@@ -11,7 +11,6 @@
 
 --[[
 
- TODO: I used SCN() or scanline(),
 	Color Gradient looks like e.g
 	(sky, lava, water & shadow)
 
