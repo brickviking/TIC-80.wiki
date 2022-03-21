@@ -47,8 +47,9 @@ Other
 
 **All API functions**
 
-* [TIC](tic)
-* [SCN](SCN)
+* [BDR](BDR) 
+* [BOOT](BOOT) 
+* [TIC](TIC)
 * [OVR](OVR) 
 * [btn](btn) & [btnp](btnp)
 * [clip](clip)

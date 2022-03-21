@@ -6,21 +6,29 @@ You can download a quick API reference sheet suitable for viewing or printing he
 
 Callbacks are functions that your game defines and that TIC-80 calls automatically.  Every game at a minimum must define a `TIC` function.
 
-* [TIC](tic) - Called 60 times per second (60 FPS); the main update/draw callback. **Required.**
-* [SCN(n)](SCN) - Called prior to each scanline render (allowing for palette swaps, etc).
+* [TIC](TIC) - Called 60 times per second (60 FPS); the main update/draw callback. **Required.**
+* [BOOT](BOOT) - Called once when yout cartridge is first booted
+* [SCN(n)](SCN) - *(deprecated as of 0.90, use `BDR(n)` now instead)*
+* [BDR(n)](BDR) - Called prior to each scanline/borderline render (allowing for palette swaps, etc).
 * [OVR](OVR) - Called last and draws to a separate layer (using a separate palette).
 
 ### Sequencing
 
 ```
--- FRAME BEGINS (60 FPS)
+-- cartridge is booted
+   BOOT()
+
+-- frame begins (at 60 frames per second)
 
    TIC()
-   SCN(0) SCN(1) ... SCN(134) SCN(135)
+   BDR(0..143)
    OVR()
 
--- FRAME END
+-- frame ends
 ```
+
+`SCN` callsbacks are not included in the above table because `SCN` has been deprecated.  You should now use [BDR](BDR) instead of `SCN`.
+
 
 ## Functions
 

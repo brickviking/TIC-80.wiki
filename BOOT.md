@@ -1,0 +1,59 @@
+# BOOT
+
+The **BOOT** function is called a single time when your cartridge is booted. It should be used for startup/initialization code.  For scripting languages that allow code in the global scope (Lua, etc.) using `BOOT` is preferred rather than including source code in the global scope. 
+
+``` lua
+-- script: lua
+function BOOT()
+  -- Put your bootup code here
+end
+```
+
+## Examples in other languages
+
+
+``` moonscript
+-- script: moon
+export BOOT=->
+  -- Put your stuff here
+```
+
+``` js
+// script: js
+function BOOT() {
+  // Put your stuff here
+}
+```
+
+```js
+// script: wren
+class Game is TIC {
+  construct new() {
+  }
+  BOOT(){
+    // Put your stuff here
+  }
+}
+```
+
+``` fennel
+;; script: fennel
+(global TIC
+  (fn boot []
+    ;; Put your stuff here
+  )
+)
+```
+
+``` squirrel
+// script: squirrel
+function BOOT() {
+  // Put your stuff here
+}
+```
+
+``` ruby
+# script: ruby
+def BOOT
+  # Put your stuff here
+end

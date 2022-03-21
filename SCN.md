@@ -1,5 +1,7 @@
 # SCN
 
+*SCN has been deprecated as of 0.9 - please use [BDR](BDR) instead.*
+
 The **SCN** callback allows you to execute code _between_ the rendering of each scan line. The primary reason to do this is to manipulate the [palette](palette).  Doing so makes it possible to use a different palette for each scan line, and therefore [more than 16 colors at a time](Palette#more-than-16-colors).
 
 ## Usage
