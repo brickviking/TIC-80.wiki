@@ -1,6 +1,6 @@
 # sfx
 
-`sfx id [note] [duration=-1] [channel=0] [volume=15] [speed=0]`
+`sfx id [note=-1] [duration=-1] [channel=0] [volume=15] [speed=0]`
 
 ...or to stop playing:
 
@@ -10,7 +10,7 @@
 ## Parameters
 
 * **id** : the SFX id (0..63), or -1 to stop playing
-* **note** : the note number (0..95) or name (ex: `C#3`)
+* **note** : the note number (0..95) or name (ex: `C#3`) (-1 by default, which plays note assigned in the Sfx Editor)
 * **duration** : the duration (number of frames) (-1 by default, which plays continuously)
 * **channel** : the audio channel to use (0..3)
 * **volume** : the volume (0..15) (defaults to 15)
