@@ -1,5 +1,3 @@
-# Platform Engine
-
 Note: The engine can be found here: https://tic80.com/play?cart=2367
 
 ## What is Platform Engine?
