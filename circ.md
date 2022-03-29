@@ -1,6 +1,6 @@
 # circ
 
-`circ (x y radius color)`
+`circ (x, y, radius, color)`
 
 ## Parameters
 
