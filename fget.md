@@ -2,7 +2,7 @@
 
 _This function was added to the API in version 0.80._
 
-`fget sprite_id flag -> bool`
+`fget(sprite_id, flag) -> bool`
 
 
 ## Parameters
