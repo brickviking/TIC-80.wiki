@@ -2,7 +2,7 @@
 
 _This was added to the API in version 0.90._
 
-`elli x y a b color`
+`elli(x, y, a, b, color)`
 
 ## Parameters
 
