@@ -1,6 +1,6 @@
 # memset
 
-`memset addr value length`
+`memset(addr, value, length)`
 
 ## Parameters
 
