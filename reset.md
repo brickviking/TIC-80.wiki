@@ -2,7 +2,7 @@
 
 _This was added to the API in version 0.60._
 
-`reset`
+`reset()`
 
 Resets the TIC virtual "hardware" and immediately restarts the cartridge.
 
