@@ -3,7 +3,7 @@
 _This function was enhanced in version 0.90._
 
 
-`music [track=-1] [frame=-1] [row=-1] [loop=true] [sustain=false] [tempo=-1] [speed=-1]`
+`music([track=-1], [frame=-1], [row=-1], [loop=true], [sustain=false], [tempo=-1], [speed=-1])`
 
 ...or to stop the music:
 
