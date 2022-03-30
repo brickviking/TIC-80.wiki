@@ -1,5 +1,5 @@
 ## rectb
-`rectb x y width height color`
+`rectb(x, y, width, height, color)`
 
 ## Parameters
 * **x, y** : [coordinates](coordinate) of the top left corner of the rectangle
