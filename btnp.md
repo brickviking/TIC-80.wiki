@@ -1,6 +1,6 @@
 # btnp
 
-`btnp [[id, [hold], [period] ] -> pressed`
+`btnp([[id, [hold], [period]]) -> pressed`
 
 ## Parameters
 * **id** : the id (0..31) of the button we wish to interrogate - see the [key map](key-map) for reference
