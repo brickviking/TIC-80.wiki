@@ -2,7 +2,7 @@
 
 `clip` Unsets the clipping region (draws to the full screen)
 
-`clip x y width height` Sets the clipping region
+`clip(x, y, width, height)` Sets the clipping region
 
 **Parameters**
 
