@@ -1,6 +1,6 @@
 # memcpy
 
-`memcpy to from length`
+`memcpy(to, from, length)`
 
 ## Parameters
 
