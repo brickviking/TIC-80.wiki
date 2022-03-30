@@ -1,6 +1,6 @@
 # circb
 
-`circb x y radius color`
+`circb (x, y, radius, color)`
 
 ## Parameters
 
