@@ -12,8 +12,8 @@ _This API was extended in version 0.9 and 1.0._
 Or using `bits` argument:
 
 - `poke(addr4, val4, bits=4)`
-- `poke (addr2, val2, bits=2)`
-- `poke (bitaddr, bitval, bits=1)`
+- `poke(addr2, val2, bits=2)`
+- `poke(bitaddr, bitval, bits=1)`
 
 ## Parameters
 
