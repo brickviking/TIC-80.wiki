@@ -1,5 +1,5 @@
 # spr
-`spr id x y [colorkey=-1] [scale=1] [flip=0] [rotate=0] [w=1 h=1]`
+`spr(id, x, y, [colorkey=-1], [scale=1], [flip=0], [rotate=0], [w=1], [h=1])`
 
 ## Parameters
 
