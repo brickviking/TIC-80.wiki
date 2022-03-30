@@ -1,6 +1,6 @@
 # font
 
-`font text, x, y, [transcolor], [char width], [char height], [fixed=false], [scale=1] -> text width`
+`font(text, x, y, [transcolor], [char width], [char height], [fixed=false], [scale=1]) -> text width`
 
 ## Parameters
 
