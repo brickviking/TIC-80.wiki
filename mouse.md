@@ -1,6 +1,6 @@
 # mouse
 
-`mouse -> x y left middle right scrollx scrolly`
+`mouse() -> x, y, left, middle, right, scrollx, scrolly`
 
 ## Returns
 * **x y** : [coordinates](coordinate) of the mouse pointer
