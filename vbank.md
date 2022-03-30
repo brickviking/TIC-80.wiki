@@ -2,9 +2,9 @@
 
 *This API has not yet been released yet, but is available on GitHub.*
 
-`vbank 0` Switch to bank 0 of VRAM
+`vbank(0)` Switch to bank 0 of VRAM
 
-`vbank 1` Switch to bank 1 of VRAM ("overlay" VRAM)
+`vbank(1)` Switch to bank 1 of VRAM ("overlay" VRAM)
 
 ## Parameters
 
