@@ -2,18 +2,18 @@
 
 _This API was extended in version 0.9 and 1.0._
 
-- `poke addr val`
-- `poke addr val [bits=8]` *added in 0.9*
-- `poke4 addr4 val4`
-- `poke2 addr2 val2` *added in 1.0*
-- `poke1 bitaddr bitval` *added in 1.0*
+- `poke(addr, val)`
+- `poke(addr, val, [bits=8])` *added in 0.9*
+- `poke4(addr4, val4)`
+- `poke2(addr2, val2)` *added in 1.0*
+- `poke1(bitaddr, bitval)` *added in 1.0*
 
 
 Or using `bits` argument:
 
-- `poke addr4 val4 bits=4`
-- `poke addr2 val2 bits=2`
-- `poke bitaddr bitval bits=1`
+- `poke(addr4, val4, bits=4)`
+- `poke (addr2, val2, bits=2)`
+- `poke (bitaddr, bitval, bits=1)`
 
 ## Parameters
 
