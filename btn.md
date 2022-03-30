@@ -1,6 +1,6 @@
 # btn
 
-`btn [id] -> pressed`
+`btn([id]) -> pressed`
 
 ## Parameters
 * **id** : id (0..31) of the key we want to interrogate (see the [key map](key-map) for reference)
