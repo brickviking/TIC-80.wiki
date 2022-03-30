@@ -2,7 +2,7 @@
 
 _This was added to the API in version 0.90._
 
-`trib x1 y1 x2 y2 x3 y3 color`
+`trib(x1, y1, x2, y2, x3, y3, color)`
 
 ## Parameters
 
