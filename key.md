@@ -1,6 +1,6 @@
 # key
 
-`key [code] -> pressed`
+`key([code]) -> pressed`
 
 ## Parameters
 * **code** : the key code we want to check (1..65)
