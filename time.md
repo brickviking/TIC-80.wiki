@@ -1,6 +1,6 @@
 # time
 
-`time -> ticks` elapsed since game start
+`time() -> ticks` elapsed since game start
 
 ## Returns
 
