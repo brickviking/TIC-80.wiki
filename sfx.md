@@ -1,11 +1,11 @@
 # sfx
 
-`sfx id [note=-1] [duration=-1] [channel=0] [volume=15] [speed=0]`
+`sfx(id, [note=-1], [duration=-1], [channel=0], [volume=15], [speed=0])`
 
 ...or to stop playing:
 
-`sfx -1`<br>
-`sfx -1 nil nil channel`
+`sfx(-1)`<br>
+`sfx(-1, nil, nil, channel)`
 
 ## Parameters
 
