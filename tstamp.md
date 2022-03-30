@@ -2,7 +2,7 @@
 
 _This function was added to the API in version 0.80._
 
-`tstamp -> timestamp`
+`tstamp() -> timestamp`
 
 ## Returns
 
