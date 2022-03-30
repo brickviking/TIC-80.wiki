@@ -2,18 +2,18 @@
 
 _This API was extended in version 0.9 and 1.0._
 
-- `peek addr -> value`
-- `peek addr [bits=8] -> value` *added in 0.9*
-- `peek4 addr4 -> val4`
-- `peek2 addr2 -> val2` *added in 1.0*
-- `peek1 bitaddr -> bitval` *added in 1.0*
+- `peek(addr) -> value`
+- `peek(addr, [bits=8]) -> value` *added in 0.9*
+- `peek4(addr4) -> val4`
+- `peek2(addr2) -> val2` *added in 1.0*
+- `peek1(bitaddr) -> bitval` *added in 1.0*
 
 Or using `bits` argument:
 
-- `peek addr -> byte` (default)
-- `peek addr4 bits=4 -> val4`
-- `peek addr2 bits=2 -> val2`
-- `peek bitaddr bits=1 -> bitval`
+- `peek(addr) -> byte` (default)
+- `peek(addr4, bits=4) -> val4`
+- `peek(addr2, bits=2) -> val2`
+- `peek(bitaddr, bits=1) -> bitval`
 
 
 ## Parameters
