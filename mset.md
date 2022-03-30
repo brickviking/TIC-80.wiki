@@ -1,6 +1,6 @@
 # mset
 
-`mset x y tile_id`
+`mset(x, y, tile_id)`
 
 ## Parameters
 
