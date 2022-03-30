@@ -1,5 +1,5 @@
 ## sync
-`sync [mask=0] [bank=0] [tocart=false]`
+`sync([mask=0], [bank=0], [tocart=false])`
 
 The PRO version of TIC-80 contains 8 memory banks. For more information, see [bankswitching](Bankswitching). To switch between these banks, `sync` can be used to either load contents from a memory bank to runtime, or save contents from the active runtime to a bank. The function can only be called once per frame.
 
