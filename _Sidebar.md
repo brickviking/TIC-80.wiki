@@ -39,7 +39,7 @@ Other
 * [Libraries](libraries)
 * [External Tools](tools)
 * [Build Instructions &rarr;](https://github.com/nesbox/TIC-80#build-instructions)
-* [Changelog &rarr;](https://github.com/nesbox/tic.computer/releases)
+* [Changelog &rarr;](https://github.com/nesbox/TIC-80/releases)
 
 
 
@@ -48,6 +48,7 @@ Other
 **All API functions**
 
 * [BDR](BDR) (0.90)
+* [SCN](SCN)
 * [BOOT](BOOT) (1.0)
 * [TIC](TIC)
 * [OVR](OVR) 
