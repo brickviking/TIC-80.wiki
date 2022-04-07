@@ -1419,7 +1419,8 @@ function TIC()
 	print("Took: " ..spent.. "ms", 10, 10, 12)
 end
 ```
-##texrect
+## texrect
+
 Draws a textured rectangle.
 
 ```lua
