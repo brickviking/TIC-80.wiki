@@ -27,6 +27,7 @@
 - [palette functions](#javascript-palette-functions) (JavaScript)
 - [Example Edit the palette using poke](Sample-RGB-Color-RAM-Address)
 - [Rainbow color](#rainbow-color-function)
+- [Texrect](#texrect)
 
 ## Animation / Effects
 
@@ -1416,5 +1417,16 @@ function TIC()
 	end)
 				
 	print("Took: " ..spent.. "ms", 10, 10, 12)
+end
+```
+##texrect
+Draws a textured rectangle.
+
+```lua
+function texrect(x1,y1,x2,y2,u1,v1,u2,v2,usemap,colorkey)
+		usemap= usemap or false
+		colorkey = colorkey or -1
+  textri(x1,y1,x1,y2,x2,y2,u1,v1,u1,v2,u2,v2,usemap,colorkey)
+  textri(x1,y1,x2,y1,x2,y2,u1,v1,u2,v1,u2,v2,usemap,colorkey)
 end
 ```
