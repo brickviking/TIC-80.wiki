@@ -11,7 +11,7 @@
 ## Description
 
 This function copies a continuous block of [RAM](RAM) from one address to another.
-Addresses are specified are in hexadecimal format, values are decimal.
+Addresses are specified in hexadecimal format, values are decimal.
 
 ## Example
 
