@@ -13,7 +13,7 @@ This is a service function, useful for debugging your code. It prints the suppli
 
 _Tips:_
 
-1. The [Lua](lua) concatenation operator is `..` (two periods)
+1. The Lua concatenation operator is `..` (two periods)
 2. Use the console [cls](cls) command to clear the output from trace
 
 ## Example
