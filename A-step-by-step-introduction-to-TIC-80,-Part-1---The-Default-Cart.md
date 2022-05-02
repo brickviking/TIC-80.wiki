@@ -308,7 +308,7 @@ But numbers we get from this statement change _way too fast_ to make for a reada
 
 So with floor division we always get _integers_ as a result! It's indeed useful, as e.g. the _sprite ids_ are always integers.
 
-So. `t%60` gives always numbers from `0` to `59`, which are then operated with `//30`. Let's denote `t%60` with `n`. If number `n` is under `30`, `n%30=0`. If `n` is 30 or over, but under `60,` `n%30=1`. Thus,
+So. `t%60` gives always numbers from `0` to `59`, which are then operated with `//30`. Let's denote `t%60` with `n`. If number `n` is under `30`, `n//30=0`. If `n` is 30 or over, but under `60,` `n//30=1`. Thus,
 
 ``` lua
 t%60//30
