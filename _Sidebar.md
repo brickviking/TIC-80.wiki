@@ -79,7 +79,7 @@ Other
 * [sfx](sfx)
 * [spr](spr)
 * [sync](sync)
-* [textri](textri) 
+* [ttri](ttri) (1.0) 
 * [time](time)
 * [trace](trace)
 * [tri](tri) & [trib](trib) (0.90)
