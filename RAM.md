@@ -107,7 +107,7 @@ See also: [vbank](vbank)
 
 `PALETTE MAP` controls how [palette](palette) indexes are applied when writing to VRAM.  This can be used to easily swap palette colors.  The mapped color index (not the original) is written to the `SCREEN`.  With sprite-drawing functions (`spr`, `map`, `textri`), this color swap is done when reading the color from sprite memory.
 
-`transparent` index parameters are applied on source colors, swapping out color indices before remapping. (?)
+In practice, this merely redefines the color assigned to a given index and does not interact with `transparent` index parameters. For example, if transparency is set to color index 1, then you swap colors 1 and 2, the pixels in the sprite originally set to color #1 before the swap will still be transparent, and pixels originally set to color #2 will draw as color #1.
 
 For an example see [Swapping Palette Colors](Palette#swapping-palette-colors).
 
