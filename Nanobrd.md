@@ -4,6 +4,8 @@ This is a direct translation of daves84 [nanobrd](https://daves84.itch.io/nanobr
 
 I have tried to make this as Fennel(ish) as possible while still staying true to what daves84 coded. I have run [fnlfmt](https://git.sr.ht/~technomancy/fnlfmt) and [check.fnl](https://github.com/dokutan/check.fnl) against it to clean up any obvious mistakes.
 
+You can also find the source code for both Lua and Fennel hosted at [https://gitlab.com/ParlorTricks/nanobrd](https://gitlab.com/ParlorTricks/nanobrd)
+
 ```fennel
 ;; title:   nanobrd
 ;; author:  parlortricks
