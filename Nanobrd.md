@@ -1,5 +1,7 @@
 ![nanobrd](https://gitlab.com/ParlorTricks/nanobrd/-/raw/main/nanobrd-opt.gif)
 
+_GIF compressed with gifsicle_
+
 This is a direct translation of daves84 [nanobrd](https://daves84.itch.io/nanobrd) in Lua to Fennel. You can find the [cart on tic80.com](http://tic80.com/play?cart=2820) and the code is supplied below.
 
 I have tried to make this as Fennel(ish) as possible while still staying true to what daves84 coded. I have run [fnlfmt](https://git.sr.ht/~technomancy/fnlfmt) and [check.fnl](https://github.com/dokutan/check.fnl) against it to clean up any obvious mistakes.
