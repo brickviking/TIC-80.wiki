@@ -11,6 +11,7 @@ Callbacks are functions that your game defines and that TIC-80 calls automatical
 * [SCN(n)](SCN) - *(deprecated as of 0.90, use `BDR(n)` now instead)*
 * [BDR(n)](BDR) - Called prior to each scanline/borderline render (allowing for palette swaps, etc).
 * [OVR](OVR) - Called last and draws to a separate layer (using a separate palette).
+* [MENU](MENU) - Used to handle custom items in the Game Menu (introduced in 1.0)
 
 ### Sequencing
 
