@@ -51,8 +51,7 @@ class Game is TIC {
 (var t 0)
 (fn _G.BOOT []
   ;; use for init stuff
-  (set t 100)
-)
+  (set t 100))
 
 (fn _G.TIC []
   (print t))
