@@ -41,6 +41,6 @@ Below is an example of how to use this with Fennel
   (cls))
 ```
 
-GIF below showing the above code
+GIF below showing the above **Fennel** code
 
 ![](https://gitlab.com/ParlorTricks/image-hosting/-/raw/main/tic80_MENU.gif)
