@@ -14,3 +14,29 @@ function MENU(i)
   GameMenu[i+1]()
 end
 ```
+
+Below is an example of how to use this with Fennel
+
+```fennel
+;; author: parlortircks
+;; script:  fennel
+;; strict:  true
+;; menu: ITEM1 ITEM2 ITEM3
+
+(fn ITEM1 []
+	(trace "ITEM1"))
+	
+(fn ITEM2 []
+	(trace "ITEM2"))
+	
+(fn ITEM3 []
+	(trace "ITEM3"))
+
+(local GameMenu [ITEM1 ITEM2 ITEM3])
+
+(fn _G.MENU [i]
+	((. GameMenu (+ i 1))))
+
+(fn _G.TIC []
+(cls))
+```
