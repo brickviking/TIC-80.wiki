@@ -45,6 +45,14 @@ class Game is TIC {
     ;; Put your stuff here
   )
 )
+
+
+;;alternate fennel
+(fn _G.BOOT []
+  ;; stuff goes here)
+
+(fn _G.TIC []
+  ;; more stuff)
 ```
 
 ``` squirrel
