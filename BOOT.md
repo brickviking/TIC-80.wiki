@@ -48,11 +48,14 @@ class Game is TIC {
 
 
 ;;alternate fennel
+(var t 0)
 (fn _G.BOOT []
-  ;; stuff goes here)
+  ;; use for init stuff
+  (set t 100)
+)
 
 (fn _G.TIC []
-  ;; more stuff)
+  (print t))
 ```
 
 ``` squirrel
