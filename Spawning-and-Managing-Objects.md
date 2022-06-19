@@ -29,7 +29,13 @@ random numbers are used constantly throughout game logic. so having them easy to
 ``` lua
     --before we do anything, I always make
     --a shortcut for getting random numbers
-    function r(a,b)
+    -- make it a local function so it's
+    -- faster to execute
+    -- could also just write
+    -- `local r=math.random`
+    -- but for the sake of showing our work
+    -- make it more explicit
+    local function r(a,b)
 	return math.random(a,b)
     end
 ```
@@ -56,7 +62,7 @@ now we need a function to build our objects. We want to test the object for cert
 	 --the cell is solid so recall the
 	 --build_sheep() function again to
 	 --start over
-	 build_sheep()
+	 return build_sheep()
      end
 
 	--now that we tested the coors, let's
