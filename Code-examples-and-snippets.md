@@ -14,6 +14,7 @@
 - [Perlin Noise](https://gist.github.com/AnastasiaDunbar/d1ec3f0f678a00ddc5947b1a3fdd10ea)
 - [Rescale RangeA to RangeB](#rescale-rangea-to-rangeb)
 - [Lapse of time spent at function](#lapse-of-time)
+- [Using the require function to load external code](#Using-require-to-load-external-code-into-your-cart)
 
 ## Drawing
 
