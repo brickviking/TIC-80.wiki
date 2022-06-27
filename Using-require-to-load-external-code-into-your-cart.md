@@ -109,3 +109,5 @@ Just run your cart now and you should see the `mymath.add` print the sum of the 
 You need to have access to the external files for the cart to work. If tic80 can't find the files the cart will fail. For example if you export to Windows `.exe` you will need to make sure that you also supply the `lua` directory that includes your modules with the `.exe` file. You can't just ship the `.exe` alone. 
 
 This may not be an issue for you but it is something to be aware of.
+
+When sharing your cart, you could copy the contents of the files into your cart at the end, so its 1 giant cart.
