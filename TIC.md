@@ -45,6 +45,14 @@ class Game is TIC {
 )
 ```
 
+```fennel
+;; script: fennel
+;; alternate way
+(fn _G.TIC []
+ ;; Put your stuff here
+)
+```
+
 ``` squirrel
 // script: squirrel
 function TIC() {
