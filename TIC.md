@@ -43,11 +43,7 @@ class Game is TIC {
     ;; Put your stuff here
   )
 )
-```
-
-```fennel
-;; script: fennel
-;; alternate way
+;; or alternate way
 (fn _G.TIC []
  ;; Put your stuff here
 )
