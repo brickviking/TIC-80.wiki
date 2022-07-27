@@ -90,3 +90,67 @@ function TIC()
 	spr(1,plr.x-cam.x,plr.y-cam.y)--draw player after map
 end
 ```
+
+``` lua
+-- title:  scroll depending on boundaries following camera 
+-- author: Popolon adding full example to Bobware example
+W,H = 240,136 -- screen width/height
+bdd = 30 -- scroll bounding distance
+-- scroll bounding box 
+minx,miny = bdd,bdd
+maxx,maxy = W-bdd,H-bdd
+
+cam={x=0,y=0} --camera
+plr={x=30,y=20}--player
+
+function mapdrw()--draw map according to camera coordinates
+    map(
+        cam.x//8, cam.y//8, -- source tiles
+        31, 18, -- destination pixels
+        -(cam.x%8),-(cam.y%8) -- smooth modulo
+    )
+end
+
+function rebound() -- recompute boundings
+ minx,miny = bdd,bdd
+ maxx,maxy = W-bdd,H-bdd
+end
+
+function TIC()
+-- vertical tests and scroll
+ if btn(0) then
+  -- move player up if > bound
+  if plr.y > 0 then plr.y = plr.y - 1 end
+  -- move camera if player at bound and
+  -- camera not at playfield limit
+  if plr.y - cam.y < miny and cam.y > 0 then
+   cam.y = cam.y - 1 end
+ end
+ if btn(1) then
+  -- limit scroll at 2*screen - 8 pixel size player
+  if plr.y < H * 2 - 8 then plr.y = plr.y + 1 end
+  -- limit camera at 2 * H - H = H max
+  if plr.y - cam.y > maxy - 8 and cam.y < H then
+   cam.y = cam.y + 1 end
+ end
+-- same thing but horizontally
+ if btn(2) then 
+  if plr.x > 0 then plr.x = plr.x - 1 end
+  if plr.x - cam.x < minx and cam.x > 0 then
+   cam.x = cam.x - 1 end
+ end
+ if btn(3) then
+  if plr.x < W * 2 - 8 then plr.x = plr.x + 1 end
+  if plr.x - cam.x > maxx-8 and cam.x < W then
+   cam.x = cam.x + 1 end
+ end
+ -- shrink/grow boundary distance to screen limit
+ if btnp(4) and bdd > 0 then bdd = bdd - 5 rebound() end
+ if btnp(5) and bdd < 50 then bdd = bdd + 5 rebound() end 
+
+ cls(13)
+ mapdrw() -- draw a 31x18 section of the map to camera position
+ spr(1,plr.x-cam.x,plr.y-cam.y) -- draw player after map
+ rectb(minx,miny,maxx-minx,maxy-miny,12) -- draw bounding box
+end
+```
