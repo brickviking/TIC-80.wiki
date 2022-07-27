@@ -103,6 +103,19 @@ maxx,maxy = W-bdd,H-bdd
 cam={x=0,y=0} --camera
 plr={x=30,y=20}--player
 
+-- tile #0 fill background by default
+sprmap = 0x04000 --poke draw a random tile shape on it
+for i=1,20 do
+ poke4(sprmap*2 +math.random(0,4*8), math.random(0,12))
+end
+
+for y=0,33 do -- place empty (tile #16) borders on tilemap
+ mset(0,y,16) mset(59,y,16)
+end
+for x=0,59 do
+ mset(x,0,16) mset(x,33,16)
+end
+
 function mapdrw()--draw map according to camera coordinates
     map(
         cam.x//8, cam.y//8, -- source tiles
