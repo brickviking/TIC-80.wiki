@@ -64,3 +64,29 @@ function TIC()
 	gameTicks=gameTicks+1
 end
 ```
+
+
+``` lua
+-- title:  draw map according to camera
+-- author: borbware
+
+cam={x=0,y=0} --camera
+plr={x=30,y=20}--player
+
+function mapdrw()--draw map according to camera coordinates
+    map(
+        cam.x//8,
+        cam.y//8,
+        31,
+        18,
+        -(cam.x%8),
+        -(cam.y%8)
+    )
+end
+
+function TIC()
+	cls(13)
+	mapdrw()-- draw a 31x18 section of the map to camera position 
+    spr(1,plr.x-cam.x,plr.y-cam.y)--draw player after map
+end
+```
