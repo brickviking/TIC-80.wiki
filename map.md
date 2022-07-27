@@ -87,6 +87,6 @@ end
 function TIC()
 	cls(13)
 	mapdrw()-- draw a 31x18 section of the map to camera position 
-    spr(1,plr.x-cam.x,plr.y-cam.y)--draw player after map
+	spr(1,plr.x-cam.x,plr.y-cam.y)--draw player after map
 end
 ```
