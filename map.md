@@ -106,7 +106,7 @@ plr={x=30,y=20}--player
 -- tile #0 fill background by default
 sprmap = 0x04000 --poke draw a random tile shape on it
 for i=1,20 do
- poke4(sprmap*2 +math.random(0,4*8), math.random(0,12))
+ poke4(sprmap*2 +math.random(0,8*8), math.random(0,15))
 end
 
 for y=0,33 do -- place empty (tile #16) borders on tilemap
@@ -120,11 +120,12 @@ function mapdrw()--draw map according to camera coordinates
     map(
         cam.x//8, cam.y//8, -- source tiles
         31, 18, -- destination pixels
-        -(cam.x%8),-(cam.y%8) -- smooth modulo
+        -(cam.x%8),-(cam.y%8) -- smoothing modulo
     )
 end
 
-function rebound() -- recompute boundings
+function rebound(step) -- recompute boundings
+ bdd = bdd + step -- change bounding from step
  minx,miny = bdd,bdd
  maxx,maxy = W-bdd,H-bdd
 end
@@ -134,19 +135,19 @@ function TIC()
  if btn(0) then
   -- move player up if > bound
   if plr.y > 0 then plr.y = plr.y - 1 end
-  -- move camera if player at bound and
-  -- camera not at playfield limit
+  -- move camera if player at scroll bound
+  --  and camera not at playfield limit
   if plr.y - cam.y < miny and cam.y > 0 then
    cam.y = cam.y - 1 end
  end
  if btn(1) then
-  -- limit scroll at 2*screen - 8 pixel size player
+  -- limit scroll to 2*screen height - 8 pixel (player size)
   if plr.y < H * 2 - 8 then plr.y = plr.y + 1 end
-  -- limit camera at 2 * H - H = H max
+  -- limit camera at 2*H (Height) - H (its own Height) = H
   if plr.y - cam.y > maxy - 8 and cam.y < H then
    cam.y = cam.y + 1 end
  end
--- same thing but horizontally
+-- same thing than vertically but horizontally
  if btn(2) then 
   if plr.x > 0 then plr.x = plr.x - 1 end
   if plr.x - cam.x < minx and cam.x > 0 then
@@ -158,8 +159,8 @@ function TIC()
    cam.x = cam.x + 1 end
  end
  -- shrink/grow boundary distance to screen limit
- if btnp(4) and bdd > 0 then bdd = bdd - 5 rebound() end
- if btnp(5) and bdd < 50 then bdd = bdd + 5 rebound() end 
+ if btnp(4) and bdd > 0 then rebound(-5) end
+ if btnp(5) and bdd < 50 then rebound(5) end 
 
  cls(13)
  mapdrw() -- draw a 31x18 section of the map to camera position
