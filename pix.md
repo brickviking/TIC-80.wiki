@@ -15,7 +15,7 @@
 
 ## Description
 
-This function can read or write individual pixel color values. When called with a **color** argument , the pixel at the specified [coordinates](coordinate) is set to that color. When called with only **x y** arguments, the color of the pixel at the specified coordinates is returned.
+This function can read or write individual pixel color values. When called with a **color** argument, the pixel at the specified [coordinates](coordinate) is set to that color. When called with only **x y** arguments, the color of the pixel at the specified coordinates is returned.
 
 ## Examples
 
