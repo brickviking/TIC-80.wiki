@@ -3,10 +3,10 @@
 `key([code]) -> pressed`
 
 ## Parameters
-* **code** : the key code we want to check (1..65)
+* **code** : the key code to check (1..65), see the table below.
 
 ## Returns
-* **pressed** : key is currently pressed (true/false)
+* **pressed** : a Boolean value which indicates whether or not the specified key is **currently** pressed.
 
 ```
 *** KEYCODES ***
@@ -98,4 +98,4 @@
 ```
 
 ## Description
-The function returns *true* if the key denoted by *keycode* is pressed.
+The function returns *true* if the key denoted by *keycode* is pressed otherwise it returns **false**.
