@@ -1,5 +1,4 @@
-You can define Game Menu items using `-- menu: ITEM1 ITEM2 ITEM3` metatag.
-And handle them in the `MENU(index)` callback.
+You can define Game Menu items using the `-- menu: ITEM1 ITEM2 ITEM3` metatag and handle them in the `MENU(index)` callback.
 
 ```
 -- menu: ITEM1 ITEM2 ITEM3
