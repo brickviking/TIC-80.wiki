@@ -14,13 +14,13 @@
 * **val32** : the current/prior value saved to the specified memory slot.
 
 ## Description
-This function allows you to save and retrieve data in one of the 256 individual 32-bit slots available in the cartridge's persistent memory. This is useful for saving high-scores, level advancement or achievements. Data is stored as unsigned 32-bit integer (from 0 to 4294967295).
+This function allows you to save and retrieve data in one of the 256 individual 32-bit slots available in the cartridge's persistent memory. This is useful for saving high-scores, level advancement or achievements. Data is stored as unsigned 32-bit integer (i.e. in the range 0 to 4294967295).
 
-When writing a new value the previous value is returned.
+When writing a new value, the previous value is returned.
 
 ### Memory Persistence
-* pmem depends on the cartridge hash (md5), so don't change your lua script if you want to keep the data.
-* Use *saveid:* with a personalized string in the header [metadata](https://github.com/nesbox/TIC-80/wiki/the-code#cartridge-metadata) to override the default MD5 calculation. This allows the user to update a cart without losing their saved data.
+* pmem depends on the cartridge hash (md5) and therefore **existing data will be erased if the script is changed**.
+* Specifiying *saveid:* with a personalized string in the header [metadata](https://github.com/nesbox/TIC-80/wiki/the-code#cartridge-metadata) will override the default MD5 calculation. This allows the user to update a script without losing saved data.
 
 ## Example
 
