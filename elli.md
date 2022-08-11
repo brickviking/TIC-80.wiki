@@ -13,7 +13,7 @@ _This was added to the API in version 0.90._
 
 ## Description
 
-This function draws a filled ellipse of the radiuses **a** **b** and **color** with its center at **x**, **y**. It uses the _Bresenham_ algorithm.
+This function draws a filled ellipse centered at **x, y** using palette index **color** and radii **a** and **b**. It uses the _Bresenham_ algorithm.
 
 See also:
 
