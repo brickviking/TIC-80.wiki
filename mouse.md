@@ -11,7 +11,7 @@
 * **scrolly** : y scroll delta since last frame (-31..32)
 
 ## Description
-This function returns the mouse coordinates and a boolean value for the state of each mouse button, with true indicating that a button is pressed.
+This function returns the mouse coordinates, a boolean value for the state of each mouse button (with true indicating that a button is pressed) and any change in the scroll wheel. Note that scrollx values are only returned for devices with a second scroll wheel, trackball etc.
 
 ## Reference
 
