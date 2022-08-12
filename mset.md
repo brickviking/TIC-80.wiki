@@ -4,15 +4,16 @@
 
 ## Parameters
 
-* **x, y** : map coordinates
-* **tile_id** : The background tile (0-255) to place in map at specified coordinates.
+* **x, y** : map coordinates.
+* **tile_id** : tile index (0-255).
 
 ## Description
 
-This function will change the tile at the specified [MAP](ram#map) coordinates. By default, changes made are only kept while the current game is running. To make permanent changes to the map (persisting them back to the cartridge), see [sync](sync).
+This function writes the specified background tile **tile_id** into the map at the given position. By default, changes to the map are lost when execution ends but they can be made permanent using [sync](sync).
 
 ### Related
 
 * [map](map)
 * [mget](mget)
 * [sync](sync)
+* [MAP](ram#map)
