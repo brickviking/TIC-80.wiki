@@ -4,17 +4,18 @@
 
 ## Parameters
 
-* **message** : the message to print in the [console](console).
-* **color** : the index of a color in the current [palette](palette) (0..15)
+* **message** : the string to print.
+* **color** : a color index (0..15)
 
 ## Description
 
-This is a service function, useful for debugging your code. It prints the supplied string or variable to the console in the (optional) color specified.
+This is a service function, useful for debugging. It prints the supplied string or variable to the [console](console) in the (optional) color specified.
 
 _Tips:_
 
 1. The Lua concatenation operator is `..` (two periods)
 2. Use the console [cls](cls) command to clear the output from trace
+3. Simple variables are automatically converted to strings
 
 ## Example
 
