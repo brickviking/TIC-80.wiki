@@ -41,3 +41,4 @@ If you have written a tutorial you'd like to share, please add it to the list be
 | [Platform Engine](https://github.com/nesbox/TIC-80/wiki/Platform-Engine) | **Lua** | [@morokiane](https://github.com/morokiane) | <img src="https://tic80.com/cart/f07cd4757e1bcdf30f44174c391572af/cover.gif" width="240"> |
 | [daves84 Nanobrd](https://github.com/nesbox/TIC-80/wiki/Nanobrd) | **Fennel** | [@parlortricks](https://gitlab.com/ParlorTricks) | <img src="https://gitlab.com/ParlorTricks/nanobrd/-/raw/main/nanobrd-opt.gif" width="240"> |
 | [daves84 Nanostack](https://github.com/nesbox/TIC-80/wiki/Nanostack) | **Fennel** | [@parlortricks](https://gitlab.com/ParlorTricks) | <img src="https://gitlab.com/ParlorTricks/nanostack/-/raw/main/nanostack-opt.gif" width="240"> |
+| [Console program example](https://github.com/nesbox/TIC-80/wiki/Console-program-example) | Lua | @dcaillia |  |
