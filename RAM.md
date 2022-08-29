@@ -27,7 +27,8 @@ The TIC-80 has a limited amount of "hardware" memory, mostly dedicated to memory
 | 0x14004 | PERSISTENT MEMORY | 1,024  | persistent RAM, per cartridge
 | 0x14404 | SPRITE FLAGS      | 512    |
 | 0x14604 | SYSTEM FONT       | 2,048  | 256 8x8 1-bit font (used by print)
-| 0x14E04 | ** RESERVED **    | 12,796 |
+| 0x14E04 | GAMEPAD MAPPING   | 32     | keycodes for gamepad mappings
+| 0x14E36 | ** RESERVED **    | 12,764 |
 '--------------------------------------'
 ```
 
