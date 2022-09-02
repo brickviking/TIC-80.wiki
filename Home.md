@@ -2,6 +2,12 @@
 ![logo](https://user-images.githubusercontent.com/13716824/93653165-a3560b00-fa0f-11ea-880b-550c7184ecbc.png)
 # TIC-80 tiny computer
 
+**Important note**
+This is copied almost verbatim from the original wiki at nesbox/TIC-80.wiki.  Go there if you want fully
+up to date information. I'm making local edits here, which will then get uploaded to the upstream.
+
+-- End of disclaimer --
+
 **TIC-80** is a **FREE** and **OPEN SOURCE** fantasy computer for making, playing and sharing tiny games:
 **[https://tic80.com](https://tic80.com)**
 
